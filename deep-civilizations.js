@@ -4670,3 +4670,555 @@ Object.assign(civDeepGuides, {
     ]
   }
 });
+
+/* v0.8.0: Templários e Sengoku, revisão documental em 30/11/2026. */
+Object.assign(civDeepSources, {
+  "templarOfficial": [
+    "Cavaleiros Templários: apresentação oficial",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/knights-templar/"
+  ],
+  "templarGuide": [
+    "Layla Coach: Templários, 21/11/2026, série 17.0",
+    "https://www.laylacoach.com/learn/civs/how-to-play-knights-templar"
+  ],
+  "templarData": [
+    "Explorer: Templários, descrição indexada; abertura dinâmica incompleta",
+    "https://www.aoe4world.com/explorer/civs/templar/"
+  ],
+  "templarTree": [
+    "AoE4 Helper: árvore templária; versão exata não indicada",
+    "https://www.aoe4.club/en/civs/templar"
+  ],
+  "sengokuOfficial": [
+    "Sengoku Daimyo: apresentação oficial",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/sengoku-daimyo/"
+  ],
+  "sengokuGuide": [
+    "Layla Coach: Sengoku, 21/11/2026, série 17.0",
+    "https://www.laylacoach.com/pt/learn/civs/how-to-play-sengoku-daimyo"
+  ],
+  "sengokuData": [
+    "Explorer: Sengoku, índice dinâmico sem atributos completos",
+    "https://www.aoe4world.com/explorer/civs/sengoku/"
+  ],
+  "sengokuTree": [
+    "AoE4 Helper: árvore Sengoku; versão exata não indicada",
+    "https://www.aoe4.club/en/civs/sengoku"
+  ],
+  "rosterOfficial": [
+    "Catálogo oficial das 25 civilizações e expansões",
+    "https://www.ageofempires.com/civilizations/"
+  ]
+});
+Object.assign(civDeepGuides, {
+  "Cavaleiros Templários": {
+    "name": "Cavaleiros Templários",
+    "summary": "Escolha comendas para resolver ameaças concretas, use peregrinos como economia dependente do mapa e transforme fortificações em posições produtivas, não investimentos isolados.",
+    "essential": [
+      "Avance pelo centro urbano capital escolhendo uma comenda por transição. O desbloqueio é permanente; não conte com todas as nove unidades em uma partida.",
+      "Proteja a rota dos peregrinos, mantenha mineração alternativa e não confunda peregrinação com captura de local sagrado.",
+      "Fortalezas estão disponíveis na Feudal, mas custam 350 ouro e 650 pedra na série 17.0. Invista somente se conseguir protegê-las e usar a posição."
+    ],
+    "sections": [
+      [
+        "1. Uma estratégia construída em três escolhas",
+        "Os Templários são uma variante francesa de Knights of Cross and Rose, com avanço pelo centro urbano (TC) e comendas que liberam unidades e bônus. [templarOfficial] Você toma apenas três decisões de avanço, uma em cada transição. Não é possível escolher um pacote de cada comenda na mesma era. Antes de clicar, localize a produção rival, conte tropas presentes e escreva qual problema deseja resolver. A escolha de uma unidade não significa que ela já está em campo: ainda é preciso reservar alimento, madeira ou ouro e construir produção. Não copie uma abertura francesa esperando a Escola de Cavalaria ou a mesma economia de aldeões. Durante a pesquisa de avanço, observe a fila do TC capital e registre qualquer interrupção real de aldeões; não suponha que o mecanismo se comporta como um marco convencional construído por trabalhadores."
+      ],
+      [
+        "2. Madeira, alimento e o orçamento de abertura",
+        "Lenhadores depositam madeira automaticamente e geram alimento associado à coleta, permitindo trabalhar sem serraria para depósito. [templarData] O benefício não dispensa casas, produção ou fonte alimentar alternativa. As notas 17.0 reduziram o acréscimo de velocidade de coleta de madeira de +20% para +15% em cada uma das etapas Castelos e Imperial, sem alterar nessa nota as etapas anteriores. [patch] Não interprete esses incrementos como taxa líquida. Para entender a relação, imagine 12 trabalhadores que conseguem 35 madeira/min cada e uma conversão alimentar hipotética de 20%: o fluxo seria 420 madeira e 84 alimento/min. Se quatro forem obrigados a fugir durante todo o minuto, o fluxo do grupo cai para 280 e 56. Ignore outras tarefas e modificadores no modelo. Uma linha de madeira ameaçada pode comprometer dois recursos simultaneamente; posicione defesa também ali, não apenas na mina."
+      ],
+      [
+        "3. Peregrinos: renda condicional, não comércio automático",
+        "Safe Passage (Passagem Segura) habilita peregrinação na Feudal; os grupos saem da capital e seguem ao local sagrado selecionado. A descrição indexada indica intervalo de 60 segundos e quantidade acrescida por fortalezas ativas, até dez. [templarData] O ouro depende de chegadas e distância. Não confunda entrega de peregrino com capturar o local mediante religioso; são operações distintas. Planeje observação da rota e um grupo de escolta antes de depender da receita. Exemplo hipotético: uma jornada renderia 180 ouro, com uma chegada por minuto após o deslocamento inicial. Se duas de cinco chegadas previstas falharem, entram 540 em vez de 900 ouro, perda de 360 no orçamento. Não é valor real de peregrinação. Um caminho longo vulnerável pode render menos que outro seguro. Mantenha mineradores quando precisar de ouro previsível para a próxima era. O comércio terrestre normal não existe, mas Veneza libera o Venetian Trader na Imperial; não generalize a ausência de comércio para toda partida."
+      ],
+      [
+        "4. Feudal: três comendas, três respostas",
+        "Hospitalários liberam infantaria pesada com cura e favorecem sobrevivência civil; França libera Chevalier Confrere, cavalaria pesada que se beneficia de outras unidades pesadas montadas próximas; Antioquia libera Serjeants, que arremessam machados com dano corpo a corpo. [templarTree] Na atualização 17.0, o bônus hospitalário de movimento dos trabalhadores caiu de 10% a 8% e o de vida de 30% a 25%. [patch] A decisão não é escolher a melhor unidade isoladamente. Contra pressão econômica móvel, a resistência civil pode ajudar, mas não substitui lanças. Contra um rival investindo em arqueiros sem proteção, França oferece uma resposta móvel. Antioquia permite formar defesa sólida com lanças; a armadura corpo a corpo de Serjeants não implica a mesma proteção contra flechas. Ao enfrentar a variante, confirme a unidade desbloqueada antes de produzir seu counter (contramedida)."
+      ],
+      [
+        "5. Abertura e expansão com força disponível",
+        "O guia comunitário apresenta Antioquia com Feudal em 4:00, dois TCs e duas linhas de quartel por volta de 6:40, seguida de Castelos em 10:05; a rota hospitalária de um TC tem meta Feudal de 3:20. [templarGuide] São alvos de roteiros distintos, não medições próprias. Use o intervalo entre 4 e 7 minutos para observar se a expansão é defensável. Se o rival investiu em duas estruturas militares, reserve defesa e atrase pedra ou segundo TC. Se a base inimiga está aberta, pressione coleta com uma força que ainda permite defender os peregrinos. Em duas partidas iguais, compare aldeões vivos, tempo de primeira tropa, ouro entregue e TC ocioso; quem chega à terceira era antes mas não pode financiar a primeira força pode perder a iniciativa. Não tome os horários como obrigação de sacrificar exército."
+      ],
+      [
+        "6. Fortalezas: retorno espacial e custo por recurso",
+        "Fortalezas substituem Keeps, contam como marcos e podem ser destruídas integralmente. A nota 17.0 elevou o custo de 300 ouro e 600 pedra a 350 ouro e 650 pedra. [patch] A descrição indexada informa +15% de alcance para unidades à distância próximas e benefício às muralhas de pedra na influência. [templarData] Em uma aproximação geométrica, alcance 6 passaria a 6,9 quadrículas antes de regras e arredondamentos. Isso pode criar espaço para disparar primeiro, mas não é invulnerabilidade. Compare dois locais: junto à rota e mineração, ou isolado diante da base inimiga. Se o segundo não pode ser defendido enquanto constrói, prefira o primeiro ou adie. Num orçamento com coleta líquida hipotética de 100 pedra/min, só a pedra exigiria 6,5 minutos partindo de zero, além do ouro e construção. Não trate uma fortaleza precoce como compra barata; mantenha tropas e cerco suficientes para aproveitar seu alcance."
+      ],
+      [
+        "7. Castelos: cobertura das fraquezas reais",
+        "As opções são Império Angevino (Heavy Spearman), República de Gênova (Genoese Crossbowman) e Reino de Castela (Genitour). O primeiro favorece estruturas defensivas e defesa contra cavalaria; Gênova combina arqueiros de besta especializados em infantaria corpo a corpo com vantagem de peregrinação; Castela favorece luta nas proximidades de locais sagrados e unidades montadas de tiro contra tropas à distância. [templarTree] Se o rival tem massa de arqueiros, Genitour permite atacar a retaguarda sem recorrer apenas a unidades caras em ouro. Se a ameaça são cavaleiros, lanças pesadas podem consolidar posição. Contra infantaria pesada, considere besteiros genoveses ou comuns conforme disponibilidade. O Templar Brother é cavalaria pesada de linha própria: seis unidades ao custo de referência comunitário de 120 alimento e 140 ouro exigem 720 e 840. [templarGuide] Se o ouro está ameaçado, não comprometa toda reposição em montados. Proteja a força cara com escolta contra lanças."
+      ],
+      [
+        "8. Imperial: equipamento e especialização final",
+        "Polônia libera Szlachta, cavalaria voltada a resistir dano à distância; Ordem Teutônica libera infantaria pesada que cresce em combate e reduz armadura inimiga; Veneza libera Condottiero, galé e comerciante exclusivos. [templarData] Não confunda Condottiero com unidade leve: 17.0 corrigiu sua interação com dano contra pesados. [patch] Sem linha convencional de pólvora, a civilização apoia ruptura de estruturas em trabucos e outros equipamentos disponíveis. [templarOfficial] Não envie trabucos sem visão e escolta. Se as forças inimigas dominam o campo aberto, uma posição fortificada pode proteger equipamento, mas procure resposta a contra-cerco. Se a ameaça é massa de besteiros, não escolha Teutônicos apenas pela quantidade de vida; observe a eficiência do dano especializado. A comenda final deve complementar as duas anteriores e a economia restante, não repetir o mesmo papel com unidades mais caras."
+      ],
+      [
+        "9. Como enfrentar Templários com o jogo base",
+        "Descubra o caminho entre TC capital e local sagrado. Se puder ameaçá-lo sem entrar em alcance de fortaleza ou perder seu próprio ouro, faça uma incursão curta. A negação de renda pode ser mais valiosa que atacar a muralha. De Ingleses, arcos longos protegem posição contra infantaria de pouca armadura à distância e lanças cobrem montados; confira se a fortaleza estende alcance dos adversários. De Franceses, não carregue através de Heavy Spearmen; ataque recursos e peregrinação quando estiverem desprotegidos. De Abássidas, use camelos e lanças contra montados, mas reavalie se aparecem Genoese Crossbowmen. Em Castelos, dispute relíquias e rotas externas. Se a primeira pressão falhar, mantenha mapa e prepare cerco em vez de insistir frontalmente. Desde 17.0, Shinobi não sabotam o TC capital templário; essa restrição específica importa para quem usa Japoneses ou a variante. [patch]"
+      ],
+      [
+        "10. Treino com critérios observáveis",
+        "Com expansão, compare duas aberturas com as mesmas condições: Antioquia defensiva e Hospitalários com incursão curta. Registre primeira força, aldeões vivos, três chegadas de peregrinos e o momento em que o ouro falta. Em outra tentativa, escolha Castela ou Gênova conforme alvo e registre quantos soldados da força respondem a ele. Se não possui DLC, observe replay público compatível com a versão: identifique comenda pelas tropas, rota de peregrinação e primeira fortaleza. Sem replay, treine pressão sobre renda externa contra civilização disponível e marque a atividade como transferível. [dlcFAQ] O Explorer direto não revelou todos os atributos e a descrição indexada pode anteceder o patch; prevalecem as notas oficiais nas divergências. Nenhum teste de partidas ou replay foi realizado pelo projeto. O critério de domínio é explicar duas escolhas possíveis com motivo verificável, não ganhar a partida a qualquer custo."
+      ]
+    ],
+    "units": [
+      [
+        "Serjeant",
+        "Feudal / Antioquia",
+        "Machados com dano corpo a corpo; conferir ficha",
+        "Frente e pressão",
+        "Arqueiros e antiarmadura"
+      ],
+      [
+        "Hospitaller Knight",
+        "Feudal / Hospitalários",
+        "Infantaria pesada com cura",
+        "Sustentação de força",
+        "Besteiros e foco"
+      ],
+      [
+        "Chevalier Confrere",
+        "Feudal / França",
+        "Cavalaria pesada de grupo",
+        "Incursões",
+        "Lanças e camelos"
+      ],
+      [
+        "Templar Brother",
+        "Castelos / requisitos",
+        "120 F + 140 O; 38 s (referência)",
+        "Cavalaria pesada",
+        "Lanças, besteiros, camelos"
+      ],
+      [
+        "Heavy Spearman",
+        "Castelos / Angevino",
+        "Lanceiro blindado",
+        "Anticavalaria",
+        "Ataque à distância e antiarmadura"
+      ],
+      [
+        "Genoese Crossbowman",
+        "Castelos / Gênova",
+        "Bônus contra infantaria corpo a corpo",
+        "Dano especializado",
+        "Montados com acesso"
+      ],
+      [
+        "Genitour",
+        "Castelos / Castela",
+        "Montado de tiro, sem ouro (referência)",
+        "Anti-retaguarda",
+        "Lanças e bloqueio"
+      ],
+      [
+        "Szlachta / Teutonic Knight / Condottiero",
+        "Imperial / comenda respectiva",
+        "Consultar custo e requisitos",
+        "Especialização final",
+        "Counter conforme classe"
+      ],
+      [
+        "Peregrino",
+        "Feudal / Passagem Segura",
+        "Entrega de ouro por jornada",
+        "Economia de mapa",
+        "Interrupção de rota"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "TC, scout, alimento e madeira; localize ouro e locais sagrados.",
+        "Planeje rota defendível."
+      ],
+      [
+        "Trevas",
+        "Reserve avanço e escolha comenda conforme scouting.",
+        "Confira a fila de aldeões durante a pesquisa."
+      ],
+      [
+        "~4:00",
+        "Feudal de referência Antioquia; quartel e Passagem Segura quando viável.",
+        "Alternativa Hospitalários ~3:20 é outro roteiro."
+      ],
+      [
+        "~4:30–6:40",
+        "Se seguro, segundo TC e duas linhas de produção; caso contrário defenda primeiro.",
+        "Escolte peregrinos e não abandone mineração."
+      ],
+      [
+        "~10:05",
+        "Castelos de referência; Castela contra massa à distância, alternativas conforme rival.",
+        "Financie a primeira força antes do avanço."
+      ],
+      [
+        "Depois",
+        "Fortaleza útil e cerco; Imperial conforme lacuna.",
+        "Não presuma acesso às nove comendas."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal",
+        "Hospitalários / França / Antioquia",
+        "Cura e resistência / cavalaria / infantaria"
+      ],
+      [
+        "Castelos",
+        "Império Angevino / Gênova / Castela",
+        "Defesa e lanças / besteiros e peregrinos / Genitours"
+      ],
+      [
+        "Imperial",
+        "Polônia / Ordem Teutônica / Veneza",
+        "Cavalaria / infantaria pesada / Condottiero e comércio"
+      ],
+      [
+        "Feudal em diante",
+        "Fortaleza",
+        "Marco destrutível, posição e peregrinação"
+      ],
+      [
+        "Todas as eras",
+        "TC capital (sede templária)",
+        "Avanços e origem de peregrinos"
+      ]
+    ],
+    "adapt": [
+      [
+        "Rota de peregrinos contestada",
+        "Mude objetivo se disponível, escolte e reforce mineração."
+      ],
+      [
+        "Cavalaria precoce",
+        "Lanças locais e proteção de madeira e ouro."
+      ],
+      [
+        "Massa de arqueiros",
+        "Genitour em Castelos se escolhido; não exponha infantaria sem apoio."
+      ],
+      [
+        "Fortaleza sem cobertura",
+        "Adie investimento ou escolha posição defensável."
+      ],
+      [
+        "Ouro curto",
+        "Produção de apoio compatível e fonte alternativa."
+      ],
+      [
+        "Pressão com cerco",
+        "Proteja retaguarda e use mobilidade ou contra-cerco."
+      ]
+    ],
+    "practice": [
+      "Com DLC, compare Antioquia e Hospitalários em duas aberturas desde Trevas; registre avanço, primeira tropa, aldeões vivos, três entregas de peregrinos e perdas. Critério: justificar escolha e retirada.",
+      "Selecione dois locais sagrados em tentativas comparáveis e registre distância, ouro recebido e chegadas perdidas; não confunda renda teórica com saldo real. Critério: escolher rota pela segurança e rendimento observado.",
+      "Construa fortaleza em partida personalizada, compare alcance indicado dentro e fora da influência para uma unidade elegível e anote custo por recurso. Critério: explicar o que a posição protege.",
+      "Sem DLC, observe replay público templário ou treine incursões contra coleta externa usando uma civilização base; identifique claramente a atividade transferível."
+    ],
+    "quiz": [
+      [
+        "Você tem 350 ouro e 650 pedra, mas o adversário aproxima aríetes e sua defesa não está pronta. Qual decisão?",
+        [
+          "Construir fortaleza avançada porque os recursos já estão reservados.",
+          "Priorizar defesa e escolher uma posição protegida ou adiar a fortaleza.",
+          "Gastar tudo em uma segunda expansão econômica."
+        ],
+        1,
+        "A: ter o custo não garante sobrevivência da construção. B: correto, posição e exército justificam o investimento. C: aumenta vulnerabilidade sem resolver o ataque."
+      ],
+      [
+        "Você escolheu Antioquia e enfrenta arqueiros em Castelos. Qual alternativa é coerente?",
+        [
+          "Contar com Hospitalários e Chevaliers desbloqueados na mesma Feudal.",
+          "Escolher Castela se a necessidade for Genitours e manter proteção contra lanças.",
+          "Produzir exclusivamente Serjeants porque a armadura corpo a corpo protege de flechas."
+        ],
+        1,
+        "A: comendas são escolhas exclusivas por era. B: correto, a nova unidade complementa a escolha anterior. C: confunde armadura corpo a corpo com armadura à distância."
+      ],
+      [
+        "Seu ouro de peregrinos cai, apesar de o número de grupos enviados continuar igual. O que investigar?",
+        [
+          "Somente o número de peregrinos que partem.",
+          "Chegadas, rota, distância e interrupções; mantenha mineração se necessário.",
+          "Assumir que capturar local sagrado resolve toda peregrinação."
+        ],
+        1,
+        "A: partidas não equivalem a entregas. B: correto, a renda depende de completar jornadas. C: captura e peregrinação são mecanismos distintos."
+      ]
+    ],
+    "refs": [
+      "templarOfficial",
+      "templarGuide",
+      "templarData",
+      "templarTree",
+      "patch",
+      "dlcFAQ",
+      "rosterOfficial"
+    ]
+  },
+  "Sengoku Daimyo": {
+    "name": "Sengoku Daimyo",
+    "summary": "Proteja a cadeia Yatai–Matsuri, selecione clãs de acordo com as classes de unidade que realmente produz e aproveite reforços, auras e tecnologias sem abandonar a economia.",
+    "essential": [
+      "Yatai gera alimento sem consumir as fontes próximas e envia comerciantes ao Matsuri; defenda tanto o trabalhador quanto sua rota.",
+      "Hojo fortalece infantaria corpo a corpo, Takeda cavalaria e Oda infantaria à distância. Feudos têm custo e influência; não compre todos os bônus simultaneamente.",
+      "Use Daimyo com tropas compatíveis, preserve o grupo, e confira o requisito de levas. Os marcos, a religião e a economia não são iguais aos Japoneses."
+    ],
+    "sections": [
+      [
+        "1. O que o jogador precisa controlar",
+        "Sengoku Daimyo pertence a Dynasties of the East e organiza seu exército em torno de três clãs. [sengokuOfficial] A economia inicial tem uma cadeia de alimento com Yatai e Matsuri que exige espaço e proteção, enquanto os feudos militares determinam especialização. Escolha um objetivo simples para os primeiros dez minutos: manter aldeões, sobreviver e construir uma composição com apenas um clã principal. Não tente realizar incursão de cavalaria, gerenciar três grupos de Yatai e comprar várias tecnologias antes de dominar o TC (centro urbano). Contra Sengoku, identificar só o marco de avanço é insuficiente; observe também feudos, posicionamento econômico e a primeira força. A variante não utiliza as mesmas melhorias de TC e estandartes dos Japoneses; consulte a árvore própria."
+      ],
+      [
+        "2. Yatai: produção sem esgotar a fonte não significa renda instantânea",
+        "Yatai trabalha perto de fontes alimentares sem consumir o estoque e envia um comerciante de alimento ao Matsuri depois de acumular quantidade suficiente. [sengokuOfficial] A atualização 17.0 reduziu esse requisito de 250 para 215 alimento. [patch] Em uma simulação hipotética de acúmulo de 50 alimento/min, sem outras modificações, o tempo para atingir o limite seria 5 minutos antes e 4,3 minutos após a mudança: 42 segundos de diferença, sem contar deslocamento. Não é a taxa real de coleta nem prova de entrega; o jogador precisa observar o indicador e a chegada. Antes de comprar outro Yatai, veja se os existentes estão perto de fontes elegíveis e se o caminho ao Matsuri é seguro. Uma fonte abundante no meio do mapa pode ser pior que duas protegidas perto da base, especialmente contra cavalaria. Se o scout detecta agressão, desloque a unidade cedo, não quando a rota já está bloqueada."
+      ],
+      [
+        "3. Matsuri, casas e forjas: faça o layout servir à coleta",
+        "A entrega aumenta benefícios do festival para trabalhadores próximos. A forja serve de depósito de ouro e pedra e combina melhorias militares; a casa de fazenda fornece população e depósito alimentar. [sengokuTree] Posicione Matsuri onde uma quantidade útil de trabalhadores possa permanecer sem congestionamento, e evite que o caminho dos comerciantes atravesse a zona mais exposta. O guia comunitário recomenda o Matsuri perto da madeira e informa custo de 100 madeira; também informa 125 madeira por Yatai. [sengokuGuide] Usando essas referências, Matsuri mais três Yatai consomem 475 madeira antes de casas, quartel e arquearia. Se você não consegue construir defesa com o saldo restante, comece com menos Yatai. Mineração de ouro também produz pedra adicional e vice-versa; confira o saldo de pedra antes de deslocar muitos trabalhadores. Não presuma uma quantidade fixa de pedra por viagem sem confirmar a ficha."
+      ],
+      [
+        "4. Os feudos Hojo, Takeda e Oda",
+        "Cada feudo concede influência e benefícios de clã, com níveis e tecnologias condicionados ao apoio escolhido. [sengokuOfficial] A árvore comunitária e o guia indicam 125 madeira e 125 pedra por feudo. [sengokuTree] Três custariam nominalmente 375 de cada recurso, sem população ou tropas. Hojo é uma rota de quartel: Samurai Bow permite ataque periódico à distância dos Naginata Samurai; com apoio suficiente, tropas de quartel treinadas na influência podem ganhar deflexão. Takeda oferece tecnologias de movimento e arma Odachi para Samurai Montado, útil contra infantaria. Oda beneficia Yumi e desbloqueia tecnologias de pólvora e Ozutsu precoce. Não trate a escolha como obrigação de fazer uma única classe até o fim: mesmo Oda precisa de lanças quando há cavalaria. Verifique a influência antes de colocar produção; construir quartel do outro lado do mapa pode desperdiçar o benefício. Leia os limites de feudos e requisitos de nível no cliente antes de comprar mais um."
+      ],
+      [
+        "5. Daimyo e levas: presença útil, não sacrifício automático",
+        "Cada feudo permite recrutar um Daimyo montado que aumenta velocidade de ataque das unidades próximas; sua queda também tem efeito sobre a força. [sengokuOfficial] Não sacrifique o herói só para ativar esse efeito. Suponha uma aura hipotética de +20% de velocidade sobre dez arqueiros que disparam a cada 2 segundos. A cadência teórica cairia a 1,67 s por ataque; se metade do grupo está fora da aura, o total médio de disparos por segundo seria 5,5 em vez de 5 sem aura, não 6. O modelo ignora recarga discreta, movimento, armadura e demais bônus; não representa o percentual real. Em treino, mova um grupo para dentro e fora do alcance e observe a indicação, mantendo o Daimyo protegido contra lanças. As levas são reforços sem preço unitário normal quando atendidas as condições de clã. Não as contabilize antes de aparecerem, nem misture o custo da unidade paga com o da leva."
+      ],
+      [
+        "6. Rota de Oda e orçamento de Yumi",
+        "O guia de 21/11 propõe Feudal em cerca de 2:50 com Ryokan ou Koka, e feudo Oda com produção de Yumi ao redor de 5:00. [sengokuGuide] Use as horas apenas como janelas de observação; o plano não foi testado. Prepare Matsuri, coleta e população, e mantenha Yatai do seu lado do mapa. Ryokan favorece recuperação entre combates; Koka oferece reconhecimento e ferramentas de emboscada. Se a ameaça precoce vem de lanceiros, considere quartel e a melhoria corpo a corpo acessível nas Trevas; se o scout encontra montados, priorize proteção anticavalaria. Yumi custa 30 alimento e 35 madeira, com 13 s de treinamento na referência comunitária. Uma arquearia sem modificadores exigiria cerca de 138 alimento e 162 madeira/min em média se nunca parar; duas exigiriam o dobro. Essa conta não inclui aldeões, casas, feudos ou bônus de velocidade. Se a madeira não sustenta a fila, não acrescente outra arquearia apenas porque o clã melhora a classe."
+      ],
+      [
+        "7. Rotas Hojo e Takeda: não confunda alvos",
+        "Kanabo Samurai causa dano adicional proporcional à vida máxima do alvo, com referência comunitária de 6%. [sengokuGuide] Em um exemplo usando essa taxa, contra 300 HP máximos seriam 18 de dano bônus antes de outras regras; contra 100 HP, 6. Não equivale ao dano final, não mede eficácia contra toda cavalaria e não substitui lanças. Hojo pode ajudar a consolidar uma frente, mas infantaria pesada continua vulnerável a besteiros. Takeda valoriza movimento e combate montado: use Yari Cavalry contra cavalaria quando a composição permitir e Samurai Montado para pressionar alvos acessíveis. Confira a classe e o bônus das unidades observadas antes de escolher. Um adversário com muitas lanças exige apoio à distância ou alvos alternativos. Se joga Hojo e o rival evita contato, não persiga toda cavalaria com infantaria lenta; proteja recursos e force luta por objetivo."
+      ],
+      [
+        "8. Castelos: ouro ou sustentação de combate",
+        "Sake Brewery produz esteiras Toko-Koji nas quais trabalhadores geram ouro, oferecendo opção de economia quando mineração externa está contestada. Temple of Equality favorece a linha budista de Ikko-ikki. [sengokuGuide] Não trate a cervejaria como fonte automática sem trabalhadores. O monge guerreiro cura aliados próximos ao acertar inimigos, não por cura direcionada convencional. [sengokuOfficial] Uma força de monges isolada pode sofrer fogo à distância antes de chegar ao alvo; use uma linha de frente e posição favorável. A escolha de Castelos deve considerar primeira unidade disponível, controle de relíquias e acesso ao ouro. Se optar por cervejaria mas não tiver trabalhadores disponíveis para operá-la, a renda teórica não resolve a fila. Se optar por templo, não dependa de cura em batalha que não consegue alcançar. Contra exército blindado, confira opções antiarmadura do elenco e tecnologias, sem importar automaticamente Onna-Musha dos Japoneses."
+      ],
+      [
+        "9. Oda na Imperial e a diferença entre dois marcos",
+        "Sword Hunt Statue favorece Daimyo e reforços; Castle of the Crow consolida fortalezas e cerco. [sengokuGuide] A nota 17.0 esclarece que o bônus do Castle of the Crow se aplica apenas ao cerco à distância, não a qualquer unidade. O Early Ozutsu recebeu 140 HP, 24 de dano-base e 80 de bônus contra edifícios na mesma série. [patch] Não adicione dano-base e bônus para prever golpes contra todos os alvos: edifício e unidade têm regras distintas. Oda também pode habilitar escudo estacionário para Tanegashima Ashigaru. [sengokuTree] Se o rival tem cerco de área, espalhe atiradores em vez de formar um bloco imóvel; se precisa mover o grupo, avalie a perda temporária do benefício de posição. Escolha fortificações somente se consegue protegê-las e financiar cerco à distância; a estátua não cria recursos para substituir todas as perdas."
+      ],
+      [
+        "10. Como enfrentá-los e medir aprendizado",
+        "Localize Matsuri, Yatai e primeira estrutura de clã. De Franceses, cavalaria ameaça comerciantes e coletores em rota aberta, mas precisa evitar Yari e lanças. De Ingleses, arcos longos com lanças podem contestar posições; adapte quando surgirem unidades pesadas Hojo ou equipamento Oda. De Mongóis, incursões podem negar entregas sem atacar o prédio protegido, mas preservação do próprio Ovoo e economia é essencial. Se detectar Oda, prepare resposta aos atiradores; Takeda exige defesa local contra montados; Hojo exige antiarmadura quando aplicável. Não persiga Daimyo a qualquer custo: observe a aura e a força real. Sem DLC, observe replay público ou treine negação de rotas com civilização base. [dlcFAQ] Se possui DLC, compare dois clãs em partidas com configurações iguais e registre primeira leva, posição do Daimyo e sobrevivência dos Yatai. O Explorer abriu sem fichas completas; não atribuímos resultados de teste à consulta. [sengokuData]"
+      ]
+    ],
+    "units": [
+      [
+        "Yatai",
+        "Trevas / Matsuri",
+        "125 M (referência); envio a 215 F (17.0)",
+        "Geração de alimento",
+        "Incursão e rota bloqueada"
+      ],
+      [
+        "Yumi Ashigaru",
+        "Feudal",
+        "30 F + 35 M; 13 s (referência)",
+        "Dano contra leves",
+        "Cavalaria, armadura"
+      ],
+      [
+        "Daimyo",
+        "Feudal / feudo",
+        "Montado pesado; limite por feudo",
+        "Aura e combate",
+        "Lanças, foco e isolamento"
+      ],
+      [
+        "Kanabo Samurai",
+        "Feudal / requisitos",
+        "Dano associado à vida máxima",
+        "Dano contra alvos resistentes",
+        "Besteiros e distância"
+      ],
+      [
+        "Yari Cavalry",
+        "Feudal / requisitos",
+        "Cavalaria anticavalaria",
+        "Interceptação",
+        "Lanças e tiro"
+      ],
+      [
+        "Naginata Samurai",
+        "Consultar era",
+        "Infantaria; arco por tecnologia Hojo",
+        "Frente e apoio",
+        "Antiarmadura"
+      ],
+      [
+        "Samurai Montado",
+        "Castelos",
+        "Odachi por tecnologia Takeda",
+        "Mobilidade e pressão",
+        "Lanças, besteiros"
+      ],
+      [
+        "Ikko-ikki",
+        "Castelos",
+        "Cura por ataque, não direcionada",
+        "Sustentação local",
+        "Foco à distância"
+      ],
+      [
+        "Tanegashima Ashigaru / Early Ozutsu",
+        "Castelos / requisitos Oda",
+        "Early Ozutsu: 140 HP, 24 dano-base (17.0)",
+        "Pólvora e pressão de estruturas",
+        "Acesso à retaguarda e cerco"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "TC, scout, alimento; posicione Matsuri para servir à coleta.",
+        "Não deixe caminhos expostos."
+      ],
+      [
+        "Trevas",
+        "Treine Yatai conforme orçamento, mantenha madeira e população.",
+        "Se houver rush, adie investimento e faça defesa."
+      ],
+      [
+        "~2:50",
+        "Feudal de referência Ryokan ou Koka.",
+        "Escolha conforme mapa e ameaça."
+      ],
+      [
+        "~5:00",
+        "Feudo Oda e Yumi de referência; Takeda ou Hojo como rotas alternativas.",
+        "Lanças antes de sair se houver montados."
+      ],
+      [
+        "Após estabilizar",
+        "Proteja comerciantes e escolha segundo TC ou Castelos.",
+        "Evite gastar pedra em feudos sem produção útil."
+      ],
+      [
+        "Castelos / Imperial",
+        "Cervejaria ou templo, depois estátua ou fortaleza.",
+        "Use levas, cerco e aura de forma coordenada."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal",
+        "Ryokan",
+        "Recuperação e infraestrutura"
+      ],
+      [
+        "Feudal",
+        "Koka Township",
+        "Informação e emboscada"
+      ],
+      [
+        "Feudal em diante",
+        "Feudos Hojo / Takeda / Oda",
+        "Especialização e Daimyo"
+      ],
+      [
+        "Castelos",
+        "Sake Brewery",
+        "Ouro com trabalhadores"
+      ],
+      [
+        "Castelos",
+        "Temple of Equality",
+        "Linha Ikko-ikki"
+      ],
+      [
+        "Imperial",
+        "Sword Hunt Statue",
+        "Daimyo e levas"
+      ],
+      [
+        "Imperial",
+        "Castle of the Crow",
+        "Fortalezas e cerco à distância"
+      ]
+    ],
+    "adapt": [
+      [
+        "Yatai ameaçado",
+        "Realoque antes de perder rota; deixe escolta e ajuste comida."
+      ],
+      [
+        "Cavalaria inimiga",
+        "Lanças e proteção das arquearias; Yari quando apropriado."
+      ],
+      [
+        "Oda contra blindados",
+        "Não repita Yumi exclusivamente; prepare resposta de era e classe."
+      ],
+      [
+        "Hojo contra força móvel",
+        "Proteja objetivos e recursos, evite perseguição inútil."
+      ],
+      [
+        "Takeda contra lanças",
+        "Adicione apoio à distância e ataque outra rota."
+      ],
+      [
+        "Daimyo fora do grupo",
+        "Reagrupe antes de lutar; não o envie sozinho."
+      ],
+      [
+        "Cerco de área rival",
+        "Disperse retaguarda e preserve acesso de força móvel."
+      ]
+    ],
+    "practice": [
+      "Com DLC, compare dois Yatai em locais com fontes diferentes e rota semelhante; anote momento em que atingem 215, hora de envio e entrega, e mudanças do Matsuri. Critério: separar acúmulo e chegada.",
+      "Compare Oda com Hojo ou Takeda em duas partidas desde Trevas; registre clã, quantidade de feudos, primeira leva, custo das tropas pagas e sobrevivência dos Yatai aos 10 min. Critério: explicar investimento e ameaça.",
+      "Posicione Daimyo junto e fora de um grupo; confira aura visível e retire o herói de uma luta contra lanças. Critério: usar apoio sem sacrificar unidade.",
+      "Sem DLC, observe replay público Sengoku e identifique feudos, rota de comerciantes e composição. Sem replay, treine proteção de coleta externa com civilização base e registre como habilidade transferível."
+    ],
+    "quiz": [
+      [
+        "Um Yatai atingiu o requisito de 215 alimento e enviou um comerciante. O que ainda deve ser verificado?",
+        [
+          "Nada, toda entrega já entrou no estoque.",
+          "A rota e chegada ao Matsuri, pois envio e entrega não são a mesma coisa.",
+          "Se uma fortaleza templária está ativa."
+        ],
+        1,
+        "A: confunde etapas distintas da economia. B: correto, proteção da cadeia importa. C: mistura sistemas de civilizações diferentes."
+      ],
+      [
+        "Você escolheu Oda e o inimigo revela vários cavaleiros. Qual resposta?",
+        [
+          "Produzir somente Yumi para aproveitar o bônus do clã.",
+          "Adicionar lanceiros em proteção local e usar Yumi contra alvos apropriados.",
+          "Construir mais feudos sem produzir tropas."
+        ],
+        1,
+        "A: bônus não elimina o counter. B: correto, composição complementa especialização. C: investimento não resolve ameaça imediata."
+      ],
+      [
+        "Você joga com Castle of the Crow e pretende reforçar o alcance de aríetes. Qual interpretação?",
+        [
+          "O bônus se aplica automaticamente a todo cerco.",
+          "O bônus é para cerco à distância, conforme esclarecimento 17.0; confira o equipamento elegível.",
+          "O marco aumenta alcance de todos os aldeões."
+        ],
+        1,
+        "A: generaliza indevidamente. B: correto, leia a classe antes de planejar. C: não tem relação com o efeito documentado."
+      ]
+    ],
+    "refs": [
+      "sengokuOfficial",
+      "sengokuGuide",
+      "sengokuData",
+      "sengokuTree",
+      "patch",
+      "dlcFAQ",
+      "rosterOfficial"
+    ]
+  }
+});

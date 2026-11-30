@@ -4004,3 +4004,786 @@ Object.assign(matchupDeepGuides,{
     }
   }
 });
+
+/* Revisão 06: Rus × seis adversários; consulta 30/11/2026. */
+Object.assign(matchupDeepSources,{
+  "rusOfficial": [
+    "World's Edge: Rus",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/rus/"
+  ],
+  "rusBounty": [
+    "World's Edge: reforma da recompensa de caça, 11.1.1201",
+    "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/"
+  ],
+  "rusGuide": [
+    "Layla Coach: aberturas Rus e unidades, série 17.0",
+    "https://www.laylacoach.com/learn/civs/how-to-play-rus"
+  ],
+  "rusStats": [
+    "Layla Coach: Rus, estatísticas públicas de 1v1",
+    "https://www.laylacoach.com/civs/rus"
+  ],
+  "rusAbb": [
+    "Layla Coach: Rus × Abássidas",
+    "https://www.laylacoach.com/counters/rus-vs-abbasid-dynasty"
+  ],
+  "rusMac": [
+    "Layla Coach: Rus × Macedônicos",
+    "https://www.laylacoach.com/counters/rus-vs-macedonian-dynasty"
+  ],
+  "rusMon": [
+    "Layla Coach: Rus × Mongóis",
+    "https://www.laylacoach.com/counters/rus-vs-mongols?lang=es"
+  ],
+  "rusHorde": [
+    "Layla Coach: Rus × Horda Dourada",
+    "https://www.laylacoach.com/counters/rus-vs-golden-horde"
+  ],
+  "rusDragon": [
+    "Layla Coach: Rus × Ordem do Dragão",
+    "https://www.laylacoach.com/counters/rus-vs-order-of-the-dragon"
+  ]
+});
+Object.assign(matchupDeepGuides,{
+  "Rus": {
+    "Dinastia Abássida": {
+      "summary": "Use o Kremlin para garantir a caça e pressione a expansão abássida com incursões pequenas. Migre da cavalaria pesada para uma composição que não dependa de montados diante de camelos.",
+      "stat": [
+        41.5,
+        3480,
+        "Página geral Rus, série 17.0.x; consulta 30/11/2026; período exato das partidas não informado",
+        "rusStats"
+      ],
+      "essential": [
+        "Kremlin protege caça e madeira; scout procura ala, pedra e segundo TC.",
+        "Cavaleiro precoce é ameaça móvel, não resposta a camelos e lanças reunidos.",
+        "Prepare arqueiros na Feudal e besteiros em Castelos contra pesados; cresça somente com renda protegida."
+      ],
+      "sections": [
+        [
+          "1. Por que a vantagem inicial não basta",
+          "O Abássida pode ampliar rapidamente a quantidade de trabalhadores, enquanto Rus consegue extrair valor de caça, cabanas e cavalaria precoce. A recompensa de caça mudou no patch 11.1.1201: alimento animal coletado, e não o ato de matar animais, passou a gerar recompensa. [rusBounty] Portanto, o seu primeiro objetivo é assegurar coleta contínua e localizar outra fonte antes de esgotar a primeira. O rival não coleta javali e depende de outras fontes; ameaçar frutas externas pode ser mais importante do que trocar tropas diante de um centro urbano. [abbGuide]"
+        ],
+        [
+          "2. Escolha a abertura antes de gastar",
+          "As referências comunitárias apresentam uma rota de dois TCs com Kremlin e Feudal em 4:45, uma de Castelos rápido em 8:50 e outra de cavaleiros na Feudal. [rusGuide] São planos distintos. Para aprender este confronto, comece com pressão moderada de um TC: construa cabana e casa, mantenha aldeões ativos e reúna alimento e ouro. Posicione Kremlin de modo a proteger uma fonte útil, não apenas o local mais avançado possível. Se o scout vê Ala Econômica e pedra, prepare incursão; se há produção militar cedo, mantenha a cavalaria e proteção próximas."
+        ],
+        [
+          "3. O segundo TC adversário",
+          "O guia específico aponta a janela de 4:50–6:00 como momento de investigar a expansão. [rusAbb] Não suponha que o adversário segue essa build. Procure construtores e escolta; um cavaleiro pode ameaçar coleta exposta antes de chegar apoio. Se existem lanças, use arqueiros para afastar a proteção ou mude de alvo. Quando o TC está concluído, não permaneça sob fogo. Se sua força não consegue negar a construção, procure frutas e madeira acessíveis. Mantenha a caça própria protegida enquanto a cavalaria está longe; perder renda para uma contra-incursão pode anular o benefício."
+        ],
+        [
+          "4. A conta de uma incursão",
+          "O cavaleiro precoce custa 140 alimento e 100 ouro segundo a referência, antes de eventuais modificadores. [rusGuide] Dois representam 480 recursos nominais. Imagine seis aldeões inimigos impedidos de trabalhar por 30 segundos, a uma taxa hipotética de 40 recursos/min: a renda negada é 120. Não conclua que perder ambos os cavaleiros por essa pausa é eficiente; compare também defesa forçada, posição e possibilidade de ataques futuros. Cavalaria preservada mantém ameaça. Se a produção rival inclui muitos lanceiros ou camelos, reduzir a fila de cavaleiros pode liberar alimento e ouro para outra composição."
+        ],
+        [
+          "5. Camelos, Ghulams e a terceira era",
+          "O cavaleiro de camelo é especializado em montados, enquanto o camelo arqueiro ameaça infantaria leve e coleta pela mobilidade. [abbGuide] Não tente resolver ambos com cavalaria pesada. Arqueiros ajudam contra leves, lanças protegem o acesso à sua retaguarda e besteiros combatem alvos pesados. Contra Ghulams, o dano comum pode ser insuficiente. Escolha a Abadia da Trindade se tem acesso real a relíquias e escolta; High Trade House se a renda e a caça local sustentam o próximo plano. [rusGuide] Não avance sem defesa nem produza monges isolados."
+        ],
+        [
+          "6. Recuperação e encerramento",
+          "Se a primeira pressão não impediu o boom, não repita a mesma luta. Proteja caça, garanta madeira e escolha segundo TC protegido ou Castelos conforme a ameaça. Em Imperial, Streltsy e cerco oferecem uma direção de combate que não depende de cavalaria pura. Proteja o equipamento de montados e ataque a posição que limita recursos, em vez de perseguir camelos por todo o mapa. A rede abássida de edifícios pode ser alvo quando acessível, mas não vale sacrificar seu exército para destruir uma construção. Registre se a derrota começou na caça perdida, no ataque mal escolhido ou na transição atrasada."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Ala, pedra, estábulo e frutas",
+          "Distinguir expansão de pressão."
+        ],
+        [
+          "4–7 min",
+          "Construtores, lanças e camelos",
+          "Pressionar coleta acessível ou defender."
+        ],
+        [
+          "7–12+ min",
+          "Ghulams, renda e relíquias",
+          "Reduzir dependência de cavalaria."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:45+",
+          "Cabana, casa, Kremlin perto de caça",
+          "Scout e TC ativos."
+        ],
+        [
+          "4–7",
+          "Cavaleiros seletivos e arquearia se lanças",
+          "Não abandonar caça própria."
+        ],
+        [
+          "7–12+",
+          "Expansão segura ou Castelos",
+          "Preparar besteiros e frente."
+        ]
+      ],
+      "responses": [
+        [
+          "Construtores expostos",
+          "Cavaleiro com retirada e arqueiros se necessário",
+          "Não mergulhar sob TC."
+        ],
+        [
+          "Camelo arqueiro",
+          "Alcance e defesa local",
+          "Evitar perseguição longa."
+        ],
+        [
+          "Cavaleiro de camelo",
+          "Lanças e besteiros",
+          "Não concentrar em cavaleiros."
+        ],
+        [
+          "Ghulam",
+          "Besteiros protegidos",
+          "Evitar dano comum como único counter."
+        ],
+        [
+          "Dois TCs defendidos",
+          "Controle externo e economia própria",
+          "Não insistir em ataque frontal."
+        ]
+      ],
+      "exercise": [
+        "Jogue contra Abássidas com um TC e registre ala, pedra e primeiro alvo; depois repita com abertura econômica.",
+        "Calcule perdas de cavalaria e tempo de coleta interrompida em três incursões.",
+        "Treine mudar de cavaleiros para besteiros e proteção, mantendo caça e fila de aldeões."
+      ],
+      "quiz": [
+        "O scout vê três lanças e camelos junto da construção do segundo TC, mas uma linha de frutas está exposta. Qual decisão?",
+        [
+          "Carregar contra a escolta porque o TC ainda não terminou.",
+          "Preservar cavalaria, ameaçar frutas se seguro e preparar apoio à distância.",
+          "Treinar somente mais cavaleiros até superar a defesa."
+        ],
+        1,
+        "A mobilidade permite escolher outro alvo. A expansão não precisa ser destruída frontalmente para sofrer pressão."
+      ],
+      "refs": [
+        "rusOfficial",
+        "rusBounty",
+        "rusGuide",
+        "rusStats",
+        "rusAbb",
+        "abbGuide",
+        "abbPatch"
+      ]
+    },
+    "Dinastia Macedônica": {
+      "summary": "Neutralize a pressão varangiana e os campeões sem perder a caça. Use cavalaria para escolher alvos, não para aceitar trocas contínuas contra reforços, e prepare antipesados.",
+      "stat": [
+        42.3,
+        5922,
+        "Página geral Rus, série 17.0.x; consulta 30/11/2026; período exato das partidas não informado",
+        "rusStats"
+      ],
+      "essential": [
+        "Scout distingue Hipódromo, Vinícola e Fortalezas Varangianas; Kremlin deve proteger renda.",
+        "Lanças contra campeões montados, arqueiros contra leves e besteiros contra Guarda.",
+        "Castelos só com defesa; contorne Corno de Ouro e dispute relíquias escoltadas."
+      ],
+      "sections": [
+        [
+          "1. O conflito entre renda e reposição",
+          "Macedônicos recebem reforços varangianos associados às perdas e utilizam prata em tecnologias próprias. [mac] Rus pode financiar cavaleiros cedo e escolher onde ameaçar a coleta, mas essa mobilidade deixa de ser vantagem se entra em uma sequência de duelos contra forças que se recompõem. O objetivo é interromper a renda que sustenta produção paga, manter sua caça e explorar regiões que o exército inimigo não cobre. A taxa histórica desfavorável é um incentivo para treinar o confronto, não uma prova de que a civilização não funciona."
+        ],
+        [
+          "2. Escolha de abertura e posição do Kremlin",
+          "O Kremlin deve proteger a caça que realmente pretende utilizar, com madeira e rota de retirada quando possível. O guia Rus apresenta Feudal de 4:05 em rotas rápidas e 4:45 na rota de expansão. [rusGuide] São referências, não exigências. Localize Hipódromo ou Vinícola e conte Fortalezas. Se a força rival está saindo cedo, adie segundo TC e produza defesa. Se o adversário investe em economia e não tem força visível, um pequeno grupo montado pode ameaçar mineração. Não copie a distribuição de um boom e espere financiar simultaneamente uma massa de cavaleiros."
+        ],
+        [
+          "3. Campeões e Guarda Varangiana",
+          "O Hipódromo aponta para reforços montados, mas não exclui produção de infantaria. Fortalezas podem entregar Guardas pesadas. [mac] As alterações 17.0 prolongaram ciclos de campeões e produção no Corno de Ouro; timings antigos são apenas lembretes para voltar a observar. [patch] Contra campeões montados, mantenha lanças entre eles e os caçadores. Contra Guardas, arqueiros comuns não são antipesados: use posição, contenção e retirada até financiar besteiros. Seus cavaleiros podem ameaçar trabalhadores enquanto a Guarda está longe, desde que consiga proteger a própria economia. Se encontra lanças varangianas, recue e faça apoio."
+        ],
+        [
+          "4. Fast Castle sem ilusão de segurança",
+          "A rota comunitária de Kremlin para Castelos em 8:50 utiliza cavalaria antes do avanço e depois Monges Guerreiros. [rusGuide] Para adaptar, confira se a força de defesa consegue sobreviver enquanto paga a era. Não acumule ouro ignorando a infantaria que chega. Prepare arquearia para besteiros e casas. A Abadia da Trindade permite especialização de monges; a High Trade House pode sustentar renda e caça. Se o centro está dominado por montados inimigos, não escolha a Abadia presumindo que todas as relíquias estarão livres. O marco precisa resolver um objetivo verificável."
+        ],
+        [
+          "5. Monges e arqueiros montados",
+          "O Monge Guerreiro tem utilidade de suporte em combate e captura de relíquias; proteger a unidade mantém opções de renda e cura. Arqueiros a cavalo permitem pressão móvel, mas exigem controle e não substituem besteiros contra toda armadura. [rusGuide] Contra Guarda e lanceiros, escolha alvos pela classe e evite manter o grupo estacionário sem proteção. Se surgem Riddari com besteiros, preserve lanças para impedir contato com retaguarda e use uma forma apropriada de ameaçar a escolta. Se a composição rival muda, ajuste a produção antes de investir em melhorias de unidades que já não atendem ao confronto."
+        ],
+        [
+          "6. O Corno de Ouro e a disputa de recursos",
+          "O marco de Castelos macedônico mantém uma posição de produção e defesa; não escolha atacá-lo apenas por ser importante. [rusMac] Investigue relíquias, minas e alimento fora da cobertura. Exemplo hipotético: perder quatro unidades por confronto e repor apenas duas reduz sua força em duas por ciclo, mesmo que o inimigo também perca quatro. A conta ensina a reunir reforços, não mede a produção real. Em Imperial, High Armory e cerco protegido podem abrir território, com Streltsy atrás de uma frente adequada. Se não tem superioridade para romper posição, ocupe outra região e preserve coleta."
+        ]
+      ],
+      "scout": [
+        [
+          "2–5 min",
+          "Hipódromo, Vinícola, Fortalezas",
+          "Definir ameaça e posição defensiva."
+        ],
+        [
+          "5–8 min",
+          "Campeões ou Guarda",
+          "Lanças ou contenção de pesados."
+        ],
+        [
+          "8–13+ min",
+          "Corno de Ouro, Riddari e relíquias",
+          "Preparar antipesados e escolta."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:45+",
+          "Kremlin na caça; reserva de madeira",
+          "Scout confirma produção."
+        ],
+        [
+          "4–7",
+          "Lanças e incursões seletivas",
+          "Não duelar contra escolta."
+        ],
+        [
+          "7–12+",
+          "Castelos protegido ou TC seguro",
+          "Besteiros e monges com escolta."
+        ]
+      ],
+      "responses": [
+        [
+          "Campeões montados",
+          "Lanças e antipesados conforme era",
+          "Não perseguir com toda proteção."
+        ],
+        [
+          "Guarda Varangiana",
+          "Besteiros e contenção",
+          "Não fazer só arqueiros a cavalo."
+        ],
+        [
+          "Lanças varangianas",
+          "Arqueiros e retirada montada",
+          "Evitar carga frontal."
+        ],
+        [
+          "Riddari + besteiros",
+          "Lanças, besteiros e apoio móvel",
+          "Proteger retaguarda."
+        ],
+        [
+          "Corno de Ouro",
+          "Controle externo e cerco escoltado",
+          "Evitar posição favorecida."
+        ]
+      ],
+      "exercise": [
+        "Observe dois replays públicos, uma rota Hipódromo e outra de Fortalezas; anote primeiro ataque e escolta.",
+        "Treine defender uma caça com lanças enquanto um cavaleiro ameaça outra região.",
+        "Compare uma tentativa de Fast Castle protegida e outra adiada para defesa; registre primeiro besteiro e trabalhadores preservados."
+      ],
+      "quiz": [
+        "Você vê Guardas e lanceiros chegando à caça. Está próximo de pagar Castelos, mas não possui defesa suficiente. O que fazer?",
+        [
+          "Pagar a era sem retirar trabalhadores.",
+          "Proteger coleta, reunir defesa e avançar apenas se conseguir sobreviver à transição.",
+          "Enviar o Monge Guerreiro antes de chegar à era."
+        ],
+        1,
+        "A vantagem de Castelos depende de sobreviver até produzir os counters. A reserva pode precisar financiar defesa."
+      ],
+      "refs": [
+        "rusOfficial",
+        "rusGuide",
+        "rusStats",
+        "rusMac",
+        "mac",
+        "patch"
+      ]
+    },
+    "Mongóis": {
+      "summary": "Defenda coleta e cabanas contra agressão precoce; use Kremlin, paliçadas e lanças para limitar mobilidade e depois pressione Ovoo e comércio com retirada segura.",
+      "stat": [
+        54.5,
+        4989,
+        "Página geral Rus, série 17.0.x; consulta 30/11/2026; período exato das partidas não informado",
+        "rusStats"
+      ],
+      "essential": [
+        "Scout nas Trevas verifica Ovoo, quartel e construtor; planeje caça alternativa.",
+        "Kremlin e paliçadas reforçadas protegem posições, não todas as rotas; lanças continuam necessárias.",
+        "Arqueiros contra Mangudai acessíveis; besteiros e lanças contra Keshiks; ataque comércio seletivamente."
+      ],
+      "sections": [
+        [
+          "1. A vantagem defensiva precisa de posição",
+          "Rus possui estruturas e paliçadas de madeira reforçadas, enquanto Mongóis podem deslocar infraestrutura e usam produção especial ligada ao Ovoo. [rusMon] A vantagem de um Kremlin bem colocado é permitir caça e coleta durante pressão, mas a estrutura não cobre automaticamente todas as entradas. Escolha posição considerando o alcance indicado no jogo e o trajeto dos coletores. Se a ameaça chega antes de terminar o marco, não confie em uma construção incompleta. A recompensa depende de alimento animal coletado, de modo que perder a caça afeta dois componentes da economia. [rusBounty]"
+        ],
+        [
+          "2. Torre nas Trevas: preservar antes de reconstruir",
+          "Entre dois e quatro minutos, a fonte de confronto destaca possíveis ataques precoces e construção avançada de torre. [rusMon] Procure quartel junto ao Ovoo e aldeão em deslocamento. Se o construtor está isolado e pode ser impedido sem expor todos os trabalhadores, faça isso. Caso contrário, realoque ouro ou alimento e prepare lanceiros. Um posto defensivo só é útil se protege recurso necessário; não use madeira que faria falta para o quartel e casas sem avaliar urgência. A fortaleza de madeira não substitui defesa móvel. Mantenha scouts vivos e observe a rota seguinte."
+        ],
+        [
+          "3. A milícia não é um exército permanente",
+          "O guia comunitário descreve a milícia do Kremlin como força temporária, que perde vida com o tempo e ocupa população. [rusGuide] Confira o funcionamento e disponibilidade no cliente. Use quando houver ameaça ou objetivo próximo; não espere manter a mesma quantidade para uma batalha muito posterior. Se precisa responder a Keshiks em duas rotas, financie lanças permanentes e mantenha população livre. Imagine que a força temporária desapareça antes de chegar ao comércio adversário: a incursão perde a escolta e expõe seus cavaleiros. Verifique a duração e não monte todo seu plano sobre um reforço que não ficará."
+        ],
+        [
+          "4. Keshiks e Mangudai: preserve sua caça",
+          "Keshiks recuperam vida ao atacar e Mangudai disparam em movimento. [mon] Use lanças perto de coletores e arqueiros para impedir que tropas à distância se aproximem. Cavaleiros Rus podem ameaçar alvos isolados, mas não precisam duelar com cada Keshik ou perseguir Mangudai para longe. Paliçadas seletivas ajudam a direcionar aproximações; deixe saída para os trabalhadores e visão das regiões abertas. Se o mongol usa lanças para proteger o Ovoo, acrescente arqueiros ou mude alvo. Não envie toda a cavalaria enquanto a própria caça externa não tem defesa."
+        ],
+        [
+          "5. Segundo TC, Castelos ou pressão",
+          "A rota de expansão Kremlin prevê construção de TC perto de 5:40 em uma build específica. [rusGuide] Se detecta cavalaria chegando, adie. Se repeliu a primeira força, pode expandir perto de caça protegida ou escolher Castelos para besteiros e monges. Investigue a rota de comércio e o Ovoo. Destruir uma fonte de pedra pode atrasar produção especial, mas não justifica perder toda a força. Kurultai favorece combate próximo do marco; procure ouro, comércio e alimento fora de sua cobertura. Redoubt indica investimento em mineração. A própria composição real deve determinar o alvo."
+        ],
+        [
+          "6. Transformar defesa em controle",
+          "Em Castelos, lanças e besteiros respondem à cavalaria pesada; arqueiros montados podem ameaçar rotas quando não enfrentam alcance superior ou proteção. Prepare a próxima fonte alimentar antes de esgotar caça. High Trade House oferece renda e caça próxima, enquanto a Abadia favorece disputa de relíquias. [rusGuide] Escolha pela disponibilidade de mapa. Se o adversário comercializa, use grupos móveis com retirada e cerco escoltado quando postos bloqueiam passagem. Em Imperial, preserve retaguarda de Streltsy e equipamento. O histórico favorável não elimina a necessidade de observar a torre e manter defesa local."
+        ]
+      ],
+      "scout": [
+        [
+          "1–3 min",
+          "Ovoo, quartel e construtor",
+          "Preparar ouro/caça alternativa."
+        ],
+        [
+          "4–8 min",
+          "Keshik, Mangudai e escolta",
+          "Distribuir lanças e alcance."
+        ],
+        [
+          "8–12+ min",
+          "Comércio, TC e marco",
+          "Escolher alvo fora da defesa."
+        ]
+      ],
+      "opening": [
+        [
+          "0–3",
+          "Cabana e scout; quartel se ameaça",
+          "Não esperar Kremlin pronto sob ataque."
+        ],
+        [
+          "3–6",
+          "Kremlin seguro, paliçada seletiva e lanças",
+          "Retomar coleta."
+        ],
+        [
+          "6–12+",
+          "Pressão montada ou crescimento protegido",
+          "Castelos conforme necessidade."
+        ]
+      ],
+      "responses": [
+        [
+          "Torre avançada",
+          "Negar se seguro ou realocar",
+          "Não sacrificar aldeões."
+        ],
+        [
+          "Keshik",
+          "Lanças e besteiros",
+          "Evitar duelo repetido."
+        ],
+        [
+          "Mangudai",
+          "Arqueiros e posição",
+          "Não perseguir lentamente."
+        ],
+        [
+          "Comércio/Ovoo",
+          "Incursão seletiva",
+          "Verificar retirada."
+        ],
+        [
+          "Kurultai",
+          "Contornar ou cerco protegido",
+          "Evitar combate na zona de apoio."
+        ]
+      ],
+      "exercise": [
+        "Treine defesa de torre com realocação e compare tempo de TC ocioso.",
+        "Compare duas posições de Kremlin: cobertura de caça e proteção das aproximações; anote recursos desprotegidos.",
+        "Em replay mongol, registre primeiro ataque e comércio, e indique onde uma incursão Rus teria retirada segura."
+      ],
+      "quiz": [
+        "O mongol constrói torre perto da caça que você pretendia cobrir com Kremlin, mas há escolta superior. Qual ação?",
+        [
+          "Enviar todos os caçadores para a fundação.",
+          "Realocar coleta, preparar defesa e escolher posição segura para o marco.",
+          "Ignorar a torre e iniciar segundo TC ao lado dela."
+        ],
+        1,
+        "Defender a renda vale mais que cumprir a posição originalmente planejada. Um marco pode ser realocado no planejamento antes da construção."
+      ],
+      "refs": [
+        "rusOfficial",
+        "rusBounty",
+        "rusGuide",
+        "rusStats",
+        "rusMon",
+        "mon",
+        "patch"
+      ]
+    },
+    "Horda Dourada": {
+      "summary": "Defenda a caça da primeira onda do Khan e seus guarda-costas. Use mobilidade Rus para atacar recursos fora dos postos, sem aceitar uma corrida de cavalaria pesada.",
+      "stat": [
+        44.9,
+        4373,
+        "Página geral Rus, série 17.0.x; consulta 30/11/2026; período exato das partidas não informado",
+        "rusStats"
+      ],
+      "essential": [
+        "Observe Ovoo, Tenda e estábulo; Kremlin cobre caça e lanças cobrem aproximações.",
+        "Torguuds protegem Khan: escolha alvos pela escolta, não pelo título.",
+        "Besteiros e lanças em Castelos; cavaleiros e arqueiros montados pressionam alvos acessíveis."
+      ],
+      "sections": [
+        [
+          "1. Duas cavalarias, sistemas diferentes",
+          "A Horda Dourada projeta éditos por postos e recruta grande parte das unidades em grupos; o Khan possui guarda-costas que redirecionam dano. [horde] Rus oferece cavalaria precoce, caça e Kremlin. Não presuma que dois exércitos montados devem resolver a partida em duelo. O adversário pode trazer um grupo de reforço enquanto você está sem alimento para repor cavaleiros. Seu objetivo é manter a caça, identificar a próxima onda e ameaçar recursos fora da zona de apoio. O Kremlin reduz risco em uma região, não toda a base."
+        ],
+        [
+          "2. Pressão nas Trevas ou defesa de um TC",
+          "A fonte específica sugere lanceiros nas Trevas para ameaçar Ovoo e ouro. [rusHorde] É uma alternativa avançada, não uma ordem fixa. Se o Ovoo é vulnerável e sua própria coleta tem proteção, um grupo pequeno pode provocar defesa. Se a rota é longa ou há escolta, preserve recursos para Kremlin e quartel. A rota de dois TCs é apropriada somente quando a construção e caça conseguem ser defendidas. Ao identificar estábulo e Tenda avançando, mantenha lanças em posição, evitando gastar toda madeira em expansão. Scout novamente antes de sair."
+        ],
+        [
+          "3. Seleção de alvo contra Khan e Torguuds",
+          "A descrição oficial confirma que Torguuds próximos podem receber o dano destinado ao Khan. [horde] A sugestão comunitária de focar o líder deve ser condicionada à presença dos guarda-costas e à proteção. [rusHorde] Primeiro bloqueie acesso à caça e madeira com lanças; mantenha cavaleiros disponíveis para ameaça externa e arqueiros contra apoio leve. Não deixe a defesa perseguir o Khan até abrir a mineração. Se a força se divide, retire trabalhadores ameaçados e concentre proteção nas aproximações relevantes. A milícia do Kremlin é temporária: confira se estará disponível durante a próxima ameaça."
+        ],
+        [
+          "4. Pedra e a próxima onda",
+          "Ovoos são infraestrutura relevante para a reposição especial. Um alvo exposto pode ser pressionado com cavalaria ou infantaria, mas não sob escolta superior. Exemplo hipotético: dois cavaleiros custam 480 recursos nominais com os custos-base de 140 alimento e 100 ouro por unidade. [rusGuide] Se ambos morrem para destruir uma estrutura que o rival consegue substituir facilmente, compare o dano econômico real e a perda da capacidade de incursão. A fonte de confronto aponta picos históricos de Castelos e lotes perto de 13–18 minutos; não trate esses instantes como previsão no patch atual. [rusHorde]"
+        ],
+        [
+          "5. A composição da terceira era",
+          "Quando a defesa sustenta o avanço, prepare lanças e besteiros para montados pesados. Se aparecem Kipchaks ou apoio leve à distância, arqueiros e acesso móvel podem impedir que eliminem sua proteção. Arqueiros a cavalo têm mobilidade, mas não devem competir automaticamente com a retaguarda inimiga sob postos. Monges Guerreiros podem apoiar a força e disputar relíquias, desde que escoltados. A Abadia é escolha quando há acesso a objetivos; High Trade House sustenta caça e ouro quando sua posição permite. Não invista em toda a linha de tecnologias de cavalaria se o inimigo já possui resposta especializada."
+        ],
+        [
+          "6. Desmontar postos e fechar a partida",
+          "Identifique o posto que bloqueia uma fonte alimentar, mineração ou passagem para comércio. Se a força rival se concentra nessa área, procure outro objetivo. Em Imperial, use High Armory se seu plano exige cerco, mantendo Streltsy e anticavalaria protegendo equipamento. [rusGuide] Não avance o cerco enquanto a frente está sendo derrotada. Se perdeu a primeira luta, reúna reforços atrás do Kremlin, restaure coleta e atualize visão de lotes. Em equipe, informe a rota do Khan ao aliado; em FFA, não prolongue uma guerra estrutural sem obter uma posição que possa defender."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Ovoo, Tenda e estábulo",
+          "Preparar proteção e avaliar pressão."
+        ],
+        [
+          "4–8 min",
+          "Khan, Torguuds e escolta",
+          "Bloquear acesso à coleta."
+        ],
+        [
+          "8–15+ min",
+          "Postos, lotes e Kipchak",
+          "Antecipar antipesados e cerco."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:45+",
+          "Kremlin, reserva de madeira para lanças",
+          "Spear rush só como variante."
+        ],
+        [
+          "4–7",
+          "Lanças locais e cavaleiros seletivos",
+          "Evitar duelo montado."
+        ],
+        [
+          "7–12+",
+          "Castelos seguro ou TC defendido",
+          "Besteiros e proteção."
+        ]
+      ],
+      "responses": [
+        [
+          "Khan protegido",
+          "Bloqueio e foco seletivo",
+          "Não insistir no líder."
+        ],
+        [
+          "Montados pesados",
+          "Lanças e besteiros",
+          "Proteger flancos."
+        ],
+        [
+          "Kipchak",
+          "Alcance e mobilidade adequada",
+          "Manter anticavalaria."
+        ],
+        [
+          "Ovoo exposto",
+          "Incursão com saída",
+          "Abortar se escolta chega."
+        ],
+        [
+          "Posto fortificado",
+          "Contorno ou cerco escoltado",
+          "Não entrar na cobertura sem objetivo."
+        ]
+      ],
+      "exercise": [
+        "Observe replay público e registre primeiro grupo montado, Torguuds, Ovoo e mudança de era.",
+        "Treine defesa de dois recursos com lanças e uso de milícia apenas quando necessário.",
+        "Treine composição de Castelos com antipesados, escolta e cavaleiros de incursão; registre perdas após uma retirada."
+      ],
+      "quiz": [
+        "Khan com guarda-costas aparece perto da caça e a milícia do Kremlin ainda não está disponível. Você tem dois cavaleiros longe. Qual decisão?",
+        [
+          "Mandar os cavaleiros focarem o Khan e ignorar caçadores.",
+          "Retirar caçadores ameaçados, usar lanças e trazer reforços conforme necessidade.",
+          "Esperar milícia sem preparar proteção."
+        ],
+        1,
+        "A defesa precisa atender a ameaça no prazo disponível. O líder pode estar protegido e a força temporária não substitui lanças permanentes."
+      ],
+      "refs": [
+        "rusGuide",
+        "rusStats",
+        "rusHorde",
+        "horde",
+        "patch"
+      ]
+    },
+    "Ordem do Dragão": {
+      "summary": "Use cavalaria para ameaçar economia sem duelar com a linha dourada. Defenda caça e prepare Castelos com antipesados, escolhendo o uso de arqueiros montados pela composição real.",
+      "stat": [
+        48.8,
+        7422,
+        "Página geral Rus, série 17.0.x; consulta 30/11/2026; período exato das partidas não informado",
+        "rusStats"
+      ],
+      "essential": [
+        "Scout distingue Meinwerk e pressão de infantaria de Aachen e avanço rápido.",
+        "Cavaleiros ameaçam coletores isolados; arqueiros comuns não resolvem a armadura dourada.",
+        "Besteiros contra pesados, lanças contra montados e cerco protegido para objetivos."
+      ],
+      "sections": [
+        [
+          "1. A quantidade não mede o poder",
+          "A Ordem do Dragão utiliza unidades douradas com custo, população e atributos maiores que os equivalentes convencionais. [dragon] Rus possui mobilidade para negar coleta, mas não deve interpretar uma força de elite pequena como alvo fácil. Compare a classe e a escolta antes de decidir pelo combate. A referência de confronto recomenda atenção a distância e unidades antipesados. [rusDragon] Use o Kremlin para proteger uma fonte de caça e madeira, permitindo financiar a transição. Se o adversário concentra toda força em uma região, mantenha visão e explore recursos que não consegue defender, em vez de lutar contra todo o grupo."
+        ],
+        [
+          "2. Meinwerk ou Aachen",
+          "O guia da Ordem indica pressão de homens de armas dourados perto de cinco a seis minutos e uma rota rápida de Burgrave perto de 7:20, em planos distintos. [dragon] Não são horários garantidos. Observe marco, quartéis e mineração antes de comprometer TC adicional. Contra pressão cedo, mantenha defesa de um TC e proteção da caça; contra avanço sem escolta, a cavalaria pode ameaçar ouro e alimento acessíveis. Não mande todos os cavaleiros longe se o inimigo tem força suficiente para negar sua coleta. Uma posição defensiva útil compra tempo para reunir antipesados."
+        ],
+        [
+          "3. Feudal: quando não lutar",
+          "Homens de armas dourados são blindados; arqueiros comuns podem causar dano insuficiente contra a frente. Use-os para atacar leves e coletores quando possível. Cavalaria precoce pode enfrentar alvos isolados, mas um grupo de dourados com lanças não deve ser carregado por hábito. Use posição do Kremlin, retirada de trabalhadores e milícia disponível conforme o prazo. Não trate milícia temporária como solução permanente. Se a força rival impede a caça, procure outra fonte protegida em vez de insistir em colher sob ameaça. Definir uma retirada antes do contato preserva a força para a fase seguinte."
+        ],
+        [
+          "4. O investimento de Castelos",
+          "Uma referência de Fast Castle Kremlin chega em 8:50, com Abadia e monges depois da cavalaria. [rusGuide] O Burgrave adversário pode terminar antes; a sua meta não é vencer uma corrida de marco, mas sustentar defesa até produzir besteiros. Prepare arquearia, população e ouro. Se o adversário pressiona intensamente, gaste parte da reserva em tropas e proteção; não morra com recursos acumulados. High Trade House oferece alternativa de caça e renda; Abadia depende de rotas controladas para relíquias. Dispute-as com escolta e evite entregar religiosos a cavalaria dourada."
+        ],
+        [
+          "5. Arqueiro a cavalo não é besteiro",
+          "A mobilidade de arqueiros montados permite ameaçar infantaria lenta e coleta, porém seu dano convencional não substitui o bônus antipesados do besteiro. Contra homens de armas, combine antipesados com frente e use arqueiros montados para alvos adequados. Contra cavaleiros dourados, acrescente lanceiros. Se aparecem besteiros dourados, procure acesso móvel à retaguarda somente sem lanças bloqueando. O patch 17.0 reduziu o custo alimentar do Landsknecht dourado de 120 para 100; observe se a unidade de dano em área entra na composição. [patch] Não concentre leves em espaço onde ela consegue contato."
+        ],
+        [
+          "6. Ganhar a próxima batalha",
+          "Se perde uma troca, reúna a força atrás de defesa e não envie besteiros individualmente. Imagine duas filas que entregam quatro unidades/min, mas uma envia cada soldado isolado ao combate: a renda nominal é igual, porém a concentração de força difere. Use pontos de reunião seguros. Em Imperial, Streltsy oferecem dano à distância e a High Armory pode sustentar cerco; proteja o equipamento. Escolha a posição a remover pela mina ou passagem que abre, não pela dificuldade de destruir. A economia inspirada ou dourada rival não impede pressão em recursos expostos, desde que mantenha sua própria caça e produção."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Meinwerk/Aachen e quartéis",
+          "Ler pressão ou avanço."
+        ],
+        [
+          "5–8 min",
+          "Homens de armas ou Burgrave",
+          "Proteger caça e preparar antipesados."
+        ],
+        [
+          "8–12+ min",
+          "Cavaleiros, besteiros e Landsknechte",
+          "Rever composição e posição."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:45+",
+          "Kremlin protegendo caça",
+          "Reserva de madeira para defesa."
+        ],
+        [
+          "4–7",
+          "Cavaleiros seletivos; conter pesados",
+          "Não duelar com elite protegida."
+        ],
+        [
+          "7–12+",
+          "Castelos com arquearia pronta",
+          "Besteiros e lanças conforme ameaça."
+        ]
+      ],
+      "responses": [
+        [
+          "Homens de armas dourados",
+          "Besteiros e contenção",
+          "Arqueiro montado não substitui antipesado."
+        ],
+        [
+          "Lanças douradas",
+          "Arqueiros e retirada montada",
+          "Evitar carga."
+        ],
+        [
+          "Cavaleiros dourados",
+          "Lanças + besteiros",
+          "Cobrir flancos."
+        ],
+        [
+          "Landsknechte",
+          "Alcance e espaçamento",
+          "Não expor leves."
+        ],
+        [
+          "Burgrave",
+          "Pressão econômica seletiva e reposição",
+          "Não aceitar desgaste automático."
+        ]
+      ],
+      "exercise": [
+        "Compare fichas de cavaleiro e homem de armas dourado com unidades Rus; registre classe, armadura e custo.",
+        "Treine defesa de caça com retirada até produzir besteiros, anotando primeira tropa antipesados.",
+        "Em replay público, identifique uma luta que o jogador Rus poderia evitar e um alvo econômico alternativo."
+      ],
+      "quiz": [
+        "Você tem arqueiros a cavalo contra homens de armas dourados com lanceiros. O dano é baixo. Qual ação?",
+        [
+          "Manter combate estacionário e adicionar só arqueiros montados.",
+          "Preservar mobilidade e preparar besteiros com frente, ameaçando coleta se seguro.",
+          "Carregar cavaleiros contra a escolta de lanças."
+        ],
+        1,
+        "Mobilidade ajuda a escolher a luta, mas armadura exige dano apropriado e proteção."
+      ],
+      "refs": [
+        "rusGuide",
+        "rusStats",
+        "rusDragon",
+        "dragon",
+        "patch"
+      ]
+    },
+    "Vikings": {
+      "summary": "Proteja a caça desde as Trevas, evite cargas contra Bondi e adapte alcance contra Hirdmen. Dispute relíquias e Bosques Sagrados sem perder a própria economia.",
+      "stat": null,
+      "essential": [
+        "Scout antes de Feudal procura Bondi, quartel e Longhouse; Kremlin deve proteger caça e rota.",
+        "Arqueiros contra Bondi e Berserkers; cavaleiros ameaçam alvos sem lanças.",
+        "Prepare besteiros contra Hirdmen, observe Bosques Sagrados antes de escolher Abadia."
+      ],
+      "sections": [
+        [
+          "1. O alimento que financia os primeiros ataques",
+          "Vikings produzem aldeões automaticamente até o limite específico de trabalhadores, liberando alimento para infantaria inicial. [vik] Rus obtém recompensa ao coletar alimento animal e pode utilizar cavaleiros na Feudal. [rusBounty] Assim, a primeira janela de perigo é anterior à disponibilidade de cavalaria pesada: perder caçadores ou interromper a coleta atrasa tanto a era quanto o próximo cavaleiro. Não há amostra de vitórias equivalente na página geral Rus consultada. Este plano deriva das mecânicas e é hipótese de treinamento. Use scout cedo para localizar a ameaça e não somente procurar ovelhas."
+        ],
+        [
+          "2. Bondi contra a abertura de cavalaria",
+          "Bondi são a unidade anticavalaria Viking; o guia comunitário também indica armadura à distância nula na ficha inicial. [vikGuide] Não tente responder a lanças com cargas frontais. Se chegam antes de Feudal, retire trabalhadores ameaçados e use a posição defensiva disponível. Prepare a próxima produção, incluindo arqueiros quando possível. Kremlin em caça próxima pode proteger coletores, mas ainda não funciona enquanto está em construção. Paliçadas seletivas podem restringir aproximações sem fechar a própria retirada. Se uma caça está perdida, use ovelhas ou outra fonte segura em vez de enviar todos os aldeões para expulsar infantaria."
+        ],
+        [
+          "3. A primeira força Rus",
+          "Em Feudal, arqueiros ameaçam Bondi e Berserkers leves quando há espaço para recuar. Cavaleiros podem atacar madeira ou alimento sem proteção, mas se a força adversária acompanha a incursão, preserve retirada. A milícia temporária do Kremlin pode ajudar em um momento defensivo, conforme disponibilidade; não dependa dela como escolta permanente. [rusGuide] Hirdmen são blindados e mudam a necessidade de dano. Não produza apenas arqueiros comuns quando essa classe se torna predominante. Prepare contenção e Castelos com besteiros se a defesa permitir. Se o adversário pressiona caça em duas rotas, retire apenas os caçadores ameaçados."
+        ],
+        [
+          "4. Abadia da Trindade ou High Trade House",
+          "Völur podem ser usados para estabelecer Bosques Sagrados sobre relíquias, que fornecem suporte e recrutam Berserkers. [vik] Antes de avançar com Abadia, verifique quantas relíquias estão disponíveis e se os Monges Guerreiros terão escolta. Se o centro está ocupado, High Trade House pode oferecer renda e caça próxima da base, uma alternativa quando o objetivo religioso é inacessível. [rusGuide] Não faça a escolha apenas pela build habitual. Se um bosque vulnerável pode ser contestado sem entregar a defesa da caça, considere negar a construção; se está protegido, procure outra região."
+        ],
+        [
+          "5. A composição muda outra vez em Castelos",
+          "O guia Viking distingue Bondi, Berserkers, Hirdmen, Skåne Crossbowmen e Jylland Knights. [vikGuide] Use besteiros contra pesados e arqueiros para leves, mantendo frente suficiente para impedir acesso de Berserkers à retaguarda. Arqueiros a cavalo podem aproveitar mobilidade para evitar infantaria lenta, mas não enfrentam toda composição à distância sem apoio. Se aparecem Jylland Knights, acrescente lanças para proteger os besteiros. Não deixe Monges Guerreiros entrarem sozinhos na linha adversária só para ativar suporte. Renove visão da produção e atualize o plano a cada mudança de classe."
+        ],
+        [
+          "6. Controle territorial e conclusão",
+          "Sagas podem recompensar ações específicas e a infantaria Viking possui mecânicas de recuperação em certas condições. [vik] Evite trocas pequenas repetidas sem negar renda. Se a força inimiga recua, observe sua rota e volte à própria coleta. Uma Longhouse exposta pode ser alvo por sua contribuição à capacidade econômica; não ataque uma estrutura protegida apenas pelo nome. Em Imperial, Streltsy e cerco protegidos ajudam a sustentar posição. Prepare fazendas ou caça renovada antes de acabar o alimento natural, e reserve ouro para antipesados. Em equipe, informe o primeiro ataque; sem DLC, observe replays públicos e pratique as habilidades em partidas disponíveis."
+        ]
+      ],
+      "scout": [
+        [
+          "1–3 min",
+          "Longhouse, quartel e Bondi",
+          "Proteger caça antes de Feudal."
+        ],
+        [
+          "4–7 min",
+          "Berserkers e Hirdmen",
+          "Arqueiros contra leves; antipesados quando possível."
+        ],
+        [
+          "7–15+ min",
+          "Völur, bosques e montados",
+          "Reavaliar marco e composição."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:45+",
+          "Cabana, scout e Kremlin seguro",
+          "Realocar caça ameaçada."
+        ],
+        [
+          "4–7",
+          "Arqueiros e cavaleiros seletivos",
+          "Evitar carga contra Bondi."
+        ],
+        [
+          "7–12+",
+          "Castelos com defesa",
+          "Escolher Abadia ou High Trade House conforme mapa."
+        ]
+      ],
+      "responses": [
+        [
+          "Bondi",
+          "Arqueiros e posição",
+          "Evitar carga."
+        ],
+        [
+          "Berserker",
+          "Alcance e frente",
+          "Proteger retaguarda."
+        ],
+        [
+          "Hirdman",
+          "Besteiros e contenção",
+          "Não depender de dano comum."
+        ],
+        [
+          "Bosque Sagrado",
+          "Negação se acessível ou objetivo alternativo",
+          "Não enviar monges isolados."
+        ],
+        [
+          "Jylland Knight",
+          "Lanças e besteiros",
+          "Atualizar proteção."
+        ]
+      ],
+      "exercise": [
+        "Observe replay Viking e registre primeiro Bondi, primeira força blindada e bosque.",
+        "Treine preservar caça diante de infantaria precoce; compare perdas e tempo de avanço.",
+        "Compare uma escolha de Abadia com relíquias disponíveis e High Trade House quando o centro está bloqueado."
+      ],
+      "quiz": [
+        "Você pretende escolher Abadia, mas dois bosques já ocupam relíquias centrais e a infantaria Viking protege a região. Qual ação?",
+        [
+          "Escolher Abadia e enviar todos os monges sozinhos.",
+          "Investigar relíquias alternativas e avaliar High Trade House se renda e posição forem mais úteis.",
+          "Investir toda renda em cavaleiros e carregar contra Bondi."
+        ],
+        1,
+        "O retorno religioso depende do acesso real. A alternativa econômica pode ser melhor se as rotas estão bloqueadas."
+      ],
+      "refs": [
+        "rusBounty",
+        "rusGuide",
+        "rusStats",
+        "vik",
+        "vikGuide",
+        "patch"
+      ]
+    }
+  }
+});

@@ -6348,3 +6348,427 @@ Object.assign(matchupDeepGuides.Chineses,{
     ]
   }
 });
+
+/* Revisão 09a: Déli, consulta 30/11/2026. */
+Object.assign(matchupDeepSources,{
+  "delhiStats": [
+    "Layla Coach: Déli, ranqueadas 1v1, dados de 06/11/2026",
+    "https://www.laylacoach.com/civs/delhi-sultanate"
+  ],
+  "delhiGuide": [
+    "Layla Coach: guia Déli, 21/11/2026, série 17.0",
+    "https://www.laylacoach.com/learn/civs/how-to-play-delhi-sultanate"
+  ],
+  "delhiTree": [
+    "AoE4 World: árvore tecnológica de Déli",
+    "https://www.aoe4world.com/explorer/civs/delhi/"
+  ],
+  "delhiGhazi": [
+    "AoE4 World: Ghazi, histórico de atributos",
+    "https://www.aoe4world.com/explorer/civs/delhi/units/ghazi-raider"
+  ],
+  "delhiSites": [
+    "Layla Coach: locais sagrados, Sanctity e Gullinn Temple",
+    "https://www.laylacoach.com/learn/mechanics/sacred-sites"
+  ],
+  "delhiAbb": [
+    "Layla Coach: Déli × Abássidas",
+    "https://www.laylacoach.com/counters/delhi-sultanate-vs-abbasid-dynasty"
+  ],
+  "delhiMac": [
+    "Layla Coach: Déli × Macedônicos",
+    "https://www.laylacoach.com/counters/delhi-sultanate-vs-macedonian-dynasty"
+  ],
+  "delhiMon": [
+    "Layla Coach: Déli × Mongóis",
+    "https://www.laylacoach.com/counters/delhi-sultanate-vs-mongols"
+  ],
+  "delhiHorde": [
+    "Layla Coach: Déli × Horda Dourada",
+    "https://www.laylacoach.com/counters/delhi-sultanate-vs-golden-horde"
+  ],
+  "delhiDragon": [
+    "Layla Coach: Déli × Ordem do Dragão",
+    "https://www.laylacoach.com/counters/delhi-sultanate-vs-order-of-the-dragon"
+  ],
+  "delhiVik": [
+    "Layla Coach: Déli × Vikings, sem taxa publicada",
+    "https://www.laylacoach.com/counters/delhi-sultanate-vs-vikings"
+  ]
+});
+Object.assign(matchupDeepGuides,{
+  "Sultanato de Déli": {
+    "Dinastia Abássida": {
+      "summary": "Use Sanctity para financiar pressão e obrigar a expansão abássida a dividir proteção. Preserve eruditos e abandone Ghazi em massa quando camelos e lanças dominam o campo.",
+      "stat": [
+        49.6,
+        1755,
+        "Ranqueadas 1v1, todos os elos; página 17.0, dados de 06/11/2026; período exato da amostra não informado",
+        "delhiAbb"
+      ],
+      "essential": [
+        "Dome of the Faith e mesquita; observe ala, pedra e frutas antes de escolher alvo.",
+        "Capture primeiro o local sagrado mais defensável com escolta. Pressione construtores somente se acessíveis.",
+        "Arqueiros contra lanças e leves; besteiros contra Ghulams; não concentre toda força em Ghazi contra camelos."
+      ],
+      "sections": [
+        [
+          "1. Dois modelos de renda",
+          "O Abássida investe em trabalhadores adicionais e níveis de Idade de Ouro; Déli pode redirecionar recursos que outras civilizações gastariam em tecnologias para tropas. Suas melhorias demoram mais, e os eruditos reduzem esse atraso. [delhiTree] Uma expansão adversária de dois TCs pode superar sua renda de trabalhadores, mas Sanctity permite financiar ouro pelo mapa antes da terceira era. Não compare apenas aldeões. Observe quanto ouro entra, quais tecnologias terminaram e se a força que protege os locais consegue também ameaçar coleta. Um local perdido enquanto seu exército ataca outro lado pode cancelar parte da vantagem."
+        ],
+        [
+          "2. Abertura com destino claro",
+          "Use a rota Dome com Ghazi como referência: mesquita cedo, alimento e ouro para o marco, madeira para estábulo e arquearia. A fonte comunitária apresenta Feudal 4:35 e Castelos 9:55 para uma build específica. [delhiStats] Não trate os horários como garantia. Procure Casa da Sabedoria, mineração de pedra e primeira produção militar. Se a ala rival é econômica e a construção do TC fica fora da proteção, use cavalaria para ameaçar construtores. Se a ala e a produção apontam agressão, preserve a defesa. A primeira pesquisa gratuita não significa que o primeiro grupo já está melhorado; confira sua conclusão."
+        ],
+        [
+          "3. Local sagrado ou construtores?",
+          "A fonte de confronto identifica expansão abássida e respostas contra camelos. [delhiAbb] Antes de sair, verifique onde ficam os locais e se consegue defendê-los. Se o TC rival está exposto, uma incursão curta pode atrasar a construção. Se está coberto por lanças, escolha o local acessível e force o rival a decidir entre proteger crescimento e contestar sua renda. Sanctity é tecnologia Feudal que habilita captura e aumenta a geração de ouro em 25%, conforme referência atual. [delhiSites] Não mande o erudito antes da força de proteção. Um local sozinho não exige deixar toda sua força parada nele; mantenha visão da rota e retorne quando necessário."
+        ],
+        [
+          "4. O orçamento dos eruditos",
+          "Com custos de referência de 135 ouro por erudito comum e 80 pelo Dome, quatro custam 540 ou 320 ouro, diferença de 220. [delhiGuide] Isso não é renda passiva: o ouro ainda precisa ser coletado, e os religiosos ocupam população. Distribua tarefas entre pesquisa, produção militar habilitada e captura. Se enviar todos para locais, observe a mudança nas filas tecnológicas. Se todos ficam guarnecidos, você pode perder o controle territorial. Exemplo hipotético: se um local rende 125 ouro/min após Sanctity, mantê-lo por dois minutos rende 250, antes de perdas ou interrupção. Não gaste essa renda futura antes da captura efetiva."
+        ],
+        [
+          "5. A primeira troca de composição",
+          "Lanças abássidas bloqueiam Ghazi; arqueiros podem remover essa proteção, enquanto a cavalaria procura coleta ou retaguarda. Camelo arqueiro é ameaça móvel e cavaleiro de camelo especializa-se contra montados. Não use Ghazi como solução universal, mesmo com bônus situacional contra pesados registrado no Explorer. [delhiGhazi] Se aparecem Ghulams, prepare Castelos e besteiros. Mantenha eruditos atrás da frente para cura quando seguro; não os exponha a camelos perseguindo um cavaleiro ferido. A pesquisa de veterano deve terminar antes de contar com seus efeitos. Se o rival se expande, priorize melhorias que apoiam a próxima luta, em vez de tentar atacar com tudo ainda incompleto."
+        ],
+        [
+          "6. Castelos e encerramento",
+          "Compound of the Defender pode consolidar passagem e locais com construções de infantaria; House of Learning oferece tecnologias para um horizonte de combate posterior. [delhiStats] Escolha pelo mapa, não pela obrigação de seguir a build. Não invista em elefante isolado contra um exército de lanças e camelos. Se a expansão rival já retornou, controle frutas, minas e rotas, financie antipesados e cerco protegido. No fim do treino, registre se a primeira perda foi um erudito sem escolta, a pesquisa atrasada ou o ataque ao TC defendido. Corrija esse evento específico, não apenas o horário de Castelos."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Ala, pedra, produção",
+          "Escolher pressão ou defesa."
+        ],
+        [
+          "4–7 min",
+          "TC, escolta e local acessível",
+          "Capturar com proteção ou ameaçar construtores."
+        ],
+        [
+          "7–12+ min",
+          "Camelos, Ghulams, comida externa",
+          "Preparar antipesados e renovar visão."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:35+",
+          "Mesquita e Dome; alimento e ouro",
+          "Pesquisa ativa e scout."
+        ],
+        [
+          "4–7",
+          "Ghazi/arqueiros; Sanctity",
+          "Escolher um objetivo defensável."
+        ],
+        [
+          "7–12+",
+          "Castelos seguro ou pressão continuada",
+          "Besteiros e pesquisas de veterano."
+        ]
+      ],
+      "responses": [
+        [
+          "TC em construção",
+          "Incursão seletiva",
+          "Não entrar sob escolta."
+        ],
+        [
+          "Lanças",
+          "Arqueiros e desvio de Ghazi",
+          "Evitar carga."
+        ],
+        [
+          "Camelo montado",
+          "Lanças e antipesados conforme classe",
+          "Não perseguir com toda força."
+        ],
+        [
+          "Ghulam",
+          "Besteiros com frente",
+          "Não depender de Ghazi."
+        ],
+        [
+          "Boom protegido",
+          "Locais e controle externo",
+          "Não sacrificar eruditos."
+        ]
+      ],
+      "exercise": [
+        "Observe replay abássida; registre ala, pedra e primeiro grupo de defesa.",
+        "Compare uma incursão à expansão com uma captura escoltada em partidas de treino e registre renda efetiva e perdas.",
+        "Anote a conclusão de Sanctity e de duas melhorias militares; não inicie a luta planejada antes da tecnologia relevante."
+      ],
+      "quiz": [
+        "O TC rival está protegido por lanças, mas um local sagrado próximo está livre e Sanctity terminou. Qual plano?",
+        [
+          "Carregar os construtores porque a expansão precisa ser destruída.",
+          "Capturar com escolta, manter visão e pressionar outro recurso apenas se seguro.",
+          "Enviar todos os eruditos sem proteção para capturar o mapa."
+        ],
+        1,
+        "O objetivo territorial pode financiar a próxima força sem aceitar uma luta ruim. A escolta preserva a capacidade de pesquisa."
+      ],
+      "refs": [
+        "delhiStats",
+        "delhiGuide",
+        "delhiTree",
+        "delhiSites",
+        "delhiGhazi",
+        "delhiAbb"
+      ]
+    },
+    "Dinastia Macedônica": {
+      "summary": "Proteja eruditos de campeões montados e não tente conquistar todos os locais antes de resolver a Guarda Varangiana. Use as pesquisas gratuitas para preparar uma força mista em Castelos.",
+      "stat": [
+        43.6,
+        3053,
+        "Ranqueadas 1v1, todos os elos; página 17.0, dados de 06/11/2026; período exato da amostra não informado",
+        "delhiMac"
+      ],
+      "essential": [
+        "Identifique Hipódromo, Vinícola e Fortalezas; lanças antes de sair se houver montados.",
+        "Ghazi e arqueiros não resolvem toda Guarda pesada; prepare besteiros e contenção.",
+        "Concentre escolta em um local e contorne o Corno de Ouro; confira melhorias antes da batalha."
+      ],
+      "sections": [
+        [
+          "1. Por que território pode virar armadilha",
+          "Déli quer capturar locais sagrados cedo; Macedônicos podem trazer reforços de campeões e Guarda Varangiana, além de produção sustentada por prata. [mac] Um local no centro não é vantagem se o caminho até ele fica sob ameaça de cavalaria e a própria coleta é atacada. A estatística de 43,6% de vitórias é contexto histórico, não uma previsão. O manual prioriza um objetivo defensável, não a captura simultânea de todos. Se o adversário reúne força superior, abandone temporariamente o local e salve o erudito: ele ainda pode acelerar pesquisas ou capturar outro ponto."
+        ],
+        [
+          "2. Três sinais antes da escolha militar",
+          "Hipódromo indica risco de reforços montados, Vinícola sugere outro investimento econômico e Fortalezas Varangianas indicam potencial de infantaria. A página específica destaca a Guarda precoce como ameaça relevante. [delhiMac] Use scout para confirmar tropas e não somente edifícios. A rota Dome oferece eruditos mais baratos; Tower of Victory favorece infantaria produzida na influência religiosa, com 20% de velocidade de ataque segundo a referência. [delhiStats] Se você planeja muitos Ghazi, não escolha a Torre esperando beneficiar cavalaria. Se a abertura exige lanças e arqueiros, ela pode ser uma alternativa de treino, desde que o plano de eruditos permaneça financiado."
+        ],
+        [
+          "3. Tempo de conclusão e primeira pressão",
+          "Na série 17.0, os ciclos de geração dos campeões montados foram prolongados; o Corno de Ouro também passou a gerar besteiros mais lentamente. [patch] Isso não elimina a ameaça. Se o scout vê montados, proteja alimento, ouro e o trajeto do erudito com lanças. Contra Guardas, use contenção e mobilidade para ganhar tempo até antipesados. Em um exemplo hipotético, a melhoria relevante termina em 45 segundos, mas a força inimiga chega em 20: adiar a luta em 25 segundos, se possível, permite utilizar a melhoria. Se não é possível recuar, financie defesa imediata. Não confunda chegar à era com concluir a melhoria."
+        ],
+        [
+          "4. O local sagrado não vale qualquer preço",
+          "Com Sanctity concluída, envie erudito somente quando a proteção chega primeiro. [delhiSites] Se o inimigo contesta a rota, use infantaria para posicionar paliçadas onde elas realmente atrasam acesso e não fecham sua própria retirada. Não trate paliçada como defesa absoluta contra campeões. Se um local rende 125 ouro/min num modelo hipotético, perder um erudito de 80 ouro e parte da escolta pode exigir um longo intervalo de controle para compensar. O cálculo não mede o valor estratégico da posição. Escolha o ponto que pode reforçar; se o rival desloca toda força a ele, procure outro local ou pressione renda externa."
+        ],
+        [
+          "5. Castelos: a força que realmente falta",
+          "A Guarda Varangiana é blindada, então prepare besteiros e uma frente capaz de impedir que a retaguarda seja alcançada. Ghazi podem ameaçar apoio leve, mas lanças adversárias limitam acesso. Se o rival produz campeões montados, mantenha anticavalaria. Compound of the Defender ajuda a consolidar posições com infantaria construtora e descontos em pedra; House of Learning exige concluir tecnologias antes de obter benefícios. [delhiStats] Compare o tempo disponível com a ameaça. Um elefante de guerra pode ter função contra cavalaria, mas é investimento lento e não substitui lanças distribuídas. Não faça um elefante apenas porque atingiu Castelos."
+        ],
+        [
+          "6. Corno de Ouro, relíquias e recuperação",
+          "Se o rival ergue a Torre do Corno de Ouro, procure a rota de relíquias e alimento fora de sua cobertura. [delhiMac] Não envie eruditos sozinhos ao centro. Se a escolta consegue proteger captura e retirada, dispute um objetivo; se não, restaure renda e produção. Contra Riddari e besteiros, combine lanças, antipesados e uma forma de pressionar o apoio. Use cerco com frente, não como primeiro alvo da cavalaria. Em Imperial, mantenha pesquisas ativas e planeje fontes alimentares renováveis. Revise a primeira decisão de dividir força: se perdeu dois locais e a base, provavelmente faltou concentração ou informação, não apenas velocidade de pesquisa."
+        ]
+      ],
+      "scout": [
+        [
+          "2–5 min",
+          "Hipódromo, Vinícola, Fortalezas",
+          "Definir proteção de coleta e marco."
+        ],
+        [
+          "5–8 min",
+          "Guarda ou campeões",
+          "Lanças ou contenção e antipesados."
+        ],
+        [
+          "8–13+ min",
+          "Corno de Ouro, Riddari, relíquias",
+          "Concentrar escolta e contornar posição."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:35+",
+          "Mesquita; Dome ou Torre conforme plano",
+          "Reserva para defesa."
+        ],
+        [
+          "4–7",
+          "Lanças/arqueiros e Ghazi seletivos",
+          "Um local seguro, não três expostos."
+        ],
+        [
+          "7–12+",
+          "Castelos protegido e arquearia",
+          "Aguardar tecnologias úteis."
+        ]
+      ],
+      "responses": [
+        [
+          "Campeões",
+          "Lanças e proteção local",
+          "Não perseguir com toda escolta."
+        ],
+        [
+          "Guarda",
+          "Besteiros e contenção",
+          "Não depender de arqueiros comuns."
+        ],
+        [
+          "Lanças varangianas",
+          "Arqueiros e desvio de Ghazi",
+          "Evitar carga."
+        ],
+        [
+          "Riddari + besteiros",
+          "Anticavalaria, antipesados e apoio",
+          "Proteger religiosos."
+        ],
+        [
+          "Corno de Ouro",
+          "Contorno e cerco protegido",
+          "Evitar posição fortificada."
+        ]
+      ],
+      "exercise": [
+        "Observe duas aberturas macedônicas; marque quando a primeira escolta deveria voltar à base.",
+        "Treine capturar apenas um local, mantendo erudito e defesa vivos até Castelos.",
+        "Registre a conclusão da melhoria de veterano e compare o primeiro combate antes/depois em condições semelhantes."
+      ],
+      "quiz": [
+        "Guardas e campeões ameaçam a rota de dois locais. Você tem eruditos suficientes, mas escolta para apenas um. Qual ação?",
+        [
+          "Enviar um erudito a cada local para maximizar ouro.",
+          "Concentrar escolta no objetivo defensável e manter os demais em tarefas seguras.",
+          "Comprar elefantes antes de Castelos."
+        ],
+        1,
+        "Dividir religiosos sem proteção sacrifica renda futura e pesquisa; concentrar força preserva opções."
+      ],
+      "refs": [
+        "delhiStats",
+        "delhiGuide",
+        "delhiSites",
+        "delhiMac",
+        "mac",
+        "patch"
+      ]
+    },
+    "Mongóis": {
+      "summary": "Proteja mesquita e alimento contra torre precoce, mantenha eruditos fora do alcance de cavalaria e use a captura antecipada para disputar o mapa sem abandonar defesa.",
+      "stat": [
+        49.4,
+        2456,
+        "Ranqueadas 1v1, todos os elos; página 17.0, dados de 06/11/2026; período exato da amostra não informado",
+        "delhiMon"
+      ],
+      "essential": [
+        "Scout antes de 3:00 procura Ovoo, quartel e construtor; tenha ouro alternativo.",
+        "Lanças contra Keshiks, arqueiros contra Mangudai acessíveis; Ghazi não devem perseguir indefinidamente.",
+        "Capture um local com escolta e rota de retirada. Ataque comércio apenas se a própria renda estiver protegida."
+      ],
+      "sections": [
+        [
+          "1. O alvo da torre pode ser a pesquisa",
+          "Mongóis podem pressionar nas Trevas com produção associada ao Ovoo e torre avançada. [delhiMon] Déli precisa de mesquita, alimento e ouro para financiar o marco e eruditos. Se o construtor ameaça a mina junto à mesquita, insistir em coletar pode colocar a unidade religiosa e os aldeões em risco. Identifique fonte alternativa antes de completar o marco. Um atraso de pesquisa ou era é reversível; perder a economia que financia a reposição é mais grave. Proteja a primeira mesquita sem sacrificar todos os trabalhadores por uma construção. A mesquita inicial fornece um erudito, conforme a ficha consultada. [delhiStats]"
+        ],
+        [
+          "2. Defesa nas Trevas",
+          "Use scout para verificar quartel junto do Ovoo e presença de aldeão avançado. Se pode negar a fundação sem expor a economia a escolta superior, considere a ação; caso contrário, retire coletores e construa produção defensiva quando necessário. Não espere Sanctity ou Efficient Production terminar para reagir a uma ameaça que já chegou. A infantaria de Déli pode construir paliçadas, mas uma parede longa antes do primeiro quartel consome madeira e tempo. [delhiTree] Use segmentos curtos para proteger aproximações relevantes e mantenha rota de saída. Dome deve ficar em posição que permita retomar pesquisas e produzir eruditos seguros."
+        ],
+        [
+          "3. Keshik e Mangudai, duas tarefas",
+          "Keshik é cavalaria pesada, enquanto Mangudai pode disparar em movimento. [mon] Lanceiros guardam coletores e eruditos contra montados pesados. Arqueiros pressionam Mangudai quando estes entram em alcance; Ghazi podem ameaçar unidades à distância isoladas, mas não persiga um grupo móvel até perder visão da própria base. Se o rival mistura classes, use força de proteção complementar. Efficient Production permite usar eruditos para aumentar a capacidade de produção militar depois de pesquisada; confira a indicação no edifício. [delhiTree] Se falta madeira ou alimento, o aumento de capacidade não entrega unidades. Organize primeiro renda e população."
+        ],
+        [
+          "4. Sanctity e a retirada planejada",
+          "A captura precoce de locais sagrados é ferramenta para forçar o Mongol a desviar parte da força móvel, não convite para deixar eruditos expostos. [delhiSites] Depois de concluir Sanctity, faça a escolta chegar antes do religioso. Observe as duas aproximações mais prováveis e não mande todos os lanceiros perseguirem Keshiks que recuam. Se a cavalaria rival desaparece, atualize visão antes de enviar outro erudito. Se perder controle do local, recue a unidade e restabeleça defesa. O primeiro local não precisa ficar sob controle até o fim a qualquer custo; a prioridade é obter renda e preservar possibilidade de retomada."
+        ],
+        [
+          "5. Recuperação após a primeira onda",
+          "Observe se o Mongol investe em comércio, segundo TC ou Kurultai. [delhiMon] Ghazi podem ameaçar comerciantes ou Ovoo acessível, desde que não atravessem lanças e postos. Se perdeu mineração, ouro de um local capturado pode ajudar a recuperar produção, mas não conte com renda ainda não obtida. Se precisa avançar, preserve eruditos para as tecnologias de Castelos. Besteiros e lanças respondem a cavalaria pesada; elefantes lentos podem ser contornados pelo rival. Escolha um elefante somente se há objetivo de posição e proteção. Não mande a força inteira atrás de infraestrutura empacotada."
+        ],
+        [
+          "6. Controle territorial com reforços",
+          "Compound permite que infantaria construa estruturas de pedra conforme requisitos, ajudando a limitar acessos a um local ou mina. [delhiStats] Priorize a passagem cujo controle protege renda real. House of Learning é alternativa se tecnologias ofensivas sustentam a próxima fase. Em Imperial, mantenha pesquisas e tropas escoltando cerco contra incursões; use locais para forçar decisões, não para espalhar sua força sem controle. Depois de cada ataque, confira tarefas dos eruditos e fila do TC. Em equipe, comunique a torre antes que o aliado seja surpreendido. A meta de treino é defender sem perder o religioso inicial e só depois sair para pressionar."
+        ]
+      ],
+      "scout": [
+        [
+          "1–3 min",
+          "Ovoo, quartel, construtor",
+          "Preparar ouro alternativo."
+        ],
+        [
+          "4–8 min",
+          "Keshik, Mangudai, escolta",
+          "Proteger eruditos e ajustar produção."
+        ],
+        [
+          "8–12+ min",
+          "Comércio, TC, Kurultai",
+          "Escolher local ou renda externa."
+        ]
+      ],
+      "opening": [
+        [
+          "0–3",
+          "Mesquita e scout; defesa se ameaça",
+          "Não esperar tecnologia terminar sob ataque."
+        ],
+        [
+          "3–6",
+          "Dome seguro, lanças/arqueiros",
+          "Restabelecer coleta."
+        ],
+        [
+          "6–12+",
+          "Sanctity com escolta ou Castelos",
+          "Escolher alvo com retirada."
+        ]
+      ],
+      "responses": [
+        [
+          "Torre",
+          "Negar se seguro ou realocar",
+          "Não sacrificar aldeões."
+        ],
+        [
+          "Keshik",
+          "Lanças e besteiros",
+          "Proteger eruditos."
+        ],
+        [
+          "Mangudai",
+          "Arqueiros e visão",
+          "Não perseguir com lanças."
+        ],
+        [
+          "Comércio",
+          "Ghazi seletivos",
+          "Verificar postos e escolta."
+        ],
+        [
+          "Kurultai",
+          "Contorno ou superioridade local",
+          "Evitar área favorecida."
+        ]
+      ],
+      "exercise": [
+        "Treine duas respostas a torre, negando fundação quando segura e realocando quando não; registre perdas e pesquisa ativa.",
+        "Capture um local em treino de cavalaria com escolta e pratique retirada do erudito.",
+        "Observe replay mongol e marque dois recursos alternativos e o primeiro momento em que atacar comércio seria seguro."
+      ],
+      "quiz": [
+        "A mina é ameaçada por torre e escolta mongol. Sanctity ainda está pesquisando. Qual decisão?",
+        [
+          "Esperar Sanctity e manter mineração exposta.",
+          "Realocar ameaçados e proteger mesquita/erudito; concluir pesquisa e retomar objetivos quando seguro.",
+          "Enviar o erudito sozinho ao local antes da pesquisa."
+        ],
+        1,
+        "A captura ainda não está disponível e a defesa precisa acontecer agora. Preservar renda e pesquisa mantém a recuperação possível."
+      ],
+      "refs": [
+        "delhiStats",
+        "delhiGuide",
+        "delhiTree",
+        "delhiSites",
+        "delhiMon",
+        "mon"
+      ]
+    }
+  }
+});

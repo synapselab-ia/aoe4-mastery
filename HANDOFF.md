@@ -4,7 +4,7 @@
 Leia este arquivo, AGENTS.md e README.md antes de editar. O repositório é a fonte de verdade; não dependa da memória de um chat. Não publique nomes de amigos, dados pessoais, conversas privadas ou credenciais. A branch main é a linha de desenvolvimento. O checkpoint/v0.7.0-before-handoff preserva a versão anterior à organização. Não altere essa branch.
 
 ## Última entrega registrada
-v0.7.4: 48/60 confrontos aprofundados; Chineses concluídos. Próximo lote: Sultanato de Déli. Validador sem erros, aviso anterior HRE × Vikings; cobertura mínima elevada para 48 pares e teste negativo aprovado. CI remoto e navegador não confirmados nesta rodada. Consulte README e execute o validador novamente antes de continuar.
+v0.7.5: 54/60 confrontos aprofundados; Sultanato de Déli concluído. Próximo lote: Malianos, encerrando a matriz prioritária. Validador sem erros, aviso anterior HRE × Vikings; cobertura mínima elevada para 54 pares e teste negativo aprovado. CI remoto e navegador não confirmados nesta rodada. Consulte README e execute o validador novamente antes de continuar.
 
 ## Estado inicial desta passagem (30/11/2026)
 - v0.7.0. Site: https://synapselab-ia.github.io/aoe4-mastery/ . Commit não é prova de publicação bem-sucedida.

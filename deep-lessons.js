@@ -1870,3 +1870,583 @@ deepLessons.push(...[
     ]
   }
 ]);
+
+/* Revisão 04: lições 16–20. */
+deepLessons.push(...[
+  {
+    "title": "Reforços: dimensione a máquina de guerra",
+    "objective": "Relacionar renda, capacidade dos edifícios e perdas para sustentar uma ofensiva sem interromper a economia.",
+    "essential": [
+      "Conte quantas unidades consegue repor por minuto, não só quantas possui agora.",
+      "Calcule separadamente demanda de alimento, madeira e ouro por fila.",
+      "Use pontos de reunião seguros e envie reforços em grupos quando houver risco."
+    ],
+    "sections": [
+      [
+        "1. Estoque e capacidade",
+        "Um jogador com 30 soldados e capacidade de repor três por minuto pode perder uma guerra longa para outro que começa com 20 e repõe oito por minuto. Em um modelo sem outras diferenças, após dois minutos ambos teriam recebido seis e dezesseis reforços, respectivamente: 36 contra 36 antes das perdas. Na partida real, o tamanho inicial também afeta as trocas. A conta mostra por que uma batalha vencida não resolve o problema de produção e por que infraestrutura sem renda não é uma vantagem automática."
+      ],
+      [
+        "2. Calcule demanda por edifício",
+        "A capacidade máxima de uma fila é 60 dividido pelo tempo de treinamento em segundos. Para uma unidade hipotética de 60 alimento e 20 madeira com ciclo de 20 segundos, uma fila produz três/min e consome 180 alimento e 60 madeira por minuto. Duas filas consomem 360 e 120, respectivamente. Some 150 alimento/min para o TC genérico e a demanda total chega a 510 alimento e 120 madeira. Confira os valores reais no Explorer e no jogo, especialmente marcos que aceleram produção ou alteram custos. [englishUnits] [economy]"
+      ],
+      [
+        "3. Edifícios demais ou de menos",
+        "Se há recursos suficientes, população livre e todas as filas produzem continuamente, adicionar uma estrutura pode elevar a capacidade. Se as filas param por falta de recurso, construir outra não resolve. Se as filas estão vazias por desatenção, o problema é execução. Separe essas três causas. Tecnologias de produção como Military Academy podem mudar o tempo de treinamento; compare a disponibilidade e o efeito para sua civilização antes de comprar. [militaryAcademy]"
+      ],
+      [
+        "4. Filas e reservas",
+        "Enfileirar muitas unidades de uma vez impede esquecer a produção, mas compromete recursos que poderiam financiar uma reação. Não trate fila longa como pecado universal: quando a atenção está ocupada e a composição é adequada, alguma reserva de fila ajuda. O erro é comprometer toda a renda em unidades que já não respondem ao adversário. Mantenha margem para casas, counters emergenciais e melhorias planejadas. Revise o estoque ao mudar de composição."
+      ],
+      [
+        "5. Reforços precisam chegar",
+        "A distância entre o quartel e o combate é um atraso. Unidades que saem de uma em uma podem morrer antes de se juntar ao exército. Ajuste o ponto de reunião para uma posição segura atrás da força, confira o trajeto e agrupe reforços diante de uma ameaça. Construções avançadas podem reduzir o deslocamento, mas também ficam expostas. Não retire toda a produção da base se o inimigo puder atacar por outro lado."
+      ],
+      [
+        "6. O ciclo após uma batalha",
+        "Conte perdas por função: quantas lanças sobraram para proteger arqueiros? Quanto dano à distância ainda existe? O inimigo mudou a composição? Antes de reforçar automaticamente o tipo mais numeroso, identifique a lacuna. Se o exército perdeu a linha de frente, recue até recompor proteção. Se venceu e possui economia ativa, mantenha pressão apenas enquanto consegue sustentar a posição. No replay, compare a força disponível imediatamente e dois minutos depois do combate."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Sintoma",
+        "Causa provável",
+        "Correção"
+      ],
+      "rows": [
+        [
+          "Filas ativas e estoque crescente",
+          "Capacidade insuficiente",
+          "Adicionar produção se houver população"
+        ],
+        [
+          "Filas paradas, recurso baixo",
+          "Déficit econômico",
+          "Realocar ou ajustar composição"
+        ],
+        [
+          "Filas vazias, recursos disponíveis",
+          "Desatenção ou decisão pendente",
+          "Retomar produção útil"
+        ],
+        [
+          "Tropas morrem a caminho",
+          "Ponto de reunião exposto",
+          "Agrupar e alterar rota"
+        ],
+        [
+          "Exército perde proteção",
+          "Composição de reposição inadequada",
+          "Repor a função ausente"
+        ]
+      ]
+    },
+    "mission": [
+      "Escolha uma unidade e consulte seu custo e duração de treino reais.",
+      "Calcule a demanda de duas filas e de um TC; distribua a coleta e compare com a renda observada.",
+      "Em uma partida, registre a força antes e dois minutos depois de um combate."
+    ],
+    "criterion": "Identificar se o limite de reposição é renda, população, capacidade, atenção ou logística e corrigir a causa.",
+    "quiz": [
+      {
+        "q": "Duas filas hipotéticas de 20 s consomem 60 alimento por unidade. Um TC consome 150 alimento/min. Qual demanda total?",
+        "a": [
+          "360 alimento/min.",
+          "510 alimento/min.",
+          "270 alimento/min."
+        ],
+        "correct": 1,
+        "why": [
+          "Esse é apenas o custo das duas filas militares.",
+          "Correto: 2 × 3 × 60 + 150.",
+          "Esse valor subestima as duas filas."
+        ]
+      },
+      {
+        "q": "Você possui recursos e população, mas seus três quartéis ficam vazios por esquecer de produzir durante a luta. Qual intervenção inicial?",
+        "a": [
+          "Adicionar outros três quartéis.",
+          "Investir em coleta de pedra.",
+          "Configurar seleção de produção e retornar às filas nos intervalos seguros."
+        ],
+        "correct": 2,
+        "why": [
+          "Não resolve o uso da infraestrutura existente.",
+          "Não há evidência de falta de pedra.",
+          "Correto. A restrição observada é atenção."
+        ]
+      }
+    ],
+    "refs": [
+      "englishUnits",
+      "economy",
+      "militaryAcademy",
+      "army",
+      "patch"
+    ]
+  },
+  {
+    "title": "Geografia: adapte a abertura ao mapa",
+    "objective": "Reconhecer rotas, gargalos, pesca e objetivos disputados para escolher uma estratégia que realmente funcione naquele terreno.",
+    "essential": [
+      "Classifique o mapa por rotas de ataque, acesso à água e recursos externos.",
+      "Defenda áreas críticas e passagens úteis em vez de muralhar tudo.",
+      "Se houver pesca, compare retorno, custo de madeira, proteção e risco terrestre."
+    ],
+    "sections": [
+      [
+        "1. Leia a geração, não apenas o nome",
+        "O mesmo tipo de mapa pode ter diferenças na posição das florestas, minas e passagens. Ao começar, observe os recursos seguros perto do TC, os caminhos até o adversário e os objetivos centrais. Uma mina atrás do TC pede proteção diferente de uma mina virada para o inimigo. O patch 17.0 modificou alguns aspectos da geração e distribuição de jogadores em equipes; não confie cegamente em mapas antigos. [patch]"
+      ],
+      [
+        "2. Mapas abertos",
+        "Múltiplas rotas facilitam incursões e exigem visão periférica. Em vez de concentrar todos os lanceiros no ouro, pense nas aproximações de madeira e alimento. Uma força móvel pode ameaçar áreas distantes e forçar redistribuição da defesa. Uma expansão econômica é viável quando você consegue protegê-la, não simplesmente quando possui os recursos. Antes de enviar a força principal, confirme a rota de retirada e mantenha capacidade de responder ao outro lado."
+      ],
+      [
+        "3. Mapas fechados e gargalos",
+        "Passagens estreitas podem reduzir a facilidade de ataques e favorecer investimento econômico, mas não tornam você imune. O adversário pode construir cerco, pressionar um ponto de passagem ou controlar os recursos externos. Muralhas curtas em locais úteis podem atrasar e canalizar ataques; evite gastar madeira fechando áreas irrelevantes. Se o mapa concentra tropas em um corredor, avalie dano em área e proteção de cerco. Um mapa fechado continua exigindo scouting."
+      ],
+      [
+        "4. Mapas híbridos: compare o custo da pesca",
+        "Uma doca abre acesso a barcos de pesca, que podem acrescentar produção econômica sem usar a fila do TC. Isso exige madeira, tempo de construção e proteção. O retorno depende da distância entre doca e peixes, tipo de peixe, civilização e regras do patch. Se sua doca ficar exposta a uma frota rival, o investimento pode ser perdido. Em vez de copiar uma abertura terrestre, reserve madeira para o plano naval e confira se ainda consegue financiar casas e defesa em terra. [water]"
+      ],
+      [
+        "5. Água dominante",
+        "Em mapas de ilhas ou costas importantes, visão naval, docas, barcos militares e transporte podem determinar acesso à economia e ao território. Consulte as classes navais e seus bônus atuais antes de escolher counters; regras antigas podem ter mudado. Não trate barcos de pesca como unidades militares. Ao desembarcar, proteja transporte e escolha posição onde a força consiga se reunir sem ficar isolada. Se perder controle da água, avalie fonte terrestre alternativa e possibilidade de recuperar a frota em vez de investir cegamente em novos barcos. [water]"
+      ],
+      [
+        "6. Faça um mapa mental de três pontos",
+        "Antes do primeiro ataque, identifique: ponto de renda mais vulnerável, ponto de passagem mais importante e próximo recurso que pretende disputar. Trace mentalmente uma rota de saída. Se o adversário muda de posição, atualize as três informações. A missão é aprender a alterar a build por razões observáveis: mais defesa em mapa aberto, orçamento naval quando a pesca vale o risco, cerco em corredores protegidos ou pressão territorial quando o centro concentra recursos."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Configuração",
+        "Prioridade inicial",
+        "Erro a evitar"
+      ],
+      "rows": [
+        [
+          "Aberta",
+          "Visão, proteção local e mobilidade",
+          "Expor recursos durante ataque"
+        ],
+        [
+          "Semifechada",
+          "Controlar passagens e flancos",
+          "Assumir uma única rota"
+        ],
+        [
+          "Fechada",
+          "Economia segura, controle e cerco",
+          "Ficar sem recursos externos"
+        ],
+        [
+          "Híbrida",
+          "Avaliar pesca e defesa terrestre",
+          "Comprometer toda madeira na água"
+        ],
+        [
+          "Aquática",
+          "Economia naval, visão e transporte",
+          "Ignorar costas e desembarques"
+        ],
+        [
+          "Recursos centrais",
+          "Ocupar objetivo de valor",
+          "Dividir força sem sustentação"
+        ]
+      ]
+    },
+    "mission": [
+      "Jogue dois mapas terrestres de geometria diferente e desenhe mentalmente duas aproximações e uma retirada.",
+      "Em mapa híbrido, teste uma abertura com pesca e outra sem, anotando madeira, renda e defesa.",
+      "Registre três adaptações necessárias em relação à abertura terrestre padrão."
+    ],
+    "criterion": "Explicar como o mapa alterou pelo menos três decisões, sem justificar derrota apenas pelo nome do mapa.",
+    "quiz": [
+      {
+        "q": "Em mapa híbrido, você tem madeira para doca ou quartel, e o scout vê ameaça montada precoce. Qual decisão é melhor?",
+        "a": [
+          "Construir doca porque pesca sempre dá vantagem.",
+          "Avaliar se consegue financiar proteção terrestre antes de comprometer a madeira com pesca.",
+          "Ignorar a água pelo restante da partida."
+        ],
+        "correct": 1,
+        "why": [
+          "O retorno exige segurança.",
+          "Correto. A ameaça altera o custo de oportunidade.",
+          "A decisão pode mudar após estabilizar."
+        ]
+      },
+      {
+        "q": "Num mapa fechado, o adversário controla as minas externas. Você possui muralhas, mas o ouro inicial acaba. Qual resposta é mais útil?",
+        "a": [
+          "Adicionar muralhas sem plano de renda.",
+          "Esperar a Imperial sem ouro.",
+          "Preparar força e visão para disputar uma mina ou estabelecer outra fonte segura."
+        ],
+        "correct": 2,
+        "why": [
+          "Mais defesa não resolve a escassez.",
+          "A falta de ouro pode impedir esse avanço.",
+          "Correto. A posição precisa sustentar sua economia."
+        ]
+      }
+    ],
+    "refs": [
+      "water",
+      "patch",
+      "scouting",
+      "siege",
+      "economy"
+    ]
+  },
+  {
+    "title": "Recuperação de crises: interrompa a sequência de erros",
+    "objective": "Diagnosticar a primeira causa de uma crise e executar uma recuperação que preserve a capacidade de continuar jogando.",
+    "essential": [
+      "Proteja trabalhadores e a produção que ainda existe.",
+      "Corrija a causa imediata antes de retomar planos caros.",
+      "Reúna reforços e recupere visão antes de buscar vingança."
+    ],
+    "sections": [
+      [
+        "1. O efeito dominó",
+        "Uma incursão pode começar com três aldeões mortos, mas a derrota acontece depois: outros trabalhadores ficam abrigados, o TC para, faltam recursos, você produz counters tarde e envia reforços isolados. A primeira perda é diferente da cadeia de decisões que a amplifica. Seu objetivo de recuperação é interromper essa cadeia. Não precisa recuperar toda a posição instantaneamente; precisa impedir que o dano continue aumentando."
+      ],
+      [
+        "2. Prioridade zero: sobreviver",
+        "Localize a ameaça. Retire trabalhadores diretamente expostos e preserve os que continuam coletando com segurança. Verifique o estado dos edifícios de produção e se a população permite reforços. Use tropas que já existem para proteger uma rota ou retardar o ataque. Não invista em expansão, melhoria demorada ou mudança completa de base enquanto não sabe se consegue defender o próximo minuto. Se a defesa atual não pode sustentar uma posição, recue para uma área mais segura quando disponível. [raids] [siegedef]"
+      ],
+      [
+        "3. Perda de renda ou de estoque",
+        "Se perdeu acesso ao ouro, a falta é de renda, mesmo que ainda possua 300 no estoque. Se gastar 200 imediatamente, resta pouco para o objetivo seguinte. Localize nova fonte e ajuste produção de curto prazo. Unidades que não usam ouro podem manter defesa se forem adequadas ao adversário; não escolha tropas inadequadas só por serem baratas. Se perdeu muitos trabalhadores, recupere a fila do TC e proteja fontes de alimento antes de tentar reconstruir o exército inteiro."
+      ],
+      [
+        "4. Perda militar e concentração",
+        "Depois de perder a força principal, o adversário pode controlar a rota dos reforços. Mude o ponto de reunião e reúna os sobreviventes. Identifique qual classe causou a derrota; se a resposta exige nova era ou edifício, avalie como sobreviver durante essa transição. Use defesa existente e terreno para ganhar tempo. Enviar um soldado por vez costuma desperdiçar recursos que poderiam formar uma força capaz de lutar junta. Retomar uma posição depende de capacidade, não de orgulho."
+      ],
+      [
+        "5. A recuperação econômica em números",
+        "Modelo hipotético: dez trabalhadores deixam de coletar por um minuto, com taxa de 40/min. A interrupção custa 400 recursos de renda potencial. Se cinco conseguem retornar com segurança após 15 segundos e cinco após um minuto, a perda estimada cai para 250. O exemplo ignora mortes e mudança de tarefa. Ele mostra que abrigar por tempo indefinido depois da ameaça pode prolongar o dano. Retome a coleta seletivamente e confirme se o inimigo realmente saiu."
+      ],
+      [
+        "6. Defina a condição de retorno",
+        "Considere a crise estabilizada quando trabalhadores estão em tarefas seguras, a produção relevante voltou, existe uma força defensiva coerente e há informação recente sobre a ameaça. Só então reavalie o objetivo original: talvez seja necessário adiar Castelos, abandonar uma expansão ou escolher outra rota. Se ainda perde a mesma fonte de renda a cada incursão, o problema não foi resolvido. Registre a primeira decisão que teria reduzido o dano e pratique apenas essa correção na próxima partida."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Crise",
+        "Primeiro passo",
+        "Critério de estabilização"
+      ],
+      "rows": [
+        [
+          "Ouro negado",
+          "Retirar e localizar alternativa",
+          "Renda segura ou composição adaptada"
+        ],
+        [
+          "Exército destruído",
+          "Reunir sobreviventes e counters",
+          "Força reunida em posição defensável"
+        ],
+        [
+          "População bloqueada",
+          "Infraestrutura populacional",
+          "Fila volta a produzir"
+        ],
+        [
+          "Torre avançada",
+          "Avaliar ameaça e realocar",
+          "Coleta segura e plano de remoção"
+        ],
+        [
+          "Cerco na base",
+          "Proteger economia e enfrentar escolta",
+          "Ameaça estrutural controlada"
+        ],
+        [
+          "Aliado pressionado",
+          "Comunicar e avaliar chegada",
+          "Defesa ou contra-ação coordenada"
+        ]
+      ]
+    },
+    "mission": [
+      "Jogue contra uma IA agressiva adequada ao seu nível; não sabote sua economia deliberadamente.",
+      "Ao primeiro ataque, registre mentalmente ameaça, trabalhadores, resposta e retorno à coleta.",
+      "No replay, encontre a primeira falha causal e proponha uma mudança específica para o próximo jogo."
+    ],
+    "criterion": "Recuperar produção e coleta após uma crise e demonstrar uma correção causal em uma tentativa posterior.",
+    "quiz": [
+      {
+        "q": "O rival destruiu seu exército e permanece entre a produção e a antiga frente. Você tem recursos. Qual resposta?",
+        "a": [
+          "Enviar toda unidade assim que sai, pelo mesmo caminho.",
+          "Mudar ponto de reunião, preparar counters e concentrar reforços em posição segura.",
+          "Pesquisar uma melhoria econômica e ignorar o exército rival."
+        ],
+        "correct": 1,
+        "why": [
+          "Reforços isolados podem ser destruídos.",
+          "Correto. Preserva capacidade de reconstruir a força.",
+          "Uma melhoria não elimina a ameaça imediata."
+        ]
+      },
+      {
+        "q": "Você expulsou quatro cavaleiros, mas os lenhadores continuam abrigados. Qual prioridade?",
+        "a": [
+          "Confirmar rota segura e retomar coleta, mantendo proteção contra retorno.",
+          "Perseguir os cavaleiros com todos os lanceiros.",
+          "Continuar com todos abrigados até a próxima era."
+        ],
+        "correct": 0,
+        "why": [
+          "Correto. Interrompe a perda econômica sem abandonar defesa.",
+          "Pode reabrir a vulnerabilidade.",
+          "Prolonga o dano sem evidência de ameaça atual."
+        ]
+      }
+    ],
+    "refs": [
+      "raids",
+      "siegedef",
+      "scouting",
+      "economy",
+      "army"
+    ]
+  },
+  {
+    "title": "Coordenação em equipe: converta comunicação em vantagem",
+    "objective": "Combinar funções, janelas de ataque, defesa local e reforços com um aliado sem depender de coordenação perfeita.",
+    "essential": [
+      "Comunique alvo, momento aproximado, composição e risco.",
+      "Combine funções complementares e mantenha defesa em casa.",
+      "Concentre forças num objetivo que a equipe consegue sustentar."
+    ],
+    "sections": [
+      [
+        "1. Uma mensagem deve mudar uma ação",
+        "Dizer que o inimigo é forte não informa ao aliado o que fazer. Uma mensagem útil descreve ameaça, posição e necessidade: cavalaria no meu ouro, preciso de lanças aqui; ou vou pressionar a madeira adversária, seus cavaleiros conseguem chegar? Use pings quando úteis e evite explicar toda a estratégia durante uma emergência. Confirme se o aliado consegue agir. Se não responder ou estiver distante, planeje defesa com seus próprios recursos."
+      ],
+      [
+        "2. Complementaridade sem dependência",
+        "Exemplo: Ingleses e Franceses combinam arcos longos com cavalaria pesada. Os arcos podem remover lanceiros leves, enquanto cavaleiros ameaçam coletores e retaguarda. Isso não dispensa anticavalaria própria, porque os dois exércitos podem estar separados. Se o adversário produz blindados, a dupla deve decidir quem fará besteiros e como protegê-los. O objetivo é eliminar lacunas, não obrigar cada jogador a produzir apenas uma unidade. [english] [counter]"
+      ],
+      [
+        "3. Tempo de chegada",
+        "Suponha que seu aliado esteja a 50 segundos do objetivo e você a 15. Se atacar imediatamente, enfrentará sozinho a defesa durante aproximadamente 35 segundos, em um modelo de deslocamento sem obstáculos. Espere em posição segura, ameace sem comprometer a força ou coordene nova chegada. Não conte com tempo exato se não conhece a rota. Uma ofensiva conjunta perde valor quando os exércitos entram sucessivamente e são derrotados separadamente."
+      ],
+      [
+        "4. Flanco e posição central",
+        "Em equipes maiores, jogadores externos podem estar mais expostos, enquanto uma posição central pode permitir reforço em múltiplas direções. Mas a geração do mapa e a presença de rotas alternativas mudam tudo. Combine quem investe em pressão, quem fornece apoio e quem pode crescer com segurança. Se o inimigo ameaça o jogador que cresce, as funções precisam mudar. O patch 17.0 inclui alterações de distribuição de posições em equipes; observe a partida em vez de assumir um desenho fixo. [patch]"
+      ],
+      [
+        "5. Defesa conjunta ou contra-ataque",
+        "Se um aliado está sob pressão, compare tempo de chegada, força inimiga e risco à própria base. Reforçar pode ser melhor quando a defesa consegue segurar até sua chegada. Um contra-ataque pode forçar retirada rival, mas pode não ajudar se o aliado cair antes. Comunique a decisão e seu prazo. Não abandone o aliado por automatismo e não envie toda a força para uma defesa impossível sem avaliar alternativas. Confira a condição de vitória: a perda de um jogador pode alterar drasticamente a posição da equipe. [rules]"
+      ],
+      [
+        "6. Logística e revisão",
+        "Planejem locais de reunião, passagens e comércio quando relevante. Uma rota comercial pode exigir defesa de mais de um jogador. Após a partida, revisem um momento de coordenação: a mensagem foi clara? A força chegou junta? A economia de alguém ficou exposta? Escolham uma única alteração na comunicação para o próximo treino. O objetivo não é controlar o aliado; é compartilhar informação e sincronizar decisões."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Situação",
+        "Mensagem útil",
+        "Ação coordenada"
+      ],
+      "rows": [
+        [
+          "Cavalaria ameaça ouro",
+          "Montados no meu ouro; preciso de lanças",
+          "Defesa local e reforço se viável"
+        ],
+        [
+          "Alvo vulnerável",
+          "Madeira externa exposta; chegar juntos?",
+          "Sincronizar chegada"
+        ],
+        [
+          "Inimigo mistura classes",
+          "Blindados e arqueiros; faço besteiros",
+          "Aliado protege e responde à retaguarda"
+        ],
+        [
+          "Aliado atrasado",
+          "Ainda a 40 s; aguarde em segurança",
+          "Não comprometer força isolada"
+        ],
+        [
+          "Rota comercial exposta",
+          "Inimigo no trajeto do mercado",
+          "Proteger ou redirecionar rota"
+        ]
+      ]
+    },
+    "mission": [
+      "Jogue 2v2 com um amigo ou IA e defina sua função inicial; se a IA não aceita comunicação, registre as mensagens que enviaria.",
+      "Escolha um alvo comum e compare os tempos reais de chegada.",
+      "Revise um momento de coordenação, identificando mensagem, ação e consequência."
+    ],
+    "criterion": "Demonstrar uma ação conjunta ou complementar sem perder controle da própria economia, justificando a decisão de defender ou atacar.",
+    "quiz": [
+      {
+        "q": "Seu aliado chega em 45 s. Você já está perto de um TC inimigo defendido e não pode vencer sozinho. O que fazer?",
+        "a": [
+          "Atacar imediatamente para não perder tempo.",
+          "Manter posição segura, atualizar visão e sincronizar a entrada com o aliado.",
+          "Dividir todas as tropas entre dois TCs."
+        ],
+        "correct": 1,
+        "why": [
+          "Pode comprometer a força antes dos reforços.",
+          "Correto. Concentração exige sincronização.",
+          "Dispersão agrava a falta de força local."
+        ]
+      },
+      {
+        "q": "O aliado produz cavaleiros; você produz arcos longos. O inimigo adiciona cavalaria contra seus arcos. Qual ajuste?",
+        "a": [
+          "Manter proteção anticavalaria e coordenar a força móvel aliada.",
+          "Produzir apenas mais arcos porque o aliado já tem cavalaria.",
+          "Enviar seus arcos na frente para que os cavaleiros aliados cheguem depois."
+        ],
+        "correct": 0,
+        "why": [
+          "Correto. Complementaridade não elimina a necessidade de defesa local.",
+          "A vulnerabilidade à cavalaria permanece.",
+          "A retaguarda ficaria exposta."
+        ]
+      }
+    ],
+    "refs": [
+      "english",
+      "counter",
+      "army",
+      "patch",
+      "rules"
+    ]
+  },
+  {
+    "title": "Replays: transforme derrota em treino deliberado",
+    "objective": "Analisar uma partida em poucos minutos, identificar uma causa verificável e testar uma correção na próxima tentativa.",
+    "essential": [
+      "Revise a primeira falha relevante, não apenas a batalha final.",
+      "Separe o que sabia na hora do que descobriu ao assistir ao replay.",
+      "Escolha uma correção específica e compare a próxima tentativa."
+    ],
+    "sections": [
+      [
+        "1. Onde encontrar a partida",
+        "Segundo o suporte oficial, abra o retrato no menu principal, acesse o histórico de partidas e use a opção de assistir ao replay. O histórico mantém até dez partidas recentes e atualizações podem tornar replays antigos incompatíveis. Faça a revisão logo após o jogo e guarde suas anotações. Se quiser analisar uma partida alheia, use apenas históricos que o jogador disponibilizou. O projeto não necessita de acesso a contas ou dados privados. [replayOfficial]"
+      ],
+      [
+        "2. A rotina de dez minutos",
+        "Nos dois primeiros minutos de revisão, consulte estatísticas disponíveis: aldeões, economia, perdas e tempos de avanço. Depois volte ao começo e procure filas vazias, população bloqueada ou distribuição inadequada. Nos minutos seguintes, examine a primeira informação que deveria ter mudado o plano e a primeira batalha importante. Reserve o final para escrever uma correção. Não é necessário assistir a cada minuto de uma partida de uma hora; aprofunde a janela que explica o problema. [replayReview]"
+      ],
+      [
+        "3. Encontre o primeiro erro causal",
+        "Imagine que perdeu o ouro aos seis minutos. O replay mostra estábulo inimigo aos 4:10, nenhum quartel até 5:30 e lanceiros chegando depois do ataque. A derrota militar posterior pode ser consequência de scouting não convertido em defesa. Registre a evidência, não apenas o sintoma. Se o estábulo não estava visível na sua perspectiva, não culpe a decisão por ignorar informação que não possuía; nesse caso, talvez a falha seja a rota de exploração. A revisão deve distinguir erro de decisão, execução ou informação."
+      ],
+      [
+        "4. Compare métricas com contexto",
+        "Aldeões aos minutos 5 e 10, tempo de TC ocioso, início e fim da Feudal, bloqueios populacionais, estoque sem finalidade e perdas por incursão são métricas úteis. Não existe um único valor competitivo para todos os mapas e civilizações. Se investiu em unidades defensivas para sobreviver a uma pressão, chegar mais tarde à Feudal pode ser racional. Compare tentativas de mesma civilização e condições semelhantes, e use o modelo de 20 segundos apenas quando aplicável. [economy]"
+      ],
+      [
+        "5. Use a perspectiva correta",
+        "O modo observador oferece ferramentas para comparar economia, militar e tecnologias, mas a visão completa não representa o que você sabia durante a partida. Quando a função estiver disponível, alterne para a perspectiva do jogador ou avalie as áreas que haviam sido exploradas. Identifique se o rival mudou de composição antes ou depois de sua decisão. Se não possui dados suficientes, registre a incerteza em vez de criar uma explicação convincente, porém falsa. [observer]"
+      ],
+      [
+        "6. Uma correção por vez",
+        "Escreva no formato: minuto, evidência, causa provável, consequência, ação alternativa e métrica de sucesso. Exemplo: 4:10, estábulo visível, não preparei quartel, perdi quatro aldeões aos 6:00; próxima partida, ao observar produção montada, verificar quartel e proteção local. Sucesso: reagir antes do contato e reduzir perdas. Repita em situação semelhante. Só depois de automatizar essa correção, trabalhe outra. O objetivo é transformar conhecimento em hábito, e não montar uma lista interminável de defeitos."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Evidência no replay",
+        "Hipótese causal",
+        "Correção testável"
+      ],
+      "rows": [
+        [
+          "TC parado por falta de alimento",
+          "Renda insuficiente ou gasto concorrente",
+          "Reservar demanda do TC e ajustar coleta"
+        ],
+        [
+          "População cheia antes da Feudal",
+          "Casa tardia",
+          "Verificar população durante ciclo"
+        ],
+        [
+          "Estábulo visível sem resposta",
+          "Scouting não virou decisão",
+          "Antecipar proteção montada"
+        ],
+        [
+          "Arqueiros na frente de lanças",
+          "Controle de grupos inadequado",
+          "Separar e reposicionar retaguarda"
+        ],
+        [
+          "Reforços morrem isolados",
+          "Rota exposta",
+          "Mudar ponto de reunião"
+        ],
+        [
+          "Muito ouro, falta madeira",
+          "Distribuição desalinhada",
+          "Realocar e medir filas"
+        ]
+      ]
+    },
+    "mission": [
+      "Revise duas partidas, uma vitória e uma derrota, se disponíveis.",
+      "Em cada uma, registre seis campos: minuto, evidência, hipótese, consequência, alternativa e métrica.",
+      "Na próxima partida, teste uma única correção e compare o resultado."
+    ],
+    "criterion": "Identificar uma falha verificável, testar uma correção reproduzível e explicar se a mudança melhorou a métrica escolhida.",
+    "quiz": [
+      {
+        "q": "No replay com visão completa, você vê um estábulo aos 3:30 que não estava visível para você na partida. Qual conclusão é mais rigorosa?",
+        "a": [
+          "Você ignorou um estábulo que certamente viu.",
+          "O replay mostra uma ameaça possível; verifique a visão original antes de atribuir erro de decisão.",
+          "A derrota prova que a civilização é ruim."
+        ],
+        "correct": 1,
+        "why": [
+          "Visão completa não era informação disponível.",
+          "Correto. Diferencie falha de scouting de falha de resposta.",
+          "Uma partida não demonstra inferioridade geral."
+        ]
+      },
+      {
+        "q": "Você encontrou oito erros numa derrota, sendo o primeiro uma fila de aldeões parada por 90 segundos. Qual treino inicial?",
+        "a": [
+          "Trocar civilização, mapa e atalhos simultaneamente.",
+          "Corrigir tudo em uma partida sem medir.",
+          "Trabalhar a causa da fila parada e medir o tempo ocioso na próxima abertura semelhante."
+        ],
+        "correct": 2,
+        "why": [
+          "Muitas mudanças impedem isolar o efeito.",
+          "Sem métrica, não sabe o que melhorou.",
+          "Correto. Treino deliberado isola uma mudança e mede o resultado."
+        ]
+      }
+    ],
+    "refs": [
+      "replayOfficial",
+      "replayReview",
+      "observer",
+      "economy",
+      "scouting",
+      "army"
+    ]
+  }
+]);

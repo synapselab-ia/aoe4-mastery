@@ -14,7 +14,7 @@ Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensiv
 
 ## Estado atual
 
-v0.7.2: 20/20 lições, 14/25 manuais de civilizações (10/10 base; 6/6 adversários prioritários), 36/60 confrontos aprofundados. Os demais conteúdos continuam preliminares. Próximo lote: Mongóis contra os seis adversários. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
+v0.7.3: 20/20 lições, 14/25 manuais de civilizações (10/10 base; 6/6 adversários prioritários), 42/60 confrontos aprofundados. Os demais conteúdos continuam preliminares. Próximo lote: Chineses contra os seis adversários. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
 
 ## Tecnologia
 
@@ -150,3 +150,11 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Consulta documental em 30/11/2026: notas 17.0.12260/hotfix, reforma da recompensa de caça, guias específicos de cinco pares e dados gerais Rus. Vikings sem amostra comparável. Timings de abertura são referências condicionais, não builds testadas; período exato das estatísticas não informado.
 - Validador executado sobre conteúdo real: zero erros; um aviso anterior (HRE × Vikings, 499 palavras). Cobertura protegida elevada para 36 pares; remoção simulada de Rus × Vikings detectada. Chaves e interface preservadas. Não houve teste de navegador, validação no jogo, análise de replays específicos ou confirmação de execução remota do CI nesta rodada.
 - Próximo lote: Mongóis contra os seis adversários prioritários, incluindo espelho.
+
+## v0.7.3: confrontos mongóis
+
+- Mongóis contra Abássidas, Macedônicos, Mongóis (espelho), Horda Dourada, Ordem do Dragão e Vikings: 3.415 palavras teóricas adicionais, nove entradas de fontes, seis questões e 18 atividades.
+- Total: 42/60 confrontos aprofundados, 24.251 palavras teóricas e 71 entradas de fontes nos confrontos. Total global: 47.098 palavras teóricas e 110 questões aprofundadas. Contagem mecânica, não medida de qualidade.
+- Consulta em 30/11/2026: notas oficiais 17.0.12260 e hotfix 17.0.12303, árvore AoE4 World, guia mongol atualizado em 13/11 e páginas de confrontos específicas. A página Mongóis × Horda Dourada referencia 16.2.10884; seus timings são históricos. Dados gerais de 06/11, sem período exato da amostra. Espelho e Vikings sem estatística comparável. Exemplos de pedra distinguem hipóteses e valores de referência; nenhuma build foi testada.
+- Validador executado: zero erros, aviso anterior HRE × Vikings. Cobertura protegida elevada para 42 pares; remoção simulada do espelho mongol detectada. Interface e chaves preservadas. Sem teste completo de navegador, validação no jogo, análise de replays específicos ou confirmação do CI remoto nesta rodada.
+- Próximo lote: Chineses contra os seis adversários prioritários.

@@ -3605,3 +3605,543 @@ Object.assign(civDeepGuides, {
     ]
   }
 });
+
+/* v0.7.8: Aiúbidas e Joana d'Arc; consulta documental 30/11/2026. */
+Object.assign(civDeepSources, {
+  "ayyOfficial": [
+    "Aiúbidas: documentação oficial",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/ayyubids/"
+  ],
+  "ayyGuide": [
+    "Layla Coach: Aiúbidas, série 17.0",
+    "https://www.laylacoach.com/learn/civs/how-to-play-ayyubids"
+  ],
+  "ayyWings": [
+    "Explorer: alas aiúbidas; dados indexados, versão exata não indicada",
+    "https://www.aoe4world.com/explorer/civs/ayyubids/technologies"
+  ],
+  "ayyBalance": [
+    "Notas oficiais 13.0.4178: Industry, Master Smiths e Idade de Ouro",
+    "https://www.ageofempires.com/news/age-of-empires-iv-season-ten-update-13-0-4178/"
+  ],
+  "variantsBalance": [
+    "Notas oficiais 11.1.1201: Dervishes e economia de Joana",
+    "https://www.ageofempires.com/news/age-of-empires-iv-patch-11-1-1201/"
+  ],
+  "jdOfficial": [
+    "Joana d'Arc: documentação oficial de lançamento",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/jeanne-darc/"
+  ],
+  "jdGuide": [
+    "Layla Coach: Joana d'Arc, série 17.0",
+    "https://www.laylacoach.com/learn/civs/how-to-play-jeanne-darc"
+  ],
+  "jdCompanions": [
+    "Notas oficiais 12.1.2454: produção de companheiros",
+    "https://www.ageofempires.com/news/age-of-empires-iv-patch-12-1-2454/"
+  ],
+  "jdBalance": [
+    "Notas oficiais 9.2.628: experiência e habilidades",
+    "https://www.ageofempires.com/news/age-of-empires-iv-patch-9-2-628/"
+  ],
+  "jdData": [
+    "Explorer: Joana d'Arc; índice dinâmico",
+    "https://www.aoe4world.com/explorer/civs/jeannedarc/"
+  ],
+  "variantIssues": [
+    "Suporte oficial: problemas conhecidos, atualização de 12/11/2026",
+    "https://support.ageofempires.com/hc/en-us/articles/4408424670484-Age-of-Empires-IV-Known-Issues-Solutions"
+  ],
+  "variantIntro": [
+    "The Sultans Ascend: diferenças entre variantes e originais",
+    "https://www.ageofempires.com/news/the-sultans-ascend-everything-in-the-expansion/"
+  ]
+});
+Object.assign(civDeepGuides, {
+  "Aiúbidas": {
+    "name": "Aiúbidas",
+    "summary": "Transforme as alas da Casa da Sabedoria em vantagens utilizáveis, aprenda a alternar a postura dos Saqueadores do Deserto e construa uma composição que mantenha a mobilidade sem consumir todo o ouro.",
+    "essential": [
+      "Cada avanço seleciona uma das duas opções de uma ala; reservar uma ala para uma era posterior muda o retorno. Não copie automaticamente a abertura abássida.",
+      "Saqueadores do Deserto alternam arco e espada; use espada contra cavalaria quando a luta for favorável e arco para atacar à distância.",
+      "Proteja bagas e ouro, planeje a primeira força de Castelos e use Dervishes com escolta. Para enfrentar a variante sem DLC, identifique tropas e efeitos da ala, não apenas a era."
+    ],
+    "sections": [
+      [
+        "1. O avanço é uma escolha de investimento",
+        "A Casa da Sabedoria é construída nas Trevas; os avanços são pesquisas nas alas, sem precisar deslocar trabalhadores para construir um marco novo. Existem quatro famílias de alas, cada uma com duas opções, e a escolha ocupa aquela família. As alternativas restantes ganham escala quando usadas em eras posteriores. [ayyOfficial] Diferentemente dos Abássidas, o bônus de avanço é o centro da estratégia: um plano de expansão, uma janela militar ou uma passagem barata de era. O fato de os aldeões poderem continuar coletando não garante TC ativo: reserve alimento para a fila. Como iniciante, escreva antes de começar qual será sua primeira ala e qual sinal inimigo obrigará a alterá-la. Após clicar, adapte a coleta e a composição; não trate uma escolha irreversível como algo que pode cancelar depois de observar o rival."
+      ],
+      [
+        "2. Economia, bagas e influência",
+        "A variante aproveita pomares próximos aos moinhos, coleta de bagas melhorada e não utiliza javalis. A referência comunitária informa +25% na velocidade de coleta de bagas, +3 de capacidade de carga e desconto de 33% em comerciantes terrestres. [ayyGuide] Velocidade nominal não é renda efetiva, porque andar, depositar e fugir também consomem tempo. Em hipótese de oito trabalhadores coletando 40 alimento/min sem modificador, 25% a mais equivaleria a 80 alimento/min adicional se todo o intervalo fosse coleta. Se metade do intervalo efetivo fosse perdida por incursões, o ganho cairia proporcionalmente. Não use a conta como previsão da partida. Construa edifícios conectados à influência para buscar Idade de Ouro, mas não exponha ouro e bagas só para fechar o próximo nível. O painel da Idade de Ouro foi acrescentado oficialmente na atualização 13.0.4178. [ayyBalance] Consulte o indicador em vez de decorar limiares da variante abássida."
+      ],
+      [
+        "3. Alas econômica e cultural: antecipar o retorno",
+        "Growth concede aldeões; Industry entrega materiais e acelera construção. A série 13.0 acrescentou à Industry velocidade de construção de 30/40/50% conforme era. [ayyBalance] A descrição indexada do Explorer indica três aldeões na Feudal e sete em Castelos para Growth, além de alterações em pomares. [ayyWings] Considere esses valores referências indexadas, não confirmação do cliente. Três trabalhadores a uma taxa hipotética de 35 recursos/min geram 105/min quando plenamente empregados; em quatro minutos, 420 recursos brutos, sem descontar ociosidade ou proteção. Industry oferece liquidez imediata: use a madeira para a infraestrutura que resolve o problema, não para casas e quartéis vazios. Advancement reduz custo e duração da transição; Logistics concede Dervishes e melhora sua cura. Se a urgência é chegar a Castelos, compare o saldo e o tempo da primeira unidade, não só o horário da era. Não consuma a ala cultural cedo sem entender que pode perder a opção de desconto maior depois."
+      ],
+      [
+        "4. Alas militar e comercial: reforços, upgrades ou qualidade",
+        "Reinforcement gera Saqueadores periodicamente e habilita construção de cerco pela cavalaria; Master Smiths concede melhorias de ferreiro e Academia Militar, conforme a descrição e a atualização 13.0. [ayyWings] [ayyBalance] Se o índice de Reinforcement Feudal estiver correto, o primeiro Saqueador aparece 15 segundos depois da transição e outros a cada dois minutos. Feudal hipotética às 4:10 implica 4:25, 6:25 e 8:25 para as três primeiras aparições; conte unidades efetivamente recebidas antes de planejar incursão. Advisors concede Atabegs, que melhoram unidades novas dos edifícios ocupados; o Explorer indexado informa 20% de vida e o guia comunitário informa 25%, portanto o percentual não é adotado como confirmado. Bazaar oferece trocas periódicas por recursos ou unidades: não presuma a oferta futura. [ayyOfficial] [ayyGuide] Distribua Atabegs em produção que permanecerá relevante; não presuma realocação gratuita. Se o plano depende de uma oferta específica do Bazaar, tenha uma rota alternativa de produção normal."
+      ],
+      [
+        "5. Saqueador: duas posturas, não dois exércitos",
+        "Desert Raider (Saqueador do Deserto) alterna entre arco e espada e pode sair de estábulo ou arquearia. [ayyOfficial] O guia da série 17.0 informa 120 HP (pontos de vida), cinco de armadura corpo a corpo e zero à distância na Feudal; sua espada tem bônus contra cavalaria e o arco permite incomodar coletores sem entrar em contato. [ayyGuide] Confirme atributos no cliente. Se surgirem arqueiros, não mantenha um grupo leve exposto só porque os camelos lidam bem com cavalos. Se encontrar cavaleiros isolados, avalie número, vida e escolta, alterne para espada quando puder disputar a luta. A aura reduz o dano da cavalaria inimiga a cavalo próxima em 20%, conforme referência comunitária. Em um exemplo abstrato, 30 de dano antes de outras regras virariam 24; isso não representa dano final nem implica empilhamento de auras. O camelo deve estar perto do combate; não use a aura como justificativa para enfrentar lanças ou ignorar a retaguarda."
+      ],
+      [
+        "6. Abertura com pressão e transição",
+        "A referência comunitária de Saqueadores para Castelos indica Feudal por volta de 4:10, pressão entre 4:30 e 7:00 e Castelos cerca de 10:20. [ayyGuide] Esses horários pertencem a uma rota, não são metas obrigatórias. Escolha Reinforcement quando houver alvos acessíveis e proteção suficiente; o primeiro Saqueador deve investigar ouro, madeira e rotas de fuga. Em uma hipótese de quatro coletores parados por 20 segundos cada, a incursão nega 80 segundos de trabalho. A 36 recursos/min, equivalem a 48 recursos que deixaram de ser coletados, sem contar reconstrução ou deslocamento. Trocar dois camelos por esse efeito costuma ser um péssimo uso de força. Se o rival tem torres, arqueiros e lanças, faça visão e preserve tropas. Se houver pressão contra suas bagas, retorne para proteger coleta. Antes de iniciar Castelos, deixe unidades suficientes em casa e organize alimento e ouro para a primeira produção."
+      ],
+      [
+        "7. Castelos: orçamento dos montados e Dervishes",
+        "Camel Lancer (Lanceiro de Camelo) substitui o lanceiro pesado montado convencional e possui carga cuja potência depende do percurso. [ayyOfficial] O guia informa 130 alimento e 110 ouro por unidade, e 60 alimento e 140 ouro por Dervish; este último custo aparece também nas notas 11.1.1201. [ayyGuide] [variantsBalance] Assim, seis lanceiros e dois Dervishes custariam nominalmente 900 alimento e 940 ouro sem descontos ou unidades gratuitas. Planeje esse orçamento além do avanço, da produção de aldeões e de melhorias. O Dervish é religioso montado: acompanhe a força, cure em retirada e separe unidades destinadas a relíquias; não coloque a cura na primeira linha. A ala Logistics modifica a cura conforme era. Se o inimigo usa lanceiros e besteiros, reduza a exposição dos camelos e acrescente infantaria ou cerco de área. Ghulam é a linha pesada disponível para absorver pressão; confirme quais unidades do Bazaar estão acessíveis antes de depender delas."
+      ],
+      [
+        "8. Cerco especializado e o problema de concentrar recursos",
+        "O Manjaniq é a variante de mangonel com modo de projétil incendiário; Tower of the Sultan combina aríete, disparos e transporte protegido. [ayyOfficial] Não compre ambos por reflexo. Manjaniq é opção contra massas de retaguarda quando a escolta permite disparar; a torre é investimento para romper posição ou estruturas. O guia registra 650 madeira e 350 ouro para a torre, referência comunitária sujeita a atualização. [ayyGuide] Um equipamento sem proteção pode perder toda a janela de ataque: mantenha tropas em ambos os lados da rota, observe cavalaria e não amontoe soldados diante de dano de área inimigo. Na Imperial, se o ouro externo acabou, procure expansão de mineração ou comércio defendível antes de aumentar produção de unidades caras. A vantagem de avançar barato não resolve déficit permanente de ouro."
+      ],
+      [
+        "9. Enfrentamento com civilizações base",
+        "Anote o horário da Feudal e procure a primeira unidade, o número de estruturas e a postura dos Saqueadores. A aparência da Casa da Sabedoria não garante que você identificou a opção específica; confirme pelo efeito, como reforço ou presença de Dervishes. De Ingleses, arcos longos e lanças dão proteção e dano à distância contra Saqueadores, mas a chegada de Ghulams e Manjaniq exige adaptação. De Franceses, evite cavalaria isolada contra camelos em espada; use arqueiros para desgastar e cavalaria em outra rota quando possível. De HRE, planeje acesso às relíquias antes que Dervishes as disputem, sem sair com prelado desprotegido. Se não houver dano no início, pressione a próxima fonte de alimento e o ouro, não a Casa da Sabedoria sob defesa. Contra Bazaar, leia as unidades que aparecem em vez de pressupor uma composição única."
+      ],
+      [
+        "10. Prática reproduzível e limitação do cliente",
+        "A lista oficial de problemas de 12/11/2026 informa que começar diretamente na Feudal ou depois pode impedir a seleção correta das alas restantes. [variantIssues] Faça os treinos de alas desde as Trevas, com mapa, IA e recursos iniciais equivalentes. Compare Reinforcement com Advancement ou Growth, registrando primeira força utilizável, aldeões vivos, era, recursos e tempo de TC ocioso. Se a abertura rápida perde cinco aldeões, o horário sozinho não caracteriza sucesso. Com DLC, pratique dois ataques curtos alternando postura, e a recuperação com Dervish. Sem DLC, use observação de replay público para ler o avanço e as tropas; se não houver replay, pratique proteção de bagas contra unidades móveis com uma civilização base. A licença é necessária para selecionar a variante, não para jogar contra proprietários da expansão. [dlcFAQ] Nenhum resultado de partida é alegado por este manual."
+      ]
+    ],
+    "units": [
+      [
+        "Saqueador do Deserto",
+        "Feudal / melhorias",
+        "120 HP; 5/0 armadura (referência comunitária)",
+        "Incursão de arco; anticavalaria de espada",
+        "Arqueiros, lanças e blindados conforme postura"
+      ],
+      [
+        "Lanceiro de Camelo",
+        "Castelos",
+        "130 F + 110 O (referência)",
+        "Cavalaria pesada e carga",
+        "Lanceiros e besteiros"
+      ],
+      [
+        "Dervish",
+        "Castelos; Logistics pode antecipar",
+        "60 F + 140 O (nota histórica)",
+        "Cura, relíquias e locais sagrados",
+        "Foco e isolamento"
+      ],
+      [
+        "Ghulam",
+        "Castelos",
+        "Infantaria pesada; consultar ficha",
+        "Frente contra leves",
+        "Besteiros e counters de pesados"
+      ],
+      [
+        "Atabeg",
+        "Advisors",
+        "Bônus de vida divergente entre fontes",
+        "Melhorar produção de um edifício",
+        "Negação da estrutura; produção ociosa"
+      ],
+      [
+        "Bedouin Skirmisher / Swordsman",
+        "Bazaar / oferta aplicável",
+        "Consultar oferta",
+        "Apoio à distância / corpo a corpo",
+        "Counter conforme unidade observada"
+      ],
+      [
+        "Manjaniq",
+        "Castelos",
+        "Modo incendiário",
+        "Cerco de área",
+        "Cavalaria com acesso à retaguarda"
+      ],
+      [
+        "Tower of the Sultan",
+        "Consultar era no cliente",
+        "650 M + 350 O (referência)",
+        "Romper estruturas com escolta",
+        "Ataque corpo a corpo e contracerco"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "TC ativo, ovelhas, scout e moinho em bagas; planeje Casa da Sabedoria.",
+        "Não conte com javalis."
+      ],
+      [
+        "Trevas",
+        "Reinforcement para pressão; Advancement ou alternativa econômica se plano e visão justificarem.",
+        "Mantenha reserva para aldeões e defesa."
+      ],
+      [
+        "~4:10",
+        "Feudal de referência Reinforcement; aguarde primeiro Saqueador e organize produção.",
+        "Explore postura e rota de saída."
+      ],
+      [
+        "~4:30–7:00",
+        "Pressione ouro ou madeira expostos; recue contra counters.",
+        "Não troque reforços por ociosidade mínima."
+      ],
+      [
+        "~10:20",
+        "Castelos de referência; lanceiros de camelo e Dervishes quando financiados.",
+        "Se ameaçado, adie avanço ou use força defensiva."
+      ],
+      [
+        "Depois",
+        "Ghulams, apoio ou Manjaniq segundo composição; comércio só seguro.",
+        "Escolha última ala de avanço conforme necessidade."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal / Castelos / Imperial",
+        "Cultura: Advancement / Logistics",
+        "Desconto e rapidez / Dervishes"
+      ],
+      [
+        "Feudal / Castelos / Imperial",
+        "Economia: Growth / Industry",
+        "Aldeões / materiais e construção"
+      ],
+      [
+        "Feudal / Castelos / Imperial",
+        "Militar: Reinforcement / Master Smiths",
+        "Saqueadores e cerco / melhorias"
+      ],
+      [
+        "Feudal / Castelos / Imperial",
+        "Comércio: Advisors / Bazaar",
+        "Atabegs / ofertas periódicas"
+      ]
+    ],
+    "adapt": [
+      [
+        "Cavalaria inimiga isolada",
+        "Saqueadores em espada e suporte; não lute se número ou posição desfavorável."
+      ],
+      [
+        "Massa de arqueiros",
+        "Evite manter Saqueadores em exposição; prepare Ghulams e cerco apropriado."
+      ],
+      [
+        "Alimento ameaçado",
+        "Retire coletores e proteja próximo pomar; adie expansão."
+      ],
+      [
+        "Ouro insuficiente em Castelos",
+        "Reduza produção pesada, realoque coleta e use opções existentes."
+      ],
+      [
+        "Rival avança sem exército",
+        "Negue recursos externos se tiver força e saída."
+      ],
+      [
+        "Treino de alas",
+        "Comece nas Trevas por causa do problema documentado."
+      ]
+    ],
+    "practice": [
+      "Com DLC, compare Reinforcement e Growth ou Advancement em duas partidas nas Trevas com mesma configuração. Registre minuto da primeira força, aldeões vivos e saldo aos 6 e 10 min; explique a diferença.",
+      "Treine a troca arco/espada com Saqueadores em uma incursão e uma defesa contra cavalaria; retire antes de perder toda a força. Critério: identificar a ameaça e a postura antes do contato.",
+      "Registre o custo e a hora do primeiro grupo de camelos e Dervishes, separando custos pagos e reforços; critério: TC ativo e ouro suficiente para reposição.",
+      "Sem DLC, observe replay de Aiúbidas e registre efeito da ala, postura e primeira transição. Se indisponível, treine proteção de bagas e ouro com civilização base, rotulando o treino como transferível."
+    ],
+    "quiz": [
+      [
+        "Você precisa sobreviver à pressão imediata e pensa em Growth porque três aldeões hipoteticamente rendem 105 recursos/min. Qual decisão?",
+        [
+          "Escolher Growth sempre, porque retorno futuro compensa qualquer perda.",
+          "Avaliar defesa presente; escolher uma ala e produção que resolvam a ameaça antes do retorno econômico.",
+          "Escolher Advancement e ignorar produção até Castelos."
+        ],
+        1,
+        "A: o cálculo exige trabalhadores vivos e tempo. B: correto; escolha condicionada à ameaça e à capacidade de defesa. C: avançar sem unidades não elimina a pressão."
+      ],
+      [
+        "Seis Saqueadores em arco encontram cavalaria e vários arqueiros inimigos. Como agir?",
+        [
+          "Trocar para espada e atacar todos sem olhar a escolta.",
+          "Manter arco a qualquer custo, mesmo se os cavaleiros alcançarem o grupo.",
+          "Avaliar retirada e posição; usar espada contra cavalaria separada e evitar fogo concentrado dos arqueiros."
+        ],
+        2,
+        "A: o bônus anticavalaria não protege de toda composição. B: a postura de arco pode deixar a unidade vulnerável ao contato. C: correto; postura e seleção do combate importam juntas."
+      ],
+      [
+        "Você iniciou a partida de treino diretamente em Castelos e faltam alas. Qual ação?",
+        [
+          "Concluir que a civilização não possui as opções.",
+          "Repetir nas Trevas, pois o suporte documenta limitação em partidas iniciadas em eras avançadas.",
+          "Alterar o manual com base em uma única partida."
+        ],
+        1,
+        "A: ignora o problema conhecido. B: correto; controle a configuração. C: observação isolada sob erro conhecido não comprova uma regra geral."
+      ]
+    ],
+    "refs": [
+      "ayyOfficial",
+      "ayyGuide",
+      "ayyWings",
+      "ayyBalance",
+      "variantsBalance",
+      "variantIssues",
+      "patch",
+      "dlcFAQ"
+    ]
+  },
+  "Joana d'Arc": {
+    "name": "Joana d'Arc",
+    "summary": "Use a heroína como multiplicadora de uma economia funcional, escolha sua forma e seus companheiros de acordo com a composição rival e aprenda a negar experiência quando jogar contra ela.",
+    "essential": [
+      "A experiência e a era não são a mesma coisa. Leia o nível e a forma de Joana; preserve a heroína e não sacrifique tropas apenas para buscar experiência.",
+      "Na Feudal, cavaleiros reais exigem apoio contra lanças. Escolha a forma de arco ou espada de acordo com a ameaça e mantenha uma rota de retirada.",
+      "A partir do nível 3, Champions ou Riders resolvem problemas diferentes. Não importe automaticamente todos os bônus franceses para a variante."
+    ],
+    "sections": [
+      [
+        "1. A variante não é França com um bônus gratuito",
+        "A documentação de lançamento identifica a troca da produção acelerada de aldeões e dos depósitos baratos franceses pela heroína. [variantIntro] Isso significa que você não deve repetir contagens de aldeões ou gastos de uma abertura francesa sem adaptação. A variante preserva acesso precoce a cavaleiros reais e ferramentas de economia próprias; a nota 11.1.1201 aumentou o desconto de tecnologias econômicas de 30% para 35%. [variantsBalance] Se uma tecnologia custasse hipoteticamente 200 recursos antes do desconto, seriam 130 com 35%, respeitando distribuição de recursos e arredondamento do jogo. O desconto não torna a compra urgente: uma melhoria econômica que atrasa a defesa pode custar mais que seu retorno. Sua prioridade é produzir aldeões, proteger alimento e ouro, e levar Joana para lutas que o restante do exército consegue sustentar."
+      ],
+      [
+        "2. Nível 1: construir com propósito",
+        "Joana começa como trabalhadora, ganha experiência coletando e construindo e participa da economia antes de assumir forma de combate. [jdOfficial] Planeje que ela faça construções necessárias perto do centro urbano, em vez de erguer edifícios inúteis apenas pela experiência. A referência comunitária atribui à forma inicial 150 HP e ausência de armadura; confira no cliente. [jdGuide] Não mande Joana sozinha investigar a base rival: o explorador existe para isso. Na transição, anote quantos trabalhadores continuam em coleta quando ela ajuda o marco. Quando muda de forma e deixa de coletar, essa contribuição precisa ser substituída. Se a rota exigia seis coletores de alimento e um era Joana, a nova distribuição pode deixar a fila de cavaleiros sem comida. A mudança não é apenas combate; é também realocação econômica."
+      ],
+      [
+        "3. Nível 2: arco ou espada é escolha de posição",
+        "Joana pode escolher a forma de arqueira (Hunter) ou mulher de armas (Woman-at-Arms). A primeira ataca à distância e oferece resposta a alvos leves corpo a corpo; a segunda possui armadura e habilidade de dano em área Holy Wrath (Ira Sagrada). [jdOfficial] [jdGuide] O guia informa 225 HP para ambas, mas armaduras diferentes; trate os atributos como referência. Não confunda a forma de espada com licença para mergulhar em lanças e torres. Se o inimigo empilha lanceiros para bloquear cavaleiros, a arqueira pode ajudar a desgastar sem contato. Se a força rival é leve e agrupada e existe retirada, a espada pode aproveitar área. A escolha afeta a trajetória posterior; antes de selecionar, identifique que tipo de alvo será mais frequente e como Joana se manterá próxima do exército sem absorver todo o dano."
+      ],
+      [
+        "4. Experiência, habilidades e sobrevivência",
+        "A atualização 9.2.628 retirou experiência de lobos e corrigiu ganho indevido com ovelhas; também preservou progresso de recarga de habilidades ao evoluir, entrar em guarnição ou morrer. [jdBalance] Não copie tutorial de lançamento que depende desses animais. Divine Restoration (Restauração Divina) cura aliados próximos conforme vida faltante; confira a descrição vigente e use-a quando houver dano relevante, mas antes de perder unidades. [jdOfficial] Em exemplo puramente hipotético de cura de 25% da vida faltante, quatro soldados com 60 HP faltantes recuperariam 60 HP no total; com apenas 8 faltantes cada, seriam 8 HP. O percentual é ilustrativo, não atributo da heroína. A nota 17.0 registra correção de Flecha Divina que pulava intervalo de reutilização; use a recarga normal e não dependa de falhas. [patch] Se Joana cair, observe no TC as opções de retorno, custo e tempo; não adote preço fixo a partir de guia antigo. Enquanto ela está ausente, continue defesa e produção."
+      ],
+      [
+        "5. Abertura de cavalaria: o primeiro ataque precisa ter saída",
+        "A referência comunitária da série 17.0 descreve Escola de Cavalaria em 4:05, primeira incursão aproximadamente às 5:00 e reavaliação por volta de 7:00. [jdGuide] O marco atua como estábulo. Faça população, alimento e ouro para cavaleiros, além de madeira para a arquearia e defesa. Quando Joana ainda está a pé, não faça o grupo montado atravessar o mapa a toda velocidade sem ela e depois ordenar que a heroína alcance sozinha o inimigo. Organize grupos separados e ponto de encontro. Se o explorador revela duas lanças protegendo ouro e outras duas em bagas, procure madeira ou pressione a coleta à distância. Se há muitos lanceiros, produza arqueiros antes de mais cavaleiros; não tente ganhar experiência perdendo um exército. Depois de causar dano, confira o TC, a posição de Joana e a próxima rota. Incursão boa preserva força para repetir a ameaça."
+      ],
+      [
+        "6. Nível 3: companheiros e a correção de fontes antigas",
+        "A forma montada mantém o caminho anterior de arma; a escolha de Jeanne's Champions (Campeões) ou Jeanne's Riders (Cavaleiros leves de Joana) atende necessidades diferentes. Campeões são infantaria pesada especializada contra lanceiros; Riders possuem resistência a ataques à distância e são especialmente úteis para alcançar besteiros. [jdOfficial] A apresentação de lançamento indica produção em fortalezas, mas a nota oficial 12.1.2454 confirma disponibilidade de companheiros em estábulo e quartel. [jdCompanions] Consulte o edifício correspondente após o nível e a escolha; não espere construir fortaleza para liberar produção. Rally Call (convocação) fornece companheiros, enquanto as unidades pagas concorrem por recursos. Se a ameaça principal são lanças, Campeões e arqueiros protegem cavaleiros; se a ameaça são besteiros, Riders podem acessar retaguarda quando não bloqueados. Uma escolha não resolve as duas ameaças automaticamente. Não confunda a era de Castelos com o requisito de nível."
+      ],
+      [
+        "7. Castelos: composição e orçamento, não perseguição",
+        "Royal Institute dá acesso a tecnologias de combate, enquanto Guild Hall acumula um recurso escolhido. [jdGuide] Escolha Instituto se consegue financiar a melhoria e utilizá-la em combate; Guild Hall favorece uma rota de renda planejada. Arbalétriers são besteiros especiais úteis contra unidades pesadas; lanceiros próprios protegem esses atiradores contra montados. O guia apresenta custo de algumas unidades em azeite, recurso incompatível com a variante; por isso seus custos de cavaleiros e Arbalétriers não são usados. Para praticar orçamento, suponha cavalaria a 140 alimento e 100 ouro, com tempo de 35 segundos por unidade: um estábulo continuamente ativo exigiria 240 alimento e aproximadamente 171 ouro/min, além de aldeões e apoio. O modelo é hipotético, não ficha. Se não sustenta uma fila, não adicione três estábulos; corrija coleta ou mude composição. Use a heroína para ampliar a força que já existe e não para mascarar produção vazia."
+      ],
+      [
+        "8. Nível 4, bênção e combate tardio",
+        "No nível final, Joana recebe forma de pólvora conforme o caminho escolhido e reforça seus companheiros. [jdOfficial] Não é uma condição de vitória independente: proteja a heroína contra foco, lanças e dano especializado, e coordene com cerco e retaguarda. A documentação de suporte atualizada em 12/11/2026 registra que a aparência visual da bênção Strength of Heaven (Força dos Céus) pode desaparecer quando a unidade beneficiada recebe uma melhoria de categoria, mas o efeito permanece. [variantIssues] Não declare perda mecânica com base só no indicador. A Escola de Artilharia apoia cerco real e o Palácio Vermelho favorece defesa; escolha conforme objetivo, não conforme nível da heroína. Se está combatendo em equipe, comunique qual companheiro escolheu e não envie cavaleiros para o mesmo corredor que já tem excesso de unidades pesadas. Mantenha uma saída para Joana e uma força separada protegendo o ouro ou comércio."
+      ],
+      [
+        "9. Como negar experiência sem perder o jogo",
+        "Ao enfrentar a variante, lutas pequenas e desfavoráveis podem fortalecer Joana mesmo se a incursão não destrói sua base. A regra é negar lutas ruins, não fugir de todos os combates. Com Ingleses, coloque lanças em ouro e alimento e ataque à distância a escolta exposta; distribua tropas para reduzir a eficiência da área, mantendo apoio mútuo. Com Abássidas, camelos próximos e lanças ajudam contra cavalaria; evite sacrificar tropas para perseguir Joana até sua base. Com Franceses, use cavalaria para ameaçar coleta quando a heroína está lenta ou distante e prepare lanceiros contra cavaleiros rivais. Quando a heroína tem forma de arco, procure proteção dos coletores e não mande lanceiros isolados para perseguir; quando ela usa espada, evite concentrar toda a infantaria no mesmo ponto. Se uma oportunidade segura de eliminá-la surgir, aproveite; se isso exige abandonar mineração e perder a retaguarda, priorize sobreviver e forçar retirada."
+      ],
+      [
+        "10. Exercícios com medidas que não dependem de vitória",
+        "Em duas partidas de dez minutos, registre horário da Feudal, nível e forma de Joana nos minutos 5, 7 e 10, aldeões vivos, mortes militares e primeiro recuo bem-sucedido. Em uma tentativa, faça pressão curta e preserve a heroína; na outra, use alvo alternativo quando houver lanças. Compare perdas e acesso ao mapa, sem inferir causalidade universal de duas partidas. Pratique restauração com unidades feridas e confira o indicador de recarga; não tente reproduzir erros corrigidos. Se não possui The Sultans Ascend, treine defesa contra cavalaria com lanças e arqueiros, ou observe uma partida pública de Joana e anote o nível antes e depois de uma luta visível. Isso não equivale a enfrentar a heroína no jogo. A expansão é necessária para selecioná-la, não para jogar contra seus proprietários. [dlcFAQ] O índice Explorer abriu sem atributos detalhados nesta consulta; consulte o cliente para valores e requisitos exatos. [jdData]"
+      ]
+    ],
+    "units": [
+      [
+        "Joana trabalhadora",
+        "Nível 1",
+        "150 HP (referência comunitária)",
+        "Construção e coleta",
+        "Exposição e perda de tempo"
+      ],
+      [
+        "Joana arqueira / mulher de armas",
+        "Nível 2",
+        "225 HP (referência); armaduras distintas",
+        "Dano à distância / dano em área",
+        "Foco e isolamento"
+      ],
+      [
+        "Cavaleiro Real",
+        "Feudal",
+        "Verificar custo e tempo no jogo",
+        "Incursão, carga, mobilidade",
+        "Lanças, camelos e besteiros"
+      ],
+      [
+        "Joana montada",
+        "Nível 3",
+        "Forma depende de escolha anterior",
+        "Apoio móvel e combate",
+        "Anticavalaria conforme forma; foco"
+      ],
+      [
+        "Campeão de Joana",
+        "Nível 3 e escolha",
+        "Infantaria pesada; consultar quartel",
+        "Pressionar lanceiros",
+        "Besteiros e counters de pesados"
+      ],
+      [
+        "Rider de Joana",
+        "Nível 3 e escolha",
+        "Cavalaria leve; consultar estábulo",
+        "Alcançar besteiros",
+        "Lanças e combate corpo a corpo"
+      ],
+      [
+        "Arbalétrier",
+        "Castelos",
+        "Verificar custo no jogo",
+        "Dano contra pesados",
+        "Cavalaria e exposição"
+      ],
+      [
+        "Joana com pólvora",
+        "Nível 4",
+        "Forma depende de caminho escolhido",
+        "Apoio tardio a força e cerco",
+        "Foco, posição ruim e counters conforme forma"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "TC ativo, ovelhas e scout; Joana constrói edifícios necessários perto do TC.",
+        "Não exponha a trabalhadora para explorar."
+      ],
+      [
+        "Trevas",
+        "Junte alimento e ouro para Escola de Cavalaria; reserve madeira para apoio.",
+        "Adapte trabalhadores quando Joana deixar coleta."
+      ],
+      [
+        "~4:05",
+        "Feudal de referência; cavaleiros, forma de Joana quando liberada.",
+        "Escolha após identificar defesa inimiga."
+      ],
+      [
+        "~5:00",
+        "Primeira incursão de referência; grupos separados e reunião segura.",
+        "Ataque alvo aberto e recue antes de lanças."
+      ],
+      [
+        "~7:00",
+        "Reavalie pressão; arqueiros ou defesa, depois economia e Castelos se viável.",
+        "Não persiga experiência a qualquer custo."
+      ],
+      [
+        "Castelos e depois",
+        "Instituto ou Guild Hall, companheiros quando nível permitir e apoio contra armadura.",
+        "Coordene produção, cura, recarga e retirada."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal",
+        "Escola de Cavalaria",
+        "Produção montada e pressão"
+      ],
+      [
+        "Feudal",
+        "Câmara de Comércio",
+        "Tecnologias econômicas e comerciantes"
+      ],
+      [
+        "Castelos",
+        "Instituto Real",
+        "Melhorias e tecnologias de combate"
+      ],
+      [
+        "Castelos",
+        "Guild Hall (Salão da Guilda)",
+        "Reserva de recurso escolhida"
+      ],
+      [
+        "Imperial",
+        "Escola de Artilharia",
+        "Cerco real"
+      ],
+      [
+        "Imperial",
+        "Palácio Vermelho",
+        "Fortificação e defesa"
+      ]
+    ],
+    "adapt": [
+      [
+        "Lanceiros bloqueiam ouro e bagas",
+        "Adicione arqueiros, preserve cavaleiros e escolha outro alvo."
+      ],
+      [
+        "Joana ferida e inimigo perseguindo",
+        "Retire a heroína com escolta; reorganize antes de atacar."
+      ],
+      [
+        "Blindados e cavalaria pesada",
+        "Arbalétriers protegidos por linha anticavalaria."
+      ],
+      [
+        "Besteiros ameaçam cavaleiros",
+        "Riders se escolhidos; flanqueie após remover lanças."
+      ],
+      [
+        "Bênção perde aparência após upgrade",
+        "Não confunda falha visual documentada com perda de bônus."
+      ],
+      [
+        "Sem DLC",
+        "Observe nível e forma em replay; treine defesa contra incursões com jogo base."
+      ]
+    ],
+    "practice": [
+      "Com DLC, faça duas aberturas de dez minutos. Registre níveis de Joana, aldeões, Feudal e primeira incursão; critério: produzir aldeões e retirar Joana de pelo menos uma luta desfavorável.",
+      "Pratique Restauração Divina em grupo ferido e observe recarga. Critério: descrever quando usar cura e quando retirar, sem depender de falhas corrigidas.",
+      "Escolha Campeões ou Riders segundo composição observada e identifique quartel ou estábulo; compare perdas e reposição antes de afirmar eficácia.",
+      "Sem DLC, observe um replay público da variante, anotando nível, forma, escolta e alvos; se não houver replay, pratique dois ataques com cavalaria e duas defesas com lanças e arqueiros como treino transferível."
+    ],
+    "quiz": [
+      [
+        "O inimigo protege ouro com muitos lanceiros; você joga de Joana e tem cavaleiros. Qual ação?",
+        [
+          "Carregar todos com a heroína para acelerar experiência.",
+          "Acrescentar arqueiros, avaliar forma à distância e procurar outro alvo ou retirada.",
+          "Deixar Joana sozinha lutando para o resto coletar experiência."
+        ],
+        1,
+        "A: lanças são counter e a experiência não paga perdas automaticamente. B: correto, preserve a força e retire a proteção antes da carga. C: a heroína isolada corre risco de morrer e perder tempo de apoio."
+      ],
+      [
+        "Joana chegou ao nível 3 e você escolheu Campeões. O guia antigo diz que só podem ser treinados em fortaleza. O que fazer?",
+        [
+          "Esperar construir fortaleza sem verificar a árvore.",
+          "Consultar o quartel e requisitos atuais, pois a nota 12.1.2454 confirma produção dos companheiros em quartel e estábulo.",
+          "Treinar Riders em massa sem considerar a escolha."
+        ],
+        1,
+        "A: segue descrição antiga. B: correto; notas posteriores prevalecem. C: companheiros dependem da escolha e do requisito real."
+      ],
+      [
+        "Você enfrenta Joana e ela se aproxima de um grupo grande de lanceiros com forma de espada e escolta de arqueiros. Qual decisão?",
+        [
+          "Agrupar todos os lanceiros no mesmo ponto e perseguir a heroína.",
+          "Evitar concentração excessiva, proteger coleta e usar apoio à distância; lutar quando a posição for favorável.",
+          "Abandonar o ouro mesmo quando poderia defendê-lo."
+        ],
+        1,
+        "A: facilita dano em área e exposição à escolta. B: correto; negue luta favorável sem entregar território gratuitamente. C: retirada pode ser necessária, mas abandonar coleta defensável concede vantagem econômica."
+      ]
+    ],
+    "refs": [
+      "jdOfficial",
+      "jdGuide",
+      "jdCompanions",
+      "jdBalance",
+      "jdData",
+      "variantsBalance",
+      "variantIssues",
+      "variantIntro",
+      "patch",
+      "dlcFAQ"
+    ]
+  }
+});

@@ -619,3 +619,661 @@ const deepLessons=[
     ]
   }
 ];
+
+/* Revisão aprofundada 02: lições 6–10, 30/11/2026. */
+Object.assign(deepSources,{
+  "scouting": [
+    "Layla Coach: guia de scouting (patch 17.0)",
+    "https://www.laylacoach.com/learn/start/scouting-guide"
+  ],
+  "raids": [
+    "Layla Coach: defesa contra incursões",
+    "https://www.laylacoach.com/learn/mechanics/defending-raids"
+  ],
+  "landmarks": [
+    "Layla Coach: marcos e custos de avanço",
+    "https://www.laylacoach.com/learn/mechanics/landmarks-guide"
+  ],
+  "relics": [
+    "Layla Coach: relíquias e exceções por civilização",
+    "https://www.laylacoach.com/learn/mechanics/relics-guide"
+  ],
+  "sacred": [
+    "Layla Coach: locais sagrados",
+    "https://www.laylacoach.com/learn/mechanics/sacred-sites"
+  ],
+  "siege": [
+    "Layla Coach: unidades de cerco",
+    "https://www.laylacoach.com/learn/mechanics/siege-guide"
+  ],
+  "siegedef": [
+    "Layla Coach: defesa contra cerco",
+    "https://www.laylacoach.com/learn/mechanics/defending-siege-pushes"
+  ],
+  "englishUnits": [
+    "AoE4 World: unidades inglesas",
+    "https://www.aoe4world.com/explorer/civs/english/units"
+  ],
+  "ram": [
+    "AoE4 World: ariete",
+    "https://www.aoe4world.com/explorer/units/battering-ram"
+  ],
+  "monastery": [
+    "AoE4 World: mosteiro inglês",
+    "https://www.aoe4world.com/explorer/civs/english/buildings/monastery"
+  ],
+  "dominion": [
+    "World's Edge: introdução de Dominion (patch histórico 10.0.576)",
+    "https://www.ageofempires.com/news/age-of-empires-iv-season-seven-update-10-0-576/"
+  ],
+  "rules": [
+    "Suporte oficial: condições de vitória configuráveis",
+    "https://support.ageofempires.com/hc/en-us/articles/4421721200532-Editing-a-Win-Condition"
+  ]
+});
+deepLessons.push(...[
+  {
+    "title": "Scouting: transforme visão em decisões",
+    "objective": "Descobrir o plano rival cedo o suficiente para preparar uma resposta, sem confundir sinais com certezas.",
+    "essential": [
+      "Procure ovelhas e recursos próximos; depois investigue marco, produção e coleta adversária.",
+      "Toda observação precisa gerar uma hipótese, uma ação ou uma nova pergunta.",
+      "Atualize a informação antes de atacar, expandir ou investir em outra era."
+    ],
+    "sections": [
+      [
+        "1. O que seu explorador realmente compra",
+        "Scouting é inteligência, não turismo. Se você só descobre a cavalaria quando ela atinge os aldeões, ainda terá de construir o quartel, produzir lanceiros e deslocá-los. Informação antecipada cria tempo de preparação. Um scout vivo permite repetir observações; perdê-lo por tentar atravessar um TC elimina essa vantagem. A primeira regra é obter visão útil pelo menor risco possível. Um caminho ao redor da base costuma revelar mais do que uma entrada direta pelo centro."
+      ],
+      [
+        "2. A primeira rota",
+        "Explore a vizinhança do seu TC para trazer ovelhas e identificar madeira, ouro e alternativas de alimento. Faça circuitos que terminem perto da sua base para descarregar ovelhas quando necessário. Depois procure a posição inimiga pelo mapa, evitando defender uma rota fixa que ignore a geração real. Em aberturas terrestres convencionais, investigar o rival por volta do terceiro minuto é um ponto de partida útil, não uma obrigação universal. Se já há pressão na primeira era, a prioridade muda imediatamente. [scouting] [build]"
+      ],
+      [
+        "3. Observe quatro categorias",
+        "Primeiro: qual marco ou ala está em construção? Segundo: há quartel, estábulo ou arquearia, e onde? Terceiro: quantos trabalhadores parecem estar em madeira, ouro ou pedra? Quarto: quais recursos ficam fora da cobertura defensiva e quais rotas chegam até eles? Não tente memorizar uma contagem exata com precisão falsa. Anote mentalmente o que altera sua próxima decisão. Um estábulo revela capacidade de produção, mas não confirma que existem unidades prontas."
+      ],
+      [
+        "4. Diferencie fato, hipótese e resposta",
+        "Exemplo: você viu vários aldeões na pedra de um Abássida. Fato: coleta de pedra. Hipótese: possível centro urbano adicional. Alternativas: fortificações ou investimento específico. Próxima observação: madeira, local de construção, quantidade de tropas. Resposta provisória: preparar pressão pequena e manter visão, sem apostar todos os recursos em um ataque. Se aparecer um segundo TC, a hipótese passa a ser confirmada; ainda é preciso avaliar cobertura e escolta antes de atacar."
+      ],
+      [
+        "5. Leia o marco junto da produção",
+        "Uma Escola de Cavalaria francesa sinaliza forte possibilidade de cavaleiros precoces; um Salão do Conselho inglês facilita pressão de arquearia. Um marco econômico sugere investimento de retorno futuro, mas não impede que o jogador produza tropas convencionais. Observe a primeira unidade que sai de cada estrutura e procure mudanças de composição após o contato. Mongóis com construções militares próximas ao Ovoo exigem atenção para pressão inicial e produção especial. Essas pistas indicam possibilidades, não scripts inevitáveis. [landmarks] [reading]"
+      ],
+      [
+        "6. O relógio da decisão",
+        "Suponha que você veja cavalaria aproximando-se de uma mina e estime 35 segundos até o contato. Se ainda precisa construir quartel e treinar lanceiros, a resposta talvez não chegue antes dos montados. Recolha os mineiros ameaçados ou realoque-os enquanto prepara defesa. O exemplo não usa um tempo real de construção: ensina a comparar o prazo da ameaça com seu prazo de resposta. Antes de iniciar Castelos ou segundo TC, faça outra passagem do scout e verifique se o investimento cabe nessa janela."
+      ],
+      [
+        "7. Informação do próprio território",
+        "Scouting não termina na base rival. Localize minas externas, passagens, relíquias, locais sagrados e rotas de incursão. Posicione visão onde um ataque apareceria primeiro, não apenas onde houve combate anterior. Se precisar escolher entre conhecer uma construção irrelevante e descobrir a próxima ameaça à economia, prefira a segunda. No replay, compare o que era visível no momento da decisão com o que só descobriu depois. Não julgue uma decisão usando informação que você não possuía."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Observação",
+        "Hipótese inicial",
+        "O que fazer agora"
+      ],
+      "rows": [
+        [
+          "Pedra + madeira, pouca força visível",
+          "Expansão possível",
+          "Procurar construção; preparar pressão segura"
+        ],
+        [
+          "Estábulo ou marco de cavalaria",
+          "Incursão montada possível",
+          "Antecipar proteção local com lanças"
+        ],
+        [
+          "Duas estruturas militares e tropas saindo",
+          "Pressão de Feudal provável",
+          "Adiar investimento vulnerável; identificar tipos"
+        ],
+        [
+          "Ouro intenso, poucas tropas visíveis",
+          "Avanço ou tropas caras",
+          "Investigar marco e filas visíveis indiretamente"
+        ],
+        [
+          "Mercado e comerciantes em rota",
+          "Investimento em comércio",
+          "Localizar trajeto, escolta e acesso"
+        ],
+        [
+          "Marco avançado em construção",
+          "Possível janela temporária",
+          "Avaliar força disponível e alvo, sem atacar cegamente"
+        ]
+      ]
+    },
+    "mission": [
+      "Jogue três aberturas terrestres: contra Franceses, Abássidas e Mongóis, se disponíveis.",
+      "Anote três observações com minuto, hipótese e resposta provisória. Faça nova passagem antes do minuto 7.",
+      "No replay, confira se a hipótese era verdadeira, se havia outra explicação e quanto tempo teria para reagir."
+    ],
+    "criterion": "Identificar o primeiro plano provável, confirmar pelo menos uma hipótese e mudar uma decisão com base na visão, mantendo o scout vivo sempre que viável.",
+    "quiz": [
+      {
+        "q": "Você vê seis aldeões na pedra e uma arquearia inimiga. Ainda não viu um segundo TC. Seu exército é pequeno. Qual plano é mais defensável?",
+        "a": [
+          "Concluir que é boom e investir tudo em arietes.",
+          "Registrar expansão como hipótese, localizar o investimento e manter força que possa defender ou pressionar.",
+          "Assumir que a arquearia exclui qualquer expansão e avançar de era sem nova visão."
+        ],
+        "correct": 1,
+        "why": [
+          "A pedra não confirma expansão e arietes podem ser investimento prematuro.",
+          "Correto. A decisão é reversível e a informação pode ser confirmada.",
+          "Produção e expansão podem coexistir."
+        ]
+      },
+      {
+        "q": "No minuto 5 você viu apenas arqueiros. No minuto 8 pretende enviar cavalaria contra eles, mas não voltou a explorar. O que melhora a decisão?",
+        "a": [
+          "Confirmar se surgiram lanceiros e procurar rota de flanco antes de comprometer a força.",
+          "Fazer a cavalaria avançar imediatamente, porque arqueiros continuam sendo a única informação disponível.",
+          "Desistir da cavalaria e produzir somente lanceiros."
+        ],
+        "correct": 0,
+        "why": [
+          "Correto. A composição pode ter mudado, e o custo de uma nova observação é baixo.",
+          "Uma observação antiga pode levar a uma carga em lanceiros.",
+          "Não há evidência suficiente para abandonar a composição."
+        ]
+      }
+    ],
+    "refs": [
+      "scouting",
+      "build",
+      "landmarks",
+      "reading",
+      "patch"
+    ]
+  },
+  {
+    "title": "Pressão econômica: vencer sem entregar o exército",
+    "objective": "Executar incursões, avaliar o dano causado e converter uma janela de poder em vantagem sustentável.",
+    "essential": [
+      "Ataque trabalhadores, coleta e investimentos vulneráveis, não necessariamente o edifício mais valioso.",
+      "Mantenha uma saída e reserve proteção contra contra-ataques.",
+      "Depois de causar dano, escolha entre reforçar, mudar de alvo, expandir ou avançar."
+    ],
+    "sections": [
+      [
+        "1. Ataque é investimento",
+        "Seu exército custa recursos, população, tempo de produção e atenção. Para justificar esse investimento, procure eliminar trabalhadores, interromper coleta, impedir expansão, controlar posição ou forçar gastos defensivos. Não precisa destruir o TC para vencer uma troca. Se a pressão impede mineração de ouro e o rival precisava desse ouro para avançar, você pode comprar tempo mesmo sem eliminar ninguém. O objetivo é provocar um efeito útil enquanto preserva capacidade de repetir a ação."
+      ],
+      [
+        "2. Selecione o alvo",
+        "No scout, marque a linha de ouro, madeira e alimento externo. Compare exposição, distância de retirada e proteção por lanceiros ou torres. Um coletor isolado pode valer mais do que vários agrupados sob defesa, porque o custo de alcançá-lo é menor. Uma nova construção pode ser alvo se ainda estiver vulnerável, mas não force ataque a trabalhadores dentro de uma zona coberta. Se o alvo se torna protegido, mudar de direção obriga o inimigo a redistribuir defesa."
+      ],
+      [
+        "3. Meça o dano que não aparece no placar",
+        "Exemplo hipotético: seis mineiros interrompem coleta por 25 segundos. A 40 recursos líquidos por trabalhador/minuto, o atraso direto seria aproximadamente 100 de ouro: 6 × 40 × 25/60. Se perder também um aldeão, o rival perde a renda futura dele e precisa financiar a reposição. Não some automaticamente o custo de reposição ao valor econômico total se estiver comparando modelos diferentes. A taxa é didática, e o ouro perdido de verdade depende do que os aldeões fizeram durante a fuga. Um ataque que perde três tropas caras para provocar apenas essa interrupção pode ser ruim."
+      ],
+      [
+        "4. Use a força certa para o objetivo",
+        "Arcos longos ingleses são úteis para ameaçar de longe, mas sua retirada depende de proteção. Lanceiros não devem perseguir unidades rápidas; sua função é impedir que montados atinjam a retaguarda. Cavaleiros franceses e Sipahis otomanos são exemplos de ferramentas móveis, porém não têm o mesmo perfil de custo ou combate. Não use cavalaria leve como substituto automático de cavalaria pesada. Se a escolta inimiga for composta de lanceiros, prepare apoio que possa removê-los ou simplesmente escolha outro alvo. [englishUnits] [raids]"
+      ],
+      [
+        "5. Quando vale construir arietes",
+        "Cerco é um compromisso. Se você já tem superioridade militar, pode investir em arietes para derrubar edifícios que impedem progresso. A infantaria pode construí-los em campo quando tiver a habilitação correspondente; confira sua civilização e o patch. O ariete não resolve uma luta que sua escolta já está perdendo. Se o rival tem unidades capazes de destruí-lo e você não consegue afastá-las, pressione recursos ou preserve seu investimento para uma transição. [ram] [siege]"
+      ],
+      [
+        "6. Pressão em dois lugares",
+        "Não exige duas forças grandes. Ameaçar com um grupo móvel enquanto o grupo principal permanece em posição segura pode revelar a distribuição da defesa rival. Para iniciante, execute as ações sequencialmente primeiro: ameaça, retirada, troca de alvo. Só simultaneidade quando conseguir manter TC e produção. Antes de mandar unidades para a segunda rota, confirme que a primeira não depende delas para sobreviver."
+      ],
+      [
+        "7. Encerre a incursão com uma decisão",
+        "Pergunte: o rival perdeu acesso a um recurso? Eu tenho força suficiente para permanecer? Minha economia continua funcionando? Se sim, reforce ou estabeleça posição. Se o rival reuniu counters, recue e mude composição. Se ele investiu fortemente em defesa e está isolado, use o espaço para disputar recursos, relíquias ou crescer. No replay, conte perdas próprias e inimigas, ociosidade provocada e a posição alcançada; não conte apenas abates."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Situação",
+        "Objetivo mais útil",
+        "Sinal para sair"
+      ],
+      "rows": [
+        [
+          "Ouro externo sem cobertura",
+          "Atrasar mineração",
+          "Defesa chegando pelo caminho de retirada"
+        ],
+        [
+          "TC em construção",
+          "Impedir ou atrasar expansão",
+          "TC concluído e guarnecido, escolta superior"
+        ],
+        [
+          "Arqueiros sem lanças",
+          "Ameaçar retaguarda com montados",
+          "Lanceiros ou terreno bloqueiam a carga"
+        ],
+        [
+          "Rival fortificado",
+          "Confinar e controlar recursos externos",
+          "Cerco ameaçado ou falta de reforços"
+        ],
+        [
+          "Contra-incursão em sua base",
+          "Reduzir pressão e proteger coleta",
+          "Sua economia perde mais que a do rival"
+        ]
+      ]
+    },
+    "mission": [
+      "Escolha Ingleses e produza um grupo pequeno de arcos longos e proteção adequada.",
+      "Faça duas incursões, com retirada deliberada após ameaçar coletores. Entre elas, confira TC, população e nova visão.",
+      "No replay, estime trabalhadores deslocados e tempo ocioso, conte perdas e decida se a troca valeu a pena."
+    ],
+    "criterion": "Realizar duas pressões preservando a maior parte da força e conseguir justificar a retirada ou continuação com fatos observados.",
+    "quiz": [
+      {
+        "q": "Você forçou oito aldeões a parar de minerar. A cavalaria rival chega, e seus lanceiros são poucos. O TC inimigo ainda não foi danificado. Qual decisão aproveita melhor a vantagem?",
+        "a": [
+          "Permanecer até destruir o TC, porque o ataque ainda não teve resultado.",
+          "Recuar pela rota segura, repor proteção e considerar outro alvo.",
+          "Dividir todos os arcos em unidades isoladas para procurar aldeões."
+        ],
+        "correct": 1,
+        "why": [
+          "A coleta interrompida já foi resultado; permanecer pode transformar lucro em perda.",
+          "Correto. Preserve a força e mantenha a pressão futura.",
+          "A divisão expõe ainda mais a retaguarda à cavalaria."
+        ]
+      },
+      {
+        "q": "O rival completou um segundo TC cercado de tropas. Você tem recursos para um ariete, mas perde a batalha aberta. O que fazer?",
+        "a": [
+          "Construir ariete agora, mesmo sem escolta capaz de protegê-lo.",
+          "Atacar coletores sob o TC com tudo.",
+          "Controlar recursos externos, investigar a composição e investir em resposta militar ou crescimento seguro."
+        ],
+        "correct": 2,
+        "why": [
+          "O cerco depende de escolta e pode virar perda adicional.",
+          "A defesa combinada torna a troca desfavorável.",
+          "Correto. A expansão protegida não obriga um ataque frontal."
+        ]
+      }
+    ],
+    "refs": [
+      "englishUnits",
+      "raids",
+      "reading",
+      "ram",
+      "siege"
+    ]
+  },
+  {
+    "title": "Defesa: sobreviva à primeira agressão e retome o controle",
+    "objective": "Reagir a ataques com ações em ordem de prioridade, preservando a economia e preparando uma resposta específica.",
+    "essential": [
+      "Identifique a ameaça e proteja apenas trabalhadores que estão em perigo.",
+      "Faça counters antes de investimentos que não ajudam na emergência.",
+      "Quando o ataque acabar, restaure coleta, filas e visão antes de contra-atacar."
+    ],
+    "sections": [
+      [
+        "1. Defesa começa antes do alerta",
+        "Uma base defensável tem visão nas aproximações, ovelhas próximas do TC, depósitos razoavelmente protegidos e rotas alternativas de coleta. Não precisa cercar o mapa inteiro. Uma muralha curta pode direcionar movimento inimigo para uma passagem observada, mas não substitui soldados quando o inimigo consegue rompê-la. Reserve alimento e madeira para reação se o scout indicar agressão. O custo de preparar dois ou três lanceiros pode ser menor que perder vários trabalhadores, mas tropas desnecessárias também atrasam outros objetivos."
+      ],
+      [
+        "2. Os primeiros dez segundos de uma ameaça",
+        "Use o minimapa e localize o ataque. Confirme o tipo de unidade e os trabalhadores expostos. Ordene abrigo em estrutura apropriada ou retirada para local seguro; não mande todos os aldeões parar automaticamente. Posicione tropas existentes entre ameaça e alvo. Se tiver dúvida sobre a direção da cavalaria, não mova toda defesa para um lado sem olhar as outras entradas. Depois confira população, recursos e fila militar. Esses dez segundos são uma prioridade didática, não um tempo garantido."
+      ],
+      [
+        "3. Contra incursões montadas",
+        "Lanceiros são proteção local; não precisam derrotar toda a cavalaria para tornar uma mina cara de atacar. Posicione-os na rota provável de carga e mantenha arqueiros atrás se o rival também tem apoio leve. Se a cavalaria recua, não persiga com toda a infantaria até perder a cobertura. Uma segunda entrada pode estar ameaçada. Contra Mangudai e outras unidades móveis à distância, examine a possibilidade de usar unidades à distância e negar o acesso aos trabalhadores em vez de perseguir com lanças. [raids]"
+      ],
+      [
+        "4. Contra torre avançada",
+        "Scout identifica construtor e escolta. Se a torre ainda está incompleta e existe superioridade local, interromper a construção pode evitar o problema. Se não tem força suficiente, retire os coletores antes que fiquem presos. Procure uma segunda mina ou outro trecho de floresta. Adie o avanço de era se perdeu acesso ao recurso necessário, ou ajuste a distribuição. Só volte para remover a torre quando houver resposta suficiente: o objetivo não é recuperar cada pedaço de terreno imediatamente, mas impedir que a pressão paralise toda a base."
+      ],
+      [
+        "5. Contra arietes e cerco",
+        "Descubra se a ameaça é o próprio cerco ou as tropas que o escoltam. Arietes ameaçam construções; unidades corpo a corpo podem destruí-los quando conseguem alcançá-los com segurança. Aldeões podem contribuir em circunstâncias favoráveis, mas sacrificá-los contra a escolta pode ser desastroso. Contra manganelas, evite concentrar toda a retaguarda em área pequena e organize ataque ao cerco quando houver acesso. Não assuma que o counter de cerco de uma versão antiga ainda funciona igual. [siegedef] [siege]"
+      ],
+      [
+        "6. A conta do abrigo",
+        "Se dez aldeões ficam abrigados por 30 segundos e sua coleta hipotética é 40/min, a renda não coletada é de 200 recursos. Se apenas três estavam ameaçados, abrigar sete adicionais pode custar 140 recursos de renda que poderia continuar. Não significa deixar aldeões em risco para economizar: significa escolher abrigo seletivo e retomar a tarefa assim que seguro. Mantenha o restante da produção operando durante a defesa."
+      ],
+      [
+        "7. A recuperação vale tanto quanto a batalha",
+        "Depois que o inimigo recuar, confira os trabalhadores abrigados, reatribua ociosos, restabeleça o TC, reconstrua depósitos se necessário e identifique a próxima ameaça. Evite enviar reforços um por vez enquanto o exército rival ainda controla a área. Reúna força em posição segura. Só contra-ataque se tiver informação e se o deslocamento não reabrir a vulnerabilidade anterior. No replay, procure o instante em que a defesa deveria ter começado, não apenas a primeira morte."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Ameaça",
+        "Ação imediata",
+        "Estabilização"
+      ],
+      "rows": [
+        [
+          "Cavaleiros no ouro",
+          "Retirar mineiros e interpor lanças",
+          "Distribuir proteção; verificar segunda entrada"
+        ],
+        [
+          "Mangudai em movimento",
+          "Proteger coleta; evitar perseguição lenta",
+          "Usar alcance e visão local"
+        ],
+        [
+          "Torre em construção",
+          "Avaliar interrupção segura",
+          "Realocar coleta e preparar remoção"
+        ],
+        [
+          "Ariete com escolta",
+          "Proteger trabalhadores e identificar escolta",
+          "Concentrar counters; atacar cerco quando acessível"
+        ],
+        [
+          "Exército perdido",
+          "Reunir reforços em segurança",
+          "Corrigir composição e recuperar visão"
+        ],
+        [
+          "Ataque em dois lados",
+          "Priorizar trabalhadores em risco",
+          "Defesa local, comunicação se houver aliado"
+        ]
+      ]
+    },
+    "mission": [
+      "Jogue contra Franceses ou Mongóis e permita que a IA organize pressão sem abandonar sua economia deliberadamente.",
+      "Ao primeiro alerta, execute identificação, retirada seletiva, produção de counter e retorno à coleta.",
+      "Revise o replay e anote trabalhadores perdidos, tempo abrigado, fila parada e primeira oportunidade de preparação."
+    ],
+    "criterion": "Expulsar ou sobreviver a uma incursão, recuperar a produção e explicar por que sua resposta foi adequada ao tipo de unidade.",
+    "quiz": [
+      {
+        "q": "O rival tem quatro cavaleiros perto da madeira. Sua mina de ouro está distante e sem ameaça visível. Você tem lanceiros junto ao TC. Qual resposta é mais completa?",
+        "a": [
+          "Abrigar todos os trabalhadores e esperar a cavalaria ir embora.",
+          "Retirar lenhadores ameaçados, mover lanceiros para proteger a área, manter coleta segura e verificar outra rota.",
+          "Enviar lanceiros para perseguir a cavalaria e deixar todos os trabalhadores coletando."
+        ],
+        "correct": 1,
+        "why": [
+          "A paralisação total pode aumentar dano econômico desnecessariamente.",
+          "Correto. Proteção seletiva preserva renda e considera a mobilidade rival.",
+          "Perseguir pode deixar recursos expostos."
+        ]
+      },
+      {
+        "q": "Arietes chegam ao seu TC protegidos por muitos arqueiros. Sua infantaria está voltando, mas os aldeões podem sair imediatamente. Qual decisão é mais segura?",
+        "a": [
+          "Mandar todos os aldeões atacar os arietes sob o fogo da escolta.",
+          "Ignorar o cerco indefinidamente e continuar a coleta ao redor.",
+          "Proteger trabalhadores, reunir tropas para ameaçar a escolta e destruir os arietes quando houver acesso seguro."
+        ],
+        "correct": 2,
+        "why": [
+          "O fogo dos arqueiros pode causar perdas econômicas graves.",
+          "O cerco é ameaça real e exige resposta.",
+          "Correto. Acesso ao cerco depende de controlar sua escolta."
+        ]
+      }
+    ],
+    "refs": [
+      "raids",
+      "siegedef",
+      "siege",
+      "scouting",
+      "official"
+    ]
+  },
+  {
+    "title": "Castelos e Imperial: transforme economia em controle",
+    "objective": "Entrar no meio e fim de jogo com um plano de recursos, melhorias, reposição, cerco e vitória.",
+    "essential": [
+      "Avance de era por uma vantagem utilizável, não pelo número da era.",
+      "Planeje alimento sustentável, ouro alternativo, relíquias e capacidade de produção.",
+      "Ganhe uma posição, mantenha reforços e converta o controle em condição de vitória."
+    ],
+    "sections": [
+      [
+        "1. O custo de passar de era",
+        "Para uma civilização de avanço convencional, Castelos custa 1.200 alimento e 600 ouro, Imperial 2.400 alimento e 1.200 ouro. Existem exceções e descontos. O pagamento também retira trabalhadores da coleta durante a construção do marco. O investimento deve habilitar algo que você usará: besteiros contra blindados, cerco para romper posição, bônus econômico ou acesso a objetivos. Se a próxima batalha ameaça a sobrevivência, investir parte dos recursos em defesa pode ser melhor que avançar imediatamente. [landmarks]"
+      ],
+      [
+        "2. Prepare o próximo recurso antes de perder o atual",
+        "Ovelhas, caça, árvores e minas têm limites. Um jogador que espera até esgotar a mina para explorar outra sofre interrupção de renda justamente quando tropas mais caras são necessárias. Antes de mover trabalhadores, faça visão, escolha local de depósito e avalie proteção. Fazendas, gado e outras fontes sustentáveis variam por civilização; não copie uma transição inglesa para Malianos. Comércio pode sustentar ouro, mas exige rota útil, investimento e segurança. Se uma rota atravessa território inimigo, o retorno teórico não se transforma em renda real."
+      ],
+      [
+        "3. Relíquias: renda que não exige mineiros",
+        "Em geral, unidades religiosas recolhem relíquias a partir de Castelos e depositam-nas em estruturas apropriadas. O mosteiro inglês, por exemplo, gera ouro a partir de relíquias depositadas. O Sacro Império e a Ordem do Dragão têm incentivos próprios; Vikings podem usar relíquias para estabelecer Bosques Sagrados ainda na Feudal. Não confunda relíquia com local sagrado. Exemplo hipotético: se uma fonte passiva gerar 80 ouro/min durante 15 minutos, o total será 1.200 ouro, antes dos custos. Não é uma taxa universal. Planeje escolta e depósitos, e investigue as exceções da civilização rival. [monastery] [relics]"
+      ],
+      [
+        "4. Locais sagrados mudam o objetivo",
+        "Locais sagrados são pontos capturáveis, não objetos carregáveis. Sob regras que habilitam essa vitória, manter todos os locais durante o prazo exigido pode encerrar a partida; acompanhe o contador real da interface. A renda e a vitória tornam o centro do mapa importante mesmo quando o rival está fortificado. Não disperse toda a força para defender pontos separados se o inimigo pode derrotar cada grupo isoladamente. Priorize impedir a condição de vitória inimiga e concentre força onde o efeito estratégico será maior. [sacred] [official]"
+      ],
+      [
+        "5. Produção é capacidade, não estoque",
+        "Imagine quatro edifícios treinando a mesma unidade, cada ciclo hipotético de 30 s, custo de 100 recursos por unidade. A capacidade máxima é oito unidades/min, exigindo 800 recursos/min para funcionar sem interrupções. Se a renda disponível é 500, os quatro edifícios não trabalham continuamente. Se a renda é 1.000 e existe população, pode faltar capacidade de produção. Use essa conta para decidir entre construir edifícios, realocar aldeões ou corrigir população. Não é um cálculo exato do jogo: unidades reais têm custos divididos entre recursos e ciclos distintos."
+      ],
+      [
+        "6. Melhorias e composição no fim de jogo",
+        "Confira as melhorias de veterano e elite para as unidades que realmente usa. Pesquise ataque e armadura relevantes para os confrontos esperados; não compre tecnologias de todos os tipos enquanto a força principal está incompleta. Se o rival substituiu cavalaria por infantaria pesada, reveja a mistura de lanças e besteiros. Proteja unidades de longo alcance com linha de frente. O aumento de população militar só importa se conseguir sustentar sua reposição."
+      ],
+      [
+        "7. Use cerco para fechar a partida",
+        "Arietes aproximam-se das estruturas, trabuquetes pressionam a distância e bombardas são opções posteriores de destruição. Manganelas têm função distinta, voltada a grupos de unidades. Prepare escolta, visão e reforços antes de iniciar o cerco; o inimigo pode atacar por outro lado para destruir sua economia. Quando derrubar a primeira posição, não deixe cerco isolado enquanto tropas perseguem sobreviventes. Confira os marcos restantes e condições de vitória habilitadas. Se não consegue romper, controlar minas, alimento e comércio pode ser a forma de manter vantagem até uma nova oportunidade. [siege] [siegedef]"
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Investimento",
+        "Quando faz sentido",
+        "Risco"
+      ],
+      "rows": [
+        [
+          "Castelos",
+          "Resposta militar, bônus ou objetivos utilizáveis",
+          "Gastar reserva durante ataque"
+        ],
+        [
+          "Imperial",
+          "Economia forte e melhoria ou cerco planejado",
+          "Era superior sem exército"
+        ],
+        [
+          "Relíquias",
+          "Rota segura e tempo para renda",
+          "Perder unidade religiosa e escolta"
+        ],
+        [
+          "Comércio",
+          "Rota protegida e horizonte longo",
+          "Investimento eliminado por incursões"
+        ],
+        [
+          "Mais edifícios militares",
+          "Renda e população sustentam filas",
+          "Estruturas vazias"
+        ],
+        [
+          "Cerco",
+          "Há escolta e objetivo estrutural",
+          "Perder arma cara sem efeito"
+        ]
+      ]
+    },
+    "mission": [
+      "Jogue uma partida longa contra IA. Ao chegar a Castelos, anote o objetivo do avanço e identifique relíquias e uma fonte externa de ouro.",
+      "Dispute uma relíquia com escolta, quando possível, e mantenha produção militar ao deslocar tropas.",
+      "Prepare cerco para destruir uma posição; verifique reforços, coleta e rota de retirada antes da ofensiva."
+    ],
+    "criterion": "Sustentar produção durante uma ofensiva de cerco, explicar a decisão de avançar e demonstrar uma fonte de recurso que substitui a coleta inicial.",
+    "quiz": [
+      {
+        "q": "Você possui 1.200 alimento e 600 ouro, mas o inimigo chega com tropas capazes de destruir sua produção e seu exército é pequeno. Qual critério deve decidir o avanço?",
+        "a": [
+          "Avançar, porque Castelos sempre derrota Feudal.",
+          "Avaliar se a defesa e a construção sobreviverão; gastar em resposta se o avanço abrir uma janela fatal.",
+          "Nunca avançar enquanto houver qualquer tropa inimiga no mapa."
+        ],
+        "correct": 1,
+        "why": [
+          "A era não cria automaticamente uma força pronta.",
+          "Correto. O investimento depende de sobrevivência e uso imediato.",
+          "A existência de tropas não impede um avanço seguro."
+        ]
+      },
+      {
+        "q": "Você tem quatro edifícios militares, todos parados por falta de madeira, e acumula ouro sem plano imediato. Qual melhoria tem maior impacto direto?",
+        "a": [
+          "Construir quatro edifícios adicionais.",
+          "Pesquisar uma tecnologia de mineração de ouro.",
+          "Realocar parte dos trabalhadores e ajustar a composição ou gastos para recuperar o fluxo de madeira."
+        ],
+        "correct": 2,
+        "why": [
+          "Mais capacidade não resolve o gargalo de renda.",
+          "Mais ouro agrava o desequilíbrio.",
+          "Correto. Corrija o recurso que limita as filas."
+        ]
+      }
+    ],
+    "refs": [
+      "landmarks",
+      "monastery",
+      "relics",
+      "sacred",
+      "siege",
+      "siegedef",
+      "official",
+      "patch"
+    ]
+  },
+  {
+    "title": "Guerra entre amigos: escolha a partida que está jogando",
+    "objective": "Adaptar o plano a 1v1, equipes e todos contra todos, preservando economia, coordenação e condições de vitória.",
+    "essential": [
+      "Antes de iniciar, confirme formato, mapa, recursos e regras da sala.",
+      "Em equipe, concentre esforços com objetivos comunicados e preserve defesa local.",
+      "Em FFA, escolha guerras que melhoram sua posição relativa, não apenas seu número de abates."
+    ],
+    "sections": [
+      [
+        "1. A sala já faz parte da estratégia",
+        "Uma partida personalizada pode usar recursos iniciais elevados, eras avançadas, regras diferentes de vitória, equipes ou modo nômade. Não presuma que uma build de 1v1 padrão funciona nesse cenário. Verifique o que aparece na sala: mapa, tamanho, velocidade, posições, times, modo e objetivos. Para treinar transferibilidade, comece com recursos convencionais e mude uma variável por vez. As condições de vitória dependem das opções do anfitrião e podem ser alteradas por modos personalizados. [rules]"
+      ],
+      [
+        "2. Um contra um: responsabilidade integral",
+        "Você controla a própria defesa, economia e pressão. Se envia toda força para atacar, não existe aliado para cobrir o ouro. Explore cedo, decida se a abertura é agressiva ou econômica e adapte após a primeira observação. Não tente decorar todas as aberturas antes de jogar. Domine uma abertura de Ingleses ou outra civilização base, pratique defesa contra uma ameaça móvel e prepare uma transição contra blindados. Essas três habilidades fornecem uma rotina utilizável contra muitos estilos, inclusive quando o rival escolhe uma civilização que você nunca enfrentou."
+      ],
+      [
+        "3. Dois contra dois: funções que se completam",
+        "Uma dupla pode combinar cavalaria de incursão com arqueiros e proteção. Não é necessário escolher civilizações fixas, mas cada jogador deve comunicar o que está produzindo. Exemplo: você usa Ingleses, o aliado Franceses. Seus arcos longos podem remover lanceiros inimigos enquanto os cavaleiros pressionam coletores; se a cavalaria adversária ameaça sua retaguarda, você ainda precisa de proteção. O aliado não deve esperar que você atravesse todo o mapa para salvá-lo instantaneamente. Antes de um ataque, informe alvo, tempo aproximado de chegada e rota."
+      ],
+      [
+        "4. Três e quatro contra três e quatro",
+        "Em equipes maiores, a posição inicial influencia o papel, mas não garante segurança. Um jogador mais protegido pode investir em economia e comércio; quem está exposto precisa identificar pressão mais cedo. Combine defesa dos flancos e uma direção de concentração. Se cada jogador atacar um rival diferente, o adversário pode reunir forças e derrotar grupos isoladamente. Faça pings objetivos, como ouro ameaçado, cerco aqui ou reforço neste ponto. O patch de referência alterou a distribuição inicial de jogadores e objetivos em certos mapas; inspecione a geração real, não suponha geometria antiga. [patch]"
+      ],
+      [
+        "5. FFA: vantagem relativa",
+        "Imagine três jogadores, A, B e C. A e B gastam 1.000 recursos militares cada em uma guerra sem ganho econômico relevante; C utiliza o mesmo intervalo para produzir trabalhadores e tropas. Mesmo que A vença a batalha, pode sair em pior posição relativa contra C. Isso não significa ficar parado para sempre: ataque quando puder eliminar ameaça, capturar recurso, impedir vitória ou ganhar posição com custo aceitável. Observe os jogadores que crescem sem pressão e preserve uma rota de defesa contra um terceiro. Evite alianças que violem as regras acordadas na sala; comunicação e diplomacia devem respeitar o formato escolhido."
+      ],
+      [
+        "6. Dominion é uma regra específica",
+        "O modo Dominion, introduzido na atualização oficial 10.0.576, adiciona um monarca cuja perda pode eliminar o jogador e recompensa a eliminação de monarcas adversários com capacidade populacional adicional. Nas regras históricas de lançamento, a recompensa era +50 de população máxima; confira a descrição vigente e as opções da sala antes de contar com esse valor. Não presuma que todo FFA possui monarca. Se estiver ativo, defenda-o, planeje retirada e considere a vantagem que a eliminação de outro jogador pode conceder ao rival. Se estiver desativado, volte a avaliar as condições convencionais. [dominion] [rules]"
+      ],
+      [
+        "7. Perfil dos adversários, sem adivinhação",
+        "Classifique comportamentos observáveis, não personalidades. Um adversário com muita pedra pode estar expandindo; um que mantém grande força móvel talvez prefira incursões. Contra o jogador que cresce, investigue investimentos vulneráveis; contra o agressor, proteja recursos e mantenha counters; contra o fortificado, dispute o mapa e prepare cerco. Se o comportamento mudar, atualize a hipótese. Depois da partida, use replay para comparar intenção, evidência e resultado. A melhor preparação contra amigos é uma estratégia flexível, não uma previsão de que jogarão sempre da mesma maneira."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Formato",
+        "Plano inicial",
+        "Pergunta antes de atacar"
+      ],
+      "rows": [
+        [
+          "1v1",
+          "Scout, economia e pressão adaptável",
+          "Consigo defender minha base se sair?"
+        ],
+        [
+          "2v2",
+          "Compor forças complementares",
+          "O aliado chega a tempo?"
+        ],
+        [
+          "3v3",
+          "Coordenar flancos e concentração",
+          "Quem cobre a outra rota?"
+        ],
+        [
+          "4v4",
+          "Logística, reforços e comunicação",
+          "Temos objetivo compartilhado?"
+        ],
+        [
+          "FFA padrão",
+          "Escolher guerras com ganho estratégico",
+          "Quem fica mais forte enquanto lutamos?"
+        ],
+        [
+          "FFA Dominion",
+          "Proteger monarca e observar eliminações",
+          "Qual condição de vitória está ativa?"
+        ]
+      ]
+    },
+    "mission": [
+      "Prepare uma sala 1v1 padrão e outra com equipes ou FFA, conforme disponível com IA ou amigos.",
+      "Antes de cada partida, escreva condição de vitória, primeiro alvo provável e ameaça principal.",
+      "Na revisão, identifique uma decisão que seria correta em 1v1, mas ruim no formato multiplayer escolhido."
+    ],
+    "criterion": "Adaptar a abertura e o primeiro objetivo à configuração da sala, comunicar um plano quando houver aliado e justificar a escolha de alvo com evidência.",
+    "quiz": [
+      {
+        "q": "Num FFA, dois adversários estão lutando e um terceiro acumula economia e tropas sem oposição. Você possui uma força razoável, mas pouca visão. Qual ação tem melhor fundamento?",
+        "a": [
+          "Atacar imediatamente o jogador mais próximo, sem considerar quem cresce.",
+          "Investigar a força e objetivos do terceiro, preservar defesa e avaliar se intervir em alguma guerra melhora sua posição.",
+          "Atacar os dois combatentes ao mesmo tempo para maximizar abates."
+        ],
+        "correct": 1,
+        "why": [
+          "Proximidade não garante que seja o alvo estrategicamente relevante.",
+          "Correto. A informação e a vantagem relativa orientam a intervenção.",
+          "Duas frentes podem destruir sua capacidade de reposição."
+        ]
+      },
+      {
+        "q": "Em 2v2, você tem arqueiros e o aliado tem cavalaria. Os inimigos misturam lanceiros e cavaleiros, e sua retaguarda fica aberta. Qual coordenação faz sentido?",
+        "a": [
+          "Enviar a cavalaria aliada contra os lanceiros e os arqueiros contra os cavaleiros.",
+          "Concentrar ambos os exércitos sem definir funções, porque números bastam.",
+          "Usar arqueiros contra lanças leves, manter anticavalaria para proteger a retaguarda e coordenar a ação móvel do aliado."
+        ],
+        "correct": 2,
+        "why": [
+          "Essa distribuição favorece os counters inimigos.",
+          "Concentração sem função pode deixar a retaguarda vulnerável.",
+          "Correto. Composição, proteção e coordenação trabalham juntas."
+        ]
+      }
+    ],
+    "refs": [
+      "rules",
+      "official",
+      "patch",
+      "dominion",
+      "scouting",
+      "reading"
+    ]
+  }
+]);

@@ -752,7 +752,7 @@ Object.assign(civDeepGuides,{
       ],
       [
         "A inspiração e o efeito econômico",
-        "O prelado é um religioso de suporte disponível cedo. A inspiração eleva a velocidade de coleta dos trabalhadores atingidos; o ganho efetivo depende também do tempo caminhando, construindo ou fugindo. Há divergência entre o Explorer indexado (+35% por 30 s) e o guia de novembro (+40% por 30 s), por isso o manual não fixa nenhum desses percentuais como estatística atual confirmada. Faça a conferência na descrição do cliente instalado. Para treinar o raciocínio, imagine oito trabalhadores coletando 40/min cada e um bônus efetivo de 25%: a renda adicional seria 80/min. Se metade do tempo estiver fora da inspiração, esse retorno cai aproximadamente pela metade no modelo. Não é medição do bônus real. [hreData] [hreGuide]"
+        "O prelado é um religioso de suporte disponível cedo. A inspiração eleva a velocidade de coleta dos trabalhadores atingidos; o ganho efetivo depende também do tempo caminhando, construindo ou fugindo. As notas oficiais 17.0.12260 resolvem a divergência anterior: o bônus de velocidade de coleta passou de +35% para +40%. A descrição do guia geral de novembro indica duração de 30 s; a redação de algumas fichas antigas ainda mantém 35%. Confira o patch instalado. [patch] Para treinar o raciocínio, imagine oito trabalhadores coletando 40/min cada e um bônus efetivo de 25%: a renda adicional seria 80/min. Se metade do tempo estiver fora da inspiração, esse retorno cai aproximadamente pela metade no modelo. Não é medição do bônus real. [hreData] [hreGuide]"
       ],
       [
         "Aachen: escolha o lugar pelo próximo investimento",
@@ -787,7 +787,7 @@ Object.assign(civDeepGuides,{
       [
         "Prelado",
         "Trevas",
-        "Suporte; bônus divergente entre fontes, confira no jogo",
+        "Suporte; +40% velocidade de coleta (17.0.12260), confira versão",
         "Inspirar, curar e disputar relíquias quando habilitado",
         "Incursões e dano direto"
       ],

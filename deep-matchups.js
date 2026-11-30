@@ -2438,3 +2438,787 @@ Object.assign(matchupDeepGuides,{
     }
   }
 });
+
+/* Revisão 04: Otomanos × seis adversários, consulta 30/11/2026. */
+Object.assign(matchupDeepSources,{
+  "ottData": [
+    "Layla Coach: dados otomanos, atualização de 06/11/2026",
+    "https://www.laylacoach.com/civs/ottomans"
+  ],
+  "ottGuide": [
+    "Layla Coach: guia otomano, série 17.0",
+    "https://www.laylacoach.com/learn/civs/how-to-play-ottomans"
+  ],
+  "ottSchool": [
+    "AoE4 World: Escola Militar e histórico",
+    "https://www.aoe4world.com/explorer/civs/ottomans/buildings/military-school"
+  ],
+  "ottAbb": [
+    "Layla Coach: Otomanos × Abássidas",
+    "https://www.laylacoach.com/counters/ottomans-vs-abbasid-dynasty"
+  ],
+  "ottMac": [
+    "Layla Coach: Otomanos × Macedônicos",
+    "https://www.laylacoach.com/counters/ottomans-vs-macedonian-dynasty"
+  ],
+  "ottMon": [
+    "Layla Coach: Otomanos × Mongóis",
+    "https://www.laylacoach.com/counters/ottomans-vs-mongols"
+  ],
+  "ottHorde": [
+    "Layla Coach: Otomanos × Horda Dourada",
+    "https://www.laylacoach.com/counters/ottomans-vs-golden-horde"
+  ],
+  "ottDragon": [
+    "Layla Coach: Otomanos × Ordem do Dragão (referência histórica 16.2)",
+    "https://www.laylacoach.com/counters/ottomans-vs-order-of-the-dragon"
+  ],
+  "ottVik": [
+    "Layla Coach: Otomanos × Vikings",
+    "https://www.laylacoach.com/counters/ottomans-vs-vikings"
+  ]
+});
+Object.assign(matchupDeepGuides,{
+  "Otomanos": {
+    "Dinastia Abássida": {
+      "summary": "Explore a janela de expansão abássida com tropas que possam ser repostas, sem transformar a produção gratuita em desculpa para aceitar perdas. Faça a transição de Sipahis para infantaria e besteiros quando a composição de camelos exigir.",
+      "stat": [
+        46.1,
+        4139,
+        "Página geral otomana atualizada em 06/11/2026; período exato da amostra não informado",
+        "ottData"
+      ],
+      "essential": [
+        "Primeira escola com lanceiros e Feudal com Twin Minaret; scout investiga ala, pedra e construção do TC.",
+        "Pressione com arqueiros e Sipahis somente quando houver retirada; não ataque lanceiros ou camelos especializados frontalmente.",
+        "Mantenha produção paga e prepare antipesados contra Ghulams. Janízaros são especializados em montados, não toda armadura."
+      ],
+      "sections": [
+        [
+          "1. O conflito entre dois retornos econômicos",
+          "Abássidas podem ampliar a quantidade de trabalhadores por expansão; Otomanos acumulam unidades gratuitas por escolas. A primeira vantagem requer alimento e proteção, a segunda exige pedra, madeira, população e tempo. [ottSchool] Não presuma que uma escola torna seu exército imediatamente maior. O adversário pode concluir dois TCs antes de sua segunda escola ter gerado retorno militar. Seu objetivo é usar as primeiras unidades para contestar os recursos que financiam a expansão, enquanto mantém produção paga. Se não encontra uma janela segura, cresça com defesa e procure outro objetivo."
+        ],
+        [
+          "2. Abertura e leitura da ala",
+          "Inicie escola conforme o roteiro otomano do manual, com lanceiros inicialmente quando houver necessidade de defesa. Prepare alimento e ouro para Twin Minaret Medrese; a referência comunitária mira Feudal perto de 4:30. [ottGuide] Procure Casa da Sabedoria, pedra e madeira. A reforma abássida de 16.2 tornou a antiga Ala Comercial obsoleta. [abbPatch] Se identificar estábulo ou produção militar, proteja a própria mina antes de sair. A janela de 4:50–6:00 sugerida na fonte de confronto refere-se a uma abertura específica de expansão; investigue a construção em vez de presumir que estará presente. [ottAbb]"
+        ],
+        [
+          "3. Primeira pressão: escolha a combinação pela escolta",
+          "Se há trabalhadores construindo fora da proteção, arqueiros podem ameaçá-los enquanto lanceiros cobrem aproximações e Sipahis procuram a lateral. Se o inimigo reúne lanças, não ative Fortitude e carregue frontalmente: o aumento de vulnerabilidade corpo a corpo torna a troca especialmente arriscada. A redução de alcance do Sipahi para 0,6 na atualização 17.0 também recomenda atenção ao contato. [patch] Quando o TC termina e há guarnição, mude para frutas ou madeira externas. Uma pausa de coleta com tropas preservadas pode ser suficiente; perder toda a força reduz sua capacidade de pressionar novamente."
+        ],
+        [
+          "4. O orçamento da segunda escola",
+          "A escola tem custo de referência de 150 madeira e 100 pedra. [ottData] Imagine que esteja juntando esses recursos e tenha apenas lanceiros, enquanto o scout identifica arqueiros protegendo a expansão. Se construir a escola agora, a madeira não poderá financiar uma arquearia ou casas. Compare o prazo da próxima unidade gratuita com o da ameaça. Se pode financiar apoio pago, faça-o antes de comprometer a reserva. Military Campus e Advanced Academy são opções para ampliar o sistema quando sua economia e população sustentam o fluxo. Não use vizires como sequência automática; a necessidade de combate decide."
+        ],
+        [
+          "5. Camelos e Ghulams: respostas distintas",
+          "Camelo arqueiro é móvel e ataca à distância; use arqueiros e proteção local, evitando perseguir com lanceiros. Cavaleiro de camelo é montado e pode ser combatido com lanças e, em Castelos, janízaros protegidos, conforme classe e situação. Se surgirem Ghulams, prepare besteiros: o bônus dos janízaros contra cavalaria não se aplica automaticamente à infantaria pesada. O Mehter deve apoiar o grupo que enfrenta a ameaça relevante; não substitua tropas de dano por múltiplas unidades de suporte sem necessidade. Verifique no cliente alcance, aura e melhorias antes do confronto."
+        ],
+        [
+          "6. Castelos e conversão da vantagem",
+          "Istanbul Imperial Palace favorece o conselho de vizires; Mehmed Imperial Armory fornece cerco gratuito em ritmo próprio. [ottData] Escolha o primeiro se suas próximas opções de vizir têm aplicação concreta; o segundo se precisa de equipamento para romper posição e consegue escoltá-lo. Contra dois TCs protegidos, disputar alimento externo e rotas de comércio pode ser melhor do que investir em arietes cedo. Em Imperial, grandes bombardas exigem proteção contra acesso de montados. Reponha perdas com escolas e produção paga, mantendo a própria renda. Não interprete reforços gratuitos como permissão para aceitar trocas que destroem sua posição."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Ala, pedra e estábulo",
+          "Distinguir expansão de pressão."
+        ],
+        [
+          "4–7 min",
+          "Construtores, lanças e camelos",
+          "Pressionar somente com escolta e saída."
+        ],
+        [
+          "7–12+ min",
+          "Ghulams, renda e comércio",
+          "Ajustar escolas e preparar antipesados."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:30+",
+          "Escola inicial e Twin Minaret; scout",
+          "Proteger pedra, alimento e ouro."
+        ],
+        [
+          "4:30–7",
+          "Arqueiros pagos e Sipahis se úteis",
+          "Não abandonar proteção por ataque."
+        ],
+        [
+          "7–12+",
+          "Mais escolas ou Castelos, conforme risco",
+          "Produzir counters e manter renda."
+        ]
+      ],
+      "responses": [
+        [
+          "TC em construção",
+          "Arqueiros e pressão móvel seletiva",
+          "Retirar quando defesa chega."
+        ],
+        [
+          "Camelo arqueiro",
+          "Arqueiros e proteção local",
+          "Não perseguir com lanças."
+        ],
+        [
+          "Cavaleiro de camelo",
+          "Lanças e janízaros quando disponíveis",
+          "Evitar depender de montados."
+        ],
+        [
+          "Ghulam",
+          "Besteiros e frente",
+          "Não usar janízaros como único antipesado."
+        ],
+        [
+          "Expansão protegida",
+          "Controle externo e cerco escoltado",
+          "Não trocar exército por TC."
+        ]
+      ],
+      "exercise": [
+        "Observe um replay abássida e registre ala, pedra, primeiro TC adicional e escolta.",
+        "Treine uma abertura em que adia a segunda escola para financiar arqueiros; compare a primeira força útil.",
+        "Em Castelos, troque a produção de escola conforme a ameaça muda de montados para infantaria pesada; anote o motivo."
+      ],
+      "quiz": [
+        "Você tem madeira para outra escola, mas o segundo TC rival está sendo protegido por lanças e arqueiros. Sua força é só Sipahis. Qual ação?",
+        [
+          "Construir a escola e carregar frontalmente.",
+          "Preservar os Sipahis, preparar apoio pago e reavaliar a escola após confirmar a janela.",
+          "Cancelar toda produção para financiar cerco."
+        ],
+        1,
+        "A escola traz retorno gradual; a composição e o prazo de chegada precisam atender ao problema presente."
+      ],
+      "refs": [
+        "ottData",
+        "ottGuide",
+        "ottSchool",
+        "ottAbb",
+        "abbPatch",
+        "patch"
+      ]
+    },
+    "Dinastia Macedônica": {
+      "summary": "Sobreviva à primeira pressão sem comprometer todas as reservas com escolas. Use produção constante para sustentar uma composição antipesados e anticavalaria, e evite disputar a posição do Corno de Ouro.",
+      "stat": [
+        45.5,
+        6899,
+        "Página geral otomana atualizada em 06/11/2026; período exato da amostra não informado",
+        "ottData"
+      ],
+      "essential": [
+        "Hipódromo: escola de lanceiros e quartel pago conforme urgência; Fortalezas: planeje resposta à Guarda.",
+        "Não confunda janízaros com solução para Guarda Varangiana; prepare besteiros.",
+        "Cerco gratuito ou vizires adicionais devem atender a um objetivo real em Castelos."
+      ],
+      "sections": [
+        [
+          "1. Dois sistemas de reforço",
+          "Macedônicos têm mecanismos próprios de reforço ligados a campeões e estruturas varangianas; Otomanos produzem unidades sem custo individual nas escolas. [mac] Um combate pode terminar empatado em perdas e ainda favorecer quem consegue reunir o próximo grupo antes. A vantagem otomana não depende somente do número de escolas, mas de produzir unidades apropriadas e reunir reforços em segurança. Se o rival tem infantaria blindada e sua escola está selecionada em arqueiros, a reposição nominal não resolve a lacuna de composição."
+        ],
+        [
+          "2. Antes da Feudal: identificar Hipódromo ou Fortalezas",
+          "Use o scout para observar marco e primeira produção. Hipódromo sugere possibilidade de campeões montados, enquanto várias Fortalezas indicam risco de Guarda Varangiana. Vinícola pode representar investimento econômico. A escola inicial pode preparar lanças contra montados, mas não conte que o ciclo lento entregará proteção a tempo. Se vê ameaça próxima, faça quartel e produção paga. Se o adversário concentra economia e não possui defesa visível, use Sipahis para ameaçar coleta exposta sem comprometer a própria mineração. O seu plano deve reagir à classe real, não somente ao marco."
+        ],
+        [
+          "3. O relógio do adversário e o vizir",
+          "O patch 17.0 ajustou ciclos de campeões e produção no Corno de Ouro; não copie janelas antigas de chegada como certezas. [patch] Faça uma segunda observação aos cinco ou seis minutos e antes de investir em outra escola. Military Campus amplia a capacidade de escolas; Advanced Academy permite opções adicionais, incluindo janízaros, e melhora produção conforme o guia. [ottGuide] Uma escolha de vizir voltada a retorno futuro não defende sua base imediatamente. Quando está sob pressão, preserve renda e selecione o que efetivamente atende sua próxima força."
+        ],
+        [
+          "4. A diferença entre Guarda e cavalaria",
+          "Lanceiros e janízaros têm função anticavalaria, enquanto besteiros respondem a infantaria blindada. Homens de armas podem conter a frente, mas compare melhorias e apoio antes de aceitar duelo contra Guardas. Se produz somente Sipahis, lanças varangianas podem impedir acesso à retaguarda. Use arqueiros contra leves acessíveis e mantenha montados para pressão econômica. O bônus anticavalaria do janízaro foi reduzido na atualização 17.0; continua especializado, mas não deve lutar sem cobertura. [patch] Escolha aura do Mehter para o dano que realmente recebe; ataque mais rápido não corrige uma frente incapaz de proteger a retaguarda."
+        ],
+        [
+          "5. Castelos ou segundo TC?",
+          "O guia específico sugere expansão protegida como uma possibilidade contra Macedônicos. [ottMac] Para Otomanos, isso compete diretamente com pedra e madeira de escolas. Não pague segundo TC se ainda não tem resposta à Guarda ou aos campeões. Se a defesa permite, avance a Castelos para desbloquear besteiros e janízaros, mantendo arquearia e produção paga prontas. Mehmed Imperial Armory é opção para cerco; Istanbul Imperial Palace para ampliar as escolhas do conselho. A decisão não é qual marco é universalmente melhor, mas qual ferramenta falta para o próximo objetivo."
+        ],
+        [
+          "6. Corno de Ouro, relíquias e pressão posterior",
+          "Não entre na posição fortificada apenas para enfrentar os besteiros que ela produz. Explore outra fonte de alimento, relíquias e mineração; mande Sipahis somente se a rota estiver livre. Otomanos não coletam javalis, então planeje as fontes alimentares permitidas antes de esgotar frutas e ovelhas. [ottData] Contra Riddari e besteiros, combine anticavalaria com retaguarda e proteção contra dano à distância. Se a batalha rompe sua frente, recue cerco e Mehter; reúna reforços das escolas antes de voltar. Em Imperial, a grande bombarda é útil para romper uma posição que limita recursos, desde que a escolta sobreviva."
+        ]
+      ],
+      "scout": [
+        [
+          "2–5 min",
+          "Hipódromo, Vinícola ou Fortalezas",
+          "Escolher primeira unidade da escola."
+        ],
+        [
+          "5–8 min",
+          "Guarda e campeões",
+          "Reforçar produção paga e proteção."
+        ],
+        [
+          "8–13+ min",
+          "Corno de Ouro, Riddari e apoio",
+          "Planejar antipesados e objetivo externo."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:30+",
+          "Escola inicial; Twin Minaret",
+          "Reserva de madeira para defesa."
+        ],
+        [
+          "4:30–7",
+          "Lanças ou arqueiros conforme ameaça",
+          "Não deixar escola como única produção."
+        ],
+        [
+          "7–12+",
+          "Castelos ou expansão protegida",
+          "Preparar besteiros e vizir útil."
+        ]
+      ],
+      "responses": [
+        [
+          "Campeões montados",
+          "Lanças; janízaros em Castelos",
+          "Manter proteção local."
+        ],
+        [
+          "Guarda Varangiana",
+          "Besteiros e frente de contenção",
+          "Não usar só janízaros."
+        ],
+        [
+          "Lanças varangianas",
+          "Arqueiros e retirada de Sipahis",
+          "Não ativar Fortitude em combate ruim."
+        ],
+        [
+          "Riddari + besteiros",
+          "Lanças, antipesados e acesso à retaguarda",
+          "Não dispersar proteção."
+        ],
+        [
+          "Corno de Ouro",
+          "Contornar; cerco após obter escolta",
+          "Não atacar posição mais forte."
+        ]
+      ],
+      "exercise": [
+        "Observe replays de Hipódromo e Fortalezas, registrando primeira ameaça e mudança de classe.",
+        "Compare tempo de chegada de defesa pela escola e por quartel pago em treino disponível.",
+        "Faça uma composição com besteiros e lanças; teste aura de Mehter e proteja o cerco em duas batalhas."
+      ],
+      "quiz": [
+        "Você vê Guardas Varangianas e alguns montados, mas está prestes a usar Janissary Company. Qual avaliação?",
+        [
+          "Janízaros são antipesados universais, use-os para toda a Guarda.",
+          "Avaliar se o reforço anticavalaria é útil e manter produção de besteiros para a Guarda.",
+          "Cancelar todos os outros tipos de produção."
+        ],
+        1,
+        "O reforço precisa atender à classe real; janízaros não substituem a resposta a infantaria pesada."
+      ],
+      "refs": [
+        "ottData",
+        "ottGuide",
+        "ottSchool",
+        "ottMac",
+        "mac",
+        "patch"
+      ]
+    },
+    "Mongóis": {
+      "summary": "Use a primeira escola como complemento da defesa contra torre e cavalaria. Preserve a mineração, proteja o Mehter e transforme a recuperação em pressão sobre comércio ou Ovoo.",
+      "stat": [
+        52.9,
+        6404,
+        "Página geral otomana atualizada em 06/11/2026; período exato da amostra não informado",
+        "ottData"
+      ],
+      "essential": [
+        "Scout nas Trevas procura Ovoo, quartel e aldeão avançado; tenha ouro alternativo.",
+        "Lanceiros gratuitos ajudam, mas faça quartel pago se a torre ou cavalaria chegar antes.",
+        "Arqueiros contra Mangudai acessíveis; janízaros protegidos contra Keshiks; não persiga com infantaria."
+      ],
+      "sections": [
+        [
+          "1. A escola é uma vantagem apenas se sobreviver",
+          "Mongóis podem usar produção ligada ao Ovoo para agressão nas Trevas. O guia de confronto destaca a presença de quartel junto do Ovoo e de construtor avançado como sinais de alerta. [ottMon] A abertura otomana já exige madeira e pedra para escola, portanto uma torre que bloqueia pedra ou ouro interfere em mais de um objetivo. Não gaste a primeira reserva em infraestrutura adicional sem localizar a ameaça. A escola oferece fluxo lento de unidades; sua resposta imediata pode exigir um quartel pago e realocação de trabalhadores."
+        ],
+        [
+          "2. Dois planos para uma torre",
+          "Se o scout identifica um construtor isolado e você possui força capaz de negar a fundação sem expor coletores, faça pressão. Se há escolta superior, retire mineiros e use outra fonte de ouro. Um posto defensivo pode proteger uma posição, mas compare seu custo com a necessidade de tropas. Mantenha alimento para aldeões e verifique o ciclo da escola. Uma Feudal mais tarde é aceitável se preservar a economia. Não mande o Mehter, quando disponível, perseguir construtores sem proteção. O objetivo da defesa é manter renda, não destruir cada torre."
+        ],
+        [
+          "3. Feudal contra Keshik e Mangudai",
+          "Keshik recupera vida ao atacar; Mangudai ataca em movimento. [mon] Use lanças perto de coleta contra Keshik e arqueiros para negar aproximação de Mangudai. Sipahis podem ameaçar retaguarda leve quando não há lanças no caminho, mas não são resposta automática a cavalaria pesada nem a alvos móveis que não conseguem alcançar. O Mehter deve permanecer dentro da formação, com aura adequada à ameaça. Não envie toda a proteção atrás do Khan: se o rival recua, restaure coleta e renove visão antes de sair."
+        ],
+        [
+          "4. Cura e capacidade de reposição",
+          "O patch 17.0 reduziu a cura de Field Work na Feudal de 1 para 0,8 vida por segundo e reduziu alcance do Sipahi. [patch] Num exemplo de uma unidade elegível com 24 pontos de vida faltando, a recuperação idealizada a 0,8/s exigiria 30 segundos, antes de interrupções e regras próprias. Não permaneça em combate esperando cura superar o dano recebido. Retire unidades feridas quando seguro e aproveite o tempo para produzir e ajustar a escola. Uma segunda escola é viável quando a defesa e a população conseguem absorver seu investimento, não só porque tem pedra no estoque."
+        ],
+        [
+          "5. Quando recuperar a iniciativa",
+          "Depois da primeira defesa, procure comércio, Ovoo e coleta externa. Se a força rival está em outra região, Sipahis podem ameaçar comerciantes ou trabalhadores, com saída clara. Não ataque o Ovoo protegido por lanças e torre só porque sua destruição é valiosa. Se o adversário escolhe Kurultai, evite lutar perto de sua zona de suporte quando existe objetivo alternativo; se escolhe Redoubt, investigue ouro externo. [mon] Escolha o avanço pela capacidade de proteger mineração e pela unidade que precisa desbloquear. Contra montados, janízaros e lanças podem formar uma retaguarda eficiente, com besteiros conforme armadura."
+        ],
+        [
+          "6. Cerco e economia móvel",
+          "Mehmed Imperial Armory pode fornecer cerco ao longo do tempo, mas não substitui escolta. Se o rival usa arqueiros montados, preserve alcance e proteção para que eles não cheguem ao equipamento. Se precisa romper postos comerciais, selecione o que realmente abre a rota. Uma grande bombarda isolada é investimento vulnerável; mantenha lanças nos flancos e produção de reforços. Em equipe, avise cedo sobre torre ou comércio. Em FFA, evite perseguir a infraestrutura móvel por todo o mapa enquanto outro jogador toma recursos. A taxa histórica favorável é motivo para treinar, não garantia de vitória."
+        ]
+      ],
+      "scout": [
+        [
+          "1–3 min",
+          "Ovoo, quartel, construtor avançado",
+          "Preparar defesa e ouro alternativo."
+        ],
+        [
+          "4–8 min",
+          "Keshik, Mangudai, lanças",
+          "Selecionar escola e produção paga."
+        ],
+        [
+          "8–12+ min",
+          "Comércio, TC ou marco",
+          "Escolher alvo externo e transição."
+        ]
+      ],
+      "opening": [
+        [
+          "0–3",
+          "Escola e scout; quartel se ameaça",
+          "Não esperar ciclo gratuito em emergência."
+        ],
+        [
+          "3–6",
+          "Realocar se necessário; Feudal segura",
+          "Restaurar ouro e proteger coleta."
+        ],
+        [
+          "6–12+",
+          "Arqueiros/Sipahis ou Castelos",
+          "Janízaros com proteção conforme scout."
+        ]
+      ],
+      "responses": [
+        [
+          "Torre precoce",
+          "Negar fundação se seguro ou realocar",
+          "Preservar trabalhadores."
+        ],
+        [
+          "Keshik",
+          "Lanças + janízaros",
+          "Não duelar com Sipahis."
+        ],
+        [
+          "Mangudai",
+          "Arqueiros e visão",
+          "Não perseguir com lanças."
+        ],
+        [
+          "Comércio",
+          "Sipahis com retirada",
+          "Verificar postos e lanças."
+        ],
+        [
+          "Kurultai",
+          "Contornar ou preparar superioridade",
+          "Não lutar na posição favorecida."
+        ]
+      ],
+      "exercise": [
+        "Treine duas defesas de torre: interrupção e realocação; registre perdas e ociosidade.",
+        "Compare defesa apenas pela escola com defesa apoiada por quartel pago, sob condição semelhante.",
+        "Em replay mongol, localize comércio, Ovoo e rota de retirada; escreva quando enviaria Sipahis e quando os manteria na base."
+      ],
+      "quiz": [
+        "O scout revela construtor mongol e escolta chegando. Sua escola ainda não terminou o primeiro lanceiro. Qual ação?",
+        [
+          "Aguardar a unidade gratuita sem preparar nada.",
+          "Retirar coletores ameaçados e financiar defesa paga se necessário.",
+          "Construir segunda escola no local ameaçado."
+        ],
+        1,
+        "O ciclo da escola não garante resposta a tempo. Preservar coleta e defender imediatamente é prioritário."
+      ],
+      "refs": [
+        "ottData",
+        "ottGuide",
+        "ottSchool",
+        "ottMon",
+        "mon",
+        "patch"
+      ]
+    },
+    "Horda Dourada": {
+      "summary": "Use escolas de lanceiros e produção paga para impedir a primeira onda montada. Prepare janízaros com frente, selecione alvos pela proteção dos Torguuds e remova postos com cerco escoltado.",
+      "stat": [
+        47.3,
+        5150,
+        "Página geral otomana atualizada em 06/11/2026; período exato da amostra não informado",
+        "ottData"
+      ],
+      "essential": [
+        "Investigue Ovoo, estábulo e rotas de chegada; não sacrifique escolas para atacar pedra adversária.",
+        "Mantenha lanças em ouro e madeira. Não focar automaticamente Khan protegido por Torguuds.",
+        "Castelos: janízaros e lanças contra montados, besteiros contra infantaria blindada, cerco protegido contra postos."
+      ],
+      "sections": [
+        [
+          "1. Pedra contra pedra",
+          "A Horda usa Ovoos para financiar parte de sua cavalaria especial, enquanto Otomanos investem pedra e madeira em escolas. [horde] Ambos convertem infraestrutura em capacidade militar, mas os ciclos são diferentes. A Horda pode entregar lotes em ondas; a escola mantém produção gradual. Não presuma que uma pausa representa ausência de tropas. Observe a posição do líder e da escolta antes de investir em nova escola. Se a primeira força inimiga chega antes de sua proteção, financie lanceiros pagos. A vantagem gratuita só tem efeito depois de sobreviver."
+        ],
+        [
+          "2. A alternativa de pressão nas Trevas",
+          "A fonte específica recomenda pressão inicial a Ovoo e mineração. [ottHorde] Para quem aprende, trate-a como variante separada da abertura padrão. Use os primeiros lanceiros apenas se consegue chegar a uma estrutura vulnerável antes da defesa e manter sua economia protegida. Se encontra escolta, recue. Não transforme a escola inicial em quartel avançado sem visão. A rota de Twin Minaret fornece fonte alimentar útil para sustentar defesa e tropas; escolha Sultanhani somente se o plano econômico e a segurança justificarem. O primeiro objetivo é manter o fluxo de alimento, ouro e pedra."
+        ],
+        [
+          "3. Khan e Torguuds: avaliar a proteção real",
+          "O dano dirigido ao Khan pode ser redirecionado pelos guarda-costas próximos. [horde] Por isso, a sugestão de focar o líder não deve ser interpretada como ordem universal. Bloqueie a aproximação com lanças e ataque alvos acessíveis; se a força inimiga recua, não persiga com toda a defesa. A Horda pode dividir montados entre madeira e ouro. Retire apenas os trabalhadores ameaçados, organize proteção local e mantenha os outros coletando. Posicione Mehter atrás da frente e escolha aura pelo tipo de dano que recebe, sem expô-lo ao líder ou montados."
+        ],
+        [
+          "4. O momento de Janissary Company",
+          "A referência do conselho descreve dois janízaros por TC de marco e por escola para a opção Janissary Company. [ottGuide] Com um TC de marco e três escolas, o exemplo aritmético seria oito janízaros, se a opção estiver disponível e os requisitos forem cumpridos. Isso não é uma indicação para construir três escolas sob ataque; a unidade adicional precisa chegar quando útil. Se o adversário já transita para infantaria pesada e arqueiros, preserve os janízaros como anticavalaria e faça besteiros e proteção. O bônus contra montados caiu de 11 para 10 em 17.0; continue comparando classe, armadura e melhorias. [patch]"
+        ],
+        [
+          "5. Castelos contra a próxima onda",
+          "Observe Tenda, postos e saída de lotes antes de pagar o avanço. O guia específico sugere atenção à janela de ataque em torno de 12 minutos quando há expansão, mas o timing depende da build. [ottHorde] Prepare produção paga, porque um lote inimigo pode chegar antes de sua próxima unidade gratuita. Janízaros protegidos e lanças respondem a montados; Sipahis podem ameaçar apoio leve somente se o caminho estiver livre. Escolha o marco de Castelos pelo objetivo: Armory para cerco escoltado, Palace para opções de vizir com aplicação concreta."
+        ],
+        [
+          "6. Desmontar uma rede fortificada",
+          "Identifique posto que limita acesso a ouro, alimento ou rota comercial. Se o adversário concentra força ali, pressione fora da cobertura e mantenha visão. Em Castelos ou Imperial, reúna equipamento, janízaros ou besteiros conforme ameaça, e lanças para impedir acesso ao cerco. Se o rival traz Kipchaks ou arqueiros, ajuste a proteção à distância; janízaros não devem ficar expostos à retaguarda. Ataque Ovoo somente quando retirada segura. Em FFA, não gaste todo o cerco contra uma rede enquanto outro rival cresce. Ao perder uma luta, reúna as unidades gratuitas e pagas antes de retornar."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Ovoo, estábulo, segundo investimento",
+          "Antecipar defesa e possível alvo."
+        ],
+        [
+          "4–8 min",
+          "Khan, Torguuds e montados",
+          "Proteger duas rotas."
+        ],
+        [
+          "8–15+ min",
+          "Postos, Tenda, lotes e apoio",
+          "Preparar antipesados e cerco."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:30+",
+          "Escola de lanceiros e Feudal segura",
+          "Quartel pago conforme urgência."
+        ],
+        [
+          "4:30–7",
+          "Lanças, arqueiros ou Mehter",
+          "Sipahis só com alvo seguro."
+        ],
+        [
+          "7–12+",
+          "Castelos se defesa sustenta",
+          "Janízaros e besteiros conforme classe."
+        ]
+      ],
+      "responses": [
+        [
+          "Khan com Torguuds",
+          "Bloqueio e seleção de alvo",
+          "Não focar cegamente."
+        ],
+        [
+          "Montados pesados",
+          "Lanças e janízaros protegidos",
+          "Não usar Sipahis como anticavalaria."
+        ],
+        [
+          "Kipchak/arqueiros",
+          "Alcance e mobilidade seletiva",
+          "Proteger janízaros."
+        ],
+        [
+          "Infantaria blindada",
+          "Besteiros e frente",
+          "Não depender de bônus anticavalaria."
+        ],
+        [
+          "Posto fortificado",
+          "Cerco escoltado ou contorno",
+          "Não expor equipamento."
+        ]
+      ],
+      "exercise": [
+        "Observe replay da Horda e anote o primeiro lote, posição do Khan e presença de guarda-costas.",
+        "Treine manter duas linhas de coleta seguras enquanto a escola produz lanças e a produção paga fornece apoio.",
+        "Em Castelos, compare uma escolha de vizir para reforço imediato e outra para capacidade futura; registre a necessidade real."
+      ],
+      "quiz": [
+        "Você possui três escolas e pode investir num reforço de janízaros, mas a Horda agora usa infantaria blindada e arqueiros, com poucos montados. Qual ação?",
+        [
+          "Fazer somente janízaros porque o reforço é grande.",
+          "Avaliar a utilidade do reforço e financiar besteiros e proteção contra arqueiros.",
+          "Enviar o Mehter sozinho para o posto rival."
+        ],
+        1,
+        "A quantidade gratuita não corrige uma composição inadequada. O bônus dos janízaros é específico."
+      ],
+      "refs": [
+        "ottData",
+        "ottGuide",
+        "ottSchool",
+        "ottHorde",
+        "horde",
+        "patch"
+      ]
+    },
+    "Ordem do Dragão": {
+      "summary": "Converta produção gratuita em flexibilidade de composição, não em trocas contra elite. Prepare besteiros e proteção antes que a pressão dourada se acumule.",
+      "stat": [
+        44.8,
+        8552,
+        "Página geral otomana atualizada em 06/11/2026; período exato da amostra não informado",
+        "ottData"
+      ],
+      "essential": [
+        "Scout identifica Meinwerk e quartéis ou Aachen e avanço rápido.",
+        "Arqueiros e Sipahis não são solução universal contra homens de armas dourados; preserve-os para alvos adequados.",
+        "Besteiros contra pesados, lanças e janízaros contra montados; escolas devem mudar de unidade conforme necessário."
+      ],
+      "sections": [
+        [
+          "1. O investimento não aparece na contagem",
+          "Ordem do Dragão produz unidades douradas caras, com atributos e ocupação populacional próprios. [dragon] Otomanos podem ter mais unidades graças às escolas, mas uma tropa gratuita com baixo dano efetivo contra armadura não vence automaticamente. Antes de lutar, compare classes, melhorias e escolta. A vantagem de produção gratuita é reduzir o gasto de reposição, não tornar aceitável perder continuamente a posição e os recursos. Se a força dourada avança e sua retaguarda não causa dano suficiente, recue e prepare uma composição diferente."
+        ],
+        [
+          "2. A janela de Feudal e a escolha da escola",
+          "Meinwerk e quartéis podem sinalizar pressão de homens de armas; Aachen e mineração intensa podem indicar Castelos rápido. Consulte a fonte específica como referência histórica da série 16.2, não como timing atual garantido. [ottDragon] Volte a explorar perto de cinco a seis minutos, antes de ampliar escolas. Se houver linha pesada chegando, reserve recursos para defesa imediata e Castelos quando possível. Lanceiros gratuitos podem proteger contra montados, mas não são antipesados universais. Use arqueiros contra leves, homens de armas como contenção quando financiáveis e posição que permita preservar trabalhadores."
+        ],
+        [
+          "3. Sipahis e o alvo econômico",
+          "Sipahi é cavalaria leve com habilidade Fortitude, que aumenta capacidade ofensiva e exposição a dano corpo a corpo. [ottData] Não use a habilidade para carregar contra lanças douradas ou infantaria pesada reunida. Seu papel é ameaçar coleta externa, arqueiros isolados e rotas quando houver acesso. Um cavaleiro adversário caro pode forçar você a defender ouro; deixe lanças locais antes de enviar Sipahis. Exemplo hipotético: quatro aldeões afastados por 30 segundos a 40 recursos/min representam 80 de renda potencial negada. Preserve a força para repetir a ação em vez de aceitar uma troca ruim apenas para obter abates."
+        ],
+        [
+          "4. A escolha de Castelos",
+          "O guia geral descreve produção gratuita de cerco na Armory e ampliação do conselho no Palace. [ottData] Nenhum deles entrega imediatamente todos os counters. Antes de pagar a era, verifique se a defesa sustenta a construção; prepare arquearia, ouro e população para os primeiros besteiros. Se Burgrave rival está produzindo, não invista tudo em escolas ou segundo TC. Use produção paga para sustentar a frente. Advanced Academy pode ampliar opções das escolas, mas confirme se o ciclo e a unidade disponíveis atendem ao próximo combate; não espere exclusivamente pela escola."
+        ],
+        [
+          "5. Composição pela ameaça dourada",
+          "Besteiros atacam homens de armas e cavaleiros pesados; janízaros são especializados em montados e não substituem automaticamente besteiros contra infantaria. Lanceiros protegem flancos; Sipahis podem acessar arqueiros ou besteiros se houver caminho livre de lanças. Mehter ajuda quando sua aura beneficia a força reunida. O patch 17.0 reduziu o custo alimentar do Landsknecht dourado, tornando importante conferir se ele aparece na composição. [patch] Dano em área pode ser útil contra grupos, mas não substitui proteção. Se a força dourada alcança sua retaguarda, recue e corrija formação antes de adicionar mais dano à distância."
+        ],
+        [
+          "6. Renda, cerco e encerramento",
+          "Investigue Regnitz e relíquias ou Burgrave e recursos que sustentam produção. Dispute renda externa com visão e escolta, não sacrifique tropas gratuitas só para causar dano em uma posição protegida. Se o rival concentra força em uma área, procure mineração ou alimento do outro lado. Em Imperial, use grande bombarda contra o objetivo estrutural que abre território, com frente e antipesados protegendo o equipamento. Reúna reforços em posição segura: enviar uma unidade por vez pode entregar o valor acumulado das escolas. Em equipe, coordene a linha de frente com retaguarda do aliado."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Meinwerk ou Aachen, quartéis",
+          "Ler pressão ou avanço."
+        ],
+        [
+          "5–8 min",
+          "Homens de armas, Burgrave",
+          "Defender e preparar besteiros."
+        ],
+        [
+          "8–12+ min",
+          "Cavaleiros, Landsknechte e relíquias",
+          "Ajustar escola e composição."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:30+",
+          "Escola e Twin Minaret; reserva de defesa",
+          "Scout verifica armadura e produção."
+        ],
+        [
+          "4:30–7",
+          "Contenção e incursões seletivas",
+          "Não carregar com Sipahis contra linha dourada."
+        ],
+        [
+          "7–12+",
+          "Castelos seguro; arquearia pronta",
+          "Besteiros pagos e proteção."
+        ]
+      ],
+      "responses": [
+        [
+          "Homem de armas dourado",
+          "Besteiros e contenção",
+          "Não depender de arqueiros comuns."
+        ],
+        [
+          "Lança dourada",
+          "Arqueiros e desvio de montados",
+          "Evitar Fortitude em luta ruim."
+        ],
+        [
+          "Cavaleiro dourado",
+          "Lanças, janízaros e besteiros",
+          "Proteger flancos."
+        ],
+        [
+          "Landsknecht dourado",
+          "Dano à distância e proteção",
+          "Não agrupar leves sem frente."
+        ],
+        [
+          "Burgrave",
+          "Negar renda, reunir reforços",
+          "Não aceitar desgaste contínuo."
+        ]
+      ],
+      "exercise": [
+        "Compare custo e classe de duas unidades douradas com seus equivalentes convencionais.",
+        "Treine uma defesa de Feudal em que adia escola adicional para preparar contenção e Castelos.",
+        "Revise uma luta de besteiros e janízaros, separando dano contra infantaria e contra montados."
+      ],
+      "quiz": [
+        "Você tem uma força numerosa de Sipahis e arqueiros, mas enfrenta homens de armas dourados protegidos por lanças. Qual ação?",
+        [
+          "Ativar Fortitude e carregar com todos.",
+          "Preservar a força, ameaçar outro recurso se seguro e preparar besteiros protegidos.",
+          "Produzir mais lanceiros como único counter de infantaria."
+        ],
+        1,
+        "A quantidade não supera automaticamente armadura e proteção anticavalaria; a composição deve responder à classe."
+      ],
+      "refs": [
+        "ottData",
+        "ottGuide",
+        "ottSchool",
+        "ottDragon",
+        "dragon",
+        "patch"
+      ]
+    },
+    "Vikings": {
+      "summary": "Proteja pedra e ouro contra Bondi precoces, use arqueiros pagos para preencher o intervalo da escola e conteste Bosques Sagrados quando tiver superioridade local.",
+      "stat": null,
+      "essential": [
+        "Scout antes de 3:00; Bondi ameaçam pedra e ouro antes da Feudal.",
+        "Arqueiros contra Bondi e Berserkers; besteiros contra Hirdmen. Não use Sipahis frontalmente contra lanças.",
+        "Observe Völur e bosques; janízaros só ganham prioridade se aparecer cavalaria ou outro objetivo adequado."
+      ],
+      "sections": [
+        [
+          "1. A abertura que ataca seu investimento",
+          "Vikings produzem trabalhadores automaticamente até capacidade específica e podem financiar infantaria cedo. [vik] A referência de confronto cita duas unidades Bondi perto de três minutos. [ottVik] Esse timing é exemplo, não previsão. Otomanos precisam de pedra e madeira para escolas; negar pedra pode atrasar o investimento, e negar ouro pode atrasar a Feudal. Faça scouting da saída inimiga e localize recursos alternativos. Não espere a primeira escola completar várias unidades para reagir. O primeiro minuto de defesa deve preservar trabalhadores e a possibilidade de financiar produção paga."
+        ],
+        [
+          "2. Primeira escola e defesa nas Trevas",
+          "A escola inicial pode produzir lanceiros, mas a especialização anticavalaria não é resposta ideal a toda infantaria. Se Bondi ameaçam mineiros, retire trabalhadores em risco, use proteção do TC e avalie uma torre defensiva quando útil. Não envie toda a economia contra dois soldados. Quando Feudal estiver disponível, arqueiros pagos podem atender a urgência mais rapidamente que o próximo ciclo da escola; selecione a escola conforme o alvo. Se a ameaça bloqueia pedra, adie escola adicional em vez de insistir numa mina perdida. Mantenha alimento e população suficientes para continuar produzindo."
+        ],
+        [
+          "3. Feudal: três tipos de infantaria, três decisões",
+          "Bondi são anticavalaria; Berserkers são infantaria de choque; Hirdmen são blindados. [vik] Arqueiros são úteis contra leves, com frente para impedir aproximação. Sipahis podem atacar coleta ou retaguarda acessível, mas não devem carregar contra Bondi, especialmente usando Fortitude. Contra Hirdmen, a força de arqueiros pode perder eficiência; prepare Castelos e besteiros quando a defesa sustenta. Mehter pode apoiar ataque ou defesa de uma força reunida; não exponha o suporte sozinho nem espere que uma aura substitua o counter que falta. A janela de sete minutos citada pelo guia Viking é um lembrete de scouting, não composição garantida."
+        ],
+        [
+          "4. Bosques Sagrados e Sagas",
+          "Völur podem estabelecer Bosques Sagrados sobre relíquias e gerar reforços de Berserkers. [vik] Negar um bosque exposto pode reduzir a reposição futura, mas a ação deve custar menos do que o benefício estratégico esperado. Se a força Viking protege o objetivo, preserve suas tropas e procure madeira ou Longhouses acessíveis. Objetivos de Saga podem recompensar ações de combate; não sacrifique trabalhadores para defender cada depósito ameaçado. A própria infantaria Viking pode recuperar vida em certas condições, então evite trocas pequenas repetidas que não negam renda nem posição. Restabeleça coleta e reúna unidades antes de voltar."
+        ],
+        [
+          "5. Vizires e Castelos não precisam seguir roteiro fixo",
+          "Se o adversário mantém infantaria pesada, não priorize Janissary Company só porque é uma opção exclusiva. Avalie produção adicional e escolas que possam entregar unidades relevantes; prepare besteiros pagos se precisa deles imediatamente. O conselho oferece escolhas de capacidade, recuperação e reforços; o prazo de retorno é central. [ottGuide] Armory pode fornecer manganelas para grupos apropriados, mas é necessário protegê-las contra acesso de Berserkers. Palace pode ajudar quando opções adicionais do conselho têm uso concreto. Se o adversário transita para Jylland Knights, então lanças e janízaros protegidos ganham importância."
+        ],
+        [
+          "6. Encerramento e treino sem DLC",
+          "Após a primeira defesa, mantenha visão de bosques, Longhouses e próxima fonte de alimento. Não persiga infantaria que se retira se isso abre acesso à sua mineração. Em Castelos, use antipesados e alcance com frente; em Imperial, grande bombarda pode remover posição que limita a economia. Preserve o equipamento e as filas. Em equipe, avise o aliado sobre Bondi cedo; em FFA, controle objetivos sem abrir guerra desnecessária. A página consultada não apresentou uma taxa de vitória comparável; o plano é uma síntese mecânica. Sem DLC, observe partidas públicas e treine habilidades em adversários disponíveis, sem confundir esse exercício com validação do confronto real."
+        ]
+      ],
+      "scout": [
+        [
+          "1–3 min",
+          "Quartel, Bondi e rotas de ouro/pedra",
+          "Retirar ameaçados e preparar defesa."
+        ],
+        [
+          "4–7 min",
+          "Berserkers, Hirdmen e Longhouses",
+          "Arqueiros ou transição antipesados."
+        ],
+        [
+          "7–15+ min",
+          "Völur, bosque e cavalaria",
+          "Rever prioridade dos vizires e escolas."
+        ]
+      ],
+      "opening": [
+        [
+          "0–3",
+          "Escola, scout e defesa antecipada",
+          "Não insistir em pedra ameaçada."
+        ],
+        [
+          "3–6",
+          "Feudal segura; arqueiros pagos conforme necessidade",
+          "Evitar carga de Sipahis contra Bondi."
+        ],
+        [
+          "6–12+",
+          "Castelos quando seguro",
+          "Besteiros e proteção; janízaros se montados."
+        ]
+      ],
+      "responses": [
+        [
+          "Bondi",
+          "Arqueiros e posição defensiva",
+          "Evitar cavalaria frontal."
+        ],
+        [
+          "Berserker",
+          "Alcance e frente",
+          "Proteger Mehter e cerco."
+        ],
+        [
+          "Hirdman",
+          "Besteiros e contenção",
+          "Não usar só arqueiros ou janízaros."
+        ],
+        [
+          "Bosque Sagrado",
+          "Negação seletiva ou controle externo",
+          "Não perder toda a força."
+        ],
+        [
+          "Jylland Knight",
+          "Lanças e janízaros protegidos",
+          "Confirmar transição montada."
+        ]
+      ],
+      "exercise": [
+        "Observe replay Viking e registre primeira pressão, classe e localização de bosque.",
+        "Treine defesa de ouro e pedra contra infantaria precoce em partida disponível, com produção paga complementar.",
+        "Faça uma transição contra blindados e registre quando alteraria escola e vizir se o rival mudasse para cavalaria."
+      ],
+      "quiz": [
+        "Você defendeu Bondi com arqueiros, mas aparecem Hirdmen e Berserkers. Qual alteração é mais adequada?",
+        [
+          "Fazer apenas janízaros porque são uma unidade exclusiva.",
+          "Preparar besteiros contra armadura, conservar arqueiros para leves e proteger a retaguarda.",
+          "Ativar Fortitude e carregar contra toda a infantaria."
+        ],
+        1,
+        "A ameaça mudou. O bônus anticavalaria não resolve a infantaria blindada, e a frente precisa proteger a retaguarda."
+      ],
+      "refs": [
+        "ottData",
+        "ottGuide",
+        "ottSchool",
+        "ottVik",
+        "vik",
+        "vikGuide",
+        "patch"
+      ]
+    }
+  }
+});

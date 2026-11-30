@@ -7569,3 +7569,382 @@ Object.assign(matchupDeepGuides,{
     }
   }
 });
+
+/* Revisão 10b: Malianos, consulta 30/11/2026. */
+Object.assign(matchupDeepGuides.Malianos,{
+  "Horda Dourada": {
+    "summary": "Defenda a renda das minas e dos ranchos com Donso, mantenha dardos protegidos contra apoio à distância e ataque fontes de pedra somente com saída segura. Escolha Farimba pela classe predominante, não pela quantidade nominal de tropas.",
+    "stat": [
+      45.2,
+      3503,
+      "Ranqueadas 1v1, todos os elos; série 17.0; dados de 06/11/2026, período exato não informado",
+      "maliStats"
+    ],
+    "essential": [
+      "Scout identifica Ovoo, Tenda e estábulo; reserve madeira para Donso e casas antes do gado.",
+      "Khan com Torguuds exige seleção cuidadosa de alvo; proteja a renda em duas rotas.",
+      "Donso contra montados, dardos contra apoio à distância e Musofadi contra pesados quando conseguem contato. Cerco sempre escoltado."
+    ],
+    "sections": [
+      [
+        "1. O conflito entre infraestrutura e ondas de ataque",
+        "A Horda Dourada recruta unidades em grupos e aproveita posições fortificadas ligadas aos éditos. [horde] Malianos acumulam renda passiva, mas a Pit Mine e as casas próximas podem concentrar alvos. Não presuma que a ausência temporária de cavaleiros significa segurança para comprar mais gado. Investigue o momento de saída do primeiro grupo e a distância até sua mina. Se o ataque chega antes dos ranchos retornarem o investimento, a prioridade é produzir defesa. O guia específico identifica a pressão ao Ovoo como oportunidade, mas suas recomendações genéricas de besteiros e homens de armas não correspondem ao elenco maliano. [maliHorde]"
+      ],
+      [
+        "2. Donso nas Trevas: defender ou pressionar",
+        "A referência de custo é 60 alimento e 30 madeira por Donso. [maliGuide] Quatro exigem 240 alimento e 120 madeira, além da capacidade produtiva e população. Uma abertura ofensiva pode ameaçar um Ovoo exposto, mas ela compete diretamente com madeira para casas e Pit Mine. Faça scouting antes de sair. Se o rival já tem defesa ou a rota é longa, mantenha Donso em casa, obtenha Mansa Quarry e financie a primeira força útil. Não construa uma torre avançada só porque a pedra é valiosa; a sua própria renda de ouro precisa continuar. Se o grupo adversário recua, não mande todos os defensores perseguirem."
+      ],
+      [
+        "3. Khan, Torguuds e proteção dos lançadores",
+        "Torguuds próximos podem receber o dano destinado ao Khan. [horde] Portanto, focar o líder não é ordem automática. Use Donso para impedir contato com coletores e dardos; selecione alvos acessíveis conforme a classe e a escolta. Contra Keshiks pesados, a função principal de bloqueio é dos Donso. Musofadi podem complementar o dano a pesados quando conseguem chegar ao contato, mas não devem perseguir montados pela retaguarda. Se aparecem Kipchaks, dardos ganham utilidade como resposta a unidades à distância; mantenha Donso entre eles e a cavalaria. Quando o adversário divide a força, retire apenas os trabalhadores ameaçados e mantenha uma reserva local."
+      ],
+      [
+        "4. O retorno do gado não detém uma incursão",
+        "Num modelo hipotético, quatro animais com renda passiva de 25 alimento/min cada forneceriam 100 por minuto. Isso não é a taxa confirmada do rancho no patch: use o valor exibido no cliente. Se a próxima onda chegar em 30 segundos, o acréscimo de renda nesse intervalo seria somente 50 alimento no modelo. Compare com o custo e prazo da defesa necessária. Não invista em gado supondo que o retorno futuro pagará tropas que precisam estar prontas agora. Depois de repelir a onda, retome o crescimento de forma gradual; proteja também a população, pois perder casas pode bloquear o recrutamento."
+      ],
+      [
+        "5. Castelos e a mudança de classe",
+        "Farimba oferece uma escolha de desbloqueio entre Mansa Musofadi, Mansa Javelineer e Freeborn Warrior. [maliFarimba] Se a Horda transita para infantaria pesada, priorize a função antipesados quando apropriada; se concentra apoio à distância, considere dardos aprimorados. A liberação inicial da unidade não significa que todo recrutamento posterior é gratuito. Grand Fulani Corral é alternativa se os ranchos podem ser defendidos e a renda adicional é o gargalo. Antes de avançar, observe a defesa disponível durante a construção. Mantenha Donso quando a cavalaria ainda ameaça a retaguarda e acrescente arqueiros contra lanceiros adversários."
+      ],
+      [
+        "6. Romper a rede territorial sem perder seu motor",
+        "Se os postos cobrem uma passagem, selecione qual posição bloqueia uma mina, rota comercial ou acesso a alimento. Evite iniciar combate sob a proteção rival quando pode ameaçar outra fonte. Sofá podem alcançar coletores isolados ou um Ovoo acessível, mas não são resposta universal aos montados da Horda. Reúna cerco com escolta antes de atacar; não retire os Donso da base sem verificar a próxima onda. Em equipe, comunique a saída dos lotes e coordene a retaguarda com o aliado. Em Imperial, sincronize eventual festival do Griot Bara com uma operação real. Reveja se o primeiro problema foi renda perdida, proteção insuficiente ou escolha de alvo."
+      ]
+    ],
+    "scout": [
+      [
+        "2–4 min",
+        "Ovoo, Tenda e estábulo",
+        "Reservar madeira e preparar Donso."
+      ],
+      [
+        "4–8 min",
+        "Khan, Torguuds e cavalaria",
+        "Proteger mina e ranchos; verificar escolta."
+      ],
+      [
+        "8–15+ min",
+        "Postos, lotes e apoio à distância",
+        "Escolher função de Farimba e objetivo territorial."
+      ]
+    ],
+    "opening": [
+      [
+        "0–4:30+",
+        "Pit Mine, casas e Mansa Quarry",
+        "Quartel cedo se pressão confirmada."
+      ],
+      [
+        "4–7",
+        "Donso locais, dardos conforme classe",
+        "Adiar gado se a defesa faltar."
+      ],
+      [
+        "7–12+",
+        "Castelos seguro ou crescimento protegido",
+        "Manter anticavalaria e ajustar retaguarda."
+      ]
+    ],
+    "responses": [
+      [
+        "Khan protegido",
+        "Donso e foco seletivo",
+        "Não insistir no líder."
+      ],
+      [
+        "Keshik e montados",
+        "Donso; Musofadi situacionais",
+        "Proteger dardos."
+      ],
+      [
+        "Kipchak",
+        "Dardos com proteção",
+        "Não perseguir sem saída."
+      ],
+      [
+        "Infantaria pesada",
+        "Musofadi",
+        "Não usar dardos como antipesados."
+      ],
+      [
+        "Postos fortificados",
+        "Cerco escoltado ou contorno",
+        "Manter defesa própria."
+      ]
+    ],
+    "exercise": [
+      "Observe um replay da Horda e registre o primeiro lote, guarda-costas e a posição que ameaça a Pit Mine.",
+      "Treine Donso protegendo dois acessos e dardos atrás da linha; registre o primeiro momento em que a retaguarda fica exposta.",
+      "Compare o investimento em gado antes e depois de uma defesa, anotando o momento de retorno e as tropas disponíveis."
+    ],
+    "quiz": [
+      "Khan e Torguuds ameaçam sua mina e há arqueiros montados atrás deles. Você tem Donso e lançadores de dardos. Qual ação?",
+      [
+        "Enviar dardos na frente para focar Khan.",
+        "Bloquear montados com Donso, proteger dardos para atacar apoio à distância e preservar os coletores.",
+        "Enviar todos os Donso para destruir o Ovoo rival."
+      ],
+      1,
+      "A composição funciona por camadas: anticavalaria impede contato, dardos ameaçam o apoio e a seleção de alvo depende da proteção do Khan."
+    ],
+    "refs": [
+      "maliOfficial",
+      "maliStats",
+      "maliGuide",
+      "maliFarimba",
+      "maliHorde",
+      "horde",
+      "patch"
+    ]
+  },
+  "Ordem do Dragão": {
+    "summary": "Use Musofadi disponíveis na Feudal para responder à infantaria dourada antes de Castelos. Faça o adversário dividir proteção com incursões seletivas e mantenha dardos, Donso e arqueiros em funções complementares.",
+    "stat": [
+      48.3,
+      5830,
+      "Ranqueadas 1v1, todos os elos; série 17.0; dados de 06/11/2026, período exato não informado",
+      "maliStats"
+    ],
+    "essential": [
+      "Meinwerk e quartéis podem sinalizar pressão; Aachen com mineração intensa pode indicar avanço.",
+      "Musofadi são antipesados, mas precisam chegar ao contato. Dardos removem apoio à distância; Donso protegem contra montados.",
+      "Farimba pode fortalecer a classe que falta. Não use contagem de tropas como medida única da vantagem."
+    ],
+    "sections": [
+      [
+        "1. O confronto em que a unidade exclusiva muda a era",
+        "Ordem do Dragão concentra atributos e custo em unidades douradas. [dragonOfficial] Ao contrário de civilizações que dependem de besteiros em Castelos para responder à infantaria pesada, Malianos podem produzir Musofadi na Feudal. [maliOfficial] Isso abre uma janela defensiva, mas não garante vitória: a baixa proteção dos Musofadi contra disparos exige apoio. Se o rival combina homens de armas com arqueiros, você precisa de dois tipos de dano e uma forma de impedir acesso à coleta. Não tente vencer apenas pela superioridade numérica. A meta inicial é proteger a mina e impedir que a força pesada chegue às casas e ranchos."
+      ],
+      [
+        "2. Scout decide se precisa de quartel antes do gado",
+        "A página específica apresenta duas rotas históricas, pressão de homens de armas dourados entre cinco e seis minutos e avanço rápido com Burgrave perto de 7:20. [maliDragon] Trate-as como janelas de observação, não horários garantidos. Se vê Meinwerk e quartéis, reserve alimento e madeira para produção e população. Se observa Aachen e mineração intensa sem escolta, Sofá podem ameaçar renda externa antes do avanço, desde que não abandonem a defesa própria. Use Mansa Quarry como base de treino e prepare pelo menos uma posição de retirada atrás do TC. Não gaste a reserva da primeira resposta em ranchos somente para seguir uma build econômica."
+      ],
+      [
+        "3. Como colocar Musofadi em contato",
+        "Musofadi são infantaria leve de combate corpo a corpo, voltada contra armadura e capaz de usar furtividade. [maliOfficial] Escolha um ângulo de acesso que não obrigue a unidade a atravessar toda a retaguarda inimiga. Use a habilidade conforme suas condições no cliente; não presuma invisibilidade permanente ou imunidade a disparos. Dardos podem pressionar arqueiros e besteiros, enquanto Donso impedem montados de alcançar o grupo. Se a Ordem usa lanceiros dourados, arqueiros comuns ajudam a limpar essa proteção e abrir espaço para Sofá. Um ataque mal coordenado pode perder os Musofadi antes que ataquem a classe para a qual foram produzidos."
+      ],
+      [
+        "4. O que medir na primeira batalha",
+        "Em vez de contar apenas soldados eliminados, registre quais unidades chegaram à frente e quais foram perdidas no caminho. Exemplo hipotético: oito Musofadi iniciam a aproximação e três morrem antes de atacar; apenas cinco cumprem a função antipesados nesse contato. Preservar essas três com uma proteção melhor pode valer mais que aumentar a produção sem corrigir a formação. O exemplo não mede dano real ou probabilidade de vitória. Recuar para trás da defesa e reunir reforços permite tentar outro ângulo. Se a proteção rival não permite acesso, use mobilidade de Sofá para ameaçar coleta vulnerável e forçar deslocamento, evitando a carga contra lanças."
+      ],
+      [
+        "5. Farimba ou Fulani: a necessidade específica",
+        "Farimba permite liberar uma de três variantes aprimoradas, com opções adicionais pagas. [maliFarimba] Mansa Musofadi é candidato para fortalecer a resposta a blindados; Mansa Javelineer atende outra necessidade, como grande apoio à distância. Não presuma que o marco produz uma tropa inteira gratuitamente. Se Burgrave adversário já gera pressão, prepare a produção antes de pagar a era. Se a defesa está estabilizada e o gargalo é alimento para reposição, Fulani pode ser opção. A renda passiva financia o plano somente quando a estrutura permanece funcional. Contra cavaleiros dourados, mantenha Donso e ajuste a quantidade de Musofadi pela possibilidade de contato."
+      ],
+      [
+        "6. Controle de posição e jogo longo",
+        "Se a Ordem investe em Regnitz, observe relíquias e rotas de escolta; se investe em Burgrave, procure os recursos que abastecem produção. Não ataque uma força dourada reunida apenas para tentar retirar uma unidade cara. Cerco pode remover a posição que protege uma mina; mantenha Donso e infantaria apropriada cobrindo equipamento. Em Imperial, festivais do Griot Bara podem favorecer produção ou operação de cerco nas condições indicadas no jogo. [maliGuide] Use o efeito durante a janela em que pode aproveitá-lo. Registre quando a primeira ameaça blindada apareceu, quando Musofadi entraram em contato e se os dardos conseguiram neutralizar a escolta."
+      ]
+    ],
+    "scout": [
+      [
+        "2–4 min",
+        "Meinwerk/Aachen, quartéis",
+        "Preparar quartel ou ameaça econômica."
+      ],
+      [
+        "5–8 min",
+        "Homens de armas, arqueiros, Burgrave",
+        "Musofadi e proteção; adiar gado se preciso."
+      ],
+      [
+        "8–12+ min",
+        "Cavalaria, besteiros, relíquias",
+        "Escolher variante de Farimba e posição."
+      ]
+    ],
+    "opening": [
+      [
+        "0–4:30+",
+        "Pit Mine, casas e Mansa Quarry",
+        "Reserva para quartel."
+      ],
+      [
+        "4–7",
+        "Musofadi e dardos/arqueiros conforme escolta",
+        "Donso se montados."
+      ],
+      [
+        "7–12+",
+        "Castelos seguro ou pressão Feudal",
+        "Farimba pela classe predominante."
+      ]
+    ],
+    "responses": [
+      [
+        "Homem de armas dourado",
+        "Musofadi protegidos",
+        "Não esperar besteiros inexistentes."
+      ],
+      [
+        "Arqueiro/besteiro dourado",
+        "Dardos e proteção",
+        "Não expor Musofadi."
+      ],
+      [
+        "Lanceiro dourado",
+        "Arqueiros e retirada de Sofá",
+        "Evitar carga."
+      ],
+      [
+        "Cavaleiro dourado",
+        "Donso e antipesados situacionais",
+        "Cobrir flancos."
+      ],
+      [
+        "Landsknecht",
+        "Alcance e formação espaçada",
+        "Evitar aglomerar leves."
+      ]
+    ],
+    "exercise": [
+      "Observe um replay de pressão Feudal dourada e anote a primeira escolta junto da infantaria pesada.",
+      "Treine duas aproximações de Musofadi: direta e protegida por dardos; registre quantas unidades chegam ao contato.",
+      "Teste a escolha de Farimba no cliente contra duas composições distintas e anote unidade desbloqueada, custo de recrutamento e função."
+    ],
+    "quiz": [
+      "A Ordem chega com homens de armas dourados e arqueiros. Você possui Musofadi e dardos. Qual plano?",
+      [
+        "Enviar Musofadi isoladamente contra toda força e guardar dardos na base.",
+        "Usar dardos protegidos contra arqueiros e coordenar o contato dos Musofadi com a frente pesada.",
+        "Esperar Castelos para treinar besteiros convencionais."
+      ],
+      1,
+      "O antipesado já está disponível na Feudal, mas a coordenação com a resposta à escolta é decisiva."
+    ],
+    "refs": [
+      "maliOfficial",
+      "maliStats",
+      "maliGuide",
+      "maliFarimba",
+      "maliDragon",
+      "dragonOfficial",
+      "patch"
+    ]
+  },
+  "Vikings": {
+    "summary": "Proteja a mina, as casas e o gado da infantaria precoce. Use arqueiros contra Bondi e Berserkers, Musofadi contra Hirdmen e dardos contra apoio à distância. Conteste bosques apenas com superioridade local e retirada.",
+    "stat": null,
+    "essential": [
+      "Explore quartel, Longhouse e Bondi antes de Feudal. Não coloque toda a infraestrutura em uma rota ameaçada.",
+      "Arqueiros contra infantaria leve; Musofadi contra Hirdmen; Donso se aparecer cavalaria. Dardos atendem apoio à distância.",
+      "Bosques Sagrados são objetivos específicos de reforço; preserve a economia e só dispute quando puder sustentar a posição."
+    ],
+    "sections": [
+      [
+        "1. Dois sistemas de crescimento com prazos diferentes",
+        "Vikings recrutam trabalhadores automaticamente dentro de sua capacidade e investem em Longhouses para ampliá-la. [vik] Malianos dependem de renda de minas e podem convertê-la em gado, além das filas normais de aldeões. A diferença cria um risco de ataque antes de o investimento econômico retornar. A página específica de confronto não apresenta percentual publicado; portanto, não atribuímos vantagem estatística ao par. [maliVik] Use a primeira passagem do scout para verificar o quartel, a saída de infantaria e a rota até a Pit Mine. Se o rival está perto, reserve madeira para defesa e casas antes de multiplicar ranchos."
+      ],
+      [
+        "2. Bondi atacam o plano de cavalaria",
+        "Bondi são infantaria anticavalaria. Se aparecem nas Trevas, Donso próprios podem participar da contenção quando necessário, mas não têm bônus especializado contra toda infantaria. Proteja a coleta e evite enviar ginetes ou Sofá contra a linha de lanças. Use Mansa Quarry em posição defensável e prepare arquearia para a Feudal. Arqueiros comuns podem ameaçar Bondi e Berserkers leves sem depender de lançamento especializado contra tropas à distância. Não trate lançadores de dardos como substitutos automáticos de arqueiros: sua especialização é outra. Se uma casa ameaça cair, confira população e prepare reposição em área segura."
+      ],
+      [
+        "3. Hirdmen e a primeira transição antipesados",
+        "Hirdmen são infantaria blindada. [vik] Musofadi podem responder à armadura ainda na Feudal; aproveite a disponibilidade, mas proteja a aproximação. Berserkers ameaçam tropas frágeis e podem chegar à retaguarda. Combine arqueiros contra leves, Musofadi contra pesados e posição que permita retirada. Se surgem Skåne Crossbowmen, use dardos para ameaçar esse apoio quando a rota é segura. Sofá podem pressionar madeira ou Longhouses expostas, mas não atravesse Bondi. Verifique o equilíbrio da força antes de sair: deixar todos os arqueiros atacando longe enquanto uma massa de leves chega à base pode perder o motor de ouro."
+      ],
+      [
+        "4. Gado como amortecedor, não aposta obrigatória",
+        "Se a primeira fonte de alimento fica ameaçada, o gado disponível pode servir de fonte para coleta ou de renda nos ranchos conforme a posição. [maliOfficial] Escolha a utilização conforme urgência. Em um modelo hipotético, um animal em rancho forneceria 25 alimento/min; mantê-lo ali por quatro minutos renderia 100, antes de bônus e interrupções. O valor não representa a taxa vigente: confira a interface. Compare o prazo de retorno com a necessidade imediata de tropas e a segurança do animal. Não concentre toda a alimentação passiva num local acessível à infantaria. Se perder um rancho, realoque a coleta e recupere população antes de financiar outra expansão."
+      ],
+      [
+        "5. Bosques Sagrados e a escolha de Castelos",
+        "Völur podem estabelecer Bosques Sagrados associados a relíquias e geração de Berserkers. [vik] Observe se a estrutura está acessível e qual escolta a protege. Se tem arqueiros e infantaria adequada, uma pressão seletiva pode impedir ou atrasar reforços; se encontra Bondi e Hirdmen em posição favorável, recue. Farimba pode liberar Mansa Musofadi para enfrentar pesados ou Mansa Javelineer se a retaguarda à distância se tornou o gargalo; consulte o custo de produção depois do desbloqueio. [maliFarimba] Fulani favorece um plano de gado com posição segura. Escolha pela necessidade observada e não avance durante uma pressão que já ameaça a mina."
+      ],
+      [
+        "6. Manter a vantagem após a primeira defesa",
+        "A infantaria Viking dispõe de mecanismos de recuperação e Sagas relacionadas a objetivos. [vik] Evite pequenas trocas que não negam recursos nem posição. Se surgem Jylland Knights, reintroduza Donso suficientes para proteger Musofadi e dardos. Em Imperial, combine cerco escoltado, frente antipesados e alcance; use Griot Bara quando o festival escolhido coincide com uma operação. Se o adversário recua, retome coleta e atualize visão em vez de perseguir indefinidamente. Revise o primeiro momento em que a composição Viking mudou: se continuou fazendo arqueiros contra Hirdmen ou dardos contra Bondi, a falha foi de leitura. Sem acesso à DLC, treine as funções contra classes equivalentes e observe partidas públicas sem chamar isso de validação do confronto."
+      ]
+    ],
+    "scout": [
+      [
+        "1–3 min",
+        "Longhouse, quartel e Bondi",
+        "Proteger mina, casas e coletores."
+      ],
+      [
+        "4–7 min",
+        "Berserkers, Hirdmen, Völur",
+        "Arqueiros ou Musofadi conforme classe."
+      ],
+      [
+        "7–15+ min",
+        "Bosques, Skåne e Jylland Knights",
+        "Ajustar dardos e Donso; escolher objetivo."
+      ]
+    ],
+    "opening": [
+      [
+        "0–4:30+",
+        "Pit Mine, casas, Mansa Quarry",
+        "Scout e proteção antes do gado."
+      ],
+      [
+        "4–7",
+        "Arqueiros contra leves; Musofadi contra pesados",
+        "Evitar carga contra Bondi."
+      ],
+      [
+        "7–12+",
+        "Farimba ou Fulani com defesa",
+        "Contestar bosques acessíveis."
+      ]
+    ],
+    "responses": [
+      [
+        "Bondi",
+        "Arqueiros e proteção local",
+        "Não carregar com Sofá."
+      ],
+      [
+        "Berserker",
+        "Alcance e contenção",
+        "Proteger Musofadi/dardos."
+      ],
+      [
+        "Hirdman",
+        "Musofadi com apoio",
+        "Não depender de arco comum."
+      ],
+      [
+        "Skåne Crossbowmen",
+        "Dardos protegidos",
+        "Não expor retaguarda."
+      ],
+      [
+        "Jylland Knight",
+        "Donso",
+        "Não retirar anticavalaria."
+      ],
+      [
+        "Bosque Sagrado",
+        "Negar se acessível ou contornar",
+        "Preservar a economia."
+      ]
+    ],
+    "exercise": [
+      "Observe um replay Viking e registre Bondi inicial, Hirdmen, bosque e a mudança de classe.",
+      "Treine defesa Feudal da mina contra infantaria leve e depois pesada; registre o tempo de troca da produção.",
+      "Compare investimento econômico protegido com uma escolha militar de Farimba após pressão; registre quais unidades chegam efetivamente ao combate."
+    ],
+    "quiz": [
+      "Você defendeu Bondi com arqueiros, mas aparecem Hirdmen e Skåne Crossbowmen. Qual ajuste?",
+      [
+        "Treinar somente mais arqueiros para todas as classes.",
+        "Adicionar Musofadi contra Hirdmen e dardos contra Skåne, protegendo a aproximação.",
+        "Produzir apenas Sofá e carregar contra os Bondi restantes."
+      ],
+      1,
+      "A composição precisa de dano antipesados e antiunidades à distância, sem abandonar a proteção contra a escolta."
+    ],
+    "refs": [
+      "maliOfficial",
+      "maliStats",
+      "maliGuide",
+      "maliFarimba",
+      "maliVik",
+      "vik",
+      "patch"
+    ]
+  }
+});

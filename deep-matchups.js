@@ -4787,3 +4787,779 @@ Object.assign(matchupDeepGuides,{
     }
   }
 });
+
+/* Revisão 07: Mongóis × seis adversários, consulta 30/11/2026. */
+Object.assign(matchupDeepSources,{
+  "mongolStats": [
+    "Layla Coach: Mongóis, dados de 06/11/2026",
+    "https://www.laylacoach.com/civs/mongols"
+  ],
+  "mongolGuide": [
+    "Layla Coach: guia mongol, atualizado em 13/11/2026",
+    "https://www.laylacoach.com/learn/civs/how-to-play-mongols"
+  ],
+  "mongolTree": [
+    "AoE4 World: árvore tecnológica dos Mongóis",
+    "https://www.aoe4world.com/explorer/civs/mongols/"
+  ],
+  "mongolAbb": [
+    "Layla Coach: Mongóis × Abássidas",
+    "https://www.laylacoach.com/counters/mongols-vs-abbasid-dynasty"
+  ],
+  "mongolMac": [
+    "Layla Coach: Mongóis × Macedônicos",
+    "https://www.laylacoach.com/counters/mongols-vs-macedonian-dynasty"
+  ],
+  "mongolHorde": [
+    "Layla Coach: Mongóis × Horda Dourada, referência 16.2.10884",
+    "https://www.laylacoach.com/counters/mongols-vs-golden-horde"
+  ],
+  "mongolDragon": [
+    "Layla Coach: Mongóis × Ordem do Dragão",
+    "https://www.laylacoach.com/counters/mongols-vs-order-of-the-dragon"
+  ],
+  "mongolVik": [
+    "Layla Coach: Mongóis × Vikings, sem taxa comparável",
+    "https://www.laylacoach.com/counters/mongols-vs-vikings"
+  ],
+  "mongolPatch": [
+    "Notas oficiais 17.0.12260 e hotfix 17.0.12303",
+    "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0"
+  ]
+});
+Object.assign(matchupDeepGuides,{
+  "Mongóis": {
+    "Dinastia Abássida": {
+      "summary": "Use pressão precoce e produção dupla para atrasar a expansão; mude de cavalaria para infantaria e alcance quando os camelos anularem a primeira composição.",
+      "stat": [
+        47,
+        3296,
+        "Dados gerais Mongóis atualizados em 06/11/2026, série 17.0; período exato não informado",
+        "mongolStats"
+      ],
+      "essential": [
+        "Khan identifica ala, pedra e escolta; torre avançada somente com objetivo e saída.",
+        "Produza Keshiks para ameaçar coleta, não para duelar com camelos e lanças.",
+        "Se a expansão sobreviver, mantenha renda própria e prepare besteiros, infantaria e cerco."
+      ],
+      "sections": [
+        [
+          "1. O orçamento dos dois jogadores",
+          "A expansão abássida converte madeira e pedra em uma fila adicional de trabalhadores. O mongol converte pedra do Ovoo em produção dupla e tecnologias aprimoradas. A diferença cria uma oportunidade: enquanto o adversário reúne materiais de construção, você pode usar produção militar para pressionar a coleta. Mas gastar toda madeira com torres também sacrifica a sua própria expansão e produção. A reforma abássida de 16.2 alterou as alas e os níveis de Idade de Ouro; não suponha que toda abertura será Econômica. [abbPatch] Observe a produção militar antes de decidir pelo ataque."
+        ],
+        [
+          "2. Trevas: duas rotas de pressão",
+          "O guia mongol registra abertura de torre com quartel junto do Ovoo e uma alternativa de estábulo precoce. [mongolGuide] Para o treino, escolha somente uma. Com quartel, lanceiros protegem um construtor enquanto ele tenta negar uma mina importante. Com estábulo, ginetes podem ameaçar coletores isolados. Não construa ambos automaticamente: a reserva de madeira também sustenta Ger e marco. Use Khan para localizar a pedra e a possível construção de TC. Se a mina está sob proteção e a escolta chega antes de você, aborte a torre e financie Feudal. O ataque é uma opção, não uma condição de vitória."
+        ],
+        [
+          "3. Feudal: a janela de construção",
+          "A página específica recomenda investigar a expansão entre 4:50 e 6:00, sem garantia de que o rival use esse roteiro. [mongolAbb] Keshiks ameaçam trabalhadores e recuperam vida ao atacar, mas a recuperação não os torna imunes à especialização anticavalaria. [mongolTree] Se a construção está acessível, faça pressão com arqueiros protegidos e cavaleiros que possam retirar. Se já está defendida, procure frutas e madeira externas. Exemplo hipotético: cinco mineiros impedidos de coletar por 36 segundos, a 40 recursos/min cada, deixam de obter 120 recursos. Uma incursão preservada pode repetir o efeito; perder o grupo por essa pausa pode ser pior."
+        ],
+        [
+          "4. O ponto de abandonar a cavalaria pura",
+          "O rival pode usar camelo arqueiro para pressão móvel ou cavaleiro de camelo especializado em montados. [mongolAbb] Não confunda essas funções. Arqueiros podem disputar alcance com o apoio leve e lanceiros impedem acesso de montados à sua economia. Contra Ghulams e outros blindados, prepare besteiros em Castelos. Mantenha Keshiks existentes como ameaça a trabalhadores e reforços desprotegidos; não continue dobrando a fila apenas porque o Ovoo está cheio. Se a proteção adversária ocupa duas rotas, use Khan para confirmar uma terceira antes de dividir sua força."
+        ],
+        [
+          "5. A escolha de crescer",
+          "O roteiro comunitário de dois TCs alcança Feudal aos 4:50 e Castelos aos 10:00 sob condições próprias. [mongolGuide] Não é compatível automaticamente com uma torre cara e pressão prolongada. Quando sua primeira incursão falha, conte madeira, alimento e proteção antes de decidir. Silver Tree permite comércio em rota segura; Deer Stones melhora mobilidade e atende a pressão. Em Castelos, Steppe Redoubt favorece renda de ouro, enquanto Kurultai favorece combate próximo. Escolha a ferramenta que resolve a situação atual. Se o inimigo tem dois TCs fortificados, controle o alimento externo e financie uma composição capaz de sustentar a próxima disputa."
+        ],
+        [
+          "6. Encerramento por território",
+          "Construções próximas da Casa da Sabedoria contribuem para a rede abássida; destruir uma estrutura relevante e vulnerável pode reduzir benefícios. Não ataque uma casa protegida se a perda de tropas abre sua própria base. Em Castelos, leve besteiros e frente adequada, e prepare cerco quando houver escolta. Se pretende construir equipamento no campo, confira os requisitos de tecnologia e era. Na Imperial, mantenha produção de pedra e renda de alimento; pastos precisam de tempo para fornecer ovelhas. O objetivo final é controlar uma fonte de renda ou abrir passagem para uma condição de vitória, não deixar todo estoque em unidades sem alvo."
+        ]
+      ],
+      "scout": [
+        [
+          "1–3 min",
+          "Casa da Sabedoria, pedra, escolta",
+          "Torre ou incursão apenas se viável."
+        ],
+        [
+          "4–7 min",
+          "TC, camelos, lanças",
+          "Trocar alvo ou composição."
+        ],
+        [
+          "7–12+ min",
+          "Ghulams, expansão e alimento",
+          "Escolher Castelos e controle externo."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:50+",
+          "Ovoo; quartel ou estábulo; Deer Stones",
+          "Escolher uma rota e proteger coleta."
+        ],
+        [
+          "4–7",
+          "Keshiks e arqueiros conforme defesa",
+          "Não insistir em TC protegido."
+        ],
+        [
+          "7–12+",
+          "Expansão, comércio ou Castelos conforme scout",
+          "Preparar antipesados."
+        ]
+      ],
+      "responses": [
+        [
+          "Pedra exposta",
+          "Pressão com retirada",
+          "Não investir torre sem objetivo."
+        ],
+        [
+          "Lanças",
+          "Arqueiros; desvio de Keshiks",
+          "Evitar carga."
+        ],
+        [
+          "Camelo arqueiro",
+          "Alcance e visão",
+          "Não perseguir sem saída."
+        ],
+        [
+          "Cavaleiro de camelo/Ghulam",
+          "Besteiros e frente conforme classe",
+          "Evitar cavalaria pura."
+        ],
+        [
+          "Dois TCs protegidos",
+          "Controle de alimento e cerco escoltado",
+          "Não aceitar desgaste."
+        ]
+      ],
+      "exercise": [
+        "Observe replay abássida e identifique ala, primeira defesa e construção do TC.",
+        "Treine uma abertura de torre e outra de estábulo separadamente; registre atraso provocado e perdas próprias.",
+        "Mude a fila do Ovoo de cavalaria para apoio diante de camelos; registre a composição após dois minutos."
+      ],
+      "quiz": [
+        "O segundo TC abássida termina protegido por camelos e lanças. Você tem Keshiks e arqueiros. Qual plano?",
+        [
+          "Dobrar mais Keshiks e atacar o TC.",
+          "Preservar a força, pressionar renda externa acessível e preparar composição antipesados.",
+          "Mudar toda coleta para pedra."
+        ],
+        1,
+        "A defesa especializada reduz o valor da cavalaria frontal. O Ovoo deve financiar a próxima composição útil."
+      ],
+      "refs": [
+        "mongolStats",
+        "mongolGuide",
+        "mongolTree",
+        "mongolAbb",
+        "abbPatch",
+        "mongolPatch"
+      ]
+    },
+    "Dinastia Macedônica": {
+      "summary": "Use o Ovoo para responder às classes observadas, preserve mobilidade contra Guardas e campeões e evite disputar a zona de produção do Corno de Ouro.",
+      "stat": [
+        46.4,
+        5481,
+        "Dados gerais Mongóis atualizados em 06/11/2026, série 17.0; período exato não informado",
+        "mongolStats"
+      ],
+      "essential": [
+        "Scout identifica Hipódromo, Vinícola e Fortalezas; mantenha lanças locais.",
+        "Keshiks ameaçam coleta, mas Guardas blindadas exigem antipesados.",
+        "Escolha segundo TC ou Castelos conforme a ameaça; contorne o Corno de Ouro."
+      ],
+      "sections": [
+        [
+          "1. Duas fontes especiais de reforço",
+          "Macedônicos dispõem de prata, campeões e recrutamento varangiano; Mongóis usam pedra do Ovoo para dobrar produção. [mac] [mongolTree] O duelo não deve ser decidido apenas pela quantidade presente no campo. Uma reserva de pedra permite repor um grupo em determinado ciclo, enquanto o inimigo pode reunir reforços por sistemas próprios. Antes de atacar, confira quanto alimento e madeira continuam entrando. Não mande o Khan acompanhar todas as unidades até a base rival: mantenha visão de sua própria coleta, que não dispõe de muralhas convencionais para atrasar incursões."
+        ],
+        [
+          "2. Três sinais para o primeiro plano",
+          "Hipódromo indica potencial de campeões montados; Vinícola sugere investimento econômico; várias Fortalezas Varangianas apontam pressão de infantaria. O guia específico apresenta exemplos de Guardas perto de seis minutos e de montados perto de dez, mas são janelas indicativas. [mongolMac] Comece com Ovoo e Khan, preparando Deer Stones e produção conforme o sinal. Se há risco de cavalaria, deixe lanças próximas ao Ger e à madeira. Se o rival investe em economia, use ginetes ou Keshiks contra coleta exposta. Evite comprometer torre avançada se não consegue manter proteção no próprio Ovoo."
+        ],
+        [
+          "3. A reserva de pedra durante a primeira luta",
+          "A referência mongol informa produção de pedra de 100/min na Feudal. [mongolGuide] Em modelo simplificado, uma reserva hipotética de 150 e um gasto de 100 deixam 50; seriam necessários 30 segundos de renda constante para voltar a 100. Custos reais variam pela unidade; a conta não inclui tecnologias ou interrupções. Use esse raciocínio para não gastar toda a reserva em melhorias quando campeões podem chegar. Se a escola de produção apropriada está fora da influência, nem a reserva resolve: posicione estruturas e verifique a opção de produção dupla."
+        ],
+        [
+          "4. Guarda Varangiana e campeões exigem funções diferentes",
+          "Contra Guardas blindadas, arqueiros comuns devem procurar apoio leve e trabalhadores, não insistir em dano ineficiente. Keshiks podem ameaçar fontes externas, mas lanças varangianas limitam a aproximação. Contra campeões montados, use lanceiros para defender, sem perseguir com toda a linha. Se aparecem ambas as classes, prepare Castelos e besteiros quando houver defesa suficiente. O guia sugere expansão com dois TCs como uma alternativa ao combate prematuro. [mongolMac] Isso depende de madeira e segurança; não inicie a construção enquanto a primeira onda pode destruir o Ovoo ou impedir alimentação."
+        ],
+        [
+          "5. Castelos: Kurultai ou Redoubt",
+          "Kurultai apoia a força reunida próximo dele; Steppe Redoubt favorece renda de ouro depositado. [mongolStats] Se precisa sustentar uma passagem onde há luta, avalie o primeiro; se o inimigo domina centro e você possui mina protegida, o segundo pode financiar besteiros e cerco. Não construa o Kurultai para atacar diretamente o Corno de Ouro sem superioridade. Procure relíquias e fontes de alimento fora da posição. Proteja shamans com visão e escolta. Se Riddari e besteiros aparecem juntos, mantenha lanças, antipesados e uma forma de ameaçar a retaguarda, em vez de apenas mais cavaleiros."
+        ],
+        [
+          "6. Recuperar a iniciativa sem paredes",
+          "Aproveite a mobilidade dos edifícios para reduzir distância de coleta quando a área é segura, não para ficar empacotando infraestrutura sob ataque. Pastos próximos de proteção sustentam alimento enquanto a cavalaria ameaça outra direção. Na Imperial, use cerco escoltado e reserve pedra para produção ou tecnologias realmente usadas. Se uma troca é ruim, retire Khan e sobreviventes, reúna o próximo grupo e procure outra fonte de renda. Em equipe, combine mobilidade com a defesa do aliado; não trate a proximidade de sua base como garantia de que ele cobrirá toda rota. Registre se a primeira falha foi de composição, gasto de pedra ou visão."
+        ]
+      ],
+      "scout": [
+        [
+          "2–5 min",
+          "Hipódromo, Vinícola, Fortalezas",
+          "Escolher defesa ou pressão."
+        ],
+        [
+          "5–8 min",
+          "Guardas e campeões",
+          "Lanças, contenção e transição."
+        ],
+        [
+          "8–13+ min",
+          "Corno de Ouro e Riddari",
+          "Controlar outro território."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:50+",
+          "Ovoo, Deer Stones, reserva de defesa",
+          "Khan explora produção."
+        ],
+        [
+          "4–7",
+          "Lanças/arqueiros; Keshik seletivo",
+          "Não gastar toda pedra em melhorias."
+        ],
+        [
+          "7–12+",
+          "TC protegido ou Castelos",
+          "Besteiros e frente."
+        ]
+      ],
+      "responses": [
+        [
+          "Campeões",
+          "Lanças e proteção local",
+          "Não perseguir."
+        ],
+        [
+          "Guarda",
+          "Besteiros e contenção",
+          "Evitar dano comum exclusivo."
+        ],
+        [
+          "Lanças varangianas",
+          "Arqueiros e desvio",
+          "Não carregar."
+        ],
+        [
+          "Riddari e besteiros",
+          "Anticavalaria, antipesados, apoio",
+          "Proteger retaguarda."
+        ],
+        [
+          "Corno de Ouro",
+          "Contorno e cerco protegido",
+          "Não lutar junto do marco."
+        ]
+      ],
+      "exercise": [
+        "Observe um replay de Hipódromo e outro de Fortalezas, anotando o primeiro sinal e a primeira classe.",
+        "Simule reserva de pedra para duas filas em treino; registre quando uma tecnologia atrasaria defesa.",
+        "Treine Castelos com besteiros e lanças protegendo Ovoo, sem abandonar a caça."
+      ],
+      "quiz": [
+        "O inimigo produz Guardas e você tem pedra suficiente para dobrar Keshiks ou guardar para a próxima defesa. A escolta inimiga tem lanças. O que fazer?",
+        [
+          "Dobrar Keshiks e carregar.",
+          "Preservar montados, preparar defesa e antipesados quando disponíveis; reservar pedra para unidades úteis.",
+          "Empacotar todos os edifícios e parar de produzir."
+        ],
+        1,
+        "A produção dupla aumenta quantidade, não corrige classe inadequada."
+      ],
+      "refs": [
+        "mongolStats",
+        "mongolGuide",
+        "mongolTree",
+        "mongolMac",
+        "mac",
+        "mongolPatch"
+      ]
+    },
+    "Mongóis": {
+      "summary": "No espelho, domine informação, reserva de pedra e proteção do Ovoo. Escolha produção de acordo com o rival e não deixe uma incursão abrir a própria economia.",
+      "stat": null,
+      "essential": [
+        "Khan procura localização de TC, Ovoo, quartel e estábulo; prepare rota de retirada.",
+        "Compare reserva de pedra e próxima fila; não compre aprimoramentos automaticamente.",
+        "Lanças e arqueiros contra mobilidade; segundo TC ou comércio apenas com proteção."
+      ],
+      "sections": [
+        [
+          "1. O espelho não é uma corrida de Keshiks",
+          "Ambos não precisam de casas, podem mover edifícios e dispõem de produção dupla. [mongolTree] Nenhum tem automaticamente superioridade tecnológica na primeira luta. A diferença vem de quem observa a produção inimiga, usa pedra no momento adequado e mantém trabalhadores coletando enquanto comanda o Khan. Se um jogador constrói quartel e o outro estábulo, a primeira troca pode depender do terreno e das unidades presentes, não do número de estruturas. Para aprender, faça o primeiro reconhecimento antes de comprometer todos os recursos. Se perdeu o Khan, preserve a próxima fonte de visão e não tente compensar a perda com uma incursão cega."
+        ],
+        [
+          "2. Ataque e defesa de torre",
+          "O quartel próximo do Ovoo e um aldeão em deslocamento podem sinalizar torre precoce; o estábulo inicial aponta possibilidade de ginetes. [mongolStats] Se o rival vem à sua mina, veja escolta antes de tentar negar construção. Como não há muralhas convencionais, prepare proteção local e uma segunda fonte de ouro. Se você avança com construtor, não deixe o próprio Ovoo exposto. Uma torre pode forçar realocação, mas o rival pode mover um Ger e continuar coletando em outro local. Reavalie o alvo assim que a coleta muda. Não gaste sucessivamente em postos que já não negam recurso relevante."
+        ],
+        [
+          "3. A reserva de pedra decide o próximo contato",
+          "A referência informa renda de 70 pedra/min nas Trevas e 100 na Feudal; a produção dupla disputa essa renda com tecnologias aprimoradas. [mongolGuide] Imagine dois jogadores na Feudal, ambos com 200 pedra e uma despesa hipotética de 150 para melhoria. Um compra agora e fica com 50; o outro reserva 200 para lotes. Se o primeiro precisa de 100 para um lote hipotético, faltam 50 e a renda idealizada leva 30 segundos. Não são custos de unidades reais. A lição é observar o prazo até a defesa e não confundir melhoria futura com força presente. Verifique na interface o custo exato e o tempo de ciclo."
+        ],
+        [
+          "4. Keshik, Mangudai e a linha de proteção",
+          "Se o rival produz Keshiks, use lanceiros protegendo coleta e retaguarda. Se usa Mangudai, arqueiros e visão podem negar aproximações, enquanto lanças perseguindo montados pelo mapa costumam perder função. Keshiks recuperam vida ao atacar e Mangudai disparam em movimento. [mongolTree] A força que deseja evitar a luta pode tentar separar suas tropas; não mova todo grupo atrás dela. Khan pode usar flechas de sinal no momento em que a força realmente recebe benefício. Treine grupos de controle distintos para Khan, incursão e defesa. Mantenha os trabalhadores não ameaçados coletando."
+        ],
+        [
+          "5. Espelho de expansão e comércio",
+          "O roteiro de segundo TC publicado mira Feudal aos 4:50; é uma referência condicionada à segurança. [mongolGuide] Se ambos expandem, compare ociosidade das filas e renda, não apenas número de TCs. Silver Tree pode financiar crescimento comercial, mas a rota pode ser cortada por cavalaria. Se percebe mercado e comerciantes, procure o trecho exposto, sem atacar sob postos. Se sua rota está ameaçada, reduza temporariamente o investimento e produza proteção. Não escolha expansão por imitação: se o rival já tem força de incursão, madeira para produção e pastos pode ser prioridade."
+        ],
+        [
+          "6. Meio de jogo e vantagem de posição",
+          "Kurultai favorece combate perto do marco; Redoubt fortalece renda de ouro. [mongolStats] No espelho, evitar a área de suporte do rival enquanto luta perto da sua pode ser mais importante que uma unidade a mais. Dispute a fonte de pedra seguinte e relíquias com escolta; verifique a posição do Ovoo, sem assumir que pode construir dois ativos como a Horda Dourada. Em Imperial, compare White Stupa e Khaganate Palace conforme necessidade de pedra e reforços. Se o oponente empacota edifícios para fugir, escolha se ocupar a área vale mais que perseguir. Reveja o replay e registre a primeira oportunidade perdida de mudar alvo, fila ou rota."
+        ]
+      ],
+      "scout": [
+        [
+          "1–3 min",
+          "TC, Ovoo, quartel/estábulo",
+          "Ler torre ou ginetes."
+        ],
+        [
+          "4–7 min",
+          "Keshiks, Mangudai, estoque visível de unidades",
+          "Selecionar counters e preservar reserva."
+        ],
+        [
+          "7–12+ min",
+          "TC, comércio, marco",
+          "Atacar recurso vulnerável ou crescer."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:50+",
+          "Ovoo e Khan; Deer Stones conforme plano",
+          "Explorar produção antes de sair."
+        ],
+        [
+          "4–7",
+          "Lanças/arqueiros e incursão pequena",
+          "Guardar pedra conforme ameaça."
+        ],
+        [
+          "7–12+",
+          "Expansão protegida ou Castelos",
+          "Controlar comércio e fonte de pedra."
+        ]
+      ],
+      "responses": [
+        [
+          "Torre precoce",
+          "Negar se seguro ou mover coleta",
+          "Não sacrificar trabalhadores."
+        ],
+        [
+          "Keshik",
+          "Lanças e besteiros em Castelos",
+          "Evitar duelo sem apoio."
+        ],
+        [
+          "Mangudai",
+          "Arqueiros e visão local",
+          "Não perseguir com lanças."
+        ],
+        [
+          "Silver Tree",
+          "Incursão seletiva na rota",
+          "Manter defesa própria."
+        ],
+        [
+          "Kurultai",
+          "Contorno ou combate com vantagem local",
+          "Não lutar na aura rival."
+        ]
+      ],
+      "exercise": [
+        "Jogue dois espelhos: abertura de quartel e de estábulo. Registre o primeiro sinal que justifica mudar.",
+        "Registre pedra a cada minuto até 6:00 e explique cada gasto, comparando unidades úteis produzidas.",
+        "Em treino de comércio, defenda uma rota enquanto pressiona a rival; registre quando abortar a incursão."
+      ],
+      "quiz": [
+        "Você está reunindo pedra para tecnologia aprimorada, mas vê Keshiks saindo em direção ao seu Ovoo, sem lanças suficientes. Qual decisão?",
+        [
+          "Comprar tecnologia porque o espelho exige vantagem de melhorias.",
+          "Priorizar defesa imediata e reserva para produção útil, depois reavaliar a tecnologia.",
+          "Enviar Khan sozinho para interceptar."
+        ],
+        1,
+        "O espelho recompensa a utilização da pedra antes da ameaça, não o número de melhorias compradas."
+      ],
+      "refs": [
+        "mongolStats",
+        "mongolGuide",
+        "mongolTree",
+        "mongolPatch"
+      ]
+    },
+    "Horda Dourada": {
+      "summary": "Explore a janela precoce sobre infraestrutura de pedra quando segura, mas preserve seu único sistema de Ovoo. Prepare anticavalaria em camadas contra Khan e escolta, e cerco contra postos.",
+      "stat": [
+        45.8,
+        4012,
+        "Dados gerais Mongóis atualizados em 06/11/2026, série 17.0; período exato não informado",
+        "mongolStats"
+      ],
+      "essential": [
+        "Quartel nas Trevas pode ameaçar Ovoo rival; nunca deixe a própria fonte indefesa.",
+        "Torguuds alteram seleção de alvo; lanças defendem coleta e besteiros complementam Castelos.",
+        "Não confunda produção dupla mongol com recrutamento em lotes da Horda."
+      ],
+      "sections": [
+        [
+          "1. A diferença estrutural entre as variantes",
+          "A Horda Dourada evolui pela Tenda, espalha éditos a postos fortificados e utiliza grupos de recrutamento; Mongóis têm marcos tradicionais e pedra do Ovoo para dobrar produção. [horde] [mongolTree] O ataque que destrói sua própria fonte de pedra enquanto ameaça uma fonte adversária pode ser uma troca ruim. Por isso, use Khan para verificar saída e retorno antes de comprometer lanceiros. O guia de confronto recomenda pressão precoce à pedra e ouro da Horda. [mongolHorde] Trate isso como variante de abertura, não como ataque obrigatório em todo mapa."
+        ],
+        [
+          "2. Pressão de lanceiros nas Trevas",
+          "Se o Ovoo adversário está longe do TC e sem escolta, um grupo de lanceiros produzido perto do seu Ovoo pode obrigar defesa e atraso. Se o caminho é longo e a Horda já possui quartel ou montados, recue. Não adicione torre automaticamente: considere a madeira que deixará de financiar Ger, pastos e produção. Mantenha visão do próprio Ovoo, pois não conta com uma rede de paredes. Se o rival investe em segundo Ovoo, avalie a possibilidade de negar a construção, mas não retire todos os defensores enquanto o Khan adversário ameaça madeira ou alimento."
+        ],
+        [
+          "3. Dois líderes, funções distintas",
+          "Seu Khan é explorador e suporte; o da Horda pode operar com Torguuds que recebem dano destinado ao líder. [horde] A sugestão de focá-lo deve depender da escolta, não ser uma ordem automática. Quando a força rival chega, bloqueie aproximações de montados com lanças e proteja coletores. Use flecha de sinal quando o grupo beneficiado realmente entra em combate ou retira. Se o adversário divide tropas, retire trabalhadores ameaçados e mantenha os outros coletando. Keshik pode ameaçar economia isolada, mas não substitui anticavalaria. Se precisa de arqueiros contra apoio leve, altere a fila de produção."
+        ],
+        [
+          "4. Produção gradual contra ondas",
+          "A página específica, baseada em 16.2.10884, descreve picos entre Castelos e os minutos 13–18. [mongolHorde] Não são horários garantidos em 17.0. Observe a Tenda, novas estruturas e saída dos grupos. Num modelo hipotético, dois lotes próprios de duas unidades separados por 30 segundos entregam quatro unidades no minuto; um grupo adversário de quatro também tem média de quatro/min, mas pode concentrar força em outro instante. Não é simulação dos ciclos reais. Use o tempo entre ondas para reunir sua retaguarda, repor defesa e renovar visão, não para concluir que o mapa está livre."
+        ],
+        [
+          "5. Castelos: antipesados e apoio",
+          "Lanceiros e besteiros são a base de resposta a montados pesados. Keshiks podem pressionar apoio leve e coleta quando não há lanças bloqueando. Se a Horda transita para infantaria blindada, aumente a função antipesados; contra Kipchaks, mantenha alcance e proteção sem abandonar anticavalaria. Kurultai pode ajudar a manter uma posição de combate, mas seu marco deve proteger um objetivo que consegue reforçar. Redoubt financia ouro quando tem mineração segura. [mongolStats] Se não consegue sustentar o avanço, use pedra e recursos pagos para defesa antes de comprometer a reserva."
+        ],
+        [
+          "6. Remover a rede territorial",
+          "Postos fortificados estendem benefícios dos éditos. [horde] Identifique qual posto limita o acesso a recursos ou comércio. Se a força inimiga está reunida ali, pressione outra região e use visão para não ser cercado. Em Imperial, preserve fontes de pedra e cerco escoltado; a White Stupa pode apoiar produção dupla, conforme requisitos e versão. Não deixe um trabuquete sem lanças se montados podem chegar. Em equipe, combine pressão móvel com aliados que protegem o equipamento. Em FFA, não gaste todas as tropas para destruir um posto sem ganho territorial. Depois de cada luta, confira a próxima fonte de alimento e a reserva do Ovoo."
+        ]
+      ],
+      "scout": [
+        [
+          "1–3 min",
+          "Ovoo, Tenda e escolta",
+          "Avaliar pressão precoce."
+        ],
+        [
+          "4–8 min",
+          "Khan, Torguuds, novos Ovoos",
+          "Lanças locais e seleção de alvo."
+        ],
+        [
+          "8–15+ min",
+          "Postos, lotes e Kipchak",
+          "Preparar antipesados e escolta."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:50+",
+          "Ovoo; quartel cedo se objetivo seguro",
+          "Não expor própria pedra."
+        ],
+        [
+          "4–7",
+          "Deer Stones e lanças; apoio conforme classe",
+          "Não duelar com escolta montada."
+        ],
+        [
+          "7–12+",
+          "Castelos protegido ou economia",
+          "Besteiros, cerco e proteção."
+        ]
+      ],
+      "responses": [
+        [
+          "Ovoo vulnerável",
+          "Pressão de lanceiros com retirada",
+          "Não atacar sob escolta."
+        ],
+        [
+          "Khan protegido",
+          "Bloqueio de lanças e foco seletivo",
+          "Não insistir no líder."
+        ],
+        [
+          "Montados pesados",
+          "Lanças e besteiros",
+          "Não usar só Keshiks."
+        ],
+        [
+          "Kipchak",
+          "Alcance e mobilidade adequada",
+          "Cobrir flancos."
+        ],
+        [
+          "Postos",
+          "Contornar ou cerco escoltado",
+          "Evitar posição favorecida."
+        ]
+      ],
+      "exercise": [
+        "Observe replay Horda, anote primeiro Ovoo, grupo do Khan e próximo lote.",
+        "Treine um ataque precoce à pedra e repita mantendo proteção local; compare perdas e ociosidade.",
+        "Pratique remover uma posição fortificada com cerco e anticavalaria, sem perseguir líder."
+      ],
+      "quiz": [
+        "Você pode atacar um segundo Ovoo em construção, mas o Khan com Torguuds está indo para sua madeira. Qual resposta?",
+        [
+          "Enviar todos os lanceiros ao Ovoo.",
+          "Proteger coleta, verificar retirada e só pressionar se houver força suficiente nos dois locais.",
+          "Focar o Khan com Keshiks sem verificar escolta."
+        ],
+        1,
+        "Negar pedra só é útil se o próprio fluxo de renda e produção permanecer ativo."
+      ],
+      "refs": [
+        "mongolStats",
+        "mongolGuide",
+        "mongolTree",
+        "mongolHorde",
+        "horde",
+        "mongolPatch"
+      ]
+    },
+    "Ordem do Dragão": {
+      "summary": "Evite combate frontal contra elite; use mobilidade e pressão econômica, reservando pedra e ouro para antipesados em Castelos.",
+      "stat": [
+        45.6,
+        6826,
+        "Dados gerais Mongóis atualizados em 06/11/2026, série 17.0; período exato não informado",
+        "mongolStats"
+      ],
+      "essential": [
+        "Scout identifica Meinwerk e quartéis ou Aachen e avanço.",
+        "Keshiks atacam coleta vulnerável; arqueiros comuns combatem leves, não toda armadura.",
+        "Prepare besteiros com frente e preserve Ovoo; cerco antipessoal é complemento."
+      ],
+      "sections": [
+        [
+          "1. Quantidade e custo não são equivalentes",
+          "Ordem do Dragão tem unidades douradas mais caras e resistentes que as equivalentes convencionais. [dragon] O mongol pode criar grupos por produção dupla, mas dois soldados sem counter adequado não garantem superioridade sobre uma unidade de elite. Antes de uma luta, avalie classe, armadura, escolta e retirada. A fonte específica recomenda evitar trocas iguais e explorar distância e incursões. [mongolDragon] A melhor aplicação para a mobilidade é ameaçar um recurso que a frente pesada não consegue defender sem se deslocar, enquanto seu Ovoo continua produzindo. Não transforme a ausência de muralhas em convite para contra-ataques."
+        ],
+        [
+          "2. A decisão de investir nas Trevas",
+          "Se encontra ouro exposto e nenhuma força de defesa, a abertura de estábulo permite ameaçar mineração; torre avançada pode servir a esse objetivo quando há acesso. Se a Ordem abre Meinwerk e prepara quartéis, verifique se a pressão pode chegar à sua economia antes de gastar em construção avançada. A página específica cita homens de armas dourados perto de cinco a seis minutos e Burgrave perto de 7:20 como exemplos de rotas diferentes. [mongolDragon] Use esses minutos para observar novamente, não para presumir que o rival está executando exatamente uma build."
+        ],
+        [
+          "3. Feudal: ganhar tempo sem paredes",
+          "Homens de armas dourados são blindados. Arqueiros comuns podem remover apoio leve, mas seu dano não deve ser a única resposta à frente. Use Keshiks para pressionar coletores isolados e não carregar contra lanças douradas. Se a força adversária ameaça seu Ovoo, reorganize defesa e retire coletores quando necessário. Empacotar um Ger pode salvar a estrutura e facilitar realocação, mas interrompe sua função durante o deslocamento. Pastos e coleta alternativa próximos de TC reduzem a exposição. Se você está perto de Castelos, avalie primeiro a sobrevivência durante a construção; um marco não cria besteiros instantaneamente."
+        ],
+        [
+          "4. Pedra para a unidade certa",
+          "No modelo de 100 pedra/min em Feudal, se você economiza dois minutos sem gastos, acumula 200 pedra além do estoque inicial, se o Ovoo permanece ativo. [mongolGuide] Isso não indica quantos soldados poderá produzir, pois os custos de lotes variam. Planeje uma arquearia na influência para aproveitar antipesados quando disponíveis e preserve recursos normais para produção paralela. Não compre tecnologia aprimorada de cavalaria apenas porque tem reserva se precisa mudar de classe. Se a proteção imediata exige tropas pagas, não espere a pedra chegar ao valor ideal. O atraso de uma melhoria é reversível; a perda de toda a coleta pode não ser."
+        ],
+        [
+          "5. Castelos: composição e posição",
+          "Besteiros têm a função especializada contra blindados; lanceiros protegem de cavalaria dourada. Se o adversário possui arqueiros ou besteiros dourados, procure alcance ou acesso móvel à retaguarda sem atravessar lanças. Manganelas podem punir agrupamentos de alvos adequados, mas não são substitutas de antipesados. [mongolDragon] Kurultai favorece combate de posição com tropas próximas; Redoubt oferece renda de ouro. Escolha pelo objetivo: defender a região de coleta, financiar resposta ou contestar recursos. Se Regnitz rival indica relíquias, envie shamans escoltados; não comprometa o único grupo de defesa para pegar uma relíquia distante."
+        ],
+        [
+          "6. Desgaste seletivo e vitória",
+          "A Ordem pode reunir uma frente de grande valor numa única região. Use Khan para confirmar onde está e procure alimento ou ouro externo. Não mande cavaleiros atacar sob defesa só porque as unidades rivais são lentas. Reúna besteiros e frente antes de sair, mantendo o Ovoo e os pontos de reunião protegidos. Em Imperial, escolha White Stupa se a reserva de pedra é gargalo de produção, ou avalie reforços do Khaganate Palace conforme a composição. [mongolStats] Use cerco escoltado para romper posições e mantenha alimento renovável. Em equipe, peça que a linha de frente aliada proteja sua retaguarda quando a força dourada tenta alcançar o cerco."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Meinwerk, Aachen, quartéis",
+          "Ler pressão ou avanço."
+        ],
+        [
+          "5–8 min",
+          "Homens de armas, Burgrave",
+          "Conter e preparar antipesados."
+        ],
+        [
+          "8–12+ min",
+          "Cavalaria, besteiros, relíquias",
+          "Ajustar produção e objetivo."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:50+",
+          "Ovoo e Deer Stones; defesa pronta",
+          "Não forçar torre contra quartéis."
+        ],
+        [
+          "4–7",
+          "Incursões seletivas e contenção",
+          "Preservar madeira e pedra."
+        ],
+        [
+          "7–12+",
+          "Castelos seguro, arquearia pronta",
+          "Besteiros e frente."
+        ]
+      ],
+      "responses": [
+        [
+          "Homem de armas dourado",
+          "Besteiros e contenção",
+          "Não insistir em arqueiros comuns."
+        ],
+        [
+          "Lanceiro dourado",
+          "Arqueiros e desvio",
+          "Evitar carga."
+        ],
+        [
+          "Cavaleiro dourado",
+          "Lanças e antipesados",
+          "Cobrir flancos."
+        ],
+        [
+          "Besteiros dourados",
+          "Acesso móvel se rota livre",
+          "Não atravessar lanças."
+        ],
+        [
+          "Burgrave",
+          "Pressão à renda e counters",
+          "Não aceitar desgaste automático."
+        ]
+      ],
+      "exercise": [
+        "Compare abertura Meinwerk e Fast Castle em replays públicos; marque quando o plano mongol mudaria.",
+        "Treine uma incursão com Keshiks sem lutar contra a linha pesada; registre retirada e renda preservada.",
+        "Pratique transição de produção dupla de cavalaria para besteiros e frente, anotando tempo da resposta."
+      ],
+      "quiz": [
+        "Você tem mais soldados que o rival, mas seus arqueiros causam pouco dano a homens de armas dourados. Qual ação?",
+        [
+          "Dobrar a produção de arqueiros até vencer por quantidade.",
+          "Conservar alcance para leves, preparar besteiros e proteção, pressionando outra região se seguro.",
+          "Enviar Khan para atacar a frente sozinho."
+        ],
+        1,
+        "A vantagem de produção deve financiar a classe de counter que falta."
+      ],
+      "refs": [
+        "mongolStats",
+        "mongolGuide",
+        "mongolTree",
+        "mongolDragon",
+        "dragon",
+        "mongolPatch"
+      ]
+    },
+    "Vikings": {
+      "summary": "Defenda Ovoo, Ger e pastos contra infantaria precoce, use alcance contra Bondi e Berserkers, e transite para antipesados contra Hirdmen. Conteste bosques sem expor a economia.",
+      "stat": null,
+      "essential": [
+        "Observe Longhouse, quartel e rota de Bondi antes da Feudal.",
+        "Não use cavaleiros contra lanças; arqueiros contra leves e besteiros contra Hirdmen.",
+        "Investigue Bosques Sagrados, escolha objetivos fora da proteção e reserve pedra para a composição adequada."
+      ],
+      "sections": [
+        [
+          "1. A vantagem de velocidade encontra uma defesa anticavalaria",
+          "Mongóis podem construir estábulo nas Trevas; Vikings têm Bondi que substituem lanceiros, Berserkers e Hirdmen como núcleo de infantaria. [mongolTree] [vik] Uma abertura de ginetes pode ameaçar recursos, mas não deve avançar de encontro a Bondi. O primeiro reconhecimento precisa localizar quartel e Longhouse e identificar por onde a infantaria pode alcançar o Ovoo. Sem muralhas convencionais, posicione defesa local e uma rota de retirada para os trabalhadores. A página de confronto consultada não oferece uma amostra percentual equivalente; este plano usa mecânicas documentadas e hipóteses autorais."
+        ],
+        [
+          "2. Trevas: proteger o motor de pedra",
+          "Se Bondi chegam cedo, evite insistir em coleta sob ataque ou tentar derrotá-los com ginetes. O Khan pode observar e ajudar a orientar retirada, mas não deve ficar preso entre infantaria e terreno. Se o Ovoo está ameaçado, reúna força adequada e considere o valor de salvar a estrutura comparado ao risco dos trabalhadores. Mover um Ger pode abrir outra fonte de coleta, mas exige tempo sem depósito. Se não consegue atacar o adversário com segurança, preserve madeira para a Feudal, arqueiros e pastos. A ausência de torre avançada não significa que a abertura fracassou."
+        ],
+        [
+          "3. Mangudai e arqueiros: qual resolve o problema?",
+          "Mangudai disparam em movimento e são úteis contra alvos lentos e desprotegidos. [mongolTree] Isso não os torna resposta universal. A página específica mostra exemplos de simulação em que arqueiros comuns e ginetes derrotam Mangudai em condições próprias do simulador. [mongolVik] Não extrapole para batalhas reais com micro, terreno e melhorias. Contra Bondi e Berserkers leves, arqueiros comuns podem ser alternativa com menor exigência de controle. Use Mangudai quando existe rota para atacar e recuar, sem expor o Ovoo. Hirdmen blindados exigem preparação para besteiros e proteção, não somente mais disparos comuns."
+        ],
+        [
+          "4. Pedra e a primeira mudança de classe",
+          "Imagine 100 pedra disponíveis e a possibilidade hipotética de pagar um lote adicional de montados ou reservar para uma próxima unidade de alcance. Se o scout vê uma massa de Bondi, comprar a opção montada pode aumentar o investimento numa classe inadequada. Confira os custos reais e escolha a fila conforme a ameaça. O guia mongol apresenta Feudal perto de 4:55 na rota de Keshiks; é uma referência, não motivo para ignorar infantaria precoce. [mongolStats] Se a defesa permite, avance para Castelos e prepare besteiros; mantenha alguns Keshiks para ameaçar madeira ou alimento fora da escolta."
+        ],
+        [
+          "5. Bosques Sagrados e controle de mapa",
+          "Völur podem estabelecer Bosques Sagrados sobre relíquias, criando uma posição de suporte e geração de Berserkers. [vik] Se o local está sendo ocupado sem defesa suficiente, use mobilidade para contestar; se há Bondi e Hirdmen protegendo, não entregue cavaleiros. Investigue onde o rival coleta madeira e alimento e se as Longhouses estão acessíveis. Kurultai pode favorecer combate em outra posição estratégica; Redoubt financia ouro para unidades especializadas. Não tente disputar simultaneamente todos os bosques. Escolha uma posição que mantenha rota de reforço e proteção de sua própria economia."
+        ],
+        [
+          "6. Castelos e Imperial: a ameaça pode mudar",
+          "Se o Viking passa a produzir Jylland Knights, aumente anticavalaria e antipesados conforme a escolta. Se mantém Hirdmen, preserve besteiros protegidos e arqueiros para leves. A página específica lista a transição de marco e lutas simuladas entre classes; use-a para conferir hipóteses, não como garantia. [mongolVik] Sagas e a recuperação da infantaria tornam arriscado aceitar pequenas trocas sem objetivo. Quando o adversário recua, reponha e retome coleta em vez de perseguir. Na Imperial, proteja cerco contra acesso da infantaria rápida e garanta pastos suficientes. Sem DLC, observe replay público e treine habilidades equivalentes em partidas disponíveis."
+        ]
+      ],
+      "scout": [
+        [
+          "1–3 min",
+          "Longhouse, quartel, Bondi",
+          "Proteger Ovoo e coleta."
+        ],
+        [
+          "4–7 min",
+          "Berserker, Hirdman, escolta",
+          "Alcance ou transição antipesados."
+        ],
+        [
+          "7–15+ min",
+          "Völur, bosques e montados",
+          "Escolher posição e atualizar counters."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:50+",
+          "Ovoo, Khan e defesa antecipada",
+          "Não enviar ginetes contra Bondi."
+        ],
+        [
+          "4–7",
+          "Arqueiros com proteção; incursão seletiva",
+          "Reservar pedra conforme classe."
+        ],
+        [
+          "7–12+",
+          "Castelos seguro",
+          "Besteiros e lanças quando necessário."
+        ]
+      ],
+      "responses": [
+        [
+          "Bondi",
+          "Arqueiros e posição",
+          "Evitar carga."
+        ],
+        [
+          "Berserker",
+          "Alcance e frente",
+          "Proteger retaguarda."
+        ],
+        [
+          "Hirdman",
+          "Besteiros e contenção",
+          "Não usar só Mangudai."
+        ],
+        [
+          "Bosque",
+          "Negar se seguro ou contornar",
+          "Não lutar em posição favorecida."
+        ],
+        [
+          "Jylland Knight",
+          "Lanças e besteiros",
+          "Atualizar defesa."
+        ]
+      ],
+      "exercise": [
+        "Observe replay Viking e registre primeiro Bondi, Hirdman e bosque; identifique a mudança de produção necessária.",
+        "Treine defesa de Ovoo e Ger contra infantaria precoce, mantendo aldeões ativos.",
+        "Compare arqueiros comuns e Mangudai em incursões de treino; registre perdas, atenção necessária e retirada."
+      ],
+      "quiz": [
+        "Você planejou produção de Mangudai, mas aparecem Hirdmen e Bondi protegendo uma relíquia. Qual plano?",
+        [
+          "Enviar todos os Mangudai ao bosque e continuar disparando contra Hirdmen.",
+          "Preservar mobilidade, preparar antipesados e escolher objetivo acessível, mantendo defesa local.",
+          "Fazer exclusivamente Keshiks para carregar contra Bondi."
+        ],
+        1,
+        "O alcance móvel não corrige a falta de dano especializado contra armadura e não elimina a proteção anticavalaria."
+      ],
+      "refs": [
+        "mongolStats",
+        "mongolGuide",
+        "mongolTree",
+        "mongolVik",
+        "vik",
+        "mongolPatch"
+      ]
+    }
+  }
+});

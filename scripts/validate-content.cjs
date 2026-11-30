@@ -2,7 +2,7 @@
 'use strict';
 function validate(read) {
   const errors=[], warnings=[], check=(ok,msg)=>{if(!ok)errors.push(msg)};
-  const baseline={lessons:20,civs:14,pairs:42};
+  const baseline={lessons:20,civs:14,pairs:48};
   const priorities=["Dinastia Abássida","Dinastia Macedônica","Mongóis","Horda Dourada","Ordem do Dragão","Vikings"];
   const load=(path,names)=>new Function(read(path)+"\nreturn {"+names.join(",")+"};")();
   const html=read("index.html");
@@ -77,7 +77,7 @@ function validate(read) {
     if(g.stat!==null)check(Array.isArray(g.stat)&&g.stat.length===4&&Number.isFinite(g.stat[0])&&g.stat[0]>=0&&g.stat[0]<=100&&Number.isInteger(g.stat[1])&&g.stat[1]>0&&isText(g.stat[2])&&g.refs.includes(g.stat[3]),ctx+": estatística inválida");
   }
   check(counts.pairs>=baseline.pairs,"Confrontos: regressão de cobertura");
-  for(const a of base.slice(0,7))check(priorities.every(b=>matchupDeepGuides[a]?.[b]),"Confrontos já revisados removidos: "+a);
+  for(const a of base.slice(0,8))check(priorities.every(b=>matchupDeepGuides[a]?.[b]),"Confrontos já revisados removidos: "+a);
   check(lab.villagerProjection(6,10,20,0)===36&&lab.villagerProjection(6,10,20,30)===27,"Modelo de aldeões: regressão");
   check(lab.tcBreakEven(700,20,40,50,100)===305&&lab.tcProjection(600,700,20,40,50,100).net===3600,"Modelo de TC: regressão");
   check(JSON.stringify(lab.budgetBalance([2,1,0,2],[40,40,40,40],[50,120,20,80]))===JSON.stringify([30,-80,-20,0]),"Modelo de fluxo: regressão");

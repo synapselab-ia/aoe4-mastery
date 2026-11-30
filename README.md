@@ -81,3 +81,11 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Correções documentais: reforma abássida na versão 16.2.10604 e reformulação da recompensa de caça Rus na versão 11.1.1201. Divergência entre fontes sobre o percentual de inspiração do prelado explicitamente assinalada.
 - Roteiros de abertura adaptados de referências comunitárias; exemplos matemáticos identificados como hipóteses. Não representam builds testadas pelo projeto.
 - Verificações realizadas: sintaxe, correspondência dos seis manuais com o catálogo, integridade das tabelas, questões e referências internas; chave de progresso preservada. Teste completo em navegador e validação no jogo continuam pendentes.
+
+## v0.6.5: primeira revisão de todas as civilizações base
+
+- Mongóis, Chineses, Sultanato de Déli e Malianos: 3.529 palavras adicionais de fundamentação, 17 referências adicionais, 12 missões e oito questões.
+- Total: 10/10 civilizações base aprofundadas (10/25 no catálogo), 9.518 palavras nos blocos teóricos, 46 referências, 30 missões e 20 questões.
+- Consulta documental em 30/11/2026: páginas oficiais, guias de novembro para série 17.0 e fichas indexadas do AoE4 World. Valores históricos, hipóteses e adaptações de builds estão assinalados. Alguns dados dinâmicos do Explorer não estavam integralmente acessíveis; confira atributos no cliente.
+- Verificações: sintaxe, cobertura das dez civilizações base, estrutura de tabelas e questões, referências internas e preservação do progresso. Não houve validação de builds em partida nem teste completo de navegador.
+- Próxima prioridade: aprofundar Dinastia Macedônica, Horda Dourada, Ordem do Dragão e Vikings, para completar os seis adversários prioritários antes de reconstruir os 60 matchups.

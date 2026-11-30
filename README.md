@@ -89,3 +89,12 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Consulta documental em 30/11/2026: páginas oficiais, guias de novembro para série 17.0 e fichas indexadas do AoE4 World. Valores históricos, hipóteses e adaptações de builds estão assinalados. Alguns dados dinâmicos do Explorer não estavam integralmente acessíveis; confira atributos no cliente.
 - Verificações: sintaxe, cobertura das dez civilizações base, estrutura de tabelas e questões, referências internas e preservação do progresso. Não houve validação de builds em partida nem teste completo de navegador.
 - Próxima prioridade: aprofundar Dinastia Macedônica, Horda Dourada, Ordem do Dragão e Vikings, para completar os seis adversários prioritários antes de reconstruir os 60 matchups.
+
+## v0.6.6: pesquisa dos seis adversários prioritários
+
+- Dinastia Macedônica, Horda Dourada, Ordem do Dragão e Vikings: 3.460 palavras adicionais de fundamentação, 14 referências, 12 missões e oito questões.
+- Total de manuais aprofundados: 14/25; 10/10 base e 6/6 adversários prioritários (duas civilizações coincidem). 12.978 palavras teóricas nos manuais, 60 referências catalogadas, 42 missões e 28 questões.
+- Documentação oficial de civilizações e expansão, notas 17.0 e guias comunitários consultados em 30/11/2026. Roteiros adaptados, estimativas e exemplos sinalizados. Uma inconsistência de recurso no custo do Keshik da Horda no guia comunitário foi excluída dos valores numéricos; confirme no cliente.
+- Missões para jogadores sem DLC usam observação de replays públicos ou treino de habilidades transferíveis; isso não equivale a teste do confronto real.
+- Verificação de sintaxe, cobertura do catálogo, tabelas, questões, referências internas e preservação da chave de progresso realizada. Não houve teste completo em navegador, builds testadas ou auditoria integral de conteúdo anterior.
+- Próxima prioridade: reconstruir os 60 confrontos direcionados em lotes com fontes específicas, condições de abertura, composição por fase, alternativas e exercícios.

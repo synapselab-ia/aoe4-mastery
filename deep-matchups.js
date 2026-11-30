@@ -1669,3 +1669,772 @@ Object.assign(matchupDeepGuides,{
     }
   }
 });
+
+/* Revisão 03: Sacro Império Romano × seis adversários, 30/11/2026. */
+Object.assign(matchupDeepSources,{
+  "hreOfficial": [
+    "World's Edge: Sacro Império Romano",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/holy-roman-empire/"
+  ],
+  "hreData": [
+    "Layla Coach: HRE, dados atualizados em 06/11/2026",
+    "https://www.laylacoach.com/civs/holy-roman-empire"
+  ],
+  "hreAbb": [
+    "Layla Coach: Abássidas, economia e aberturas",
+    "https://www.laylacoach.com/learn/civs/how-to-play-abbasid-dynasty"
+  ],
+  "hreMac": [
+    "Layla Coach: HRE contra Macedônicos",
+    "https://www.laylacoach.com/counters/holy-roman-empire-vs-macedonian-dynasty"
+  ],
+  "hreMon": [
+    "Layla Coach: HRE contra Mongóis",
+    "https://www.laylacoach.com/counters/holy-roman-empire-vs-mongols"
+  ],
+  "hreHorde": [
+    "Layla Coach: HRE contra Horda Dourada",
+    "https://www.laylacoach.com/counters/holy-roman-empire-vs-golden-horde"
+  ],
+  "hreDragon": [
+    "Layla Coach: HRE contra Ordem do Dragão",
+    "https://www.laylacoach.com/counters/holy-roman-empire-vs-order-of-the-dragon"
+  ]
+});
+Object.assign(matchupDeepGuides,{
+  "Sacro Império Romano": {
+    "Dinastia Abássida": {
+      "summary": "Use a economia inspirada para escolher entre pressão Feudal e Castelos com relíquias. Obrigue a expansão adversária a pagar defesa sem deixar sua própria renda vulnerável.",
+      "stat": [
+        53.6,
+        3763,
+        "Página geral HRE atualizada em 06/11/2026; período da amostra não informado",
+        "hreData"
+      ],
+      "essential": [
+        "Aachen em posição útil; scout procura pedra, ala e produção.",
+        "Pressione construtores com infantaria e apoio quando houver acesso; não entre sob dois TCs.",
+        "Regnitz se houver rotas de relíquias controláveis; Burgrave se houver renda para pressão militar."
+      ],
+      "sections": [
+        [
+          "1. Duas formas diferentes de crescer",
+          "Abássidas avançam por pesquisa na Casa da Sabedoria e podem investir em expansão enquanto os seus trabalhadores continuam coletando. O Sacro Império usa inspiração para elevar a produtividade e pode converter essa renda em infantaria ou Castelos. A reforma abássida tornou a Ala Administrativa e a Idade de Ouro de cinco níveis parte do planejamento. [abbPatch] Você não deve apostar tudo na previsão de dois TCs: investigue a escolha da ala e a produção. Se o inimigo investe em força militar, sua vantagem econômica depende de proteger os trabalhadores primeiro."
+        ],
+        [
+          "2. Escolher a posição de Aachen",
+          "Procure alimento, madeira e ouro que possam permanecer cobertos depois de as ovelhas acabarem. A inspiração foi elevada de 35% a 40% de velocidade de coleta pelas notas oficiais; deslocamento e ociosidade impedem tratar isso como aumento idêntico da renda líquida. [patch] Num exemplo hipotético de oito aldeões a 40 recursos/min, aplicar integralmente 40% elevaria a coleta de 320 a 448/min. O resultado real depende da tarefa. Se o adversário ameaça a mina coberta, retire apenas trabalhadores em risco e proteja o prelado. Não preserve a aura à custa de aldeões mortos."
+        ],
+        [
+          "3. A janela Feudal e a escolha de Meinwerk",
+          "Use a abertura de Aachen como rota principal para aprender. Ao identificar pedra e madeira abássidas, localize a possível expansão antes de comprometer a força. A alternativa Meinwerk com infantaria pesada pode pressionar cedo, mas exige orçamento de produção e não deve ser misturada ao avanço rápido sem um plano. Homens de armas protegem arqueiros de dano convencional; arqueiros ajudam contra lanças; lanças próprias defendem contra cavalaria. Se os construtores estão expostos, ameace-os. Se o TC termina protegido, retire e pressione alimento ou madeira externa. Não use uma força lenta para perseguir camelos arqueiros indefinidamente."
+        ],
+        [
+          "4. Regnitz ou Burgrave: a decisão que define Castelos",
+          "O guia do Sacro Império descreve Regnitz como rota que dobra a renda de ouro das relíquias guarnecidas e Burgrave como produção rápida de infantaria. [hreData] Confira o efeito no cliente. Regnitz não cria relíquias: prepare prelado, rota e escolta antes do avanço. Se o rival domina o centro, pode ser melhor tomar outro objetivo ou usar Burgrave para disputar posição. Burgrave não cria recursos: caso as filas estejam vazias, sua vantagem desaparece. Se o abássida ainda está investindo em crescimento e você possui defesa, o avanço pode ser uma oportunidade de negar renda futura. Se ele pressiona, financie defesa antes de pagar a era."
+        ],
+        [
+          "5. Responder a camelos e Ghulams",
+          "Camelo arqueiro é ameaça móvel à coleta; cavaleiro de camelo especializa-se contra montados. Ghulams são infantaria blindada. Não abandone toda infantaria porque viu um camelo, nem produza homens de armas indefinidamente contra antipesados. Use arqueiros para leves acessíveis, besteiros contra blindados e lanças quando montados ameaçam a retaguarda. Landsknechte podem atacar grupos no corpo a corpo, mas precisam de proteção para chegar ao contato. Se a força adversária é mais móvel, concentre defesa nos pontos de renda e use visão para antecipar retirada. [hreAbb]"
+        ],
+        [
+          "6. Transforme renda em controle",
+          "Depois da primeira disputa de relíquias, proteja a próxima mina e fonte alimentar. Use cerco para abrir uma posição que de fato limita sua coleta ou a expansão militar. Se o rival possui dois TCs e você tem renda superior por trabalhador, não conclua automaticamente que possui maior economia total: compare trabalhadores, filas e recursos disponíveis. Em Imperial, Suábia pode ajudar crescimento; Elzbach consolida uma posição. Não construa o marco se a força inimiga pode destruir a economia durante a transição. Em equipe, use infantaria para proteger a retaguarda do aliado e coordene a disputa de relíquias."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Ala, pedra e madeira",
+          "Confirmar hipótese de expansão."
+        ],
+        [
+          "4–7 min",
+          "Construtores, camelos ou quartéis",
+          "Pressão seletiva ou defesa local."
+        ],
+        [
+          "7–12+ min",
+          "Ghulams, relíquias e força central",
+          "Decidir marco e counters."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4",
+          "Aachen e coleta inspirada",
+          "Preparar madeira conforme scout."
+        ],
+        [
+          "4–7",
+          "Infantaria de proteção; pressão se acessível",
+          "Não sacrificar economia para avançar."
+        ],
+        [
+          "7–12+",
+          "Regnitz ou Burgrave quando seguro",
+          "Preparar escolta ou orçamento de produção."
+        ]
+      ],
+      "responses": [
+        [
+          "TC em construção",
+          "Infantaria e arqueiros se houver acesso",
+          "Retirar se protegido."
+        ],
+        [
+          "Camelo arqueiro",
+          "Arqueiros e proteção local",
+          "Evitar perseguição lenta."
+        ],
+        [
+          "Cavaleiro de camelo",
+          "Lanças e besteiros",
+          "Não depender de montados."
+        ],
+        [
+          "Ghulams",
+          "Besteiros e frente",
+          "Não insistir em dano comum."
+        ],
+        [
+          "Dois TCs defendidos",
+          "Relíquias, recursos e cerco",
+          "Não aceitar desgaste sem renda."
+        ]
+      ],
+      "exercise": [
+        "Compare uma abertura Aachen com pressão de Feudal, anotando renda, perdas e tempo de avanço.",
+        "Observe um replay abássida e registre ala, construção de TC e primeira composição.",
+        "Treine Regnitz com escolta de prelado e uma alternativa Burgrave com fila ativa; compare o objetivo obtido."
+      ],
+      "quiz": [
+        "A expansão abássida foi concluída e está defendida; duas relíquias estão acessíveis, mas sua força não consegue destruir o TC. Qual plano?",
+        [
+          "Insistir no TC até perder a infantaria.",
+          "Preservar força, preparar Castelos e disputar relíquias com escolta se a defesa sustentar.",
+          "Enviar prelados sozinhos agora."
+        ],
+        1,
+        "A vantagem pode vir de renda e posição em vez de destruir um TC protegido. A captura exige era, visão e escolta."
+      ],
+      "refs": [
+        "hreOfficial",
+        "hreData",
+        "hreAbb",
+        "abbPatch",
+        "patch"
+      ]
+    },
+    "Dinastia Macedônica": {
+      "summary": "Neutralize a primeira ameaça de montados ou Guarda Varangiana e escolha uma transição que realmente produza counters. Não enfrente a reposição rival em posição fortificada.",
+      "stat": [
+        38.5,
+        6553,
+        "Página geral HRE atualizada em 06/11/2026; período da amostra não informado",
+        "hreData"
+      ],
+      "essential": [
+        "Hipódromo pede proteção anticavalaria; Fortalezas Varangianas exigem plano contra armadura.",
+        "Não sacrifique prelado ou ouro para cumprir Fast Castle.",
+        "Evite o Corno de Ouro; dispute relíquias e renda fora da posição."
+      ],
+      "sections": [
+        [
+          "1. A dificuldade de transformar inspiração em força",
+          "A economia inspirada pode pagar o avanço, mas o Macedônico recebe reforços por sistemas exclusivos e usa prata para tecnologias. [mac] Seu exército de infantaria pode ficar lento diante de campeões montados, enquanto a Guarda Varangiana dificulta dano convencional. Por isso, o plano não é apenas acumular recursos para Burgrave. Primeiro determine se pode defender duas linhas de coleta. A presença de um marco econômico não confirma ausência de tropas; procure produção e a primeira unidade. A taxa histórica desfavorável reforça a necessidade de treino, não determina o resultado de uma partida."
+        ],
+        [
+          "2. Trevas: uma base que permite reagir",
+          "Escolha Aachen com espaço para alimento e madeira e uma rota segura até ouro. Posicione o quartel para que as lanças consigam proteger o recurso mais exposto. O scout deve observar Hipódromo ou Vinícola e contar Fortalezas, sem atravessar posições perigosas. Uma rota de Meinwerk pode ser testada separadamente se você pretende pressionar cedo, mas comprar melhorias sem unidades suficientes não responde à Guarda. Se o adversário está prestes a atacar, use os recursos disponíveis para defender em vez de guardar toda reserva para Castelos."
+        ],
+        [
+          "3. As duas janelas de perigo",
+          "A fonte de confronto registra exemplos de Guarda por volta de seis minutos e reforços montados perto de dez. [hreMac] As notas 17.0 prolongaram ciclos de campeões e da produção no Corno de Ouro. [patch] Use as janelas para explorar de novo, não como previsão. Contra montados, lanças guardam aproximações e religiosos ficam atrás da defesa. Contra Guarda, homens de armas podem conter o avanço, mas compare armadura e apoio antes de aceitar uma luta. Besteiros de Castelos são uma resposta mais especializada. Arqueiros continuam úteis contra leves, não como único dano contra blindados."
+        ],
+        [
+          "4. Não escolha Burgrave só porque pode chegar cedo",
+          "A referência comunitária de Fast Castle Burgrave tem Feudal em 3:37 e Castelos em 10:00. [hreData] Isso não é uma meta rígida contra Macedônicos. O custo convencional da terceira era é 1.200 alimento e 600 ouro: enquanto paga o marco, essa reserva não financia defesa imediata. Se pode chegar a Castelos com uma linha de proteção ativa, prepare produção de besteiros e população. Burgrave aumenta capacidade de infantaria, não de toda unidade necessária. Regnitz pode ser útil quando há acesso seguro a relíquias. Não faça avanço sem saber como sobreviver durante a construção."
+        ],
+        [
+          "5. Relíquias e posição em vez de guerra frontal",
+          "A Torre do Corno de Ouro produz besteiros e favorece uma posição defensável. Se o rival se concentra ali, procure relíquias, alimento e ouro em outra área. Para transportar relíquia, mantenha prelado protegido e visão da retirada. Se a cavalaria controla a rota, use escolta adequada ou escolha outro objetivo. Compare capacidade de reposição após a batalha: eliminar quatro inimigos perdendo quatro próprios pode parecer empate, mas se o rival repõe mais rápido, a próxima troca pode ser pior. Preserve as unidades feridas e reúna reforços antes de tentar reconquistar a posição."
+        ],
+        [
+          "6. Responder a Riddari e apoio à distância",
+          "Contra montados pesados, faça lanças e besteiros protegidos. Se besteiros adversários eliminam seus homens de armas, use mobilidade ou alcance adequado para ameaçar a retaguarda; não treine apenas mais infantaria pesada. Landsknechte são opção situacional contra grupos que conseguem alcançar, não counter universal de montados. Em Imperial, mantenha renda de ouro e cerco escoltado. Se o adversário está usando reforços para defender sua economia, aproveite o espaço para estabelecer outra fonte de renda. Em equipe, peça ao aliado mobilidade ou retaguarda para complementar sua infantaria."
+        ]
+      ],
+      "scout": [
+        [
+          "2–5 min",
+          "Hipódromo, Vinícola, Fortalezas",
+          "Ler ameaça dominante."
+        ],
+        [
+          "5–8 min",
+          "Guarda e campeões",
+          "Proteger coleta e avaliar antipesados."
+        ],
+        [
+          "8–13 min",
+          "Corno de Ouro, montados e reforços",
+          "Escolher objetivo externo e composição."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4",
+          "Aachen e reserva de defesa",
+          "Scout e quartel conforme ameaça."
+        ],
+        [
+          "4–7",
+          "Lanças ou contenção contra Guarda",
+          "Não forçar avanço sob pressão."
+        ],
+        [
+          "7–12+",
+          "Castelos protegido ou expansão segura",
+          "Produzir besteiros e disputar relíquias."
+        ]
+      ],
+      "responses": [
+        [
+          "Campeão montado",
+          "Lanças e defesa local",
+          "Não perseguir com infantaria."
+        ],
+        [
+          "Guarda Varangiana",
+          "Besteiros e contenção",
+          "Não usar apenas arqueiros."
+        ],
+        [
+          "Riddari + besteiros",
+          "Lanças, antipesados e apoio",
+          "Não deixar retaguarda aberta."
+        ],
+        [
+          "Corno de Ouro",
+          "Contornar, controlar recursos",
+          "Não lutar junto do marco."
+        ],
+        [
+          "Reforços sucessivos",
+          "Reagrupar e renovar visão",
+          "Não aceitar desgaste automático."
+        ]
+      ],
+      "exercise": [
+        "Observe replays públicos de duas rotas macedônicas; registre a primeira classe que ameaça sua economia.",
+        "Treine adiar Castelos ao detectar pressão, comparando trabalhadores vivos com tentativa sem defesa.",
+        "Faça uma disputa de relíquia com escolta e treine composição de besteiros e lanças."
+      ],
+      "quiz": [
+        "Você tem recursos quase suficientes para Castelos e vê Guarda chegando ao ouro com apoio. Qual decisão?",
+        [
+          "Avançar imediatamente porque precisa de besteiros.",
+          "Avaliar se a defesa suporta a construção; proteger renda e comprar defesa se necessário.",
+          "Enviar todos os prelados ao centro."
+        ],
+        1,
+        "A era só resolve a lacuna se sobreviver até produzir a resposta."
+      ],
+      "refs": [
+        "hreOfficial",
+        "hreData",
+        "hreMac",
+        "mac",
+        "patch"
+      ]
+    },
+    "Mongóis": {
+      "summary": "Defenda o primeiro ataque sem perder o núcleo inspirado; depois use a renda para disputar relíquias, atacar comércio e bloquear cavalaria.",
+      "stat": [
+        50.5,
+        5927,
+        "Página geral HRE atualizada em 06/11/2026; período da amostra não informado",
+        "hreData"
+      ],
+      "essential": [
+        "Scout antes de 3:00, procure Ovoo, quartel e construtor avançado.",
+        "Quartel nas Trevas se ameaça confirmada; realoque ouro se não puder negar torre.",
+        "Escolha Castelos somente com defesa local; use lanças e alcance contra as unidades observadas."
+      ],
+      "sections": [
+        [
+          "1. A vulnerabilidade da economia concentrada",
+          "Aachen favorece concentração de coleta inspirada, mas isso pode facilitar pressão em um ponto crítico. Mongóis usam mobilidade de infraestrutura e produção associada ao Ovoo. [mon] Uma torre avançada perto do ouro pode impedir o avanço e atrasar unidades caras. Planeje uma mina alternativa antes do primeiro contato. Se precisa sair da aura para coletar em segurança, faça isso: uma taxa maior de coleta não tem valor quando o trabalhador precisa ficar abrigado ou morre."
+        ],
+        [
+          "2. Investigue a abertura nas Trevas",
+          "O guia de confronto recomenda observar a posição do TC, produção junto do Ovoo e trabalhador avançado; descreve agressão antes de Feudal. [hreMon] Use o scout para confirmar a rota e escolta. Não gaste toda madeira em fortificações preventivas sem evidência; mantenha margem para quartel. Se o construtor está isolado e pode interrompê-lo com segurança, faça isso. Se há escolta superior, retire mineiros e prepare resposta. Proteja o prelado: a unidade é importante para restauração da coleta e não deve atacar a construção."
+        ],
+        [
+          "3. Proteção e reparos de emergência",
+          "Estruturas dentro da influência do TC podem receber Emergency Repairs. [hreOfficial] Confira disponibilidade e recarga. Use a habilidade para ganhar tempo quando há defesa capaz de aproveitar a janela, não como resposta a uma torre que nega toda a coleta. Uma torre própria pode proteger uma mina, mas custa madeira e não substitui lanças. Se a pressão obrigou a realocar, verifique renda de alimento e ouro após a fuga e restaure fila do TC. Um marco atrasado com economia viva pode ser melhor do que Feudal rápida sem trabalhadores."
+        ],
+        [
+          "4. Feudal: Keshik e Mangudai exigem respostas diferentes",
+          "Keshik é força montada pesada que recupera vida ao atacar. Mangudai disparam em movimento. [mon] Lanceiros impedem acesso de Keshiks à retaguarda, mas perseguir Mangudai com lanças pode deixar a economia desprotegida. Use arqueiros, visão e barreiras seletivas para negar acesso aos coletores; se a força rival mistura montados, mantenha ambos os papéis. Homens de armas podem pressionar unidades leves em posição favorável, porém não resolvem uma guerra de velocidade. Mantenha uma reserva de defesa ao enviar infantaria para outro lado."
+        ],
+        [
+          "5. Castelos e o objetivo econômico",
+          "Kurultai indica potencial de combate apoiado pelo marco; Steppe Redoubt indica interesse em ouro. [mon] Se o inimigo possui força superior próxima do Kurultai, procure relíquias e recursos por outra rota. Regnitz exige acesso real: não envie prelados sozinhos pelo centro. Burgrave exige renda para manter infantaria e não produz automaticamente a resposta de besteiros. Se precisa de antipesados, prepare arquearia e ouro. Contra comércio exposto, uma força móvel pode ameaçar a rota, mas não abandone sua própria mineração. Ovoo é alvo útil somente se puder ser atingido com retirada segura."
+        ],
+        [
+          "6. Recuperação e partida longa",
+          "Se perdeu o primeiro prelado ou a posição de coleta, priorize trabalhadores seguros e restabeleça inspiração onde possível. Exemplo hipotético: quatro aldeões coletando 40/min perdem 80 recursos potenciais em 30 segundos de fuga; manter os outros oito abrigados sem ameaça adicionaria 160 de perda. Retome coleta seletivamente. Em Imperial, proteja ouro e fontes de reforço, use cerco acompanhado de anticavalaria e evite enviar soldados isolados para perseguir o Khan. Em equipe, comunique agressão precoce e escolha com o aliado uma rota que não exponha a própria base."
+        ]
+      ],
+      "scout": [
+        [
+          "1–3 min",
+          "Ovoo, quartel, aldeão",
+          "Preparar rota de ouro alternativa."
+        ],
+        [
+          "4–8 min",
+          "Keshik/Mangudai",
+          "Lanças, alcance e visão."
+        ],
+        [
+          "8–12 min",
+          "Comércio, TC, Kurultai/Redoubt",
+          "Disputar recursos e relíquias acessíveis."
+        ]
+      ],
+      "opening": [
+        [
+          "0–3",
+          "Aachen quando seguro; scout antecipado",
+          "Quartel se agressão real."
+        ],
+        [
+          "3–6",
+          "Defender coleta e restabelecer inspiração",
+          "Não forçar tempo de Feudal."
+        ],
+        [
+          "6–12+",
+          "Castelos ou pressão protegida",
+          "Escolher alvo após estabilização."
+        ]
+      ],
+      "responses": [
+        [
+          "Torre em construção",
+          "Interromper se seguro ou realocar",
+          "Não arriscar todos os aldeões."
+        ],
+        [
+          "Keshik",
+          "Lanças e besteiros",
+          "Proteger flancos."
+        ],
+        [
+          "Mangudai",
+          "Arqueiros e posição",
+          "Evitar perseguição lenta."
+        ],
+        [
+          "Comércio",
+          "Mobilidade com retirada",
+          "Manter proteção em casa."
+        ],
+        [
+          "Kurultai",
+          "Contornar ou lutar fora da influência",
+          "Não disputar posição desfavorável."
+        ]
+      ],
+      "exercise": [
+        "Pratique uma resposta de retirada econômica à torre e compare o tempo de TC ocioso.",
+        "Defenda dois recursos contra cavalaria e mantenha prelado em segurança.",
+        "Observe um replay mongol e registre a mudança de pressão inicial para comércio ou Castelos."
+      ],
+      "quiz": [
+        "A torre mongol nega sua mina dentro da cobertura de Aachen, e há escolta superior. Qual resposta?",
+        [
+          "Manter todos minerando para aproveitar inspiração.",
+          "Retirar ameaçados, usar outra fonte e restabelecer defesa e inspiração quando seguro.",
+          "Enviar o prelado para atacar a torre."
+        ],
+        1,
+        "O bônus de coleta não compensa perdas evitáveis. A sobrevivência mantém opções."
+      ],
+      "refs": [
+        "hreOfficial",
+        "hreData",
+        "hreMon",
+        "mon",
+        "patch"
+      ]
+    },
+    "Horda Dourada": {
+      "summary": "Impeça a cavalaria de desorganizar Aachen e ouro; prepare antipesados e dispute relíquias longe de postos fortificados.",
+      "stat": [
+        45.9,
+        4779,
+        "Página geral HRE atualizada em 06/11/2026; período da amostra não informado",
+        "hreData"
+      ],
+      "essential": [
+        "Ovoo e estábulo são sinais prioritários; lanças guardam a coleta.",
+        "Khan protegido por Torguuds não é alvo automático.",
+        "Castelos com besteiros e proteção; cerco só com escolta."
+      ],
+      "sections": [
+        [
+          "1. O risco da primeira onda",
+          "A Horda usa pedra para unidades especiais e posições de apoio ligadas à Tenda Dourada. [horde] Uma força montada pode chegar enquanto você acumula recursos de Castelos. O Sacro Império tem renda forte sob inspiração, mas precisa preservar o prelado e a coleta. Não confunda um momento sem unidades visíveis com segurança: o adversário pode estar treinando um lote. Mantenha visão das aproximações e prepare quartel antes de comprometer a reserva se há ameaça confirmada."
+        ],
+        [
+          "2. Agressão nas Trevas ou Aachen protegida",
+          "A referência de confronto propõe uma variante agressiva de lanceiros contra Ovoo e mineração. [hreHorde] Para o iniciante, use Aachen protegida como padrão, com quartel cedo quando necessário. Teste o ataque nas Trevas separadamente: seu objetivo seria negar infraestrutura vulnerável, não enfrentar toda a base. Se o rival protege o Ovoo, recue e preserve recursos para o marco. Não deixe o prelado desprotegido enquanto sua força está longe. Se a Horda investe em expansão, considere pressão Feudal quando consegue manter defesa local."
+        ],
+        [
+          "3. Khan, Torguuds e seleção de alvos",
+          "Guarda-costas podem redirecionar dano do Khan. [horde] Embora eliminar o líder possa ter valor, focá-lo automaticamente pode desperdiçar ataques quando protegido. Primeiro impeça que os montados entrem na mineração. Use lanças e proteção em duas aproximações quando necessário, arqueiros contra apoio leve e mantenha trabalhadores não ameaçados em coleta. Se a cavalaria recua, não mande toda a linha perseguir. Restaure a posição do prelado e observe a rota seguinte. Uma defesa que evita perdas pode ser suficiente mesmo sem eliminar a força adversária."
+        ],
+        [
+          "4. A decisão de Castelos em termos econômicos",
+          "Para um modelo de seis trabalhadores coletando 40/min, um minuto de ociosidade representa 240 de renda potencial. A perda de trabalhadores ou deslocamento pode atrasar o marco e a primeira produção antipesados. Se tem reserva para Castelos mas as lanças não conseguem impedir acesso ao ouro, gastar parte dela em defesa pode preservar o fluxo. Quando seguro, prepare arquearia e besteiros antes de decidir entre Regnitz e Burgrave. O primeiro valoriza relíquias; o segundo, produção de infantaria. Nenhum fornece uma retaguarda de besteiros por si só. [hreData]"
+        ],
+        [
+          "5. Disputa territorial e a segunda onda",
+          "O guia descreve picos de Castelos e produção em lotes como momentos relevantes. [hreHorde] Não conte com o minuto antigo como prazo fixo. Observe a Tenda, os postos e a composição. Contra montados pesados, combine lanças e besteiros; contra Kipchak e apoio à distância, prepare alcance e uma forma de limitar mobilidade. Se o inimigo domina um posto, não envie prelado sozinho a uma relíquia próxima. Contorne a rede, garanta outra renda e escolha posição que possa sustentar. Ataque Ovoo somente se a escolta e retirada permitirem."
+        ],
+        [
+          "6. Como fechar uma posição",
+          "Use infantaria para proteger cerco e besteiros, não para perseguir o Khan por todo o mapa. Quando derrubar um posto, confira se consegue ocupar a região e manter reforços. Se não consegue, escolha outro alvo. A Imperial pode oferecer crescimento via Suábia ou consolidação via Elzbach; decida pelo problema real. Em equipes, combine a linha de frente com alcance ou mobilidade do aliado. Em FFA, não entre em guerra de desgaste contra a rede territorial enquanto outro rival cresce sem oposição. Mantenha sua renda de relíquias e ouro protegida."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Ovoo e estábulo",
+          "Antecipar lanças e retirada."
+        ],
+        [
+          "4–8 min",
+          "Khan, Torguuds, cavalaria",
+          "Proteger coleta e selecionar alvos."
+        ],
+        [
+          "8–15+ min",
+          "Postos e novos lotes",
+          "Preparar antipesados e objetivo externo."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4",
+          "Aachen, reserva de madeira",
+          "Quartel conforme scout."
+        ],
+        [
+          "4–7",
+          "Lanças e apoio conforme ameaça",
+          "Não sair com toda proteção."
+        ],
+        [
+          "7–12+",
+          "Castelos se seguro",
+          "Besteiros, escolta e relíquias acessíveis."
+        ]
+      ],
+      "responses": [
+        [
+          "Khan protegido",
+          "Lanças e foco seletivo",
+          "Não insistir no líder."
+        ],
+        [
+          "Montados pesados",
+          "Lanças + besteiros",
+          "Proteger retaguarda."
+        ],
+        [
+          "Kipchak",
+          "Alcance e mobilidade adequada",
+          "Manter anticavalaria."
+        ],
+        [
+          "Ovoo acessível",
+          "Pressão seletiva",
+          "Retirar diante de escolta."
+        ],
+        [
+          "Postos fortificados",
+          "Contornar ou cerco protegido",
+          "Não enviar prelado isolado."
+        ]
+      ],
+      "exercise": [
+        "Observe replay da Horda e registre primeiro grupo, Ovoo e saída de lote.",
+        "Treine proteção simultânea de ouro e alimento com lanças e prelado seguro.",
+        "Compare uma transição de Castelos adiada para defesa com uma segura; registre tempo até os primeiros besteiros."
+      ],
+      "quiz": [
+        "Khan e Torguuds chegam à mina de Aachen enquanto outra força ameaça madeira. Você quase pode pagar Castelos. Qual resposta?",
+        [
+          "Pagar marco e deixar toda economia coletando.",
+          "Proteger coletores, ajustar lanças e decidir avanço depois de verificar a defesa.",
+          "Enviar tudo ao Khan porque é o líder."
+        ],
+        1,
+        "Uma ameaça em dois lados exige proteção seletiva; o investimento de era não resolve imediatamente a pressão."
+      ],
+      "refs": [
+        "hreOfficial",
+        "hreData",
+        "hreHorde",
+        "horde",
+        "patch"
+      ]
+    },
+    "Ordem do Dragão": {
+      "summary": "Use inspiração e produção convencional para sustentar counters, sem presumir que mais unidades vencem soldados dourados. Evite duelos de elite sem objetivo.",
+      "stat": [
+        44.6,
+        8150,
+        "Página geral HRE atualizada em 06/11/2026; período da amostra não informado",
+        "hreData"
+      ],
+      "essential": [
+        "Scout distingue Meinwerk e pressão de pesados de Aachen e Fast Castle.",
+        "Homens de armas convencionais são contenção, não solução universal para dourados.",
+        "Prepare besteiros, proteção e disputa de relíquias; compare custo e reposição."
+      ],
+      "sections": [
+        [
+          "1. Duas variantes, dois modelos econômicos",
+          "O HRE usa inspiração religiosa para acelerar coleta; Ordem do Dragão concentra poder em trabalhadores e unidades douradas de atributos próprios. [dragon] A semelhança de marcos não implica que os exércitos ou estratégias sejam iguais. Ao observar uma força menor, compare classe, armadura e custo. Uma unidade dourada eliminada pode representar grande investimento, mas sacrificar muitas unidades próprias para isso pode ser pior. A vantagem de sua produção convencional é a flexibilidade de escolher composição e posição, desde que a economia sustente as filas."
+        ],
+        [
+          "2. Scout e janela de pressão",
+          "Meinwerk com quartéis indica possibilidade de homens de armas dourados; Aachen e coleta intensa podem sinalizar avanço. A fonte de confronto cita pressão em torno de 5:30 e Burgrave perto de 7:20 em rotas distintas. [hreDragon] Use esses minutos para confirmar o plano real. Não prepare o próprio Fast Castle presumindo que o rival também joga passivamente. Se a força inimiga ameaça ouro, proteja trabalhadores, use a posição defensiva e mantenha o prelado seguro. Se o rival investe na era sem defesa visível, procure uma incursão útil sem comprometer toda a infantaria."
+        ],
+        [
+          "3. A armadura é a variável decisiva",
+          "Homens de armas convencionais podem atrasar a linha dourada, mas não presuma vitória em duelo. Em exemplo de dano simplificado, golpe 6 contra armadura 4 causaria 2, contra 6 sem armadura; o valor real depende de melhorias e regras de dano. Isso explica por que arqueiros comuns são inadequados como única resposta a pesados. Use-os contra leves e coletores acessíveis. Se precisa sobreviver até Castelos, combine contenção, posição e retirada. Não deixe trabalhadores expostos enquanto a força tenta defender cada construção."
+        ],
+        [
+          "4. Avançar para besteiros ou crescer?",
+          "A terceira era convencional exige 1.200 alimento e 600 ouro. Se possui defesa para sustentar a construção, avance com objetivo de produzir besteiros. Regnitz tem valor se relíquias estão acessíveis e podem financiar reposição; Burgrave favorece produção de infantaria, não a arquearia de que os besteiros dependem. [hreData] Se o rival produz em Burgrave, não faça segundo TC automaticamente. Compare tempo de construção, força e recursos que ficam disponíveis para defender. Uma expansão protegida pode aproveitar o investimento adversário, mas um TC em construção não detém infantaria por si só."
+        ],
+        [
+          "5. Transforme quantidade em funções",
+          "Lanças convencionais cobrem montados, besteiros causam dano especializado a pesados e uma frente impede que a retaguarda seja alcançada. Landsknechte são ferramenta de dano em área quando conseguem contato; não os exponha a arqueiros ou use contra qualquer grupo por hábito. Manganelas podem punir agrupamentos de unidades apropriadas, mas precisam de proteção. Se o adversário reúne besteiros dourados, acrescente acesso móvel ou alcance adequado e não faça só homens de armas. Controle dois grupos antes de tentar manobras complexas."
+        ],
+        [
+          "6. Disputa de renda e recuperação",
+          "Ataque coleta externa quando a força dourada está concentrada em outro ponto. Não persiga um único inimigo ferido se a retirada fica exposta. Investigue Regnitz rival, relíquias e rotas. Preserve prelado e trabalhadores para aproveitar inspiração; use reparos de emergência em construção elegível quando a defesa consegue aproveitar o tempo. Após uma luta perdida, reúna reforços antes de voltar. Em Imperial, Suábia ou Elzbach atende crescimento ou posição; mantenha antipesados e cerco protegido. Em equipe, coordene retaguarda com aliado para evitar duas forças de infantaria incapazes de enfrentar o mesmo counter."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Meinwerk/Aachen, quartéis",
+          "Identificar pressão ou avanço."
+        ],
+        [
+          "5–8 min",
+          "Homens de armas dourados, Burgrave",
+          "Defesa e transição."
+        ],
+        [
+          "8–12 min",
+          "Besteiros, montados e relíquias",
+          "Atualizar composição e objetivos."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4",
+          "Aachen e economia inspirada",
+          "Reserva de madeira para defesa."
+        ],
+        [
+          "4–7",
+          "Conter pesados e proteger coleta",
+          "Não duelar por quantidade."
+        ],
+        [
+          "7–12+",
+          "Castelos seguro, arquearia pronta",
+          "Besteiros com proteção."
+        ]
+      ],
+      "responses": [
+        [
+          "Homem de armas dourado",
+          "Besteiros e frente",
+          "Evitar só arqueiros."
+        ],
+        [
+          "Lanceiro dourado",
+          "Arqueiros e desvio",
+          "Não carregar com cavalaria."
+        ],
+        [
+          "Cavaleiro dourado",
+          "Lanças e besteiros",
+          "Cobrir flancos."
+        ],
+        [
+          "Besteiro dourado",
+          "Mobilidade ou alcance adequado",
+          "Evitar frente pesada isolada."
+        ],
+        [
+          "Burgrave rival",
+          "Pressionar renda e reunir counters",
+          "Não aceitar desgaste sem reposição."
+        ]
+      ],
+      "exercise": [
+        "Compare fichas de homens de armas convencionais e dourados por custo, classe e armadura.",
+        "Treine conter infantaria pesada até a chegada dos primeiros besteiros; registre perdas.",
+        "Observe dois replays da Ordem e indique o momento em que deveria mudar de composição."
+      ],
+      "quiz": [
+        "Seu inimigo tem oito dourados, você tem dezesseis homens de armas e arqueiros comuns. O dano contra a frente pesada é baixo. Qual ação?",
+        [
+          "Atacar porque tem o dobro de soldados.",
+          "Preservar a força, preparar antipesados e escolher uma posição que permita defender.",
+          "Treinar somente mais homens de armas."
+        ],
+        1,
+        "Quantidade não resolve a falta de dano efetivo; a transição precisa ser financiada e protegida."
+      ],
+      "refs": [
+        "hreOfficial",
+        "hreData",
+        "hreDragon",
+        "dragon",
+        "patch"
+      ]
+    },
+    "Vikings": {
+      "summary": "Defenda a pressão nas Trevas, proteja a economia inspirada e planeje disputar relíquias antes de o rival estabelecer Bosques Sagrados. Adapte a infantaria contra Hirdmen.",
+      "stat": null,
+      "essential": [
+        "Scout identifica Bondi cedo; mantenha prelado e mineração seguros.",
+        "Arqueiros contra infantaria leve, besteiros contra Hirdmen quando disponíveis.",
+        "Bosques podem disputar relíquias já na Feudal; Regnitz não garante acesso."
+      ],
+      "sections": [
+        [
+          "1. Por que o tempo de coleta não basta",
+          "Vikings recrutam trabalhadores automaticamente até sua capacidade específica, liberando alimento para tropas iniciais. [vik] A inspiração do HRE melhora a coleta, mas uma pressão precoce pode interromper exatamente os trabalhadores que financiam seu marco. Não espere Feudal para observar quartel e rotas. A página de matchup específica retornou limitação de acesso nesta consulta; não foi encontrada amostra comparável. O plano usa a descrição oficial e o guia geral Viking já catalogado, com hipóteses próprias de treino."
+        ],
+        [
+          "2. Bondi nas Trevas e a posição de Aachen",
+          "O guia Viking descreve uma possível pressão inicial de Bondi. [vikGuide] Investigue antes de 3:00 e marque uma fonte alternativa de ouro. Se ameaça chega, mantenha trabalhadores seguros e prepare resposta adequada à classe disponível. Não faça lanceiros por reflexo contra toda infantaria: sua especialização é anticavalaria. Quando a Feudal permitir, arqueiros ajudam contra infantaria leve, desde que protegidos. Aachen deve cobrir recursos úteis sem obrigar trabalhadores a ficar em área perigosa. Um prelado fora de proteção pode ser perdido; preserve-o para restaurar economia."
+        ],
+        [
+          "3. A primeira força e a mudança para Hirdmen",
+          "Homens de armas do Sacro Império são ferramenta Feudal de contenção; arqueiros removem leves quando há espaço. Berserkers podem ameaçar a retaguarda e Hirdmen são blindados. [vik] Não envie Landsknechte ou arqueiros isolados para enfrentar uma força que alcança sua linha. Se o adversário mistura Hirdmen e Bondi, prepare besteiros na era adequada, mantendo proteção e dano contra leves. Um avanço rápido só é útil se a defesa consegue sobreviver até a nova produção. Caso contrário, use recursos para estabilizar."
+        ],
+        [
+          "4. O confronto específico de relíquias",
+          "Völur podem estabelecer Bosques Sagrados sobre relíquias, que oferecem reforços. [vik] Isso significa que Regnitz pode encontrar menos relíquias disponíveis do que em um confronto convencional. Antes de escolher o marco, localize relíquias, bosques, escolta e rotas. Se o bosque ainda está sendo construído e sua força pode negar com custo aceitável, considere pressão. Não sacrifique prelado ou infantaria para tomar uma relíquia inacessível. Burgrave pode ser alternativa quando precisa de infantaria para disputar terreno, mas mantenha arquearia para antipesados. Uma relíquia não capturada não justifica perder a partida."
+        ],
+        [
+          "5. Sagas e combate prolongado",
+          "Sagas permitem benefícios por objetivos, e a infantaria Viking pode recuperar vida por mecânicas específicas de alimento. [vik] Evite pequenas trocas repetidas que não negam renda nem posição. Quando o inimigo recua, mantenha visão sem perseguir toda a força. Se uma Longhouse ou bosque está exposto, avalie se destruí-lo reduz crescimento ou reforços sem entregar a economia. Exemplo hipotético: uma força que perde quatro unidades por ataque e só repõe duas perde capacidade mesmo vencendo a disputa de um edifício. Compare perdas, reposição e objetivo."
+        ],
+        [
+          "6. Castelos, cavalaria e partida longa",
+          "Se o rival passa a produzir Jylland Knights, acrescente lanças para cobrir besteiros. Se a força permanece de infantaria, mantenha antipesados contra Hirdmen e dano de área quando apropriado e protegido. Não continue a mesma composição após a mudança de classe. Em Imperial, escolha crescimento ou posição pelo que precisa defender e financiar. Em equipe, comunique a pressão antes da Feudal e combine alcance com a frente de infantaria. Em FFA, acompanhe bosques e recursos sem iniciar uma guerra que não melhora sua posição relativa."
+        ]
+      ],
+      "scout": [
+        [
+          "1–3 min",
+          "Quartel, Bondi, rota do ouro",
+          "Proteger coleta e prelado."
+        ],
+        [
+          "4–7 min",
+          "Berserker e Hirdman",
+          "Arqueiros e preparação antipesados."
+        ],
+        [
+          "7–12+ min",
+          "Völur, bosque, marco e montados",
+          "Reavaliar Regnitz e proteção."
+        ]
+      ],
+      "opening": [
+        [
+          "0–3",
+          "Aachen e scouting antecipado",
+          "Defesa se ameaça confirmada."
+        ],
+        [
+          "3–6",
+          "Frente e arqueiros conforme classe",
+          "Não forçar Castelos sob pressão."
+        ],
+        [
+          "6–12+",
+          "Regnitz se relíquias acessíveis ou Burgrave útil",
+          "Preparar besteiros e escolta."
+        ]
+      ],
+      "responses": [
+        [
+          "Bondi",
+          "Arqueiros e defesa local",
+          "Evitar carga de montados."
+        ],
+        [
+          "Berserkers",
+          "Alcance e contenção",
+          "Proteger retaguarda."
+        ],
+        [
+          "Hirdmen",
+          "Besteiros e frente",
+          "Não usar só dano comum."
+        ],
+        [
+          "Bosque",
+          "Negar se acessível; procurar alternativa",
+          "Não sacrificar escolta."
+        ],
+        [
+          "Jylland Knights",
+          "Lanças e besteiros",
+          "Rever composição."
+        ]
+      ],
+      "exercise": [
+        "Observe replay Viking e marque primeira ameaça, primeiro bosque e transição de classe.",
+        "Treine defesa de infantaria precoce preservando prelado e renda.",
+        "Compare uma decisão de Regnitz com acesso a relíquias e outra sem acesso; registre o motivo."
+      ],
+      "quiz": [
+        "Você pretende Regnitz, mas o scout encontra bosques ocupando relíquias centrais e infantaria protegendo as rotas. Qual decisão?",
+        [
+          "Construir Regnitz e enviar prelados sozinhos.",
+          "Reavaliar acesso, buscar objetivos seguros e considerar Burgrave se produção de infantaria for útil.",
+          "Ignorar os bosques e cancelar toda defesa."
+        ],
+        1,
+        "O marco depende de acesso e defesa. Negar ou capturar relíquia precisa ter custo aceitável."
+      ],
+      "refs": [
+        "hreOfficial",
+        "hreData",
+        "vik",
+        "vikGuide",
+        "patch"
+      ]
+    }
+  }
+});

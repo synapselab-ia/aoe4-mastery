@@ -1277,3 +1277,596 @@ deepLessons.push(...[
     ]
   }
 ]);
+
+/* Revisão 03: lições 11–15. */
+Object.assign(deepSources,{
+  "upgrades": [
+    "Layla Coach: custos e retorno de tecnologias econômicas",
+    "https://www.laylacoach.com/learn/mechanics/economic-upgrades"
+  ],
+  "broadax": [
+    "AoE4 World: Double Broadax inglês",
+    "https://www.aoe4world.com/explorer/civs/english/technologies/double-broadax"
+  ],
+  "wheelbarrow": [
+    "AoE4 World: Wheelbarrow inglês",
+    "https://www.aoe4world.com/explorer/civs/english/technologies/wheelbarrow"
+  ],
+  "lumber": [
+    "AoE4 World: campo madeireiro inglês",
+    "https://www.aoe4world.com/explorer/civs/english/buildings/lumber-camp"
+  ],
+  "techEnglish": [
+    "AoE4 World: tecnologias inglesas",
+    "https://www.aoe4world.com/explorer/civs/english/technologies"
+  ],
+  "water": [
+    "Suporte oficial: Ultimate Water Guide",
+    "https://support.ageofempires.com/hc/en-us/articles/6588308453396-Ultimate-Water-Guide"
+  ],
+  "replayOfficial": [
+    "Suporte oficial: Age IV Replays",
+    "https://support.ageofempires.com/hc/en-us/articles/9132861789460-Age-IV-Replays"
+  ],
+  "replayReview": [
+    "Layla Coach: revisão de partidas",
+    "https://www.laylacoach.com/learn/mistakes/how-to-review-your-games"
+  ],
+  "observer": [
+    "World's Edge: ferramentas do modo observador",
+    "https://www.ageofempires.com/news/captureage-new-spectator-tool-ageiv/"
+  ],
+  "militaryAcademy": [
+    "AoE4 World: Military Academy",
+    "https://www.aoe4world.com/explorer/civs/english/technologies/military-academy"
+  ]
+});
+deepLessons.push(...[
+  {
+    "title": "Madeira e gargalos: financie seu plano real",
+    "objective": "Calcular a demanda de infraestrutura e tropas e corrigir a distribuição econômica antes de faltar um recurso.",
+    "essential": [
+      "A madeira que você precisa depende do que pretende construir e produzir nos próximos minutos.",
+      "Calcule renda e consumo separadamente para cada recurso.",
+      "Mantenha reserva para casas e depósitos; não realoque toda a economia por causa de uma fila."
+    ],
+    "sections": [
+      [
+        "1. Transforme intenção em orçamento",
+        "Imagine que pretende atacar com cinco arcos longos e dois lanceiros ingleses. Pelos custos-base de referência da lição 4, são 290 madeira apenas para essas unidades. Se também precisa construir quartel, casa e campo madeireiro, o investimento é maior. Antes de iniciar a transição Feudal, confira o custo real dos edifícios e das unidades no menu. Separe gastos únicos de gastos recorrentes. Construir quartel uma vez é diferente de manter lanceiros saindo continuamente. [englishUnits] [lumber]"
+      ],
+      [
+        "2. Encontre o gargalo",
+        "Suponha que tenha 300 ouro, 150 alimento e 15 madeira, e que suas duas filas militares estejam paradas por falta de madeira. Ouro acumulado não substitui madeira diretamente. Se não houver avanço ou tecnologia que exija a reserva, transfira parte dos mineradores para árvores próximas. Mantenha alimento suficiente para o TC. O objetivo é corrigir o recurso limitante, não distribuir igualmente os trabalhadores. Se a ameaça chegou, use primeiro as unidades que consegue financiar e faça a correção enquanto prepara defesa."
+      ],
+      [
+        "3. Faça a conta de fluxo",
+        "Com taxa hipotética de 40 madeira por lenhador/minuto, oito lenhadores geram 320/minuto. Se o plano consome 420/minuto, existe déficit de 100. Três trabalhadores adicionais elevam a renda teórica para 440. O modelo supõe coleta contínua; distância, construção e fuga reduzem a renda real. Se os três vêm do alimento, verifique se o TC continua financiado. Uma alocação viável exige que todos os recursos necessários funcionem ao mesmo tempo."
+      ],
+      [
+        "4. Estoque de segurança",
+        "Se falta pouco para o limite populacional, reservar madeira para uma casa é melhor que enfileirar uma unidade que não poderá aparecer. Priorize edifícios que resolvam um problema atual; não faça três quartéis se um já está ocioso. Planeje o próximo campo de coleta quando a floresta se afastar do depósito. Construir um novo campo custa recursos e tempo de um trabalhador; compensa quando a distância reduz coleta por um período suficiente. Observe a caminhada no replay em vez de assumir uma taxa universal."
+      ],
+      [
+        "5. Madeira disputada e transição",
+        "Uma floresta externa pode ser mais eficiente ou mais segura, mas explore antes de mover todos os trabalhadores. Espalhar lenhadores entre dois pontos reduz impacto de uma incursão, embora possa exigir defesa adicional. Na transição para fazendas inglesas, reserve madeira gradualmente; trocar todo alimento natural de uma vez pode paralisar a produção. Se ainda há ovelhas seguras, use-as enquanto prepara a mudança. O objetivo é continuidade de renda, não terminar um desenho bonito de base."
+      ],
+      [
+        "6. Diagnóstico repetível",
+        "Observe filas paradas, estoques e trabalhadores. Se há madeira sobrando, confira população, produção e plano de expansão. Se há déficit, identifique consumo recorrente e investimentos pontuais. Corrija uma variável e espere observar o resultado antes de mover todos os aldeões novamente. Use o laboratório econômico como hipótese e o jogo como teste. Anote minutos de falta de madeira, número de lenhadores e decisão tomada."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Sinal",
+        "Diagnóstico possível",
+        "Resposta"
+      ],
+      "rows": [
+        [
+          "Madeira 0, ouro alto",
+          "Distribuição desalinhada",
+          "Realocar parte dos mineradores"
+        ],
+        [
+          "Madeira alta, população cheia",
+          "Infraestrutura faltando",
+          "Construir casas"
+        ],
+        [
+          "Lenhadores caminham muito",
+          "Depósito distante",
+          "Avaliar novo campo"
+        ],
+        [
+          "Madeira baixa após muitas fazendas",
+          "Investimento pontual",
+          "Escalonar transição"
+        ],
+        [
+          "Fila vazia com madeira alta",
+          "Outro recurso ou capacidade",
+          "Verificar custo e produção"
+        ]
+      ]
+    },
+    "mission": [
+      "Registre estoque e distribuição aos minutos 4, 6 e 8.",
+      "Escolha uma fila militar e calcule seu custo por minuto com os dados do jogo.",
+      "Corrija um gargalo e compare o tempo de fila ativa antes e depois."
+    ],
+    "criterion": "Identificar a causa de uma fila parada e ajustar a economia sem criar déficit no TC.",
+    "quiz": [
+      {
+        "q": "Oito lenhadores geram 320 madeira/min no modelo. Sua demanda é 420. Qual ajuste mínimo, à taxa de 40/min, cobre o déficit?",
+        "a": [
+          "Dois lenhadores.",
+          "Três lenhadores.",
+          "Um novo quartel."
+        ],
+        "correct": 1,
+        "why": [
+          "Faltariam 20 madeira/min.",
+          "Correto: a renda teórica passa a 440.",
+          "Outro edifício pode aumentar o consumo."
+        ]
+      },
+      {
+        "q": "Você tem 600 madeira, fila militar parada e população cheia. O que verificar primeiro?",
+        "a": [
+          "Se falta população e qual outro recurso a fila exige.",
+          "Se consegue transferir todos para madeira.",
+          "Se precisa de mais três edifícios militares."
+        ],
+        "correct": 0,
+        "why": [
+          "Correto. O estoque não indica sozinho a causa da interrupção.",
+          "Já há madeira disponível.",
+          "Mais capacidade não corrige bloqueio populacional."
+        ]
+      }
+    ],
+    "refs": [
+      "englishUnits",
+      "lumber",
+      "economy",
+      "build",
+      "patch"
+    ]
+  },
+  {
+    "title": "Tecnologias econômicas: quando o investimento retorna",
+    "objective": "Escolher melhorias por retorno, prazo e custo de oportunidade, em vez de pesquisar tudo por hábito.",
+    "essential": [
+      "Uma melhoria afeta trabalhadores ou tarefas específicos; confira o texto da tecnologia.",
+      "Calcule retorno aproximado e acrescente o tempo de pesquisa.",
+      "Mesmo uma tecnologia lucrativa pode ser ruim se impedir defesa imediata."
+    ],
+    "sections": [
+      [
+        "1. Diferencie tipos de melhoria",
+        "Uma tecnologia pode elevar velocidade de coleta, capacidade de carga, deslocamento ou velocidade de derrubada de árvores. Esses efeitos não são equivalentes. O carrinho de mão (Wheelbarrow), por exemplo, atua sobre transporte e movimento; sua vantagem depende da tarefa e do trajeto. Forestry altera a derrubada, não deve ser interpretada automaticamente como duplicação de toda a renda de madeira. Consulte a descrição e as exceções da civilização. [wheelbarrow] [techEnglish]"
+      ],
+      [
+        "2. Retorno simples",
+        "Se uma melhoria custa C recursos, afeta n trabalhadores e aumenta a coleta efetiva de cada um em d recursos/minuto, a recuperação simples do gasto é C/(n × d) minutos após concluir a pesquisa. A fórmula trata recursos como equivalentes e assume trabalho contínuo. Não inclui o custo de oportunidade de ouro versus madeira, deslocamento, perdas nem mudança de trabalhadores. Uma decisão real exige considerar esses fatores. [upgrades]"
+      ],
+      [
+        "3. Exemplo específico e suas limitações",
+        "Double Broadax, a primeira melhoria de coleta de madeira na Feudal, tem referência de 50 alimento, 100 ouro, 45 segundos de pesquisa e bônus nominal de 15%. Com dez lenhadores a uma taxa hipotética de 40/min, supondo que todo o bônus se converta em renda efetiva, o ganho seria 60 madeira/min. Os 150 recursos retornariam em 2,5 minutos após a pesquisa, ou 3 minutos e 15 segundos desde o clique. Na prática, deslocamento e natureza do bônus podem reduzir o ganho. Acesse o campo madeireiro e confira a versão. [broadax] [upgrades]"
+      ],
+      [
+        "4. Quantidade de trabalhadores muda o retorno",
+        "Com os mesmos parâmetros, apenas quatro lenhadores ganhariam 24/min e o retorno simples seria 6,25 minutos após pesquisa. Com vinte, seriam 120/min e 1,25 minuto. Portanto, pesquisar mais cedo não significa necessariamente obter o melhor retorno: uma tecnologia adquirida quando a economia ainda é pequena pode consumir recursos que financiariam crescimento ou defesa. Se pretende mudar trabalhadores de madeira para outro recurso logo depois, o benefício projetado também diminui."
+      ],
+      [
+        "5. Custo de oportunidade",
+        "Você dispõe de 100 ouro e alimento suficiente para uma melhoria, mas planeja avançar para Castelos. Ao gastar esse ouro, terá de coletá-lo novamente. Se o objetivo era obter besteiros antes de uma ofensiva blindada, o atraso pode ser importante. Compare a utilidade de uma melhoria com a alternativa concreta: soldados, marco, casa ou economia. Contra um adversário passivo, o horizonte é maior; contra agressão iminente, uma melhoria sem aplicação imediata pode esperar."
+      ],
+      [
+        "6. Verificação no jogo",
+        "Jogue duas aberturas similares e anote trabalhadores, distância dos depósitos e intervalo observado. Compare a madeira coletada após conclusão da melhoria, não apenas o estoque final, que inclui gastos. Mantenha o mesmo número de trabalhadores quando possível. Não trate duas partidas com mapas e ataques diferentes como um experimento controlado. Use uma sessão de teste para aprender efeito e uma partida normal para decidir quando vale comprá-lo."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Lenhadores",
+        "Ganho ideal/min",
+        "Retorno após pesquisa"
+      ],
+      "rows": [
+        [
+          "4",
+          "24",
+          "6 min 15 s"
+        ],
+        [
+          "10",
+          "60",
+          "2 min 30 s"
+        ],
+        [
+          "20",
+          "120",
+          "1 min 15 s"
+        ]
+      ]
+    },
+    "tableNote": "Exemplo: 150 recursos de custo, taxa hipotética 40/min e aumento efetivo idealizado de 15%. Some 45 s de pesquisa. Não é medição da renda real.",
+    "mission": [
+      "Escolha Double Broadax nos Ingleses e registre custo e duração mostrados no seu jogo.",
+      "Compare dois intervalos de coleta com número semelhante de lenhadores, antes e depois de pesquisar.",
+      "Em uma partida com pressão inimiga, decida entre tecnologia e defesa; registre a justificativa."
+    ],
+    "criterion": "Calcular um retorno simples e explicar por que ele pode não justificar a compra naquele momento.",
+    "quiz": [
+      {
+        "q": "No modelo, uma melhoria custa 150 recursos e gera 30 extras/min após 45 s de pesquisa. Quando ocorre recuperação simples desde o clique?",
+        "a": [
+          "5 minutos.",
+          "5 min 45 s.",
+          "45 segundos."
+        ],
+        "correct": 1,
+        "why": [
+          "Cinco minutos contam apenas depois de concluir.",
+          "Correto: 150/30 + 0,75 min.",
+          "O fim da pesquisa inicia o benefício, não recupera o gasto."
+        ]
+      },
+      {
+        "q": "O rival prepara pressão Feudal; você tem quatro lenhadores e recursos para a melhoria ou para proteção imediata. O que pesa mais?",
+        "a": [
+          "O retorno de longo prazo é a única variável.",
+          "A melhoria deve ser adquirida porque está disponível.",
+          "Capacidade de sobreviver e valor da alternativa antes do retorno."
+        ],
+        "correct": 2,
+        "why": [
+          "Retorno não mede risco imediato.",
+          "Disponibilidade não determina prioridade.",
+          "Correto. Defesa pode ser condição para receber o benefício futuro."
+        ]
+      }
+    ],
+    "refs": [
+      "upgrades",
+      "broadax",
+      "wheelbarrow",
+      "techEnglish",
+      "patch"
+    ]
+  },
+  {
+    "title": "Formações: faça cada unidade cumprir sua função",
+    "objective": "Controlar frente, retaguarda e flancos, entendendo por que uma composição correta ainda pode perder uma luta.",
+    "essential": [
+      "Coloque a linha de frente entre a ameaça e as unidades frágeis.",
+      "Use grupos distintos para movimentar proteção, dano à distância e cavalaria.",
+      "Reavalie terreno, dano em área e rota de retirada antes de permanecer."
+    ],
+    "sections": [
+      [
+        "1. Composição não é formação",
+        "Seis lanceiros e oito arqueiros formam uma composição, mas sua posição determina se os bônus serão aproveitados. Se arqueiros estão à frente quando chegam cavaleiros, os lanceiros podem não alcançar o contato a tempo. Se toda a linha corre atrás de um único inimigo, a retaguarda fica aberta. A formação tem a função de aproximar cada unidade do alvo para o qual é adequada e afastá-la de ameaças que não consegue enfrentar. [army] [counter]"
+      ],
+      [
+        "2. A linha de frente",
+        "Lanceiros são especialmente úteis diante de cavalaria. Posicione-os nas aproximações prováveis, mantendo espaço para os arqueiros recuarem. Quando houver unidades pesadas e o adversário usar besteiros, não suponha que a armadura basta: a linha pode se desfazer rapidamente. Use terrenos e reforços para manter proteção. A primeira fila deve absorver ou impedir a ameaça relevante, não simplesmente ser composta das unidades de maior vida."
+      ],
+      [
+        "3. A retaguarda",
+        "Arqueiros, arcos longos e besteiros devem atacar alvos úteis sem ficar isolados. A posição ideal depende de alcance e mobilidade. Se o adversário ameaça pelo flanco, recue a retaguarda atrás da proteção em vez de ordenar ataque com todas as unidades contra o flanco. Grupos independentes permitem corrigir essa geometria. Se mover repetidamente as unidades antes de completarem animações de ataque, poderá perder disparos; observe a cadência na prática."
+      ],
+      [
+        "4. Flanqueamento com objetivo",
+        "Cavalaria leve pode atingir arqueiros vulneráveis pelo lado. Entretanto, se o caminho passa por lanceiros, a vantagem desaparece. Antes de enviar grupo móvel, confirme a rota, o alvo e se a linha principal consegue sobreviver sem ele. Em uma luta com pouco espaço, flanquear talvez seja impossível; nesse caso, mantenha mobilidade para atacar coletores em outra região. Não execute uma manobra apenas porque aparece em um diagrama."
+      ],
+      [
+        "5. Espaço estreito e dano em área",
+        "Gargalos podem limitar a quantidade de montados que alcançam sua retaguarda, mas grupos compactos podem ser alvos melhores para manganelas. Se houver dano em área, divida a retaguarda em blocos que ainda possam apoiar a linha de frente. Espalhar demais pode transformar uma grande força em pequenos grupos derrotados isoladamente. O equilíbrio é preservar cobertura enquanto reduz concentração. Consulte as classes de cerco e sua versão antes de presumir relações específicas. [siege]"
+      ],
+      [
+        "6. Teste comparativo",
+        "Use duas batalhas semelhantes contra IA ou desafios de combate. Na primeira, controle tudo como um grupo. Na segunda, separe linha de frente e arqueiros, interrompa perseguições longas e retire unidades ameaçadas. Registre quantas unidades de retaguarda morreram e em que momento houve ruptura da proteção. Se o resultado piorar, investigue se você perdeu disparos ou separou demais as tropas. A melhoria desejada é menos perdas evitáveis, não uma técnica bonita."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Formação",
+        "Quando usar",
+        "Quando adaptar"
+      ],
+      "rows": [
+        [
+          "Frente + retaguarda",
+          "Cavalaria ameaça unidades à distância",
+          "Flancos sem cobertura"
+        ],
+        [
+          "Linha larga",
+          "Reduzir concentração e cobrir passagem",
+          "Inimigo concentra força num ponto"
+        ],
+        [
+          "Grupos separados",
+          "Dano em área e manobras",
+          "Distância impede apoio"
+        ],
+        [
+          "Flanco móvel",
+          "Retaguarda inimiga acessível",
+          "Lanceiros bloqueiam rota"
+        ],
+        [
+          "Retirada escalonada",
+          "Preservar tropas em combate ruim",
+          "Saída está cortada"
+        ]
+      ]
+    },
+    "mission": [
+      "Crie dois grupos, lanceiros e arqueiros. Faça uma linha de proteção e recuo independente.",
+      "Treine uma ameaça lateral; mova apenas a parte necessária da proteção.",
+      "Revise duas batalhas e identifique a primeira unidade de retaguarda que ficou exposta."
+    ],
+    "criterion": "Manter proteção durante um recuo e explicar a falha de formação em uma luta perdida.",
+    "quiz": [
+      {
+        "q": "Cavaleiros aparecem pelo flanco direito, e a linha de lanças protege o centro. Qual ajuste é mais seguro?",
+        "a": [
+          "Mover todos para perseguir o cavaleiro mais próximo.",
+          "Reposicionar parte das lanças e recuar arqueiros para cobertura, verificando o outro flanco.",
+          "Separar arqueiros e enviar cada um numa direção."
+        ],
+        "correct": 1,
+        "why": [
+          "Abandonar o centro pode abrir outra rota.",
+          "Correto. Proteção e retirada se complementam.",
+          "Dispersão sem cobertura pode aumentar perdas."
+        ]
+      },
+      {
+        "q": "Sua retaguarda está compacta num gargalo e o adversário traz manganelas. Qual decisão faz sentido?",
+        "a": [
+          "Manter toda a retaguarda no mesmo ponto porque o gargalo sempre favorece defesa.",
+          "Dividir em grupos que mantenham apoio e avaliar acesso seguro ao cerco.",
+          "Enviar os arqueiros sozinhos diretamente ao cerco."
+        ],
+        "correct": 1,
+        "why": [
+          "Dano em área pode explorar o agrupamento.",
+          "Correto. Reduzir concentração sem perder cobertura.",
+          "A retaguarda pode ser destruída pela escolta."
+        ]
+      }
+    ],
+    "refs": [
+      "army",
+      "counter",
+      "siege",
+      "reading",
+      "patch"
+    ]
+  },
+  {
+    "title": "Ouro, relíquias e controle de recursos",
+    "objective": "Planejar a economia após o esgotamento das fontes iniciais e disputar objetivos sem comprometer toda a força.",
+    "essential": [
+      "Explore alternativas antes de esgotar a mina atual.",
+      "Relíquias são renda passiva; locais sagrados são pontos controláveis e podem ser condição de vitória.",
+      "Acesso econômico depende de proteção, visão e capacidade de manter a posição."
+    ],
+    "sections": [
+      [
+        "1. Calcule o horizonte da mina",
+        "Se uma fonte tem 1.200 ouro restante e oito mineiros coletam, hipoteticamente, 40/min cada, a renda total é 320/min e a mina duraria cerca de 3 minutos e 45 segundos. A estimativa ignora deslocamento, melhorias e interrupções. Use o valor mostrado no jogo, não esse exemplo como capacidade padrão. Faça scouting da próxima mina antes de transferir trabalhadores. Uma economia que depende de ouro pode perder capacidade militar mesmo sem perder um único aldeão."
+      ],
+      [
+        "2. Depósitos e segurança",
+        "Uma mina externa próxima de uma rota inimiga não é equivalente à mina sob seu TC. Avalie distância dos reforços, passagem de cavalaria e possibilidade de abrigo ou retirada. Se construir torre ou posto, entenda o que ele cobre; não presuma invulnerabilidade. Se não consegue proteger uma mina, considere outra, uma composição com menor exigência de ouro ou uma fonte passiva. Não mova todo o grupo para uma área sem visão."
+      ],
+      [
+        "3. Relíquias e escolta",
+        "Em condições comuns, uma unidade religiosa de Castelos pode recolher relíquias e levá-las a um edifício que aceita depósito. A renda depende da civilização e de regras específicas. Para os Ingleses, confira o mosteiro; contra Sacro Império, Ordem do Dragão ou Vikings, investigue as exceções antes de planejar a disputa. O inimigo pode desejar as mesmas relíquias por razões econômicas ou mecânicas exclusivas. Um soldado de escolta que chega antes do religioso pode revelar se a rota é segura. [monastery] [relics]"
+      ],
+      [
+        "4. Valor de uma fonte passiva",
+        "Exemplo puramente didático: duas fontes geram 80 ouro/min cada, totalizando 160/min. Em dez minutos seriam 1.600 ouro. Se a captura exigiu 300 recursos de infraestrutura e unidade, o retorno simples seria 1 min 52,5 s depois do início da renda, tratando recursos como equivalentes. Essa conta não representa taxas de relíquias universais e não inclui o exército necessário para conquistar a área. Uma fonte que seria capturada pelo inimigo também possui valor de negação."
+      ],
+      [
+        "5. Locais sagrados e comércio",
+        "Locais sagrados geram benefícios enquanto controlados e, conforme as regras, podem iniciar contagem para vitória. Confira a interface e as condições da sala. Comércio é outra fonte recorrente, mas comerciantes percorrem rotas que podem ser interrompidas. Proteja as aproximações, não apenas o mercado. Em equipe, coordene a rota antes de investir muitos recursos. Se o inimigo ameaça o comércio, o retorno de novos comerciantes pode ser pior que o de defesa ou produção. [sacred] [rules]"
+      ],
+      [
+        "6. Domínio sustentável",
+        "Escolha um objetivo que resolva seu gargalo: mina para besteiros, relíquia para renda, posição para proteger comida. Não espalhe tropas em todos os recursos ao mesmo tempo. Quando garantir uma posição, estabeleça visão e caminho de reforço; depois decida qual objetivo seguinte é útil. Observe a renda real após capturar uma área. Se não consegue coletar ali sem perder trabalhadores, o domínio é nominal, não econômico."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Objetivo",
+        "Pergunta-chave",
+        "Risco"
+      ],
+      "rows": [
+        [
+          "Mina externa",
+          "Quanto tempo resta na atual?",
+          "Incursões e distância"
+        ],
+        [
+          "Relíquia",
+          "Existe escolta e depósito?",
+          "Religioso isolado"
+        ],
+        [
+          "Local sagrado",
+          "A vitória por controle está ativa?",
+          "Dividir tropas demais"
+        ],
+        [
+          "Comércio",
+          "A rota é defensável?",
+          "Perder comerciantes repetidamente"
+        ],
+        [
+          "Floresta externa",
+          "A coleta reduz deslocamento?",
+          "Lenhadores expostos"
+        ]
+      ]
+    },
+    "mission": [
+      "Antes de Castelos, marque uma mina alternativa e duas relíquias.",
+      "Ao avançar, escolha um objetivo e organize visão, escolta e retirada.",
+      "Compare renda e perdas antes e depois; registre por que escolheu aquele objetivo."
+    ],
+    "criterion": "Antecipar o esgotamento de uma fonte e estabelecer alternativa com proteção adequada.",
+    "quiz": [
+      {
+        "q": "Sua mina acaba em cerca de dois minutos, e o único local conhecido está ao lado do rival. Qual ação priorizar?",
+        "a": [
+          "Esperar o ouro acabar.",
+          "Explorar alternativas e preparar proteção ou ajustar a composição antes do esgotamento.",
+          "Enviar todos os mineradores imediatamente."
+        ],
+        "correct": 1,
+        "why": [
+          "Atraso pode interromper produção.",
+          "Correto. Antecipação mantém opções abertas.",
+          "Sem visão, o risco é alto."
+        ]
+      },
+      {
+        "q": "Você pode disputar duas relíquias, mas só tem escolta para uma rota. O que é mais razoável?",
+        "a": [
+          "Dividir a escolta em grupos incapazes de defender cada rota.",
+          "Enviar religiosos sozinhos pelas duas rotas.",
+          "Garantir uma rota com visão e força, reavaliando a outra depois."
+        ],
+        "correct": 2,
+        "why": [
+          "Dividir sem capacidade pode perder ambos os objetivos.",
+          "Religiosos expostos são vulneráveis.",
+          "Correto. Concentre recursos onde há retorno provável."
+        ]
+      }
+    ],
+    "refs": [
+      "monastery",
+      "relics",
+      "sacred",
+      "rules",
+      "scouting",
+      "patch"
+    ]
+  },
+  {
+    "title": "Cerco: rompa posições sem desperdiçar a escolta",
+    "objective": "Selecionar cerco pela ameaça, preparar logística e reconhecer quando uma ofensiva estrutural deve ser interrompida.",
+    "essential": [
+      "Arietes, trabuquetes e bombardas têm função estrutural; manganelas atacam grupos de unidades.",
+      "Escolha uma posição que permita defender o cerco e manter reforços.",
+      "Não compre cerco para compensar uma batalha de escolta que já perdeu."
+    ],
+    "sections": [
+      [
+        "1. Defina a estrutura que precisa cair",
+        "O primeiro objetivo pode ser uma torre que impede ouro, um edifício de produção, um marco ou uma fortificação que bloqueia o avanço. Escolha aquele cuja remoção altera o acesso ao mapa ou a capacidade rival. Não avance diretamente à estrutura mais cara sem considerar cobertura. Se o inimigo está concentrado atrás de defesa forte, negar recursos externos pode ser mais eficiente até reunir cerco e escolta suficientes."
+      ],
+      [
+        "2. Arietes e o combate próximo",
+        "Arietes servem para atacar construções e precisam se aproximar. Em situações e civilizações habilitadas, infantaria pode construí-los em campo; confira tecnologia e requisitos. O custo do ariete é apenas parte da ofensiva: se você não consegue expulsar as tropas que o ameaçam, pode perder o investimento antes de derrubar a estrutura. Durante o ataque, proteja os lados e evite que soldados ou trabalhadores adversários cheguem ao ariete sem oposição. [ram] [siege]"
+      ],
+      [
+        "3. Trabuquetes e pressão a distância",
+        "Trabuquetes permitem atacar estruturas de uma posição mais distante, reduzindo algumas exposições, mas continuam vulneráveis a incursões e unidades que alcancem a retaguarda. Use visão e mantenha linha de frente entre o cerco e a força adversária. Se o inimigo avança para destruir o cerco, avalie recuar, proteger ou combater conforme a composição. Não deixe toda a escolta perseguir uma unidade e abandonar os equipamentos."
+      ],
+      [
+        "4. Manganelas e o alvo correto",
+        "Manganelas são especialmente úteis contra grupos de unidades, sobretudo retaguardas concentradas, e não devem ser confundidas com o papel primário do cerco estrutural. O patch 17.0 adiciona comportamentos de prioridade de alvo configuráveis; as notas distinguem os equipamentos que continuam priorizando construções. Verifique o comando real da sua unidade antes de assumir que ela escolherá o alvo pretendido. [patch] [siege]"
+      ],
+      [
+        "5. Planeje o custo total da ofensiva",
+        "Exemplo hipotético: um equipamento custa 300 recursos e sua escolta 600. Se perder ambos ao tentar derrubar uma torre de importância limitada, o prejuízo pode superar o benefício. Ao planejar, inclua produção de reposição, tempo de deslocamento e defesa da base. Recursos investidos em cerco não estão disponíveis para responder a uma incursão. Uma vantagem militar local só se torna vantagem estratégica quando há capacidade de mantê-la depois do primeiro objetivo."
+      ],
+      [
+        "6. Sequência operacional",
+        "Explore a posição e a escolta adversária. Identifique terreno e rota de retirada. Reúna a força, mova o cerco atrás da proteção e escolha um objetivo. Durante o ataque, mantenha visão dos flancos e produção de reforços. Depois que a estrutura cair, pare para verificar se a próxima posição é acessível e se sua base está segura. Se a escolta estiver perdendo ou o inimigo ameaçar seu cerco por uma rota descoberta, interrompa a ofensiva. O objetivo é controlar terreno, não manter a ordem de ataque até morrer."
+      ]
+    ],
+    "table": {
+      "headers": [
+        "Ferramenta",
+        "Objetivo típico",
+        "Proteção necessária"
+      ],
+      "rows": [
+        [
+          "Ariete",
+          "Estruturas em alcance próximo",
+          "Escolta contra corpo a corpo"
+        ],
+        [
+          "Trabuquete",
+          "Pressão estrutural a distância",
+          "Visão, flancos e retirada"
+        ],
+        [
+          "Bombarda",
+          "Destruição estrutural avançada",
+          "Força mista e reposição"
+        ],
+        [
+          "Mangonel / mangonela",
+          "Grupos de tropas",
+          "Linha de frente contra acesso inimigo"
+        ]
+      ]
+    },
+    "mission": [
+      "Escolha uma posição defensiva de IA e investigue a escolta.",
+      "Use cerco estrutural disponível na sua era, com dois tipos de apoio adequados.",
+      "Registre estrutura destruída, perdas e posição final; interrompa se perder a proteção."
+    ],
+    "criterion": "Destruir uma posição com parte do cerco sobrevivente e conseguir justificar o próximo objetivo ou recuo.",
+    "quiz": [
+      {
+        "q": "Seu ariete chega à torre, mas a escolta perde para o exército rival. Qual é a decisão mais eficiente?",
+        "a": [
+          "Continuar atacando até o ariete morrer.",
+          "Recuar se possível, corrigir composição e só retornar com proteção suficiente.",
+          "Construir outro ariete no mesmo lugar sem tropas."
+        ],
+        "correct": 1,
+        "why": [
+          "A torre não justifica perder a força sem retorno.",
+          "Correto. Preserve investimento e recupere superioridade local.",
+          "Mais cerco não resolve a escolta perdida."
+        ]
+      },
+      {
+        "q": "Você derrubou uma torre; sua cavalaria persegue tropas e o cerco fica sem proteção. O que fazer?",
+        "a": [
+          "Reorganizar escolta e conferir os flancos antes do próximo alvo.",
+          "Enviar cerco sozinho para aproveitar a vantagem.",
+          "Ignorar a base e mandar tudo perseguir."
+        ],
+        "correct": 0,
+        "why": [
+          "Correto. A vitória local não elimina riscos.",
+          "Cerco isolado pode ser destruído.",
+          "A perseguição pode desperdiçar a vantagem."
+        ]
+      }
+    ],
+    "refs": [
+      "ram",
+      "siege",
+      "siegedef",
+      "patch",
+      "englishUnits"
+    ]
+  }
+]);

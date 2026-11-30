@@ -12,9 +12,9 @@ Manual prático de Age of Empires IV em português brasileiro. Do primeiro conta
 
 Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensivas, guias de todas as civilizações e matchups. Jogo base primeiro; DLCs como opções futuras. O primeiro conjunto de adversários prioritários é Abássidas, Macedônicos, Mongóis, Horda Dourada, Ordem do Dragão e Vikings.
 
-## Estado
+## Estado atual
 
-v0.5 em construção. Disponíveis: 10 lições, 22 questões interativas, treinador de abertura, diário, 25 fichas conceituais de civilização, 6 dossiês prioritários, 14 doutrinas e consulta de counters. As fichas não substituem builds detalhadas. Recomendações práticas são hipóteses de treinamento até serem verificadas em partidas; não há promessa de vitória. Dados de balanceamento devem registrar a versão do jogo.
+v0.7.0: 20/20 lições, 14/25 manuais de civilizações (10/10 base; 6/6 adversários prioritários), 24/60 confrontos aprofundados. Os demais conteúdos continuam preliminares. Próximo lote: Dinastia Abássida contra os seis adversários. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
 
 ## Tecnologia
 
@@ -127,3 +127,10 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Total: 24/60 confrontos aprofundados, 14.118 palavras de fundamentação e 43 referências catalogadas nos matchups. Outros 36 permanecem preliminares.
 - Consulta documental em 30/11/2026: notas oficiais 17.0.12260, guia otomano e fontes específicas de confrontos. Mudanças nos janízaros, Sipahis e Field Work incorporadas; estatísticas históricas da página geral otomana, com período exato das partidas não informado. Vikings sem amostra comparável.
 - Verificação de sintaxe, cobertura da matriz, tabelas, questões, referências internas e preservação da chave de progresso. Sem teste completo no navegador, validação no jogo ou análise de replays específicos. Próxima rodada: Dinastia Abássida.
+
+## Infraestrutura de continuidade (v0.7.0)
+
+- Checkpoint `checkpoint/v0.7.0-before-handoff` preservado.
+- HANDOFF.md registra objetivos, fila, contratos, política de fontes e testes. AGENTS.md exige leitura e validação. Resumo inicial atualizado.
+- `scripts/validate-content.cjs`: verificação de sintaxe, estruturas, referências internas, matriz, cobertura, chaves de progresso e modelos econômicos. Execução sobre arquivos reais: zero erros, um aviso de profundidade (HRE × Vikings, 499 palavras); teste negativo de remoção de confronto detectado.
+- Contagem recalculada: 9.864 palavras de lições, 12.983 de civilizações, 14.118 de confrontos; total 36.965. Não equivale a revisão de veracidade. Sem mudança de versão do conteúdo.

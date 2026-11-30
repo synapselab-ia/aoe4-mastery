@@ -65,3 +65,11 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Revisão documental da série 17.0, incluindo o hotfix 17.0.12303 nas notas oficiais. Os valores específicos devem ser conferidos no patch instalado.
 - Verificações realizadas: sintaxe, integridade das tabelas, alternativas, referências internas, integração dos 20 capítulos e preservação da chave de progresso. Não houve teste completo de navegador ou validação dentro do jogo. Referências catalogadas não significam auditoria integral de todas as afirmações anteriores.
 - Próxima prioridade editorial: aprofundar manuais das civilizações base, com mecânicas, números e builds verificáveis, antes de expandir funcionalidades.
+
+## v0.6.3: revisão aprofundada de civilizações, primeira rodada
+
+- `deep-civilizations.js`: Ingleses, Franceses e Otomanos, 3.131 palavras nos blocos teóricos, 15 referências catalogadas, seis questões e nove missões práticas.
+- Cada manual inclui economia, mecânicas, unidades-chave, roteiro de abertura adaptado, marcos, escolhas por era, respostas condicionais e como enfrentar a civilização.
+- Pesquisa documental em 30/11/2026: documentação oficial, notas da série 17.0, guias comunitários e índices de fichas do Explorer. Algumas fichas dinâmicas não expuseram os atributos completos; valores específicos são referências comunitárias quando indicado. Não são medições próprias nem builds testadas.
+- Verificações: sintaxe, integração do catálogo, cobertura de referências internas, estrutura das tabelas e questões, preservação das chaves de progresso. Teste completo de navegador e validação dentro do jogo continuam pendentes.
+- Revisão de civilizações: 3/25; as outras 22 permanecem marcadas como preliminares.

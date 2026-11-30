@@ -14,10 +14,24 @@ Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensiv
 
 ## Estado
 
-Versão inicial em construção. Recomendações práticas são hipóteses de treinamento até serem verificadas em partidas; não há promessa de vitória. Dados de balanceamento devem registrar a versão do jogo.
+v0.3 em construção. Disponíveis: 10 lições, 22 questões interativas, treinador de abertura, diário, 25 fichas conceituais de civilização, 6 dossiês prioritários, 14 doutrinas e consulta de counters. As fichas não substituem builds detalhadas. Recomendações práticas são hipóteses de treinamento até serem verificadas em partidas; não há promessa de vitória. Dados de balanceamento devem registrar a versão do jogo.
 
 ## Tecnologia
 
 HTML, CSS e JavaScript sem dependências. Progresso local no navegador; sem conta, servidor ou coleta de dados. Site preparado para GitHub Pages, cuja publicação depende de habilitação no repositório.
 
 Projeto independente, sem afiliação com Microsoft ou World's Edge.
+
+## Arquivos
+
+- `index.html`: interface, lições, treinadores e progresso.
+- `field-manual.js`: fichas de civilizações e doutrinas, separadas para facilitar revisão editorial.
+- `AGENTS.md`: critérios de qualidade e validação.
+
+## Referências verificadas em 30/11/2026
+
+- [Civilizações e expansões](https://www.ageofempires.com/civilizations/)
+- [FAQ de expansões](https://support.ageofempires.com/hc/en-us/articles/18699125259540-Age-of-Empires-IV-Expansions-FAQ)
+- [Patch 17.0.12260](https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/)
+
+A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram verificadas. Testes completos em navegador e partidas permanecem pendentes.

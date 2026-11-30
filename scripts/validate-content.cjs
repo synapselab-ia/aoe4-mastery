@@ -1,0 +1,90 @@
+/* Validação local sem dependências. Execute node scripts/validate-content.cjs na raiz. */
+'use strict';
+function validate(read) {
+  const errors=[], warnings=[], check=(ok,msg)=>{if(!ok)errors.push(msg)};
+  const baseline={lessons:20,civs:14,pairs:24};
+  const priorities=["Dinastia Abássida","Dinastia Macedônica","Mongóis","Horda Dourada","Ordem do Dragão","Vikings"];
+  const load=(path,names)=>new Function(read(path)+"\nreturn {"+names.join(",")+"};")();
+  const html=read("index.html");
+  const inline=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
+  check(inline.length===1,"HTML: esperado um script principal");
+  inline.forEach(x=>new Function(x[1]));
+  const js=inline[0][1];
+  const getArray=name=>JSON.parse(js.match(new RegExp("const "+name+"=(\\[[^\\n]+\\]);"))[1]);
+  const catalog=getArray("civs"), base=catalog.filter(x=>x[1]==="Base").map(x=>x[0]), names=catalog.map(x=>x[0]), enemies=getArray("matchups").map(x=>x[0]);
+  const {fieldGuides,doctrineGuides}=load("field-manual.js",["fieldGuides","doctrineGuides"]);
+  const {matchupPlans}=load("matchup-plans.js",["matchupPlans"]);
+  const lab=load("training-lab.js",["extraLessons","mapManual","formatManual","crisisManual","villagerProjection","tcProjection","tcBreakEven","budgetBalance"]);
+  const {deepSources,deepLessons}=load("deep-lessons.js",["deepSources","deepLessons"]);
+  const {civDeepSources,civDeepGuides}=load("deep-civilizations.js",["civDeepSources","civDeepGuides"]);
+  const {matchupDeepSources,matchupDeepGuides}=load("deep-matchups.js",["matchupDeepSources","matchupDeepGuides"]);
+  const expectedScripts=["field-manual.js","matchup-plans.js","training-lab.js","deep-lessons.js","deep-civilizations.js","deep-matchups.js"];
+  const actualScripts=[...html.matchAll(/<script src="([^"]+)">/g)].map(x=>x[1]);
+  check(JSON.stringify(actualScripts)===JSON.stringify(expectedScripts),"HTML: ordem ou lista de scripts alterada; revise o validador conscientemente");
+  check(new Set(names).size===names.length&&names.length>=25,"Catálogo: civilizações duplicadas ou removidas");
+  check(base.length===10,"Catálogo: dez civilizações base esperadas");
+  check(JSON.stringify(enemies)===JSON.stringify(priorities),"Ordem/nome dos seis adversários alterado");
+  check(fieldGuides.length===names.length&&fieldGuides.every((g,i)=>g[0]===names[i]&&g.length===9),"Fichas: correspondência posicional com catálogo");
+  check(doctrineGuides.length>=14,"Doutrinas removidas");
+  check(lab.mapManual.length>=6&&lab.formatManual.length>=5&&lab.crisisManual.length>=8,"Laboratório: cobertura de mapas, formatos e crises");
+  check(getArray("lessons").length+lab.extraLessons.length===deepLessons.length,"Academia: revisão e lições base desalinhadas");
+  check(deepLessons.length>=baseline.lessons,"Academia: regressão de cobertura");
+  check(Object.keys(matchupPlans).length===base.length,"Matriz: civilizações base");
+  for(const a of base)check(Object.keys(matchupPlans[a]||{}).length===enemies.length&&enemies.every(b=>Array.isArray(matchupPlans[a]?.[b])&&matchupPlans[a][b].length===3),"Matriz incompleta: "+a);
+  const requiredKeys=["done","journal","build","attempts","decisions","civPractice","matchupSelection","matchupPractice"];
+  for(const k of requiredKeys)check(js.includes("aoe4."+k+".v1"),"Persistência: chave ausente "+k);
+  for(const route of ["home","academy","lesson","training","matchups","civs","quick","build","decisions","civ","doctrines","counters","economy","maps","formats","crisis"])check(js.includes("'"+route+"'"),"Rota ausente: "+route);
+  const isText=x=>typeof x==="string"&&x.trim().length>0;
+  const stringList=x=>Array.isArray(x)&&x.length>0&&x.every(isText);
+  const rows=(v,n)=>Array.isArray(v)&&v.length>0&&v.every(r=>Array.isArray(r)&&r.length===n&&r.every(isText));
+  const quiz=(q,ctx)=>{check(Array.isArray(q)&&q.length===4&&isText(q[0])&&stringList(q[1])&&q[1].length>=2&&Number.isInteger(q[2])&&q[2]>=0&&q[2]<q[1].length&&isText(q[3]),ctx+": questão inválida")};
+  const wordCount=sections=>sections.map(r=>r[1]).join(" ").trim().split(/\s+/).length;
+  const counts={lessons:0,civs:0,pairs:0,lessonWords:0,civWords:0,pairWords:0,lessonQuestions:0,civQuestions:0,pairQuestions:0};
+  function sourceCatalog(s,label){for(const [k,v] of Object.entries(s))check(Array.isArray(v)&&v.length===2&&isText(v[0])&&/^https:\/\/\S+$/.test(v[1]),label+": fonte inválida "+k)}
+  function shared(g,s,ctx,minimum){
+    check(stringList(g.essential),ctx+": essencial vazio");
+    check(rows(g.sections,2),ctx+": seções inválidas");
+    check(stringList(g.refs)&&g.refs.every(k=>Object.hasOwn(s,k)),ctx+": referências ausentes");
+    for(const [,t] of g.sections)for(const m of t.matchAll(/\[([A-Za-z][A-Za-z0-9_]*)\]/g))check(Object.hasOwn(s,m[1])&&g.refs.includes(m[1]),ctx+": referência inline não catalogada "+m[1]);
+    const n=wordCount(g.sections);
+    if(n<minimum)warnings.push(ctx+": "+n+" palavras teóricas; revisar profundidade");
+    return n;
+  }
+  sourceCatalog(deepSources,"Academia");sourceCatalog(civDeepSources,"Civilizações");sourceCatalog(matchupDeepSources,"Confrontos");
+  deepLessons.forEach((g,i)=>{
+    const ctx="Lição "+(i+1);
+    counts.lessons++;counts.lessonWords+=shared(g,deepSources,ctx,400);
+    check(isText(g.title)&&isText(g.objective)&&isText(g.criterion)&&stringList(g.mission),ctx+": missão/objetivo");
+    check(stringList(g.table.headers)&&rows(g.table.rows,g.table.headers.length),ctx+": tabela inválida");
+    check(Array.isArray(g.quiz)&&g.quiz.length>=2,ctx+": questões insuficientes");
+    for(const q of g.quiz){quiz([q.q,q.a,q.correct,q.why[q.correct]],ctx);check(stringList(q.why)&&q.why.length===q.a.length,ctx+": explicações incompletas");counts.lessonQuestions++}
+  });
+  for(const [a,g] of Object.entries(civDeepGuides)){
+    counts.civs++;counts.civWords+=shared(g,civDeepSources,a,800);
+    check(names.includes(a)&&g.name===a&&isText(g.summary),a+": identidade inválida");
+    for(const [k,n] of [["units",5],["build",3],["landmarks",3],["adapt",2]])check(rows(g[k],n),a+": tabela "+k);
+    check(stringList(g.practice)&&g.practice.length>=3,a+": prática insuficiente");
+    check(Array.isArray(g.quiz)&&g.quiz.length>=2,a+": questões insuficientes");
+    for(const q of g.quiz){quiz(q,a);counts.civQuestions++}
+  }
+  check(counts.civs>=baseline.civs&&base.every(a=>civDeepGuides[a])&&priorities.every(a=>civDeepGuides[a]),"Civilizações: regressão de cobertura");
+  for(const [a,group] of Object.entries(matchupDeepGuides))for(const [b,g] of Object.entries(group)){
+    const ctx=a+" × "+b;counts.pairs++;counts.pairWords+=shared(g,matchupDeepSources,ctx,500);
+    check(!!matchupPlans[a]?.[b]&&isText(g.summary),ctx+": par não existe na matriz");
+    for(const k of ["scout","opening","responses"])check(rows(g[k],3),ctx+": tabela "+k);
+    check(stringList(g.exercise)&&g.exercise.length>=3,ctx+": prática insuficiente");
+    quiz(g.quiz,ctx);counts.pairQuestions++;
+    if(g.stat!==null)check(Array.isArray(g.stat)&&g.stat.length===4&&Number.isFinite(g.stat[0])&&g.stat[0]>=0&&g.stat[0]<=100&&Number.isInteger(g.stat[1])&&g.stat[1]>0&&isText(g.stat[2])&&g.refs.includes(g.stat[3]),ctx+": estatística inválida");
+  }
+  check(counts.pairs>=baseline.pairs,"Confrontos: regressão de cobertura");
+  for(const a of base.slice(0,4))check(priorities.every(b=>matchupDeepGuides[a]?.[b]),"Confrontos já revisados removidos: "+a);
+  check(lab.villagerProjection(6,10,20,0)===36&&lab.villagerProjection(6,10,20,30)===27,"Modelo de aldeões: regressão");
+  check(lab.tcBreakEven(700,20,40,50,100)===305&&lab.tcProjection(600,700,20,40,50,100).net===3600,"Modelo de TC: regressão");
+  check(JSON.stringify(lab.budgetBalance([2,1,0,2],[40,40,40,40],[50,120,20,80]))===JSON.stringify([30,-80,-20,0]),"Modelo de fluxo: regressão");
+  return {ok:errors.length===0,version:html.match(/Manual de campanha · v([^<]+)/)?.[1],counts,sourceCounts:[Object.keys(deepSources).length,Object.keys(civDeepSources).length,Object.keys(matchupDeepSources).length],errors,warnings};
+}
+if(typeof module!=="undefined")module.exports={validate};
+if(typeof require!=="undefined"&&require.main===module){
+  const fs=require("node:fs"),path=require("node:path");
+  try{const result=validate(p=>fs.readFileSync(path.join(__dirname,"..",p),"utf8"));console.log(JSON.stringify(result,null,2));if(!result.ok)process.exitCode=1}catch(e){console.error(e);process.exitCode=1}
+}

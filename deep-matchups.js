@@ -3222,3 +3222,785 @@ Object.assign(matchupDeepGuides,{
     }
   }
 });
+
+/* Revisão 05: Dinastia Abássida × seis adversários; 30/11/2026. */
+Object.assign(matchupDeepSources,{
+  "abbOfficial": [
+    "World's Edge: Dinastia Abássida",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/abbasid-dynasty/"
+  ],
+  "abbStats": [
+    "Layla Coach: estatísticas abássidas, consulta 30/11/2026",
+    "https://www.laylacoach.com/civs/abbasid-dynasty"
+  ],
+  "abbGuide": [
+    "Layla Coach: guia abássida",
+    "https://www.laylacoach.com/learn/civs/how-to-play-abbasid-dynasty"
+  ],
+  "abbTree": [
+    "AoE4 World: árvore tecnológica abássida",
+    "https://www.aoe4world.com/explorer/civs/abbasid/"
+  ],
+  "abbGhulam": [
+    "AoE4 World: Ghulam, descrição e histórico",
+    "https://www.aoe4world.com/explorer/units/ghulam"
+  ],
+  "abbMac": [
+    "Layla Coach: Abássidas × Macedônicos, referência 16.2.10884",
+    "https://www.laylacoach.com/counters/abbasid-dynasty-vs-macedonian-dynasty"
+  ],
+  "abbHorde": [
+    "Layla Coach: Abássidas × Horda Dourada",
+    "https://www.laylacoach.com/counters/abbasid-dynasty-vs-golden-horde"
+  ],
+  "abbDragon": [
+    "Layla Coach: Abássidas × Ordem do Dragão",
+    "https://www.laylacoach.com/counters/abbasid-dynasty-vs-order-of-the-dragon"
+  ],
+  "monOfficial": [
+    "World's Edge: Mongóis",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/mongols/"
+  ],
+  "dragonOfficial": [
+    "World's Edge: Ordem do Dragão",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/order-of-the-dragon"
+  ]
+});
+Object.assign(matchupDeepGuides,{
+  "Dinastia Abássida": {
+    "Dinastia Abássida": {
+      "summary": "No espelho, as vantagens de civilização são compartilhadas. Ganhe pela leitura da ala, pela eficiência de expansão e pela capacidade de trocar a composição antes do adversário.",
+      "stat": null,
+      "essential": [
+        "Ala Econômica para segundo TC seguro; Administrativa ou Militar quando a pressão justificar.",
+        "Investigue ala, pedra, posição de frutas e produção antes de comprometer a expansão.",
+        "Não produza camelos por reflexo: escolha arqueiros, lanças, besteiros e Ghulams conforme a classe adversária."
+      ],
+      "sections": [
+        [
+          "1. O espelho não é uma corrida obrigatória de TCs",
+          "Ambos podem avançar pela Casa da Sabedoria sem retirar construtores da coleta. Ambos têm frutas favorecidas, Idade de Ouro e camelos. [abbOfficial] Isso desloca a vantagem para execução e escolhas. Se o oponente investe em dois centros urbanos e você mantém um, sua janela de pressão existe enquanto a expansão consome recursos e ainda não treinou trabalhadores suficientes. Se ambos expandem, compare ociosidade, posição defensiva, acesso a alimento e tempo em que as filas realmente funcionam. O número de centros urbanos isoladamente não mede renda nem força."
+        ],
+        [
+          "2. A ala é uma hipótese de estratégia",
+          "A Ala Econômica favorece infraestrutura; a Administrativa melhora bônus de Idade de Ouro e permite City Planning, que fortalece estruturas idênticas adjacentes dentro da influência quando pesquisado. [abbPatch] A Militar oferece ferramentas para pressão. Não copie a escolha rival automaticamente. Na primeira passagem do scout, localize pedra e Casa da Sabedoria. Volte antes de comprometer madeira e pedra. Se vê quartéis ou estábulo, procure a primeira unidade e rota de aproximação. Se os dois jogadores investem em expansão, não abandone toda produção militar: uma incursão pequena pode atrasar a coleta que sustenta ambas as filas."
+        ],
+        [
+          "3. Orçamento e risco do segundo TC",
+          "Exemplo didático: duas filas de aldeões a 20 segundos por unidade e custo hipotético de 30 alimento exigem 180 alimento/min. Um único TC exige 90. Se os coletores líquidos geram 200 alimento/min, sobram apenas 20 para outras despesas no primeiro cenário. Não trate essa taxa ou desconto como ficha atual: confira Fresh Foodstuffs no cliente. O patch 17.0 aumentou o tempo-base de construção do TC de 150 para 165 segundos. [patch] Mais construtores e bônus alteram o tempo real; posicionar o TC em local exposto amplia o risco antes do retorno."
+        ],
+        [
+          "4. Ataque a infraestrutura sem perder sua janela",
+          "Se o adversário está construindo um TC sem escolta, arqueiros e ginetes podem ameaçar trabalhadores; lanças cobrem montados. Se encontra a posição concluída e protegida, procure frutas externas e madeira em vez de insistir sob fogo. Camelo arqueiro é útil contra infantaria leve e para incursões, mas caro para uma luta estacionária contra grande quantidade de arqueiros. [abbGuide] Se a pressão não provoca resultado, pare de acrescentar tropas por hábito. Mantenha um grupo para visão e escolha expansão própria ou Castelos, conforme defesa e renda. O espelho recompensa reconhecer a hora em que sua janela fechou."
+        ],
+        [
+          "5. Castelos: não confunda unidade exclusiva com counter",
+          "O Ghulam é infantaria pesada de ataque duplo, particularmente útil contra alvos pouco blindados. [abbGhulam] Não é resposta universal a outro Ghulam; besteiros protegidos são uma opção especializada. Cavaleiros de camelo ganham valor contra montados, não contra uma massa de infantaria e besteiros. Se o oponente usa tropas à distância, ginetes podem ameaçar a retaguarda quando não há lanças bloqueando. Escolha a próxima ala pela composição e pelas tecnologias que poderá usar. Se a luta é por território, organize a construção de cerco no campo conforme disponibilidade, com escolta e reforços."
+        ],
+        [
+          "6. Jogo longo e diagnóstico",
+          "Proteja o encadeamento de edifícios dentro da influência, mas não comprometa toda a madeira com construções inúteis só para alcançar o nível seguinte. A Idade de Ouro tem cinco patamares desde a reforma. [abbPatch] Em Imperial, dispute minas e comércio com força mista. Se ambos possuem renda elevada, a diferença pode estar em reposição, posição e melhorias aplicadas à composição. Reveja o replay e identifique o primeiro gasto que não gerou retorno: TC sem alimento, camelo sem alvo adequado ou ataque sem retirada. Essa é uma hipótese concreta para testar na próxima partida."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Ala, pedra e madeira",
+          "Distinguir expansão de pressão."
+        ],
+        [
+          "4–7 min",
+          "TC em construção, produção e escolta",
+          "Pressionar se acessível ou proteger crescimento."
+        ],
+        [
+          "7–12+ min",
+          "Ghulams, camelos e alcance",
+          "Escolher Castelos e composição."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4+",
+          "Casa da Sabedoria; Econômica se seguro",
+          "Manter TC e scout ativos."
+        ],
+        [
+          "4–7",
+          "Segundo TC protegido ou produção de um TC",
+          "Reavaliar pedra e defesa."
+        ],
+        [
+          "7–12+",
+          "Pressão, expansão ou Castelos",
+          "Financiar a decisão sem abandonar filas."
+        ]
+      ],
+      "responses": [
+        [
+          "Dois TCs expostos",
+          "Pressão seletiva a trabalhadores",
+          "Retirar antes de escolta."
+        ],
+        [
+          "Um TC militar",
+          "Defesa e produção própria",
+          "Não expandir cegamente."
+        ],
+        [
+          "Camelo arqueiro",
+          "Arqueiros e proteção de coleta",
+          "Não perseguir com lanças."
+        ],
+        [
+          "Ghulam",
+          "Besteiros com frente",
+          "Evitar apenas dano comum."
+        ],
+        [
+          "Cerco adversário",
+          "Contracerco e acesso protegido",
+          "Não agrupar retaguarda."
+        ]
+      ],
+      "exercise": [
+        "Jogue duas partidas espelhadas, uma de Ala Econômica e outra de Administrativa com um TC; compare o primeiro minuto de pressão, aldeões e renda.",
+        "Registre três sinais de scouting antes de clicar no segundo TC.",
+        "Em Castelos, pratique mudar de camelos para uma composição de besteiros e proteção quando a classe rival mudar."
+      ],
+      "quiz": [
+        "Você abriu Ala Econômica, mas o scout encontra dois quartéis adversários e tropas saindo. Já tem quase toda a pedra para o TC. O que fazer?",
+        [
+          "Construir o TC de qualquer maneira.",
+          "Avaliar força e retirada, financiar defesa e adiar expansão se necessário.",
+          "Enviar todos os mineradores ao ataque."
+        ],
+        1,
+        "A economia adicional só retorna se sobreviver. O investimento parcialmente acumulado não obriga a conclusão imediata."
+      ],
+      "refs": [
+        "abbOfficial",
+        "abbStats",
+        "abbGuide",
+        "abbTree",
+        "abbGhulam",
+        "abbPatch",
+        "patch"
+      ]
+    },
+    "Dinastia Macedônica": {
+      "summary": "Use um TC defensivo quando a pressão de Guarda ou campeões estiver confirmada; dispute Castelos com antipesados e camelos especializados, sem entrar no Corno de Ouro.",
+      "stat": [
+        44.4,
+        4040,
+        "Página geral abássida consultada em 30/11/2026; período exato das partidas não informado",
+        "abbStats"
+      ],
+      "essential": [
+        "Investigue Hipódromo, Vinícola e Fortalezas Varangianas antes de expandir.",
+        "Lanças contra montados; Ghulams não substituem besteiros contra Guarda pesada.",
+        "Escolha uma ala que financie a resposta imediata e não lute junto ao marco fortificado."
+      ],
+      "sections": [
+        [
+          "1. O risco de financiar crescimento contra reforços",
+          "O Macedônico combina prata, tecnologias e fontes especiais de reforço. [mac] A economia abássida favorece expansão, mas o segundo TC pode consumir o orçamento que impediria a primeira pressão de atingir suas frutas e ouro. Antes de investir, identifique se o rival abre Hipódromo, Vinícola ou várias Fortalezas. Hipódromo sugere ameaça montada; Fortalezas apontam para infantaria, mas nenhuma hipótese exclui a outra. Se há produção militar e a rota de ataque é curta, trate um TC defensivo como plano principal até confirmar segurança."
+        ],
+        [
+          "2. Administrativa ou Econômica",
+          "A Administrativa amplia os bônus dos níveis de Idade de Ouro e oferece City Planning. [abbPatch] Edifícios militares necessários à defesa também podem contribuir para a influência quando corretamente posicionados. Isso permite crescer sem comprar um segundo TC imediatamente. Se o adversário escolhe uma rota econômica e não ameaça, a Econômica continua alternativa. A build não é uma obrigação: observe madeira, alimento e capacidade de resposta antes de clicar na ala ou no TC adicional. Não coloque todos os edifícios em um gargalo vulnerável só para aproveitar adjacência."
+        ],
+        [
+          "3. O que fazer contra Guarda Varangiana",
+          "A fonte de confronto histórica registra uma pressão de infantaria perto de seis minutos. [abbMac] Não é cronômetro atual. Lanceiros especializados em cavalaria não resolvem a armadura da Guarda; arqueiros comuns devem focar alvos leves. Em Feudal, camelos arqueiros podem ameaçar coleta e afastar-se da força lenta, mas não devem tentar vencer toda a linha blindada. Use posição defensiva, retirada de coletores e contenção para ganhar tempo. Se Castelos se torna possível, prepare arquearia e renda de ouro para besteiros. Ghulams podem formar frente, mas o ataque duplo não faz deles antipesados universais. [abbGhulam]"
+        ],
+        [
+          "4. Campeões do Hipódromo e a próxima onda",
+          "As notas oficiais 17.0 aumentaram o intervalo de geração dos Champion Horsemen de 120 para 130 segundos e dos Champion Riddari de 195 para 205 segundos. [patch] Isso não define o minuto de ataque: o marco precisa existir, e o adversário decide quando reunir sua força. Use lanças perto dos recursos expostos e arqueiros contra escolta leve. Camelos podem reduzir o dano de cavalaria inimiga próxima; a cavalaria de camelo disponível em Castelos é especializada contra montados. [abbStats] Não persiga campeões com toda a defesa. Se o rival muda de rota, retire trabalhadores e ajuste proteção."
+        ],
+        [
+          "5. A terceira era e o Corno de Ouro",
+          "O patch aumentou o ciclo de produção de besteiros do Corno de Ouro de 112 para 135 segundos. [patch] O marco ainda sustenta uma posição perigosa. Não mande sua força de Ghulams e camelos diretamente contra a defesa. Dispute frutas, ouro e relíquias fora de sua cobertura. Se a defesa permite Castelos, escolha ala por necessidade e mantenha produção de besteiros e lanças para Guardas e montados. A ala Cultural é uma alternativa de eficiência de avanços e pesquisas; não use o desconto para justificar avançar sem defesa. Cerco construído em campo é útil quando a frente consegue protegê-lo."
+        ],
+        [
+          "6. Converter a defesa em vantagem econômica",
+          "Depois de repelir a pressão, volte a investigar a posição dos reforços e o que financia a produção paga. Se o rival concentra exército perto do marco, ocupe uma fonte externa, proteja suas próprias frutas e considere o TC adicional. Exemplo hipotético: quatro trabalhadores a 40 recursos/min interrompidos por 45 segundos representam 120 recursos de renda negada. Uma incursão preservada pode repetir esse efeito; perder a força toda pode custar mais. Em jogo longo, use cerco protegido, antipesados e anticavalaria conforme a composição. A vantagem de expansão depende de filas contínuas, não de possuir mais edifícios."
+        ]
+      ],
+      "scout": [
+        [
+          "2–5 min",
+          "Hipódromo, Vinícola, Fortalezas",
+          "Definir defesa de um TC ou expansão segura."
+        ],
+        [
+          "5–8 min",
+          "Guarda, campeões e escolta",
+          "Preparar proteção e antipesados."
+        ],
+        [
+          "8–13+ min",
+          "Corno de Ouro, Riddari, besteiros",
+          "Contornar posição e disputar recursos."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4+",
+          "Casa da Sabedoria; Administrativa se risco",
+          "Scout confirma produção."
+        ],
+        [
+          "4–7",
+          "Lanças/arqueiros conforme ameaça",
+          "Não insistir em TC exposto."
+        ],
+        [
+          "7–12+",
+          "Castelos protegido e produção antipesados",
+          "Escolher ala pela composição."
+        ]
+      ],
+      "responses": [
+        [
+          "Campeões montados",
+          "Lanças e camelos conforme era",
+          "Não abandonar coleta."
+        ],
+        [
+          "Guarda Varangiana",
+          "Besteiros, contenção e retirada",
+          "Não produzir só camelos arqueiros."
+        ],
+        [
+          "Riddari + besteiros",
+          "Anticavalaria, antipesados e apoio",
+          "Proteger retaguarda."
+        ],
+        [
+          "Corno de Ouro",
+          "Contorno e cerco escoltado",
+          "Evitar combate junto ao marco."
+        ]
+      ],
+      "exercise": [
+        "Observe replays de Hipódromo e de Fortalezas; anote primeiro sinal e primeira ameaça.",
+        "Treine adiar TC para construir produção defensiva e compare trabalhadores preservados.",
+        "Pratique uma transição para besteiros e lanças, mantendo recursos e posição de retirada."
+      ],
+      "quiz": [
+        "Você planeja dois TCs, mas três Fortalezas e Guardas aparecem cedo. Qual escolha?",
+        [
+          "Fazer o TC e esperar o retorno econômico.",
+          "Estabilizar com um TC, preservar coleta e preparar antipesados quando seguro.",
+          "Fazer só cavaleiros de camelo contra a Guarda."
+        ],
+        1,
+        "A expansão depende de sobreviver ao pico de infantaria; counters devem responder à classe, não à identidade da civilização."
+      ],
+      "refs": [
+        "abbStats",
+        "abbGuide",
+        "abbGhulam",
+        "abbMac",
+        "abbPatch",
+        "mac",
+        "patch"
+      ]
+    },
+    "Mongóis": {
+      "summary": "Proteja pedra e ouro de agressões nas Trevas. Use produção defensiva de um TC quando necessário e transforme a vantagem anticavalaria dos camelos em controle de recursos, não perseguição.",
+      "stat": [
+        53,
+        3296,
+        "Página geral abássida consultada em 30/11/2026; período exato das partidas não informado",
+        "abbStats"
+      ],
+      "essential": [
+        "Scout procura Ovoo, produção e construtor avançado; localize outra fonte de ouro.",
+        "Adie o segundo TC se torre ou cavalaria ameaça a pedra. Faça lanças e arqueiros conforme a classe.",
+        "Camelo arqueiro contra leves e incursões; cavaleiro de camelo e besteiros contra montados pesados em Castelos."
+      ],
+      "sections": [
+        [
+          "1. A expansão tem um ponto de falha previsível",
+          "O Ovoo mongol gera pedra para seu sistema especial de produção, e a civilização tem mobilidade de infraestrutura e dispensa muralhas convencionais. [monOfficial] Seu plano Econômico de dois TCs exige madeira e pedra em momentos específicos. Uma torre ou incursão que nega essa coleta pode atrasar a expansão, mesmo sem matar aldeões. Não interprete esse atraso como derrota. Proteja a Casa da Sabedoria e uma fonte alimentar segura, marque outra mina e mantenha aldeões ativos. O objetivo inicial é reduzir o dano econômico e não cumprir um horário inflexível."
+        ],
+        [
+          "2. Como identificar e responder à torre",
+          "Explore antes de completar a primeira ala. Veja se há quartel junto do Ovoo e trabalhador se deslocando na sua direção. Se o construtor está isolado e você tem força suficiente para negar a obra sem expor seus coletores, considere a ação. Se há escolta superior, retire os aldeões ameaçados e procure outra mina. Lanceiros podem ser treinados nas Trevas; use-os conforme a ameaça, mas não mande todos perseguirem um construtor acompanhado por força maior. Uma torre própria pode ser útil se cobre a renda necessária. Não defenda uma jazida inútil apenas porque a construção adversária está ali."
+        ],
+        [
+          "3. Ala Administrativa e a alternativa militar",
+          "Se a ameaça exige um TC, organize quartéis e arquearias dentro da influência quando isso não compromete proteção. A reforma da Administrativa acrescentou benefícios de urbanismo. [abbPatch] A Militar também pode atender a necessidade de reforços e tecnologias; confirme os efeitos no cliente. Não presuma que a Econômica obriga a expandir mesmo depois de detectar ataque. Pode usar a ala já escolhida e defender antes do TC. A produção deve acompanhar o prazo de chegada: se o primeiro lanceiro sairá depois da cavalaria inimiga entrar no ouro, retire os trabalhadores enquanto prepara a defesa."
+        ],
+        [
+          "4. Keshik e Mangudai são problemas distintos",
+          "Keshik é força montada pesada; Mangudai são tropas à distância móveis. [mon] Use lanças perto de mineração para impedir acesso de Keshiks, arqueiros para limitar aproximação de Mangudai e camelo arqueiro somente quando sua função compensa o custo. Camelos reduzem dano de cavalaria inimiga próxima, segundo a ficha comunitária. [abbStats] O efeito não torna cada camelo invulnerável. Não mande lanceiros perseguir arqueiros montados pelo mapa; mantenha a posição protegida. Quando Castelos chega, acrescente cavaleiros de camelo e besteiros conforme armadura e quantidade de montados. Se a escolta rival inclui lanças e arqueiros, mantenha resposta a esses leves."
+        ],
+        [
+          "5. Quando vale sair para atacar",
+          "Após a primeira defesa, procure Ovoo vulnerável, comércio e coleta externa. O Ovoo é importante, mas destruir uma estrutura protegida não vale perder toda a força. Se o adversário investe em comércio ou TC, pressione rotas com retirada segura. Camelo arqueiro pode ameaçar trabalhadores sem aceitar contato com infantaria lenta; arqueiros e ginetes podem ter custo mais adequado para outras tarefas. Verifique sua população, renda e proteção antes de sair. Se precisa de cerco, a construção em campo pode reduzir deslocamento de reforços, mas exige superioridade local. Não faça arietes enquanto a cavalaria adversária ameaça sua própria base."
+        ],
+        [
+          "6. O meio de jogo e a recuperação",
+          "Se escolheu a Econômica mas perdeu a pedra, mantenha um TC até recompor visão, produção e renda. Se a primeira força rival recuou, não presuma que o mapa ficou seguro: atualize o scout. Contra Kurultai, escolha uma rota fora da área de suporte; contra Redoubt, investigue a mineração. [mon] Dispute relíquias com escolta e prepare Castelos caso os counters disponíveis em Feudal sejam insuficientes. Em Imperial, mantenha cerco protegido e renda de madeira e ouro, evitando que comércio móvel contorne sua defesa. A taxa histórica favorável não garante vitória, mas indica um confronto útil para aprender proteção e controle territorial."
+        ]
+      ],
+      "scout": [
+        [
+          "1–3 min",
+          "Ovoo, quartel, aldeão avançado",
+          "Defesa e fonte alternativa."
+        ],
+        [
+          "4–8 min",
+          "Keshik/Mangudai, posição da pedra",
+          "Escolher counters e segurança do TC."
+        ],
+        [
+          "8–12+ min",
+          "Comércio, segundo TC, marco",
+          "Pressão seletiva ou Castelos."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4+",
+          "Scout cedo, Casa da Sabedoria",
+          "Quartel se ameaça real."
+        ],
+        [
+          "4–7",
+          "Lanças e arqueiros, expansão só segura",
+          "Realocar coleta se necessário."
+        ],
+        [
+          "7–12+",
+          "Crescer ou Castelos conforme pressão",
+          "Camelo especializado e antipesados."
+        ]
+      ],
+      "responses": [
+        [
+          "Torre no ouro",
+          "Negar se seguro ou realocar",
+          "Não sacrificar trabalhadores."
+        ],
+        [
+          "Keshik",
+          "Lanças, besteiros e camelos",
+          "Proteger flancos."
+        ],
+        [
+          "Mangudai",
+          "Arqueiros e defesa local",
+          "Evitar perseguição."
+        ],
+        [
+          "Ovoo/comércio exposto",
+          "Pressão com retirada",
+          "Manter proteção própria."
+        ],
+        [
+          "Kurultai",
+          "Contornar ou obter superioridade",
+          "Evitar área favorecida."
+        ]
+      ],
+      "exercise": [
+        "Treine uma abertura que abandona a pedra ameaçada; registre aldeões perdidos e tempo até Feudal.",
+        "Compare um TC defensivo com expansão protegida contra pressão de cavalaria disponível.",
+        "Observe replay mongol e identifique dois alvos acessíveis sem abandonar a própria defesa."
+      ],
+      "quiz": [
+        "O scout confirma torre na pedra, mas você escolheu Ala Econômica. Qual decisão?",
+        [
+          "Continuar mineração sob fogo para completar a build.",
+          "Retirar os ameaçados, manter um TC e preparar proteção antes de voltar a expandir.",
+          "Cancelar toda produção de aldeões."
+        ],
+        1,
+        "A ala não obriga a construção imediata do TC. Preservar trabalhadores permite retomar a expansão."
+      ],
+      "refs": [
+        "abbStats",
+        "abbGuide",
+        "abbTree",
+        "abbPatch",
+        "mon",
+        "monOfficial",
+        "patch"
+      ]
+    },
+    "Horda Dourada": {
+      "summary": "Proteja os pontos de expansão contra o Khan e sua escolta, use anticavalaria em camadas e negue a renda de pedra quando houver uma janela segura.",
+      "stat": [
+        45.8,
+        2934,
+        "Página geral abássida consultada em 30/11/2026; período exato das partidas não informado",
+        "abbStats"
+      ],
+      "essential": [
+        "Identifique Ovoos, estábulo e Tenda; não expanda sob ameaça montada.",
+        "Lanças defendem imediatamente; camelos e besteiros complementam Castelos.",
+        "Não concentre dano no Khan quando Torguuds redirecionam o ataque. Cerco contra postos exige escolta."
+      ],
+      "sections": [
+        [
+          "1. A corrida entre expansão e lotes",
+          "A Horda Dourada usa a Tenda para organizar eras e éditos, além de Ovoos que financiam parte da força. [horde] Sua cavalaria pode aparecer em ondas, enquanto o segundo TC abássida demanda tempo para começar a retornar. Não interprete um intervalo sem ataque como segurança. Antes de construir, veja a posição do líder, a presença de estábulo e a próxima rota de coleta. Se a força rival está reunida e pode chegar à pedra, prefira defesa de um TC. A Econômica pode continuar válida como ala; o investimento adicional é que deve esperar."
+        ],
+        [
+          "2. Agressão nas Trevas: variante avançada",
+          "A fonte específica sugere atacar Ovoo e ouro cedo com lanceiros. [abbHorde] Isso pode reduzir a capacidade futura do rival, mas exige atenção ao próprio TC e uma retirada livre. Não transforme a sugestão em ataque obrigatório. Treine a variante separadamente: se o Ovoo está exposto, poucas unidades podem ameaçá-lo; se há resposta suficiente, recue. Não use todos os lanceiros ofensivamente enquanto a cavalaria inimiga tem acesso às suas frutas e ouro. Para o iniciante, a Administrativa ou Econômica com proteção local é uma base mais fácil de repetir e medir."
+        ],
+        [
+          "3. Escolher alvos quando o Khan está acompanhado",
+          "A proteção dos Torguuds pode transferir dano destinado ao líder. [horde] Assim, embora o Khan seja valioso, focá-lo automaticamente pode ser ruim. Observe a escolta e a aproximação. Bloqueie montados com lanceiros próximos aos coletores, coloque arqueiros atrás e ataque apoio vulnerável quando possível. O patch 17.0 reduziu de 20% para 15% o desconto específico de Khan e Torguuds e de 30 para 25 o bônus de vida associado. [patch] Não confunda esses modificadores com custo ou vida-base. A prioridade continua impedir contato com trabalhadores e retaguarda, não eliminar o líder a qualquer custo."
+        ],
+        [
+          "4. Camelos: especialização não imunidade",
+          "A ficha abássida indica redução de 20% no dano da cavalaria equina inimiga próxima por efeito dos camelos. [abbStats] O bônus é situacional e não protege contra toda escolta. Em Castelos, cavaleiro de camelo é ferramenta anticavalaria; combine-o com lanças e besteiros conforme a armadura inimiga. Se aparecem Kipchaks ou arqueiros, não exponha toda a linha a dano à distância. Use arqueiros próprios, ginetes em rota livre e uma formação que proteja os antipesados. Ghulams podem compor a frente contra alvos apropriados, mas não são a resposta automática a Keshiks."
+        ],
+        [
+          "5. Qual é o custo de adiar o TC?",
+          "Exemplo hipotético: se um TC adicional concluir e permanecer sem produzir por 100 segundos, perderá cinco oportunidades de aldeões em ciclo ideal de 20 segundos. Se você adia a construção para financiar defesa, a comparação precisa incluir trabalhadores salvos e coleta mantida. A meta não é esperar indefinidamente: depois de defender, confirme se tem pedra, madeira, alimento e escolta. Caso o adversário esteja preparando novo lote, priorize composição de Castelos quando viável. A ala Cultural pode apoiar uma transição, mas nenhum desconto garante sobreviver ao tempo de pesquisa."
+        ],
+        [
+          "6. Reduzir a rede de postos",
+          "Quando a Horda consolida postos, encontre qual deles controla a passagem de uma mina ou rota comercial. Ataque um objetivo por vez, com cerco construído no campo conforme os requisitos da civilização e proteção contra montados. A tecnologia Siege Directive da Administrativa foi introduzida para melhorar cerco em Castelos; confira os efeitos atuais antes de comprar. [abbPatch] Se a posição está fortemente defendida, procure outra fonte de renda e pressione Ovoo acessível. Em equipe, combine lanças e camelos com a retaguarda aliada. Em Imperial, mantenha reposição e visão, evitando que lotes adversários atinjam o equipamento isolado."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Ovoo, estábulo e Tenda",
+          "Avaliar defesa ou pressão precoce."
+        ],
+        [
+          "4–8 min",
+          "Khan, Torguuds, cavalaria",
+          "Proteger coleta e selecionar alvo."
+        ],
+        [
+          "8–15+ min",
+          "Postos, lotes e apoio",
+          "Preparar antipesados e cerco."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4+",
+          "Ala e reserva para quartel",
+          "Scout identifica rota de chegada."
+        ],
+        [
+          "4–7",
+          "Lanças com apoio; TC apenas protegido",
+          "Não focar cegamente o Khan."
+        ],
+        [
+          "7–12+",
+          "Castelos se defesa permitir",
+          "Camelos e besteiros conforme classe."
+        ]
+      ],
+      "responses": [
+        [
+          "Khan e Torguuds",
+          "Bloqueio e seleção de alvo",
+          "Não focar sem avaliar proteção."
+        ],
+        [
+          "Montados pesados",
+          "Lanças, cavaleiros de camelo, besteiros",
+          "Proteger retaguarda."
+        ],
+        [
+          "Kipchak",
+          "Alcance e acesso móvel",
+          "Manter anticavalaria."
+        ],
+        [
+          "Ovoo exposto",
+          "Pressão seletiva",
+          "Retirar diante de escolta."
+        ],
+        [
+          "Postos fortificados",
+          "Contornar ou cerco protegido",
+          "Não atacar sem frente."
+        ]
+      ],
+      "exercise": [
+        "Observe primeiro lote da Horda em replay e registre líder, guarda-costas e rota.",
+        "Treine proteção de duas minas com lanças enquanto prepara a era.",
+        "Compare a decisão de expandir com a de avançar após defender, anotando produção e recursos seguros."
+      ],
+      "quiz": [
+        "Você tem pedra e madeira para um segundo TC, mas Khan e Torguuds ameaçam a posição de construção. Qual plano?",
+        [
+          "Começar construção e ignorar a escolta.",
+          "Defender trabalhadores, reunir anticavalaria e reavaliar expansão quando houver proteção.",
+          "Enviar todos os camelos arqueiros para focar o Khan."
+        ],
+        1,
+        "O investimento precisa de posição e tempo para retornar. A proteção do líder altera a seleção de alvos."
+      ],
+      "refs": [
+        "abbStats",
+        "abbGuide",
+        "abbHorde",
+        "abbPatch",
+        "horde",
+        "patch"
+      ]
+    },
+    "Ordem do Dragão": {
+      "summary": "Evite que a expansão abássida fique exposta à infantaria dourada. Use mobilidade para negar renda, prepare besteiros em Castelos e aplique a vantagem econômica em composição, não em número bruto.",
+      "stat": [
+        43.7,
+        4861,
+        "Página geral abássida consultada em 30/11/2026; período exato das partidas não informado",
+        "abbStats"
+      ],
+      "essential": [
+        "Scout identifica Meinwerk e quartéis ou Aachen e avanço rápido.",
+        "Camelo arqueiro não é antipesado universal; prepare defesa e besteiros contra homens de armas dourados.",
+        "Adie TC se pressão chegar antes da defesa; use Ghulams como frente adequada, não como counter automático."
+      ],
+      "sections": [
+        [
+          "1. Um confronto de custo, armadura e tempo",
+          "As unidades douradas têm atributos próprios e representam maior investimento que suas equivalentes convencionais. [dragonOfficial] Sua vantagem econômica pode permitir mais tropas, mas uma massa com dano comum baixo não necessariamente supera uma frente blindada. Antes de expandir, determine o custo de defender o recurso mais vulnerável. Se o adversário investe em produção Feudal, a prioridade é manter coleta e posicionamento. Se ele acumula para Castelos, talvez exista uma janela de incursão ou crescimento, desde que o scout confirme ausência de ameaça."
+        ],
+        [
+          "2. Abertura contra Meinwerk",
+          "A referência específica menciona homens de armas dourados entre cinco e seis minutos como exemplo de pressão. [abbDragon] Não assuma que essa força aparece sempre nesse horário. Se vê quartéis e marco militar, a Administrativa com um TC pode financiar produção dentro da influência. A Militar também pode ser útil conforme tecnologia e unidades disponíveis. Arqueiros removem leves acessíveis, mas não são resposta suficiente à armadura. Camelos arqueiros têm mobilidade, não poder antipesado garantido. Use posição, retirada e unidades de contenção para preservar frutas e ouro até chegar a uma resposta especializada."
+        ],
+        [
+          "3. O cenário Aachen e Burgrave",
+          "A mesma fonte cita Fast Castle com Burgrave perto de 7:20 como outra rota. [abbDragon] Se o rival está minerando ouro intensamente e não possui força de proteção, ameace trabalhadores fora do TC com unidades móveis. Não envie tropas pela posição mais protegida apenas para atrasar a era. Se o Burgrave começa a produzir, sua expansão precisa ter proteção suficiente. Um segundo TC em construção é um alvo vulnerável; uma ala Cultural para reduzir o custo de Castelos pode ser alternativa quando o perigo principal é a lacuna de antipesados. A decisão deve incluir o tempo de pesquisa e a produção que terá depois dela."
+        ],
+        [
+          "4. Ghulam contra dourados: leia a armadura",
+          "O ataque duplo do Ghulam é voltado a causar dano a alvos pouco blindados, e sua descrição indica menor eficiência contra cavaleiros e homens de armas. [abbGhulam] Use-o como parte de uma frente se for adequado, não como substituto de besteiros. Num modelo simplificado, dois golpes de dano 6 contra armadura 4 totalizam 4, enquanto um golpe de 12 totaliza 8; o exemplo ignora mínimos e bônus do jogo e não representa atributos reais. Isso ilustra por que comparar apenas dano total nominal é insuficiente. Contra cavaleiros dourados, acrescente lanças e cavaleiros de camelo quando úteis; mantenha alcance contra a escolta."
+        ],
+        [
+          "5. Economize por função, não por número",
+          "Se você dispõe de renda para muitos arqueiros, mas precisa de ouro para besteiros, redistribua coleta antes do próximo combate. Não produza apenas unidades baratas para manter estruturas ocupadas. City Planning e os bônus de Idade de Ouro podem melhorar a infraestrutura, mas não criam uma composição adequada por conta própria. [abbPatch] Se o rival tem Landsknechte dourados, evite agrupar unidades leves ao alcance da infantaria de área. O patch 17.0 reduziu o custo alimentar dessa unidade de 120 para 100. [patch] Mantenha visão sobre a classe e preserve a retaguarda; cerco antipessoal é complemento, não substituto de antipesados."
+        ],
+        [
+          "6. Conquistar o mapa após a defesa",
+          "Regnitz indica interesse em relíquias; Burgrave em produção. Faça pressão seletiva a ouro e alimento, sem tentar derrotar um grupo dourado concentrado só porque sua contagem é menor. Proteja religiosos, estabeleça nova fonte de renda e use cerco escoltado quando tiver superioridade. Se a expansão está segura, financie reposição contínua e a próxima ala. Em Imperial, não deixe a força de elite chegar ao cerco ou aos besteiros. Em equipe, informe ao aliado a composição blindada e peça apoio complementar. A estatística histórica desfavorável justifica prática específica, não abandonar a civilização."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Meinwerk/Aachen, quartéis e ouro",
+          "Ler pressão ou avanço."
+        ],
+        [
+          "5–8 min",
+          "Homens de armas ou Burgrave",
+          "Defender, preparar antipesados."
+        ],
+        [
+          "8–12+ min",
+          "Cavaleiros, Landsknechte, relíquias",
+          "Ajustar coleta e composição."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4+",
+          "Ala defensiva se risco; scout",
+          "Não comprometer toda reserva em TC."
+        ],
+        [
+          "4–7",
+          "Contenção e pressão móvel seletiva",
+          "Evitar combate frontal de leves."
+        ],
+        [
+          "7–12+",
+          "Castelos seguro, arquearia e ouro",
+          "Besteiros e proteção conforme ameaça."
+        ]
+      ],
+      "responses": [
+        [
+          "Homens de armas dourados",
+          "Besteiros e contenção",
+          "Não depender de Ghulam ou arco comum."
+        ],
+        [
+          "Lanças douradas",
+          "Arqueiros e desvio",
+          "Evitar carga."
+        ],
+        [
+          "Cavaleiros dourados",
+          "Lanças, camelos e besteiros",
+          "Cobrir flancos."
+        ],
+        [
+          "Landsknecht dourado",
+          "Alcance e formação dispersa",
+          "Não expor leves."
+        ],
+        [
+          "Burgrave",
+          "Negar renda e reunir counters",
+          "Não aceitar desgaste automático."
+        ]
+      ],
+      "exercise": [
+        "Compare classe e armadura de Ghulam e homem de armas dourado nas fichas; explique a diferença de função.",
+        "Treine uma defesa com um TC até Castelos e registre tempo até os primeiros besteiros.",
+        "Revise uma luta em que a contagem favorecia você, mas o dano efetivo não; identifique uma correção."
+      ],
+      "quiz": [
+        "O rival tem homens de armas dourados protegidos por lanceiros. Você tem muitos camelos arqueiros. O que fazer?",
+        [
+          "Aceitar combate frontal porque os camelos são exclusivos.",
+          "Preservar mobilidade, defender renda e preparar besteiros protegidos.",
+          "Treinar exclusivamente cavaleiros de camelo."
+        ],
+        1,
+        "O alvo é infantaria blindada; a especialização anticavalaria não resolve a ameaça. A mobilidade permite ganhar tempo."
+      ],
+      "refs": [
+        "abbStats",
+        "abbGuide",
+        "abbGhulam",
+        "abbDragon",
+        "abbPatch",
+        "dragonOfficial",
+        "patch"
+      ]
+    },
+    "Vikings": {
+      "summary": "Responda a Bondi antes de comprometer pedra e madeira do segundo TC. Use arqueiros contra leves, besteiros contra Hirdmen e conteste os Bosques Sagrados sem perder a proteção econômica.",
+      "stat": null,
+      "essential": [
+        "Scout antes de Feudal; proteja frutas, pedra e ouro.",
+        "Um TC com produção defensiva é preferível a expansão exposta. Não use ginetes contra Bondi.",
+        "Investigue Hirdmen, Völur e Bosques; em Castelos ajuste para antipesados e anticavalaria se houver mudança."
+      ],
+      "sections": [
+        [
+          "1. Duas economias que crescem de formas distintas",
+          "Os Vikings obtêm aldeões automaticamente até sua capacidade específica e usam Longhouses como infraestrutura econômica. [vik] Abássidas têm eficiência de expansão e fruta, mas precisam financiar filas, construção e defesa. A diferença pode abrir uma janela de agressão Viking antes de a sua expansão retornar. O scout precisa observar a saída da base inimiga, não apenas juntar ovelhas. O guia consultado não fornece uma amostra equivalente de vitórias neste par, então este plano é uma hipótese mecânica, não uma previsão estatística. Treine primeiro a defesa, depois compare crescimento."
+        ],
+        [
+          "2. Bondi nas Trevas: salvar coleta antes do marco",
+          "O guia Viking descreve pressão inicial de Bondi em uma rota agressiva. [vikGuide] Como são anticavalaria, enviar ginetes para uma carga frontal não é resposta adequada. Antes de Feudal, proteja trabalhadores com posição defensiva, retire os ameaçados e reúna força quando útil. Se perder a pedra, mantenha um TC; a expansão pode ser retomada. Não envie todos os aldeões para perseguir dois soldados. Se a ameaça for confirmada antes de escolher ala, Administrativa ou Militar podem ser opções; confira o que consegue financiar. A pesquisa da ala não pode ser acelerada por adicionar construtores."
+        ],
+        [
+          "3. Primeira composição e a escolha de alimento",
+          "Arqueiros combatem infantaria leve, mas precisam de frente e rota para recuar. Camelos arqueiros podem ameaçar Bondi isolados pela sua especialização contra infantaria leve corpo a corpo; não os trate como uma solução econômica para toda massa rival. [abbStats] Berserkers ameaçam a retaguarda e Hirdmen possuem armadura. [vik] Se o inimigo reúne Hirdmen, prepare Castelos com besteiros. Mantenha lanças somente na proporção necessária a montados. Proteja frutas: como Abássidas não coletam javali, perder uma fonte importante de alimento pode comprometer TC e tropas ao mesmo tempo. [abbGuide] Planeje uma segunda fonte antes de esgotar a primeira."
+        ],
+        [
+          "4. A disputa de bosques e relíquias",
+          "A documentação Viking descreve Völur que podem ser sacrificados para construir Bosques Sagrados sobre relíquias, com recrutamento gradual de Berserkers. [vik] Isso altera o valor de controlar o centro cedo. Se um bosque está acessível e sua força consegue contestar sem perder a defesa, considere negá-lo. Se há infantaria protegendo, recue, mantenha visão e ataque outro recurso. Não comprometa toda sua economia para destruir o bosque. Longhouses também podem ser alvos de pressão quando expostas, por contribuírem para a capacidade de trabalhadores. Preserve o grupo de incursão e verifique se há Bondi antes de enviar montados."
+        ],
+        [
+          "5. Expansão adiada e Castelos",
+          "Depois de repelir a primeira onda, verifique a produção Viking e as rotas de reforço. Se a ameaça diminuiu e possui defesa, construa o TC em posição que proteja alimento ou madeira. Se o rival ainda produz Hirdmen, uma transição de Castelos pode ser mais urgente. A ala Cultural é opção quando a eficiência de avanço atende a necessidade, mas o custo reduzido não elimina o tempo de pesquisa. Prepare besteiros e frente, usando Ghulams contra alvos apropriados e arqueiros contra leves. Se aparecerem Jylland Knights, acrescente lanças e cavaleiros de camelo. A descrição oficial menciona reembolso de parte do ouro na morte desses cavaleiros, então não equipare suas perdas ao custo nominal de um cavaleiro convencional. [vik]"
+        ],
+        [
+          "6. Jogo longo: pressão que não alimenta o rival",
+          "Sagas e recuperação de infantaria podem recompensar ações e combates específicos. [vik] Não aceite trocas repetidas sem ganho territorial. Se a força rival recua, observe a rota e retome coleta em vez de perseguir sem visão. Use construção de cerco em campo conforme requisitos, com escolta e defesa contra acesso da infantaria rápida. A Administrativa oferece ferramentas de cerco; escolha a tecnologia quando existir objetivo estrutural real. [abbPatch] Em Imperial, preserve ouro e comércio, mantenha antipesados e ajuste frente quando o adversário muda de classe. Sem DLC, observe partidas públicas ou treine habilidades transferíveis; isso não equivale a validar o confronto específico."
+        ]
+      ],
+      "scout": [
+        [
+          "1–3 min",
+          "Quartel, Longhouse, Bondi",
+          "Proteger frutas, pedra e ouro."
+        ],
+        [
+          "4–7 min",
+          "Berserker e Hirdman",
+          "Arqueiros contra leves; preparar antipesados."
+        ],
+        [
+          "7–15+ min",
+          "Völur, bosque e montados",
+          "Reavaliar expansão e counters."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4+",
+          "Scout antecipado e ala conforme risco",
+          "Retirar coletores ameaçados."
+        ],
+        [
+          "4–7",
+          "Produção de um TC; expansão se segura",
+          "Arqueiros e frente adequada."
+        ],
+        [
+          "7–12+",
+          "Castelos se ameaça blindada",
+          "Besteiros; anticavalaria se montados."
+        ]
+      ],
+      "responses": [
+        [
+          "Bondi",
+          "Arqueiros e proteção local",
+          "Evitar ginetes frontalmente."
+        ],
+        [
+          "Berserker",
+          "Alcance e frente",
+          "Não expor arqueiros."
+        ],
+        [
+          "Hirdman",
+          "Besteiros e contenção",
+          "Evitar só dano comum."
+        ],
+        [
+          "Bosque Sagrado",
+          "Negar se acessível ou controlar outro recurso",
+          "Não sacrificar exército."
+        ],
+        [
+          "Jylland Knight",
+          "Lanças, camelos e besteiros",
+          "Considerar reembolso e escolta."
+        ]
+      ],
+      "exercise": [
+        "Observe replay Viking e anote primeira incursão, Longhouse, Hirdmen e bosque.",
+        "Treine adiar TC para proteger frutas e pedra contra infantaria precoce.",
+        "Pratique a transição de arqueiros para besteiros com frente e explique como mudaria se aparecesse cavalaria."
+      ],
+      "quiz": [
+        "Você está prestes a expandir, mas Bondi ameaçam a pedra e Hirdmen começam a aparecer. Qual ação?",
+        [
+          "Construir TC no local ameaçado e fazer só ginetes.",
+          "Proteger trabalhadores, manter produção defensiva e preparar antipesados quando seguro.",
+          "Atacar o bosque com todos os aldeões."
+        ],
+        1,
+        "A expansão só retorna após defesa suficiente. Bondi e Hirdmen exigem respostas diferentes."
+      ],
+      "refs": [
+        "abbStats",
+        "abbGuide",
+        "abbGhulam",
+        "abbPatch",
+        "vik",
+        "vikGuide",
+        "patch"
+      ]
+    }
+  }
+});

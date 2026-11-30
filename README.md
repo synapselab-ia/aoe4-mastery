@@ -98,3 +98,10 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Missões para jogadores sem DLC usam observação de replays públicos ou treino de habilidades transferíveis; isso não equivale a teste do confronto real.
 - Verificação de sintaxe, cobertura do catálogo, tabelas, questões, referências internas e preservação da chave de progresso realizada. Não houve teste completo em navegador, builds testadas ou auditoria integral de conteúdo anterior.
 - Próxima prioridade: reconstruir os 60 confrontos direcionados em lotes com fontes específicas, condições de abertura, composição por fase, alternativas e exercícios.
+
+## v0.6.7: seis confrontos ingleses aprofundados
+
+- `deep-matchups.js`: Ingleses contra Abássidas, Macedônicos, Mongóis, Horda Dourada, Ordem do Dragão e Vikings. 3.870 palavras nos blocos teóricos, 18 referências catalogadas, seis questões e 18 atividades direcionadas.
+- Os 54 demais planos permanecem preliminares. A matriz e o seletor distinguem os níveis editoriais e preservam anotações/checklists anteriores.
+- Estatísticas históricas de ranqueadas 1v1: identificação da versão declarada pela página consultada; não extrapolar para o patch atual ou prever vitória individual. Para Vikings, a página consultada não apresentou amostra equivalente. Notas oficiais 17.0 utilizadas para alterações de mecânicas.
+- Verificações: sintaxe JavaScript, correspondência dos seis pares com a matriz 10×6, tabelas, questões, referências e chaves de progresso. Não houve teste de navegador, partidas, validação de builds ou revisão de replays específicos. Roteiros condicionais e exercícios transferíveis não equivalem a validação competitiva.

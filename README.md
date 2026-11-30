@@ -14,7 +14,7 @@ Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensiv
 
 ## Estado atual
 
-v0.7.0: 20/20 lições, 14/25 manuais de civilizações (10/10 base; 6/6 adversários prioritários), 24/60 confrontos aprofundados. Os demais conteúdos continuam preliminares. Próximo lote: Dinastia Abássida contra os seis adversários. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
+v0.7.1: 20/20 lições, 14/25 manuais de civilizações (10/10 base; 6/6 adversários prioritários), 30/60 confrontos aprofundados. Os demais conteúdos continuam preliminares. Próximo lote: Rus contra os seis adversários. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
 
 ## Tecnologia
 
@@ -134,3 +134,11 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - HANDOFF.md registra objetivos, fila, contratos, política de fontes e testes. AGENTS.md exige leitura e validação. Resumo inicial atualizado.
 - `scripts/validate-content.cjs`: verificação de sintaxe, estruturas, referências internas, matriz, cobertura, chaves de progresso e modelos econômicos. Execução sobre arquivos reais: zero erros, um aviso de profundidade (HRE × Vikings, 499 palavras); teste negativo de remoção de confronto detectado.
 - Contagem recalculada: 9.864 palavras de lições, 12.983 de civilizações, 14.118 de confrontos; total 36.965. Não equivale a revisão de veracidade. Sem mudança de versão do conteúdo.
+
+## v0.7.1: confrontos abássidas e continuidade segura
+
+- Seis confrontos da Dinastia Abássida, incluindo o espelho: 3.401 palavras teóricas adicionais, dez entradas de fontes, seis questões e 18 atividades.
+- Total: 30/60 confrontos aprofundados, 17.519 palavras teóricas e 53 entradas de fontes nos confrontos. Total teórico global: 40.366 palavras. Contagem mecânica, não medida de qualidade.
+- Pesquisa em 30/11/2026: reforma abássida, atualização 17.0.12260, guias e fichas de unidades. O espelho e Vikings não têm amostra percentual equivalente nas fontes consultadas. Os percentuais disponíveis têm período exato não informado; não são previsões pessoais.
+- Validador estrutural executado sobre arquivos reais com a nova versão: zero erros; aviso anterior de profundidade no confronto HRE × Vikings (499 palavras). GitHub Actions configurado em `.github/workflows/validate.yml`; resultado da execução remota ainda não confirmado nesta sessão. Não houve teste de navegador ou validação de partidas.
+- Próximo lote: Rus contra os seis adversários prioritários.

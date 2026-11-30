@@ -14,7 +14,7 @@ Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensiv
 
 ## Estado atual
 
-v0.7.1: 20/20 lições, 14/25 manuais de civilizações (10/10 base; 6/6 adversários prioritários), 30/60 confrontos aprofundados. Os demais conteúdos continuam preliminares. Próximo lote: Rus contra os seis adversários. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
+v0.7.2: 20/20 lições, 14/25 manuais de civilizações (10/10 base; 6/6 adversários prioritários), 36/60 confrontos aprofundados. Os demais conteúdos continuam preliminares. Próximo lote: Mongóis contra os seis adversários. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
 
 ## Tecnologia
 
@@ -142,3 +142,11 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Pesquisa em 30/11/2026: reforma abássida, atualização 17.0.12260, guias e fichas de unidades. O espelho e Vikings não têm amostra percentual equivalente nas fontes consultadas. Os percentuais disponíveis têm período exato não informado; não são previsões pessoais.
 - Validador estrutural executado sobre arquivos reais com a nova versão: zero erros; aviso anterior de profundidade no confronto HRE × Vikings (499 palavras). GitHub Actions configurado em `.github/workflows/validate.yml`; resultado da execução remota ainda não confirmado nesta sessão. Não houve teste de navegador ou validação de partidas.
 - Próximo lote: Rus contra os seis adversários prioritários.
+
+## v0.7.2: confrontos Rus
+
+- Rus contra Abássidas, Macedônicos, Mongóis, Horda Dourada, Ordem do Dragão e Vikings: 3.317 palavras teóricas adicionais, nove entradas de fontes, seis questões e 18 atividades.
+- Total: 36/60 confrontos aprofundados, 20.836 palavras teóricas e 62 entradas de fontes nos confrontos. Total global: 43.683 palavras teóricas e 104 questões aprofundadas. Contagem mecânica, não medida de qualidade.
+- Consulta documental em 30/11/2026: notas 17.0.12260/hotfix, reforma da recompensa de caça, guias específicos de cinco pares e dados gerais Rus. Vikings sem amostra comparável. Timings de abertura são referências condicionais, não builds testadas; período exato das estatísticas não informado.
+- Validador executado sobre conteúdo real: zero erros; um aviso anterior (HRE × Vikings, 499 palavras). Cobertura protegida elevada para 36 pares; remoção simulada de Rus × Vikings detectada. Chaves e interface preservadas. Não houve teste de navegador, validação no jogo, análise de replays específicos ou confirmação de execução remota do CI nesta rodada.
+- Próximo lote: Mongóis contra os seis adversários prioritários, incluindo espelho.

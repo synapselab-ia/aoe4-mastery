@@ -1,5 +1,8 @@
 # Instruções editoriais e técnicas
 
+## Entrada obrigatória
+Leia HANDOFF.md e README.md antes de editar. A fila e os contratos técnicos estão no HANDOFF; use o validador para confirmar o estado atual. O histórico de chat não é necessário.
+
 ## Objetivo
 Ensinar um iniciante absoluto a jogar AoE IV de maneira competente contra amigos. A trilha essencial deve caber em poucas horas de leitura, com prática dentro do jogo. O material de referência não é leitura obrigatória.
 
@@ -22,11 +25,7 @@ Ensinar um iniciante absoluto a jogar AoE IV de maneira competente contra amigos
 - https://www.laylacoach.com/pt/learn/start/build-order-basics
 
 ## Próximas entregas
-1. Trilha inicial funcional com lições, missão e quiz.
-2. Build inglesa completa conferida no patch, alternativa defensiva e exercícios cronometrados.
-3. Dossiês aprofundados dos seis adversários prioritários.
-4. Biblioteca de civilizações (jogo base primeiro, expansões depois).
-5. Doutrinas, mapas, crises, FFA, fichas de consulta e revisão prática.
+Siga a fila editorial do HANDOFF.md, confirmando o próximo lote no README e nos dados. Não volte a etapas concluídas sem motivo documentado.
 
 ## Política de revisão profunda (v0.6)
 - Suspenda novas funcionalidades até aprofundar o conteúdo existente. Priorize as primeiras lições e depois os guias de civilizações e os confrontos prioritários.
@@ -35,3 +34,9 @@ Ensinar um iniciante absoluto a jogar AoE IV de maneira competente contra amigos
 - Cada revisão deve incluir fontes específicas efetivamente consultadas, exemplos originais com hipóteses identificadas, alternativas condicionais, missão reproduzível e questões com explicação de cada alternativa.
 - A meta indicativa é 400–800 palavras úteis por lição, sem preencher por preencher. Guias e matchups exigem aprofundamento proporcional à complexidade.
 - Separe revisão documental de validação dentro do jogo. Não invente resultados de replay, testes ou estatísticas.
+
+## Verificação e publicação
+- Execute `node scripts/validate-content.cjs` antes e após alterações, ou a mesma função sobre os arquivos reais. Corrija erros; avalie avisos. Não desative testes para aprovar regressões.
+- Preserve índices, nomes e chaves de progresso. Mudanças amplas devem usar branch de trabalho; nunca force push. Use SHA atual e reconcilie conflitos.
+- Distingua teste estrutural, navegador, publicação e validação no jogo. Se uma verificação estiver indisponível, registre explicitamente.
+- Atualize o resumo de estado e o histórico do README; identifique a próxima etapa. Não exponha contexto pessoal.

@@ -5222,3 +5222,556 @@ Object.assign(civDeepGuides, {
     ]
   }
 });
+
+/* v0.8.1: Tughlaq e Jin; revisão documental em 30/11/2026. */
+Object.assign(civDeepSources, {
+  "tugOfficial": [
+    "Tughlaq: apresentação oficial",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/tughlaq-dynasty/"
+  ],
+  "tugGuide": [
+    "Layla Coach: Tughlaq, série 17.0, 21/11/2026",
+    "https://www.laylacoach.com/learn/civs/how-to-play-tughlaq-dynasty"
+  ],
+  "tugData": [
+    "Explorer: Tughlaq; índice dinâmico incompleto",
+    "https://www.aoe4world.com/explorer/civs/tughlaq"
+  ],
+  "tugBalance": [
+    "Notas oficiais 15.3.8338: Hisar, fortes e elefantes",
+    "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-3-8338/"
+  ],
+  "tugJinBalance": [
+    "Notas oficiais 16.2.10604: balistas, desconto e pastagens",
+    "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/"
+  ],
+  "jinOfficial": [
+    "Jin: apresentação oficial",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/jin-dynasty/"
+  ],
+  "jinGuide": [
+    "Layla Coach: Jin, série 17.0, 21/11/2026",
+    "https://www.laylacoach.com/learn/civs/how-to-play-jin-dynasty"
+  ],
+  "jinData": [
+    "Explorer: Jin; índice dinâmico incompleto",
+    "https://www.aoe4world.com/explorer/civs/jindynasty"
+  ],
+  "jinVillager": [
+    "AoE4 Helper: aldeão montado, ficha e histórico",
+    "https://www.aoe4.club/en/civs/jindynasty/units/mounted-villager"
+  ],
+  "jinTree": [
+    "AoE4 Helper: árvore Jin; versão exata não indicada",
+    "https://www.aoe4.club/en/civs/jindynasty"
+  ],
+  "jinMinor": [
+    "Notas oficiais 16.1.10056: Mohe e Bed Crossbow",
+    "https://www.ageofempires.com/news/age-of-empires-iv-minor-patch-16-1-10056/"
+  ]
+});
+Object.assign(civDeepGuides, {
+  "Dinastia Tughlaq": {
+    "name": "Dinastia Tughlaq",
+    "summary": "Use elefantes trabalhadores para reduzir deslocamentos, governe regiões com fortes posicionados sobre recursos e combine elefantes especializados com infantaria em vez de concentrar toda a economia em uma unidade.",
+    "essential": [
+      "Elefantes trabalhadores são depósitos móveis, não substitutos dos aldeões. Reposicione-os quando o recurso acabar ou a coleta estiver ameaçada.",
+      "Pesquisas rápidas custam recursos: não confunda Tughlaq com tecnologias gratuitas de Déli. Escolha governador e fortificação conforme necessidade concreta.",
+      "Raider substitui cavaleiro leve; Healer cura e combate; Ballista substitui Springald. Use escolta e controle de população; não trate todos os elefantes como unidades equivalentes."
+    ],
+    "sections": [
+      [
+        "1. Identidade e primeira tarefa",
+        "Tughlaq é a variante de Déli de Dynasties of the East. Seu sistema troca depósitos convencionais por logística móvel, pesquisas gratuitas por pesquisas caras e rápidas, e fortalezas convencionais por fortes Tughlaqabad com governadores. [tugOfficial] Para começar, concentre-se em manter aldeões saindo do centro urbano (TC), manter os depósitos perto dos coletores e proteger alimento. Na prática, a civilização recompensa ajustes frequentes de posição: quando o grupo de lenhadores abre uma nova frente, mova o elefante para reduzir a caminhada, não deixe o depósito no ponto inicial por hábito. O scout deve informar onde ficam cervos, bagas, pedra e a primeira produção adversária. Não use a abertura de Déli sem adaptar pesquisa e logística."
+      ],
+      [
+        "2. Elefante trabalhador e tempo efetivo de coleta",
+        "O Worker Elephant recebe todos os tipos de recursos e proporciona bônus de depósito. A referência comunitária informa 25 alimento e 50 madeira por unidade e 500 HP (pontos de vida); confira no cliente. [tugGuide] Suponha um ciclo hipotético de 30 segundos, com 20 coletando e 10 caminhando e depositando. Se reposicionar o elefante reduzir os 10 segundos a 4, o ciclo cai a 24 segundos, permitindo 2,5 ciclos/min em vez de 2: aumento de 25% em entregas, antes de qualquer bônus de recurso. Não é uma medição da civilização. Acompanhe aldeões sem tarefa após mover o elefante; uma mudança mal executada pode anular a vantagem. Não agrupe todo o alimento externo num único depósito exposto a cavaleiros. A nota 16.2.10604 retirou o bônus Elephant Economics dos barcos de pesca; não extrapole bônus terrestre à água. [tugJinBalance]"
+      ],
+      [
+        "3. Alimento e pesquisa são gargalos diferentes",
+        "O guia comunitário informa coleta de bagas 30% mais rápida e capacidade de carga adicional de três, sem acesso a javalis. [tugGuide] Planeje a segunda fonte antes de esgotar a primeira. A pesquisa econômica ocorre rapidamente mediante pagamento; isso favorece comprar melhorias perto de uma ação importante, mas uma melhoria cara pode impedir o primeiro elefante. Exemplo hipotético: uma tecnologia de 240 recursos que aumenta renda líquida em 48/min levaria cinco minutos para recuperar o valor nominal, ignorando moedas diferentes e ociosidade. Se o investimento expõe a base no próximo minuto, a vantagem futura não resolve o problema. Em combate, compre primeiro a melhoria que afeta o grupo presente: armadura à distância pode importar contra arqueiros, enquanto dano corpo a corpo não ajuda seus arqueiros. Evite acumular ouro sem decidir se ele financia avanço, pesquisa ou tropas."
+      ],
+      [
+        "4. Fortes: localização antes de governador",
+        "O Tughlaqabad Fort substitui a fortaleza comum, está disponível na Feudal e admite melhorias sucessivas de defesa e benefício do governador. [tugOfficial] A referência comunitária apresenta custo de 400 pedra e tempo-base de 135 s. [tugGuide] A atualização 15.3 reduziu custos de Shahi Walls para 250 pedra, Red Brick Bastions para 75 ouro e 275 pedra, e Fort Benefactor para 50 ouro e 200 pedra. [tugBalance] São valores históricos documentados; confirme os finais no painel. Mesmo sem melhorias, 400 pedra a 80 pedra/min hipotéticos consomem cinco minutos de coleta, sem construção. Uma fortificação sobre ouro e bagas defendíveis pode preservar economia e servir de depósito logístico com elefantes produzidos ali. Uma fortificação isolada, sem unidades e sem visão, pode morrer durante construção. Antes de avançar uma região, calcule como retirar os trabalhadores se surgirem aríetes."
+      ],
+      [
+        "5. Governadores e escolha de retorno",
+        "A apresentação oficial confirma seis governadores, com até quatro níveis; Ajmer recruta Amir Warriors que não consomem população e se especializam em defender fortes. [tugOfficial] O problema central é escolher efeito que sua economia consegue utilizar. Separe benefícios de defesa, alimentação, produção militar, produção econômica, religião e pesquisa. Se o painel oferece aceleração de TC mas a fila já para por falta de alimento, esse bônus pode render pouco. Se há desconto de tecnologias e pretende pesquisar várias, estime a economia antes de investir no próximo nível. Não atribua a todos os governadores a mesma influência local: confira se a descrição exige edifícios próximos, unidades produzidas numa área ou efeito global. Não confirme percentuais ou tabelas completas dos seis governadores por memória, pois as fichas dinâmicas não foram recuperadas. [tugData] Em treino, compare dois fortes de mesmo nível com escolhas distintas, registrando efeito realizado, não apenas o texto do bônus."
+      ],
+      [
+        "6. Feudal: escolher Dome ou Tower",
+        "Dome of the Faith antecipa Healer Elephants e oferece desconto nos religiosos e elefantes curadores; Tower of Victory fortalece elefantes produzidos dentro da influência. O guia de 21/11 indica desconto de 65 ouro no Dome e +20% de velocidade de ataque na Tower. [tugGuide] Use como referência comunitária, não misture os benefícios. Na abertura agressiva, a meta de Feudal é 4:20 com Dome e pressão por volta de 6:00. Mantenha lanceiros ao lado do Healer, que cura dois aliados e recebe benefício de ataque com infantaria próxima. [tugOfficial] Se o inimigo apresenta muitos arqueiros, recue antes de ficar cercado: o Healer é lento e sua armadura à distância não é o ponto forte. Se preferir Tower, coloque produção elegível dentro da influência e prepare Raider Elephants. Não construa simultaneamente forte, segundo TC e várias tropas sem estimar pedra, ouro e comida."
+      ],
+      [
+        "7. Composição por classe de elefante",
+        "O Raider é cavalaria leve, substitui o Horseman e usa atropelamento; aproveite-o contra retaguardas e equipamento quando existe passagem. Não atravesse lanças apoiadas só por possuir ataque em área. Healer é apoio religioso montado de combate, não unidade para perseguir inimigos. Ballista é cerco montado que substitui Springald e atinge múltiplos alvos alinhados. [tugOfficial] A nota 16.2.10604 reduziu o preço de Ballista para 250 alimento e 350 ouro, com 40 s de produção. [tugJinBalance] Dois exigem 500 alimento, 700 ouro e oito espaços populacionais conforme alteração de 15.3. [tugBalance] Isso é investimento de apoio: proteja-os com infantaria e escolha ângulo contra grupos compactos. War Elephant é opção contra cavalaria e estruturas segundo a referência; o custo em azeite publicado na tabela comunitária não é compatível com Tughlaq, então não é utilizado. [tugGuide] Confirme as etiquetas de classe e atributos para escolher counters."
+      ],
+      [
+        "8. Castelos e Imperial: fortalecer o que sobrevive",
+        "Compound of the Defender libera a quarta melhoria do governador; o desconto de pedra passou de 20% a 25% em 16.2.10604. [tugJinBalance] Aplicando 25% hipoteticamente ao custo de 400 pedra de um forte elegível, ele passaria a 300, economia de 100 pedra; confirme quais edifícios e melhorias entram na regra. House of Learning oferece tecnologias específicas para elefantes e infantaria, com reduções de custo registradas em 15.3. [tugBalance] Escolha se precisa dos benefícios militares e pode pagá-los. Na Imperial, Hisar Academy passou a gerar 70 alimento e 70 ouro por governador ativo, por minuto segundo o guia. Três ativos equivalem a 210 de cada por minuto se mantidos; perder um reduz o fluxo. Palace of the Sultan oferece escolha imediata de governador no nível quatro. [tugOfficial] Prefira renda prolongada quando os fortes são seguros ou benefício imediato quando uma necessidade militar decide a partida."
+      ],
+      [
+        "9. Enfrentar Tughlaq usando jogo base",
+        "Observe elefantes trabalhadores e a próxima fonte de alimento. De Franceses, pressione coletores em duas direções e use arqueiros para retirar lanças, sem enfrentar War Elephants apenas com cavaleiros. De Ingleses, use arcos longos para desgastar Healers de baixa armadura à distância e lanceiros para proteger contra Raiders; recue antes de elefantes alcançarem a retaguarda. De Abássidas, combine lanças e camelos conforme a etiqueta do inimigo e prepare besteiros contra pesados. Não faça ataque frontal contra fortificações já preparadas sem cerco. Em vez disso, negue pedra externa e ameace regiões fora dos fortes. Se não conseguiu atrasar o desenvolvimento, proteja economia, diversifique e dispute relíquias. A prioridade é limitar os recursos que sustentam elefantes caros e evitar enfrentar o conjunto no terreno escolhido pelo inimigo."
+      ],
+      [
+        "10. Aprender com e sem a expansão",
+        "Com DLC, compare a coleta de dois grupos equivalentes por dois minutos com depósito próximo e distante, controlando tipo de recurso e número de aldeões. Em outra sessão, observe custo do forte e efeito de dois governadores; não conte o benefício antes de entrar em funcionamento. Teste uma abertura Dome e outra Tower com a mesma IA, anotando quando surge a primeira força utilizável, tempo de TC parado e perdas. Sem a expansão, ainda é possível enfrentar a civilização conforme o FAQ oficial. [dlcFAQ] Observe replay público compatível com a versão, se disponível, ou pratique retirada de lanceiros e arqueiros diante de cavalaria com jogo base; identifique essa atividade como transferível. O projeto não executou partidas nem replays e as fichas do Explorer abriram incompletas; a validação no cliente permanece necessária."
+      ]
+    ],
+    "units": [
+      [
+        "Worker Elephant",
+        "Trevas",
+        "25 F + 50 M; 500 HP (referência)",
+        "Depósito móvel universal",
+        "Incursões e caminhada improdutiva"
+      ],
+      [
+        "Raider Elephant",
+        "Feudal",
+        "180 F + 40 M (referência)",
+        "Cavalaria leve; atropelamento",
+        "Lanças, muros"
+      ],
+      [
+        "Healer Elephant",
+        "Castelos / Feudal com Dome",
+        "150 F + 220 O antes de desconto (referência)",
+        "Cura dupla e combate com infantaria",
+        "Arqueiros em massa, besteiros"
+      ],
+      [
+        "Ballista Elephant",
+        "Castelos",
+        "250 F + 350 O; 40 s (16.2.10604)",
+        "Cerco de linha contra infantaria",
+        "Lanças e antiarmadura com acesso"
+      ],
+      [
+        "War Elephant",
+        "Castelos",
+        "Custo omitido por inconsistência",
+        "Anticavalaria e estruturas",
+        "Lanças, besteiros"
+      ],
+      [
+        "Amir Warrior",
+        "Forte / Ajmer",
+        "Concessão; sem população",
+        "Defesa local",
+        "Dano especializado contra pesados"
+      ],
+      [
+        "Imam",
+        "Castelos / requisitos",
+        "Consultar ficha",
+        "Relíquias, cura e locais sagrados",
+        "Isolamento e foco"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "TC ativo; scout busca alimento; reposicione depósito junto à coleta.",
+        "Planeje reserva alimentar."
+      ],
+      [
+        "~2:10",
+        "Decisão entre Dome e Tower; reserve recursos e população.",
+        "Se houver pressão, prepare quartel."
+      ],
+      [
+        "~4:20",
+        "Feudal de referência Dome; treine Healer e escolta.",
+        "Tower é outra rota, não benefício cumulativo."
+      ],
+      [
+        "~6:00",
+        "Pressão curta se favorável; observe arqueiros e proteja própria coleta.",
+        "Não force simultaneamente expansão e forte."
+      ],
+      [
+        "Após defesa",
+        "Forte e governador conforme necessidade; segundo TC se financiável.",
+        "Reveja pedra, ouro e produção."
+      ],
+      [
+        "Castelos / Imperial",
+        "Escolha melhorias do forte ou House; Ballista com proteção; Hisar ou Palace.",
+        "Retire apoio antes de perder a linha."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal",
+        "Dome of the Faith",
+        "Healer precoce e desconto"
+      ],
+      [
+        "Feudal",
+        "Tower of Victory",
+        "Velocidade de ataque de elefantes elegíveis"
+      ],
+      [
+        "Feudal em diante",
+        "Tughlaqabad Fort",
+        "Governador, defesa e melhorias"
+      ],
+      [
+        "Castelos",
+        "Compound of the Defender",
+        "Desconto de pedra e quarto nível de governador"
+      ],
+      [
+        "Castelos",
+        "House of Learning",
+        "Tecnologias exclusivas"
+      ],
+      [
+        "Imperial",
+        "Hisar Academy",
+        "Renda por governador ativo"
+      ],
+      [
+        "Imperial",
+        "Palace of the Sultan",
+        "Governador de nível quatro imediato"
+      ]
+    ],
+    "adapt": [
+      [
+        "Depósito distante",
+        "Realoque elefante e confira tarefas de aldeões."
+      ],
+      [
+        "Muitos arqueiros contra Healer",
+        "Recue com escolta e prepare Raiders se a linha de lanças permitir."
+      ],
+      [
+        "Forte ameaçado durante construção",
+        "Retire trabalhadores e defenda antes de retomar."
+      ],
+      [
+        "Pouca comida para TC",
+        "Adie pesquisa e governador de produção; resolva renda."
+      ],
+      [
+        "Infantaria pesada concentrada",
+        "Ballista com ângulo e escolta, besteiros conforme árvore."
+      ],
+      [
+        "Ouro insuficiente",
+        "Reduza elefantes pesados; preserve composição e nova fonte."
+      ]
+    ],
+    "practice": [
+      "Com DLC, compare dois intervalos de coleta com o mesmo grupo e fonte, alterando só distância ao depósito. Registre entregas e recursos; critério: explicar tempo de caminhada e bônus separadamente.",
+      "Compare dois governadores de mesmo nível e anote custo, efeito no painel e uso real em 3 minutos. Critério: justificar qual resolve um gargalo.",
+      "Faça duas aberturas desde Trevas, Dome e Tower; anote Feudal, primeira força, aldeões vivos e custo da expansão. Retire Healer antes de sofrer foco de arqueiros.",
+      "Sem DLC, observe replay público ou pratique proteção de retaguarda e pressão sobre recursos externos com civilização base. Registre como habilidade transferível quando não houver confronto real."
+    ],
+    "quiz": [
+      [
+        "Você tem alimento para um Healer ou uma pesquisa cara, mas chega pressão Feudal. Qual decisão?",
+        [
+          "Pesquisar sempre porque termina rapidamente.",
+          "Avaliar unidades necessárias para sobreviver e pesquisar quando o saldo permitir.",
+          "Ignorar a pressão e construir um forte avançado."
+        ],
+        1,
+        "A: rapidez não significa gratuidade. B: correto, o orçamento precisa resolver ameaça atual. C: construção exposta pode agravar a perda."
+      ],
+      [
+        "Qual função do Ballista Elephant?",
+        [
+          "Substitui o cavaleiro leve e deve perseguir arqueiros sozinho.",
+          "Cerco montado de disparo que atravessa alvos, com escolta e espaço de população.",
+          "Depósito móvel de alimento e madeira."
+        ],
+        1,
+        "A: esse papel pertence ao Raider. B: correto; custo e população exigem proteção. C: é função do Worker Elephant."
+      ],
+      [
+        "Seu TC fica parado por falta de alimento. Vale aumentar produção com governador sem mudar coleta?",
+        [
+          "Sim, porque velocidade cria alimento.",
+          "Não necessariamente; restaure fluxo alimentar para utilizar capacidade extra.",
+          "Sim, desde que o forte esteja mais longe."
+        ],
+        1,
+        "A: confunde capacidade e insumo. B: correto, resolva o gargalo. C: distância não fornece alimento automaticamente."
+      ]
+    ],
+    "refs": [
+      "tugOfficial",
+      "tugGuide",
+      "tugData",
+      "tugBalance",
+      "tugJinBalance",
+      "patch",
+      "dlcFAQ"
+    ]
+  },
+  "Dinastia Jin": {
+    "name": "Dinastia Jin",
+    "summary": "Equilibre o investimento em aldeões montados com a primeira cavalaria, preserve os cavalos das pastagens quando o bônus for valioso e use tributários e defesas para sustentar a transição.",
+    "essential": [
+      "Aldeão montado custa alimento e ouro; compare renda e tempo de fila com um aldeão comum antes de produzir até o limite.",
+      "Pastagens armazenam cavalos que aumentam vida da cavalaria e podem ser consumidos para mobilização instantânea com desconto. Reserve-os para decisões concretas.",
+      "Iron Pagoda tem dano em área e armadura, mas não ignora lanças. Mohe e Bed Crossbow dão resposta a infantaria; tributários dependem de emissários e postos neutros."
+    ],
+    "sections": [
+      [
+        "1. Identidade: mobilidade não elimina custo",
+        "Jin chegou com Yue Fei's Legacy e não depende do sistema de oficiais e dinastias dos Chineses. A civilização começa com duas renas perto do TC e explora aldeões montados, pastagens e tributários. [jinOfficial] A primeira decisão é distribuir alimento e ouro entre trabalhadores, avanço e cavalaria. Se gastar todo o ouro na economia, pode atrasar a primeira força que protege essa economia. Separe grupos de controle para trabalhadores montados e exército, evitando selecionar ambos numa ordem de ataque. O scout precisa localizar recursos externos, postos de comércio neutros, possíveis locais de pastagem e defesas rivais. O objetivo da abertura não é correr pelo mapa por si só, mas usar mobilidade para trabalhar em locais que pode defender e abandonar antes de perder unidades caras."
+      ],
+      [
+        "2. Aldeão montado: um orçamento de reposição",
+        "A ficha comunitária AoE4 Helper informa 65 alimento, 50 ouro, 35 segundos e 85 HP, com limite inicial de 20, aumentado em três por tributário. [jinVillager] O guia confirma custo e duração, mas diverge na armadura (0/0 contra 3/3 na outra ficha); não adotamos um valor de armadura. [jinGuide] Em um exemplo hipotético, se a alternativa comum custa 50 alimento, trocar cinco por montados implica 75 alimento e 250 ouro adicionais, além de diferença de ocupação da fila. Cinco montados exigem 175 segundos de TC sem modificadores. Suponha ganho líquido adicional de 15 recursos/min por montado plenamente empregado: seriam 75/min após todos prontos. Isso não equivale à amortização integral, pois não considera moedas diferentes, fila, perdas e custo temporal. Use a velocidade para reduzir caminhada, e não envie cinco trabalhadores a um recurso distante sem visão. A série 17.0 corrigiu Specialized Pick e Shaft Mining para afetarem corretamente a coleta de ouro do montado. [patch]"
+      ],
+      [
+        "3. Pastagens: estoque militar e bônus permanente enquanto mantido",
+        "Grasslands são construídas em locais oferecidos a cada avanço. Armazenam até cinco cavalos, com intervalo Feudal reduzido de 90 a 75 s em 16.2.10604. [tugJinBalance] A árvore comunitária informa +2 HP para cavalaria corpo a corpo e +1 para cavalaria à distância por cavalo armazenado; intervalos de 60 s em Castelos e 45 s na Imperial. [jinTree] Com três pastagens cheias, quinze cavalos representariam +30/+15 HP para unidades elegíveis, se as taxas da ficha se aplicarem. Consumir quatro cavalos para mobilização reduziria esse bônus nominal em 8/4 HP até reposição. Não multiplique o bônus por uma unidade e confunda com vida de todo o exército; ele se aplica a cada unidade elegível. Use recrutamento imediato quando uma ameaça exige força agora ou uma oportunidade justifica a perda temporária do bônus. Confira o custo final no estábulo e observe o indicador de cavalos após cada compra."
+      ],
+      [
+        "4. Great Pasture ou Flower Pagoda",
+        "Great Pasture atua como estábulo de guerra e pastagem; Flower Pagoda permite jardim que favorece coleta e combate na área. [jinGuide] A referência de agressão situa Feudal em 4:40 e primeiro Iron Pagoda perto de 5:00, mas esses horários não foram testados. A rota de expansão com jardim é diferente: posicione efeito onde trabalhadores permanecerão, e não em terreno que logo ficará vazio. Para Great Pasture, reserve ouro e alimento além do avanço; explore a mineração adversária antes de sair. Se o inimigo tem lanças junto aos recursos, ameace outra rota ou produza apoio de Mohe. Não conte com sete cavaleiros aos sete minutos como meta obrigatória: primeiro verifique cavalos armazenados, custo e fila. Com um TC, produzir aldeões montados continuamente disputa ouro com cavalaria; alterne com aldeões comuns quando necessário."
+      ],
+      [
+        "5. Iron Pagoda: alcance de dano e escolha do contato",
+        "A nota 17.0 elevou vida Feudal de 200 a 210 e dano-base de 16 a 17, com dano de área na faixa distante de 15% a 20% e impacto mais rápido. [patch] O guia indica 115 alimento e 125 ouro por Iron Pagoda, armadura 4/3 na Feudal; confira modificadores. [jinGuide] Quatro custam 460 alimento e 500 ouro sem mobilização descontada. O dano de área favorece alvos agrupados, mas lanceiros ainda possuem bônus anticavalaria e podem parar cargas quando elegíveis. Procure trabalhadores, arqueiros expostos e caminhos de retirada. Em uma hipótese com dano-base 17 e multiplicador distante de 20%, a parcela pré-armadura seria 3,4; não use como dano final, que depende de regras específicas e arredondamentos. Não arrisque o grupo caro em uma linha de lanças apenas para explorar área. Se a primeira incursão falha, preserve cavalaria como ameaça em outra direção."
+      ],
+      [
+        "6. Mohe e Bed Crossbow: combater o counter",
+        "Mohe Tribesman substitui o arqueiro por unidade montada mais móvel. [jinOfficial] A atualização 16.1.10056 aumentou o ataque-base de 4 a 5. [jinMinor] Use-o para pressionar lanceiros à distância, mas não deixe o grupo ser cercado; mantenha espaço de retirada e proteja contra arqueiros e montados adversários. Bed Crossbow é cerco disponível na Feudal, substituindo Springald, com disparos em dois projéteis. A série 17.0 elevou dano Feudal a 10, bônus contra infantaria corpo a corpo a 6 e vida a 90. [patch] Não multiplique automaticamente esses valores por dois em todos os alvos: trajetória, armadura e colisões importam. O guia informa preço de 125 madeira e 100 ouro, dois espaços de população. [jinGuide] Se a defesa inimiga é muita infantaria em corredor, posicione a besta atrás da linha; se ela é ameaçada por montados, acrescente lanças antes de comprar outra. Não use cerco como substituto de visão."
+      ],
+      [
+        "7. Tributários e emissários: retorno depende do mapa",
+        "Emissários chegam em Castelos, estabelecem tributários em postos comerciais neutros e podem subornar soldados elegíveis. [jinOfficial] O painel comunitário indica +15% de receita de comerciantes e +3 no limite de trabalhadores montados por tributário. [jinTree] Com dois tributários, o limite de referência passa de 20 a 26; não significa que seis aldeões aparecem gratuitamente. Aos custos indicados, preencher seis vagas exige 390 alimento, 300 ouro e 210 s de produção sem modificadores. Separe o rendimento alimentar do tributário da renda comercial efetivamente entregue. A nota 16.2 corrigiu suborno ou conversão de unidades guarnecidas e a conversão de aldeões montados num espelho Jin; não dependa de comportamento antigo. [tugJinBalance] Escolte o emissário e compare a viagem com o risco de perder controle do centro. Se o posto está dominado, defenda primeiro a própria economia e não sacrifique todo o exército para forçar um tributário."
+      ],
+      [
+        "8. Castelos: defesa territorial ou religião",
+        "Dragon Pavilion concede posições Meng'an Mouke aos TCs e facilita emissários segundo o guia; as posições chamam defensores quando inimigos se aproximam. Mountain Hall oferece rota monástica com Karma e bênçãos. [jinGuide] A nota 16.2 fixou o Karma inicial do Mountain Hall em 100 e corrigiu respostas dos defensores a monges e unidades não agressivas. [tugJinBalance] Na 17.0 também foram corrigidos defensores de tributários costeiros. [patch] Não use uma defesa automática como garantia contra cerco de longo alcance; mantenha unidades e visão. Se quer disputar relíquias, compare capacidade de escoltar monges e benefício religioso com a proteção de vários TCs. Uma expansão defensiva não é automática: se há muitas lanças rivais, combine Mohe, Bed Crossbow e outras tropas disponíveis. O roteiro agressivo comunitário apresenta Castelos às 14:40, enquanto outra rota aponta 9:02; não misture como se fossem a mesma abertura."
+      ],
+      [
+        "9. Imperial: complementar a cavalaria",
+        "Zhanma Swordsman é infantaria pesada especializada contra cavalaria; Tower Shields fortalece homens de armas contra tiros e Eruptor traz pólvora de alto impacto. [jinOfficial] Escolha o apoio conforme a composição adversária. Contra besteiros, não acumule exclusivamente infantaria pesada: cavalaria leve ou mobilidade com caminho livre podem alcançar a retaguarda. Great Wall Bastion oferece posição com bestas de cerco e bônus relacionado; Pagoda Forest gera madeira e dificulta avanço inimigo. [jinGuide] Se estiver defendendo um corredor, o primeiro marco pode servir ao objetivo; se tem mapa e precisa de madeira para produção prolongada, considere o segundo. Não trate a geração de madeira como substituta de toda coleta sem conferir o limite e a frequência das pequenas pagodas. Preserve pastagens para reforços e novas fontes de caça ou comida antes de transformar toda a economia em ouro e cavalaria."
+      ],
+      [
+        "10. Como derrotar Jin com jogo base e medir progresso",
+        "Investigue a primeira pastagem e o número de trabalhadores montados. De Ingleses, cubra ouro e madeira com lanças, e use arcos longos para ameaçar coleta e Mohe; não concentre toda a infantaria no mesmo ponto diante da besta. De Franceses, evite atacar Iron Pagoda com cavaleiros isolados sem comparar vida e apoio; lanceiros protegem sua economia enquanto cavalaria ameaça aldeões afastados. De Abássidas, use camelos com lanças e procure negar postos comerciais antes de tributários. Se o adversário usa cavalos armazenados para reforçar instantaneamente, reavalie a luta após o reforço, não continue por inércia. Com DLC, compare duas aberturas registrando ouro, aldeões vivos e cavalos consumidos; sem DLC, observe replay compatível ou pratique incursão e defesa de recursos com jogo base. [dlcFAQ] As fichas dinâmicas do Explorer não abriram integralmente. [jinData] Nenhuma partida foi executada pelo projeto."
+      ]
+    ],
+    "units": [
+      [
+        "Aldeão montado",
+        "Trevas",
+        "65 F + 50 O; 35 s (ficha comunitária)",
+        "Coleta e construção móveis",
+        "Incursões, exposição e custo"
+      ],
+      [
+        "Iron Pagoda",
+        "Feudal",
+        "210 HP e 17 dano-base (17.0)",
+        "Cavalaria pesada com área",
+        "Lanças, besteiros, camelos"
+      ],
+      [
+        "Mohe Tribesman",
+        "Feudal / requisitos",
+        "5 ataque-base (16.1.10056)",
+        "Arqueiro montado móvel",
+        "Tiro concentrado e bloqueio"
+      ],
+      [
+        "Bed Crossbow",
+        "Feudal",
+        "90 HP; 10 dano +6 vs infantaria corpo a corpo (17.0)",
+        "Cerco anti-infantaria",
+        "Acesso de montados e corpo a corpo"
+      ],
+      [
+        "Emissary",
+        "Castelos",
+        "Custo a conferir",
+        "Tributários e suborno elegível",
+        "Interceptação e postos contestados"
+      ],
+      [
+        "Meng'an Mouke Defender",
+        "Posição / requisitos",
+        "Reforço defensivo",
+        "Defender região",
+        "Cerco à distância e isolamento"
+      ],
+      [
+        "Mounted Grenadier",
+        "Consultar era e requisitos",
+        "Consultar ficha",
+        "Dano de área móvel",
+        "Anticavalaria e foco"
+      ],
+      [
+        "Zhanma Swordsman",
+        "Imperial",
+        "Infantaria pesada anticavalaria",
+        "Linha de frente especializada",
+        "Besteiros e antiarmadura"
+      ],
+      [
+        "Eruptor",
+        "Imperial",
+        "Pólvora de alto dano",
+        "Apoio contra alvos resistentes",
+        "Alcance, mobilidade e foco"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "TC ativo, renas e scout; reserve ouro para avanço e trabalhadores.",
+        "Separe grupos de trabalhadores e exército."
+      ],
+      [
+        "Trevas",
+        "Ajuste aldeões comuns e montados para sustentar alimento e ouro.",
+        "Não comprometa ouro da primeira força."
+      ],
+      [
+        "~4:40",
+        "Feudal de referência Great Pasture; observe locais de pastagem.",
+        "Flower Pagoda é rota distinta."
+      ],
+      [
+        "~5:00",
+        "Primeiro Iron Pagoda de referência; procure recurso exposto.",
+        "Lanças fecham rota; adicione Mohe ou recue."
+      ],
+      [
+        "Feudal prolongada",
+        "Proteja pastagens, use Bed Crossbow se infantaria concentrada.",
+        "Gaste cavalos apenas se retorno justificar."
+      ],
+      [
+        "Castelos / Imperial",
+        "Dragon Pavilion ou Mountain Hall, tributários seguros, depois composição de apoio.",
+        "Confira ouro, defensores e relíquias."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal",
+        "Great Pasture",
+        "Estábulo de guerra e pastagem"
+      ],
+      [
+        "Feudal",
+        "Flower Pagoda",
+        "Jardim, coleta e combate na área"
+      ],
+      [
+        "Castelos",
+        "Dragon Pavilion",
+        "Defensores e emissários"
+      ],
+      [
+        "Castelos",
+        "Mountain Hall",
+        "Monastério, Karma e bênçãos"
+      ],
+      [
+        "Imperial",
+        "Great Wall Bastion",
+        "Fortificação e bestas de cerco"
+      ],
+      [
+        "Imperial",
+        "Pagoda Forest",
+        "Madeira e controle local"
+      ]
+    ],
+    "adapt": [
+      [
+        "Ouro insuficiente para primeira cavalaria",
+        "Alterne trabalhadores comuns e montados; priorize sobrevivência."
+      ],
+      [
+        "Lanças bloqueiam incursão",
+        "Mohe ou cerco com proteção; ameace outra rota."
+      ],
+      [
+        "Pastagem sob ataque",
+        "Proteja acesso ou reorganize posição; não conte com reforço inexistente."
+      ],
+      [
+        "Tributário disputado",
+        "Adie emissário ou escolte quando houver visão e força."
+      ],
+      [
+        "Besteiros em massa",
+        "Use mobilidade e acesso de cavalaria leve, sem cruzar lanças."
+      ],
+      [
+        "Infantaria compacta",
+        "Bed Crossbow protegido e atenção a flancos."
+      ],
+      [
+        "Trabalhadores montados ameaçados",
+        "Retire cedo, preserve grupos e use nova fonte segura."
+      ]
+    ],
+    "practice": [
+      "Com DLC, compare 3 minutos de produção de aldeões comuns e montados, registrando custos, população e renda efetiva. Critério: distinguir velocidade de coleta de saldo líquido e tempo de fila.",
+      "Registre cavalos em pastagens antes e depois de mobilizar duas unidades, vida indicada e tempo de reposição. Critério: explicar custo de oportunidade do reforço instantâneo.",
+      "Compare incursão Great Pasture e defesa Flower Pagoda em partidas iguais desde Trevas; registre primeira força, ouro e aldeões vivos. Na primeira, pratique retirada diante de lanças.",
+      "Sem DLC, observe replay público Jin ou pratique defesa em duas rotas e retirada de trabalhadores com civilização base; não classifique treino transferível como teste direto."
+    ],
+    "quiz": [
+      [
+        "Você tem três pastagens cheias e pode consumir cavalos para produzir instantaneamente. Quando vale?",
+        [
+          "Sempre, porque os cavalos não têm outro uso.",
+          "Quando reforço imediato resolve ameaça ou oportunidade suficiente para compensar a redução temporária de vida.",
+          "Nunca, mesmo se a base estiver prestes a cair."
+        ],
+        1,
+        "A: ignora bônus de cavalos armazenados. B: correto, compare tempo, estoque e objetivo. C: defesa urgente pode valer mais que bônus futuro."
+      ],
+      [
+        "Dois tributários aumentam o limite de aldeões montados. O que acontece?",
+        [
+          "Seis aldeões surgem gratuitamente.",
+          "O limite de referência aumenta em seis; ainda é preciso pagar e produzir os trabalhadores.",
+          "Todo aldeão comum vira montado."
+        ],
+        1,
+        "A: confunde capacidade com concessão. B: correto, preserve orçamento e tempo de TC. C: não é transformação automática."
+      ],
+      [
+        "O rival concentra lanceiros para impedir Iron Pagodas. Qual resposta?",
+        [
+          "Carregar através das lanças porque ataque em área ignora counters.",
+          "Pressionar com Mohe e Bed Crossbow quando apropriado, manter visão e buscar outra rota.",
+          "Produzir exclusivamente mais Iron Pagodas e ignorar defesa."
+        ],
+        1,
+        "A: área não anula anticavalaria. B: correto, apoio e posição abrem oportunidades. C: repete a composição combatida e expõe a economia."
+      ]
+    ],
+    "refs": [
+      "jinOfficial",
+      "jinGuide",
+      "jinData",
+      "jinVillager",
+      "jinTree",
+      "jinMinor",
+      "tugJinBalance",
+      "patch",
+      "dlcFAQ"
+    ]
+  }
+});

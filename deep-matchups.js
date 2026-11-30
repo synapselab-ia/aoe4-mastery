@@ -5981,3 +5981,370 @@ Object.assign(matchupDeepGuides,{
     }
   }
 });
+
+/* Revisão 08b: Chineses, consulta 30/11/2026. */
+Object.assign(matchupDeepGuides.Chineses,{
+  "Horda Dourada": {
+    "summary": "Use Barbacã, lanças e supervisão para absorver ataques em ondas. Preserve os oficiais, prepare besteiros e escolha objetivos fora da rede de postos fortificados.",
+    "stat": [
+      41.8,
+      4195,
+      "Série 17.0; página geral consultada em 30/11/2026; período exato das partidas não informado",
+      "chinaStats"
+    ],
+    "essential": [
+      "Localize Tenda, Ovoo e estábulo. Prepare proteção de ouro e oficiais antes de Song.",
+      "Khan e Torguuds exigem seleção de alvo pela escolta. Não dependa de Zhuge Nu contra montados pesados.",
+      "Castelos com besteiros e lanças; Ninho de Abelhas apenas quando houver alvo e escolta."
+    ],
+    "sections": [
+      [
+        "1. Uma expansão vulnerável à chegada em ondas",
+        "A Horda Dourada recruta grande parte da força em grupos, ao contrário da produção convencional contínua. [horde] O Chinês pode concentrar produção por supervisão, mas precisa financiar cada unidade. Se o adversário termina um lote durante a construção do segundo marco, a sua fila pode estar vazia no pior momento. A página específica descreve uma abertura com Khan e Torguuds na Feudal e ataques posteriores em Castelos. [chinaHorde] Use os sinais de produção como alerta, não os minutos como previsão. O primeiro objetivo é ter defesa pronta antes que o grupo alcance ouro, madeira ou oficiais."
+      ],
+      [
+        "2. Abertura de um marco ou pressão nas Trevas",
+        "O guia do confronto sugere lanceiros precoces contra Ovoo e ouro. [chinaHorde] Essa variante exige manter TC ativo e proteger os próprios recursos enquanto a força está fora. Para o iniciante, use Academia primeiro se a coleta está segura, com reserva para quartel e lanças; se a ameaça é confirmada, Barbacã primeiro pode proteger uma posição importante. Não mande todos os lanceiros atacar um Ovoo com escolta. A construção rápida chinesa ajuda a reagir, mas não elimina o custo de madeira nem torna um marco incompleto uma fortificação. Reavalie a posição quando o Khan se aproxima."
+      ],
+      [
+        "3. Proteção dos Torguuds e escolha do alvo",
+        "Torguuds próximos desviam para si dano dirigido ao Khan. [horde] Portanto, embora a fonte de confronto sugira focar o líder, isso depende da proteção presente. Lanceiros devem bloquear aproximação de montados, enquanto a retaguarda ataca alvos que consegue atingir com eficiência. Se o adversário se divide, retire somente os trabalhadores ameaçados e mantenha a outra coleta funcionando. A Barbacã deve proteger um ponto, e lanças cobrem o outro. Não deixe oficiais cruzar uma rota de incursão para buscar impostos. Se o oficial supervisiona quartel, mantenha-o atrás da linha, não junto do alvo que o adversário tenta alcançar."
+      ],
+      [
+        "4. Calcule o custo da defesa antes de Song",
+        "O segundo marco Feudal tem custo-base de 400 alimento e 200 ouro. [chinaGuide] Num exemplo de lanceiro convencional de 60 alimento e 20 madeira, os 400 alimento seriam suficientes para seis lanceiros, mas ainda seria necessário pagar 120 madeira e financiar o restante das despesas. Não se trata de conversão automática de recursos. Compare o que realmente consegue produzir antes do próximo lote. Se faltam lanças e população, investir em Song apenas para acelerar aldeões pode ampliar o risco. Se a defesa sustenta e o rival recuou, investigue novamente antes de completar a dinastia ou iniciar TC adicional."
+      ],
+      [
+        "5. Castelos e o problema da armadura",
+        "A atualização 17.0 reduziu alguns benefícios específicos de Khan e Torguuds e modificou Muscovy Yasak. [patch] Por isso, timings e valores antigos devem ser conferidos no cliente. Contra montados pesados, prepare besteiros atrás de lanças. Zhuge Nu continuam úteis contra apoio leve acessível, mas não são solução universal para armadura. Se aparecem Kipchaks e outros arqueiros montados, proteja os antipesados e use alcance ou mobilidade apropriada. O Relógio Astronômico pode fornecer cerco reforçado; não deixe Ninho de Abelhas sem escolta. Equipamento de área ajuda contra grupos de apoio, não substitui anticavalaria."
+      ],
+      [
+        "6. Postos, renda e contra-ataque",
+        "Os postos projetam benefícios dos éditos da Horda; selecione a posição cuja remoção permite controlar uma fonte de renda ou passagem. [horde] Caso o adversário mantenha a força dentro da cobertura, ameace madeira, comércio ou outro Ovoo acessível. Use o Palácio Imperial se informação sobre coleta for mais importante que cerco reforçado. Depois de vencer uma luta, não mande todos perseguirem o Khan: reabasteça filas, volte oficiais às tarefas e observe a próxima onda. Em Imperial, use bombarda escoltada e mantenha renda de ouro. Em equipe, comunique o grupo montado cedo para que o aliado não tenha de reagir depois de perder coletores."
+      ]
+    ],
+    "scout": [
+      [
+        "2–4 min",
+        "Ovoo, Tenda, estábulo",
+        "Preparar lanças e posição defensiva."
+      ],
+      [
+        "4–8 min",
+        "Khan, Torguuds, escolta",
+        "Proteger oficiais; selecionar alvos."
+      ],
+      [
+        "8–15+ min",
+        "Postos, lotes, Kipchaks",
+        "Preparar antipesados e cerco."
+      ]
+    ],
+    "opening": [
+      [
+        "0–4:30+",
+        "Academia ou Barbacã conforme risco",
+        "Quartel e população antes de gastos extras."
+      ],
+      [
+        "4–7",
+        "Lanças supervisionadas se houver renda",
+        "Manter oficiais e coleta protegidos."
+      ],
+      [
+        "7–12+",
+        "Castelos ou Song protegido",
+        "Besteiros e linha de frente."
+      ]
+    ],
+    "responses": [
+      [
+        "Khan protegido",
+        "Lanças e foco seletivo",
+        "Não atacar líder automaticamente."
+      ],
+      [
+        "Montados pesados",
+        "Lanças e besteiros",
+        "Não depender de Zhuge Nu."
+      ],
+      [
+        "Kipchak e apoio leve",
+        "Alcance e proteção",
+        "Não abrir flanco."
+      ],
+      [
+        "Ovoo exposto",
+        "Pressão com retirada",
+        "Não abandonar defesa própria."
+      ],
+      [
+        "Posto fortificado",
+        "Cerco escoltado ou contorno",
+        "Não expor equipamento."
+      ]
+    ],
+    "exercise": [
+      "Observe replay público da Horda e registre o primeiro grupo, posição do Khan e escolta.",
+      "Treine defesa de duas rotas com uma posição fortificada e lanças, mantendo oficiais vivos.",
+      "Compare um cenário de Song adiada com outro de Castelos protegido; registre a primeira unidade de counter e a ociosidade."
+    ],
+    "quiz": [
+      "Khan com Torguuds chega ao ouro enquanto outro grupo ameaça madeira. Você pode completar Song, mas falta anticavalaria. Qual ação?",
+      [
+        "Completar Song e concentrar todo dano no Khan.",
+        "Proteger coleta e oficiais, produzir lanças e reavaliar o segundo marco.",
+        "Enviar todos os oficiais ao ouro para aumentar renda."
+      ],
+      1,
+      "A dinastia não resolve imediatamente pressão montada, e os guarda-costas alteram a seleção de alvos."
+    ],
+    "refs": [
+      "chinaStats",
+      "chinaGuide",
+      "chinaHorde",
+      "horde",
+      "patch"
+    ]
+  },
+  "Ordem do Dragão": {
+    "summary": "Use construção rápida e proteção da Barbacã para ganhar tempo, preserve oficiais e financie besteiros em Castelos. Evite acumular rajadas de baixo dano contra a linha dourada.",
+    "stat": [
+      41.1,
+      6965,
+      "Série 17.0; página geral consultada em 30/11/2026; período exato das partidas não informado",
+      "chinaStats"
+    ],
+    "essential": [
+      "Meinwerk e quartéis sinalizam pressão; Aachen e ouro intenso podem indicar avanço.",
+      "Zhuge Nu atacam leves, não substituem antipesados. Não pague Song automaticamente.",
+      "Besteiros supervisionados, frente e lanças conforme classe. Ninho de Abelhas punem apoio agrupado."
+    ],
+    "sections": [
+      [
+        "1. A incompatibilidade entre rajadas e armadura",
+        "A Ordem do Dragão investe em unidades douradas caras, de atributos superiores aos equivalentes convencionais. [dragonOfficial] A produção chinesa pode entregar muitas unidades rapidamente, mas a classe importa mais que a quantidade. Zhuge Nu são eficientes contra leves; sua rajada de três projéteis é especialmente sensível à armadura. A página de confronto aponta a necessidade de evitar trocas desfavoráveis, preparar besteiros e usar cerco contra grupos. [chinaDragon] Não interprete uma força pequena de soldados dourados como alvo fácil. Observe armadura, escolta, posição e tempo de reposição antes de decidir pela luta."
+      ],
+      [
+        "2. Scout e escolha do primeiro marco",
+        "O guia específico indica pressão de homens de armas dourados perto de cinco a seis minutos, ou Fast Castle com Burgrave perto de 7:20, em rotas distintas. [chinaDragon] Procure Meinwerk, quartéis ou Aachen e mineração concentrada. Se há infantaria chegando, uma Barbacã que protege ouro e madeira pode comprar tempo. Se a abertura econômica está segura, Academia oferece renda e oficiais para a transição. Não construa uma Barbacã avançada quando a rota de retirada dos construtores está ameaçada. Se o rival se compromete com ouro e não tem proteção, ginetes podem ameaçar coletores acessíveis, mas não atravessem lanças douradas."
+      ],
+      [
+        "3. Um exemplo de dano que muda o plano",
+        "Use como modelo didático três projéteis de quatro de dano. Contra armadura à distância zero, a soma é doze; contra armadura três, é três, ignorando mínimos, bônus e outros modificadores. O guia confirma quatro de dano por projétil Feudal como referência do Zhuge Nu. [chinaGuide] Acrescentar mais unidades pode aumentar o dano, mas consome alimento, madeira e ouro que poderiam financiar Castelos e besteiros. Uma melhoria de ataque pode ajudar, mas não transforma rajadas em counter universal. Se o rival possui homens de armas com lanças, mantenha alcance para alvos leves e proteção da coleta em vez de entrar em combate frontal."
+      ],
+      [
+        "4. Produção supervisionada depois de Castelos",
+        "O avanço convencional custa 1.200 alimento e 600 ouro. [chinaGuide] Antes de pagar, confira se consegue defender durante a construção e financiar as primeiras filas. Um oficial supervisionando a arquearia aumenta a capacidade produtiva, mas cada besteiro ainda exige recursos e população. Deixe o oficial perto de produção segura. Não escolha Song apenas para produzir Zhuge Nu se o problema é armadura; não precisa de Song para besteiros. Guardas do Palácio podem compor a frente, mas seu papel não substitui o dano especializado. Contra cavalaria dourada, mantenha lanças e proteção dos flancos."
+      ],
+      [
+        "5. Relógio Astronômico e o cerco adequado",
+        "A Torre do Relógio fornece cerco com vida adicional, conforme o guia chinês. [chinaGuide] Ninho de Abelhas pode atingir apoio agrupado e pressionar formações, mas é vulnerável se cavaleiros ou infantaria alcançam o equipamento. Não o mande isolado contra a linha dourada. Prepare frente, alcance e saída; se o inimigo possui Landsknechte, evite reunir leves em sua zona de dano. Se a escolta dourada inclui besteiros, use mobilidade apenas quando a rota de acesso não está bloqueada. A escolha entre Relógio e Palácio depende da necessidade de combate ou informação; não complete Yuan automaticamente se falta força."
+      ],
+      [
+        "6. Explorar o custo e a cobertura da força adversária",
+        "Uma linha dourada concentrada pode dominar uma passagem, mas não cobre automaticamente recursos externos. Use scout ou Palácio para identificar renda vulnerável e ameace quando houver retirada. Se Regnitz indica disputa de relíquias, envie religiosos com escolta; se Burgrave produz continuamente, pressione a renda que alimenta suas filas. Reúna reforços supervisionados antes do próximo contato. Em Imperial, aproveite cerco e pólvora com proteção. Se perdeu a primeira luta, revise se o gargalo foi armadura, renda para produção, posição da Barbacã ou oficial exposto. Corrigir a causa é mais útil do que tentar treinar mais do mesmo."
+      ]
+    ],
+    "scout": [
+      [
+        "2–4 min",
+        "Meinwerk/Aachen, quartéis",
+        "Ler pressão ou avanço."
+      ],
+      [
+        "5–8 min",
+        "Homens de armas, Burgrave",
+        "Defender e preparar besteiros."
+      ],
+      [
+        "8–12+ min",
+        "Cavalaria, Landsknechte, relíquias",
+        "Atualizar composição e posição."
+      ]
+    ],
+    "opening": [
+      [
+        "0–4:30+",
+        "Academia ou Barbacã conforme risco",
+        "Reserva para proteção."
+      ],
+      [
+        "4–7",
+        "Contenção, incursão seletiva",
+        "Não insistir em Zhuge Nu contra armadura."
+      ],
+      [
+        "7–12+",
+        "Castelos seguro, arquearia preparada",
+        "Besteiros supervisionados e frente."
+      ]
+    ],
+    "responses": [
+      [
+        "Homem de armas dourado",
+        "Besteiros e contenção",
+        "Não depender de rajadas."
+      ],
+      [
+        "Lanceiro dourado",
+        "Alcance e desvio",
+        "Evitar carga."
+      ],
+      [
+        "Cavaleiro dourado",
+        "Lanças e besteiros",
+        "Proteger retaguarda."
+      ],
+      [
+        "Landsknecht",
+        "Alcance e formação espaçada",
+        "Não agrupar leves."
+      ],
+      [
+        "Apoio agrupado",
+        "Ninho de Abelhas escoltado",
+        "Não substituir antipesados."
+      ]
+    ],
+    "exercise": [
+      "Observe replays de Meinwerk e Burgrave; registre a primeira unidade blindada e quando mudaria a fila.",
+      "Treine defesa com Barbacã e um marco até Castelos, registrando tempo de chegada dos primeiros besteiros.",
+      "Compare dano de rajadas contra leves e blindados em treino de unidade; anote as melhorias e não extrapole para toda batalha."
+    ],
+    "quiz": [
+      "Seu grupo de Zhuge Nu é maior que a força dourada, mas os disparos pouco afetam homens de armas. Qual ajuste?",
+      [
+        "Continuar produzindo apenas Zhuge Nu em velocidade máxima.",
+        "Recuar para proteção, preparar besteiros e manter alcance contra apoio leve.",
+        "Investir em Yuan antes de resolver a defesa."
+      ],
+      1,
+      "A supervisão só é vantagem se produz a unidade apropriada; a armadura limita a eficiência da rajada."
+    ],
+    "refs": [
+      "chinaStats",
+      "chinaGuide",
+      "chinaDragon",
+      "dragonOfficial"
+    ]
+  },
+  "Vikings": {
+    "summary": "Preserve oficiais e mineração desde as Trevas, use arqueiros ou Zhuge Nu contra infantaria leve e prepare besteiros contra Hirdmen. Dispute bosques com proteção e evite crescimento sem defesa.",
+    "stat": null,
+    "essential": [
+      "Scout antes de 3:00 procura Longhouse, quartel e Bondi. Proteja ouro e oficiais.",
+      "Use arqueiros contra leves antes de Song se necessário; Hirdmen exigem antipesados.",
+      "Observe Völur e Bosques Sagrados. Cerco de área exige proteção contra infantaria rápida e montados."
+    ],
+    "sections": [
+      [
+        "1. A economia Viking cria uma ameaça antes da sua dinastia",
+        "Vikings recrutam aldeões automaticamente sem custo individual até o limite ampliado por Longhouses. [vik] Isso libera alimento para infantaria precoce. Chineses, ao contrário, precisam financiar oficiais, avanço e filas de trabalhadores. O guia Viking cita uma abertura com dois Bondi perto de três minutos. [chinaVik] Não use esse horário como certeza; procure as tropas antes de assumir que a coleta está segura. Se Bondi chegam antes da Feudal, priorize retirar os trabalhadores ameaçados e preservar o oficial. A página chinesa não fornece uma amostra de vitórias equivalente neste par, portanto a orientação é uma síntese mecânica a testar."
+      ],
+      [
+        "2. Academia ou Barbacã e a primeira resposta",
+        "Se o scout confirma pressão antes de pagar o marco, identifique qual posição consegue proteger ouro, madeira ou alimento. Barbacã primeiro é uma alternativa quando a defesa estrutural pode proteger a renda essencial, mas só funciona depois de terminada. Se já começou Academia, não entre em pânico e abandone a construção automaticamente; avalie a segurança dos construtores. Lanceiros próprios não são resposta especializada contra toda infantaria, e ginetes são vulneráveis a Bondi. Ao chegar à Feudal, arqueiros comuns podem responder aos leves sem exigir Song. Se a ameaça permanece, supervisione produção segura e use posição defensiva, preservando aldeões não ameaçados na coleta."
+      ],
+      [
+        "3. Song não é pré-requisito para defender leves",
+        "A referência chinesa dá custo de 30 alimento, 30 madeira e 20 ouro para Zhuge Nu, com 15 segundos de treinamento-base. [chinaGuide] Song os desbloqueia, mas o segundo marco exige investimento. Compare a ameaça com o tempo para pagar e construir o marco e depois reunir unidades. Se Bondi já estão atacando ouro, arqueiros comuns disponíveis agora podem ter mais valor que uma composição futura. Em Song, Zhuge Nu ameaçam infantaria de pouca armadura e devem ficar atrás de proteção. Berserkers podem chegar rapidamente à retaguarda; posicione uma frente e escolha rota de retirada. Não deixe o oficial supervisionar um prédio que o inimigo alcança livremente."
+      ],
+      [
+        "4. Hirdmen e a escolha da terceira era",
+        "A fonte comunitária Viking distingue Bondi, Berserkers e Hirdmen; este último tem armadura à distância de referência três na Feudal. [chinaVik] Isso é relevante para uma rajada de três projéteis: a redução de dano atua em cada golpe, conforme regras aplicáveis. Uma massa de leves pode parar de resolver o confronto depois da chegada dos Hirdmen. Se a defesa sustenta a construção, prepare Castelos com besteiros e proteção. Guardas do Palácio podem servir de frente, mas não substituem besteiros contra armadura. Se aparecem Jylland Knights mais tarde, acrescente lanças. Não faça segundo TC desprotegido enquanto o rival ainda consegue alcançar construtores e oficiais."
+      ],
+      [
+        "5. Bosques Sagrados e a disputa de território",
+        "Völur podem ser sacrificados para estabelecer Bosques Sagrados sobre relíquias, que apoiam tropas próximas e geram Berserkers periodicamente. [vik] A primeira disputa religiosa pode ocorrer antes do seu avanço a Castelos. Se o bosque está acessível, use arqueiros ou força mista para contestar sem entrar na escolta; se está protegido, mantenha visão e pressione madeira ou Longhouses vulneráveis. Não avance com Ninho de Abelhas apenas para destruir uma estrutura enquanto Berserkers podem chegar ao equipamento. O Relógio Astronômico favorece cerco reforçado, mas ainda exige proteção. O Palácio pode ajudar a encontrar recursos externos se a posição central não é acessível."
+      ],
+      [
+        "6. O jogo longo e o controle da recuperação",
+        "A infantaria Viking pode consumir alimento de depósitos para recuperar vida, e Sagas concedem benefícios por objetivos específicos. [vik] Evite pequenas trocas que apenas dão ao rival tempo para curar e retornar. Após defender, restaure tarefas dos oficiais, proteja a próxima fonte alimentar e verifique o crescimento adversário. Se o rival mantém infantaria leve, alcance e dano em área protegido podem ser úteis; se mantém blindados, priorize antipesados. Em Imperial, Spirit Way ou Great Wall Gatehouse atende combate ou defesa conforme o objetivo. Sem DLC, observe replay público e pratique habilidades equivalentes em partidas disponíveis; não confunda esse exercício com validação do confronto específico."
+      ]
+    ],
+    "scout": [
+      [
+        "1–3 min",
+        "Longhouse, quartel, Bondi",
+        "Proteger ouro e oficiais."
+      ],
+      [
+        "4–7 min",
+        "Berserkers, Hirdmen",
+        "Alcance ou transição antipesados."
+      ],
+      [
+        "7–15+ min",
+        "Völur, bosques, montados",
+        "Escolher objetivo e ajustar counters."
+      ]
+    ],
+    "opening": [
+      [
+        "0–4:30+",
+        "Scout cedo, marco defensável",
+        "Realocar coleta ameaçada."
+      ],
+      [
+        "4–7",
+        "Arqueiros ou Zhuge Nu se Song segura",
+        "Proteger frente e oficiais."
+      ],
+      [
+        "7–12+",
+        "Castelos se defesa sustenta",
+        "Besteiros e cerco escoltado."
+      ]
+    ],
+    "responses": [
+      [
+        "Bondi",
+        "Arqueiros e proteção local",
+        "Evitar carga montada."
+      ],
+      [
+        "Berserker",
+        "Alcance e frente",
+        "Não expor oficiais e cerco."
+      ],
+      [
+        "Hirdman",
+        "Besteiros e contenção",
+        "Não usar apenas Zhuge Nu."
+      ],
+      [
+        "Bosque Sagrado",
+        "Negar se acessível ou contornar",
+        "Não atacar sob escolta superior."
+      ],
+      [
+        "Jylland Knight",
+        "Lanças e besteiros",
+        "Confirmar mudança montada."
+      ]
+    ],
+    "exercise": [
+      "Observe replay Viking e registre primeira incursão, Hirdman e bosque.",
+      "Treine defesa de ouro com um marco e arqueiros disponíveis, registrando perdas e tarefas dos oficiais.",
+      "Compare uma transição para besteiros contra blindados com outra de cerco antipessoal contra leves; anote como proteger cada retaguarda."
+    ],
+    "quiz": [
+      "Você ainda não tem Song, e Bondi ameaçam o ouro enquanto Hirdmen começam a aparecer. Qual plano?",
+      [
+        "Esperar completar Song e só então produzir toda a defesa.",
+        "Proteger coleta, produzir resposta imediata a leves e preparar antipesados quando seguro.",
+        "Enviar ginetes frontalmente contra Bondi."
+      ],
+      1,
+      "A resposta imediata não depende da dinastia; a presença de Hirdmen exige planejar outra classe de dano."
+    ],
+    "refs": [
+      "chinaStats",
+      "chinaGuide",
+      "chinaVik",
+      "vik",
+      "patch"
+    ]
+  }
+});

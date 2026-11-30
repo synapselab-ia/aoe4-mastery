@@ -27,3 +27,11 @@ Ensinar um iniciante absoluto a jogar AoE IV de maneira competente contra amigos
 3. Dossiês aprofundados dos seis adversários prioritários.
 4. Biblioteca de civilizações (jogo base primeiro, expansões depois).
 5. Doutrinas, mapas, crises, FFA, fichas de consulta e revisão prática.
+
+## Política de revisão profunda (v0.6)
+- Suspenda novas funcionalidades até aprofundar o conteúdo existente. Priorize as primeiras lições e depois os guias de civilizações e os confrontos prioritários.
+- Marque explicitamente os resumos preliminares. Não declare uma área concluída apenas por cobrir todos os tópicos.
+- Organize conteúdo em essencial, domínio e referências opcionais. Explique cada comando e termo antes de pressupor que o leitor o conhece.
+- Cada revisão deve incluir fontes específicas efetivamente consultadas, exemplos originais com hipóteses identificadas, alternativas condicionais, missão reproduzível e questões com explicação de cada alternativa.
+- A meta indicativa é 400–800 palavras úteis por lição, sem preencher por preencher. Guias e matchups exigem aprofundamento proporcional à complexidade.
+- Separe revisão documental de validação dentro do jogo. Não invente resultados de replay, testes ou estatísticas.

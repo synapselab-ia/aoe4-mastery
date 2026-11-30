@@ -2219,3 +2219,468 @@ Object.assign(civDeepGuides,{
     ]
   }
 });
+
+/* Revisão 04a: adversários prioritários, consulta 30/11/2026. */
+Object.assign(civDeepSources,{
+  "macOfficial": [
+    "World's Edge: Macedonian Dynasty",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/macedonian-dynasty/"
+  ],
+  "macGuide": [
+    "Layla Coach: Macedônios, 21/11/2026",
+    "https://www.laylacoach.com/learn/civs/how-to-play-macedonian-dynasty"
+  ],
+  "macCounter": [
+    "Layla Coach: como enfrentar Macedônios",
+    "https://www.laylacoach.com/pt/learn/matchups/beat-macedonian-dynasty"
+  ],
+  "hordeOfficial": [
+    "World's Edge: Golden Horde",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/golden-horde/"
+  ],
+  "hordeGuide": [
+    "Layla Coach: Horda Dourada, 21/11/2026",
+    "https://www.laylacoach.com/learn/civs/how-to-play-golden-horde"
+  ],
+  "hordeCounter": [
+    "Layla Coach: como enfrentar Horda Dourada",
+    "https://www.laylacoach.com/learn/matchups/beat-golden-horde"
+  ],
+  "dragonOfficial": [
+    "World's Edge: Order of the Dragon",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/order-of-the-dragon"
+  ],
+  "dragonGuide": [
+    "Layla Coach: Ordem do Dragão, 21/11/2026",
+    "https://www.laylacoach.com/learn/civs/how-to-play-order-of-the-dragon"
+  ],
+  "dragonData": [
+    "AoE4 World: Ordem do Dragão",
+    "https://www.aoe4world.com/explorer/civs/orderofthedragon/"
+  ],
+  "dragonCounter": [
+    "Layla Coach: como enfrentar Ordem do Dragão",
+    "https://www.laylacoach.com/learn/matchups/beat-order-of-the-dragon"
+  ],
+  "vikOfficial": [
+    "World's Edge: Vikings",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/vikings/"
+  ],
+  "vikGuide": [
+    "Layla Coach: Vikings, série 17.0",
+    "https://www.laylacoach.com/learn/civs/how-to-play-vikings"
+  ],
+  "vikData": [
+    "Layla Coach: índice Vikings e dados de unidades",
+    "https://www.laylacoach.com/civs/vikings"
+  ],
+  "dlcFAQ": [
+    "Suporte oficial: expansões e acesso multiplayer",
+    "https://support.ageofempires.com/hc/en-us/articles/18699125259540-Age-of-Empires-IV-Expansions-FAQ"
+  ]
+});
+Object.assign(civDeepGuides,{
+  "Dinastia Macedônica": {
+    "name": "Dinastia Macedônica",
+    "summary": "Controle o fluxo de prata, os reforços varangianos e os picos de cavalaria. Para quem joga sem DLC, o principal aprendizado é reconhecer a diferença entre pressão de infantaria, campeões do Hipódromo e avanço de Castelos.",
+    "essential": [
+      "Reconheça Hipódromo Imperial ou Grande Vinícola e conte fortalezas varangianas.",
+      "Prata financia tecnologias próprias; não confunda com ouro nem com um recurso coletado diretamente.",
+      "Na defesa, preserve economia contra cavalaria e prepare resposta à infantaria blindada; evite trocar continuamente contra reforços sem custo unitário."
+    ],
+    "sections": [
+      [
+        "1. A lógica do confronto",
+        "O Macedônico dispõe de sistemas que convertem tempo, coleta e perdas militares em opções adicionais de combate. Assim, duas forças de tamanho semelhante podem representar investimentos diferentes. Sua tarefa como jogador é aproveitar reforços e melhorias sem perder trabalhadores. Como defensor, não basta eliminar a primeira força: confira a capacidade de reposição antes de investir em um contra-ataque. Uma vitória tática sem produção própria pode ser seguida por outra onda. A melhor pressão ameaça a economia que sustenta a próxima composição, em vez de enfrentar toda unidade em condições favoráveis ao rival."
+      ],
+      [
+        "2. Prata e infraestrutura",
+        "A mineração de ouro e pedra participa do sistema de prata, usado em tecnologias próprias. O Arsenal Varangiano interage com estruturas de coleta próximas. Fortalezas Varangianas substituem o quartel convencional, enquanto o acampamento militar produz reforços associados a perdas. [macOfficial] Não coloque todos os edifícios em posição exposta só para obter benefício de influência. Se a mineração é interrompida, você pode comprometer tanto a economia convencional quanto o acesso às melhorias. Como defensor, descubra se a mineração é segura ou se existe uma linha externa acessível; a ameaça a coletores pode obrigar o rival a proteger sua base em vez de avançar."
+      ],
+      [
+        "3. Hipódromo ou Vinícola",
+        "O Hipódromo oferece uma rota de cavalaria e campeões com papéis de apoio. A Vinícola favorece uma rota econômica e interesse em relíquias. [macGuide] O primeiro marco é evidência de intenção, não prova da composição final. Se o rival escolhe Hipódromo, prepare proteção local contra montados, mas procure também Fortalezas Varangianas. Se escolhe Vinícola, observe expansão e produção: não ataque automaticamente com toda a força só porque o marco é econômico. Quando jogar com essa civilização, escolha a alternativa cuja janela de retorno pode ser aproveitada com os recursos e a defesa disponíveis."
+      ],
+      [
+        "4. Dois problemas militares na Feudal",
+        "Atgeirmaðr cumpre papel anticavalaria; Bogmaðr oferece resposta à infantaria leve. A Guarda Varangiana precoce é blindada. A ficha comunitária da série 17.0 informa 80 alimento + 40 ouro e 115 pontos de vida para esta última; confira o cliente. [macGuide] Um jogador de Ingleses pode preparar arcos contra a escolta leve, mas isso não transforma arcos em resposta eficiente à Guarda. Contra pressão pesada, considere defesa, unidades apropriadas ou Castelos quando seguro. Para Franceses, o risco é carregar cavaleiros diretamente contra os lanceiros varangianos; procure coleta desprotegida."
+      ],
+      [
+        "5. Abertura e leitura do relógio",
+        "O guia de novembro descreve uma rota agressiva com Feudal aproximadamente aos 4:55, reforços de cavalaria em torno de 10:00 e Castelos em 14:40. Também descreve uma rota alternativa de infantaria que pode ameaçar perto de 6:00. [macGuide] Esses valores pertencem a planos diferentes; não some os picos como se fossem uma única abertura garantida. No treino, use o relógio para lembrar de observar produção e recursos, não para afirmar que a força existe. Se três estruturas militares aparecem cedo, reserve capacidade defensiva antes do segundo TC. Se há coleta intensa de pedra e pouca força, investigue expansão."
+      ],
+      [
+        "6. A transição que deve ser antecipada",
+        "Em Castelos, a Torre do Corno de Ouro acrescenta produção de besteiros; o patch 17.0 reduziu sua velocidade de produção em 10%. [patch] O Riddari de Castelos acrescenta mobilidade e força pesada à composição. Se o adversário mistura cavalaria e besteiros, apenas lanceiros podem ser eliminados pelo apoio: adicione dano contra a retaguarda e preserve a própria linha de frente. Como Macedônico, planeje qual linha merece melhorias do Arsenal e se o ouro sustenta a produção paga. Ter uma tecnologia disponível não significa que você precisa comprá-la imediatamente."
+      ],
+      [
+        "7. Desgaste, economia e retirada",
+        "Imagine uma luta hipotética em que ambos perdem quatro unidades, mas um lado recebe duas unidades adicionais antes do próximo contato. A contagem final de mortes sugere empate; a reposição mostra que o próximo combate pode não ser equilibrado. Não use o exemplo como taxa do acampamento: ele ensina a considerar o intervalo entre batalhas. Se você defende, procure manter tropas vivas e ameaçar objetivos alternativos quando o rival reúne reforços. Se você ataca, recue campeões feridos e reorganize a escolta. Nenhum sistema de reforços justifica sacrificar deliberadamente uma força útil sem objetivo."
+      ],
+      [
+        "8. Imperial e cerco",
+        "Palatine School e Foreign Engineering Company direcionam o investimento de prata para alternativas militares distintas. [macGuide] A primeira pode sustentar força pesada; a segunda oferece opções de cerco. Antes de avançar, determine se o alvo exige romper uma fortificação ou controlar um território aberto. O defensor deve identificar o equipamento real, dispersar unidades diante de dano em área e usar uma rota segura para ameaçar o cerco. Não envie toda a cavalaria contra uma escolta anticavalaria. Em partidas de equipe, informe a mudança de composição ao aliado antes do próximo combate."
+      ],
+      [
+        "9. Protocolo para enfrentá-los sem expansão comprada",
+        "Use uma civilização base que já pratique. Nos minutos iniciais, localize o marco, a produção e a próxima fonte de alimento. Prepare lanças contra montados e uma alternativa contra infantaria blindada. Se a posição permite, conteste o alimento externo e a coleta de ouro sem abandonar sua base. O guia de confronto também recomenda atenção à janela de Castelos e à disputa de mapa. [macCounter] Se perder a primeira luta, reorganize reforços; não tente recuperar a mesma posição a qualquer custo. A decisão de expandir depende da defesa presente, não do rótulo da civilização. O DLC é necessário para selecioná-la, mas não para enfrentar proprietários da expansão no multiplayer. [dlcFAQ]"
+      ]
+    ],
+    "units": [
+      [
+        "Atgeirmaðr",
+        "Trevas / melhorias",
+        "70 F + 20 M (referência comunitária)",
+        "Anticavalaria",
+        "Arqueiros"
+      ],
+      [
+        "Bogmaðr",
+        "Feudal",
+        "40 F + 50 M (referência)",
+        "Dano à distância contra leves",
+        "Cavalaria e exposição"
+      ],
+      [
+        "Guarda Varangiana",
+        "Feudal",
+        "80 F + 40 O; 115 HP (referência)",
+        "Frente blindada",
+        "Besteiros e counters especializados"
+      ],
+      [
+        "Riddari",
+        "Castelos; campeão distinto no Hipódromo",
+        "130 F + 110 O para a unidade convencional (referência)",
+        "Cavalaria pesada",
+        "Lanças e besteiros"
+      ],
+      [
+        "Cheirosiphon",
+        "Castelos",
+        "Consultar dados atuais",
+        "Cerco / transporte",
+        "Acesso à retaguarda"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "Aldeões ativos, scout identifica caça e mineração.",
+        "Planeje capacidade populacional e primeira fonte segura."
+      ],
+      [
+        "Primeiros minutos",
+        "Garanta alimento e ouro; planeje Hipódromo ou alternativa econômica.",
+        "Observe agressão e estruturas de produção."
+      ],
+      [
+        "~4:55",
+        "Feudal de referência da rota Hipódromo.",
+        "Prepare proteção e apoio varangiano."
+      ],
+      [
+        "~6:00–10:00",
+        "Avalie infantaria e campeões disponíveis; preserve unidades.",
+        "Não trate os tempos de rotas distintas como simultâneos."
+      ],
+      [
+        "~14:40",
+        "Castelos de referência da mesma rota; Torre do Corno de Ouro se adequada.",
+        "Priorize composição e prata para melhoria útil."
+      ],
+      [
+        "Após estabilização",
+        "Escolha pressão, crescimento ou Imperial.",
+        "Mantenha reposição e fonte alimentar."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal",
+        "Hipódromo Imperial",
+        "Mobilidade e campeões"
+      ],
+      [
+        "Feudal",
+        "Grande Vinícola",
+        "Economia"
+      ],
+      [
+        "Castelos",
+        "Torre do Corno de Ouro",
+        "Produção de besteiros e posição"
+      ],
+      [
+        "Castelos",
+        "Cisterna da Primeira Colina",
+        "Bônus de infraestrutura"
+      ],
+      [
+        "Imperial",
+        "Palatine School",
+        "Cavalaria pesada"
+      ],
+      [
+        "Imperial",
+        "Foreign Engineering Company",
+        "Cerco"
+      ]
+    ],
+    "adapt": [
+      [
+        "Hipódromo rival",
+        "Lanças nos recursos e observação de escolta."
+      ],
+      [
+        "Fortalezas varangianas cedo",
+        "Prepare resposta à armadura; não fique só em arcos."
+      ],
+      [
+        "Torre do Corno de Ouro",
+        "Investigue besteiros e proteja seus blindados."
+      ],
+      [
+        "Mineração externa",
+        "Ameace coletores se houver retirada segura."
+      ],
+      [
+        "Reforços constantes",
+        "Evite trocas repetidas sem reposição; dispute economia."
+      ]
+    ],
+    "practice": [
+      "Sem DLC: assista uma partida pública de Macedônios e registre marco, primeira tropa e primeira transição.",
+      "Treine defesa com lanceiros e resposta à armadura contra civilizações disponíveis; não equipare o teste a um matchup real.",
+      "Se houver acesso à civilização, compare uma rota Hipódromo e uma rota econômica, anotando o tempo da força útil."
+    ],
+    "quiz": [
+      [
+        "O rival escolheu Hipódromo, mas agora produz várias Guardas Varangianas. Você tem arcos e poucos lanceiros. Qual decisão?",
+        [
+          "Produzir exclusivamente arcos porque o primeiro marco era de cavalaria.",
+          "Manter proteção contra montados, investigar armadura e preparar uma resposta específica.",
+          "Cancelar toda defesa e construir segundo TC."
+        ],
+        1,
+        "A composição observada supera a hipótese inicial. Adapte-se à infantaria pesada sem abandonar proteção contra cavalaria."
+      ],
+      [
+        "Você venceu uma troca pequena, mas o rival continua recebendo reforços e você está sem alimento. Qual ação?",
+        [
+          "Atacar imediatamente porque o placar mostra vantagem.",
+          "Recompor renda e produção, renovar visão e escolher o objetivo depois.",
+          "Treinar apenas scout."
+        ],
+        1,
+        "A próxima batalha depende de força disponível e reposição, não apenas de mortes anteriores."
+      ]
+    ],
+    "refs": [
+      "macOfficial",
+      "macGuide",
+      "macCounter",
+      "patch",
+      "dlcFAQ"
+    ]
+  },
+  "Horda Dourada": {
+    "name": "Horda Dourada",
+    "summary": "Aprenda a reconhecer a economia de pedra, os lotes de produção, os guarda-costas do Khan e a janela de expansão territorial. O segredo é separar a força móvel da rede que a sustenta.",
+    "essential": [
+      "Investigue Tenda Dourada, Ovoos e estábulo antes da Feudal.",
+      "Khan e Torguuds são uma ameaça combinada; não desperdice todo o foco de ataque contra o líder protegido.",
+      "Prepare anticavalaria, conserve a coleta e ataque infraestrutura vulnerável apenas com força e retirada."
+    ],
+    "sections": [
+      [
+        "1. Não é simplesmente Mongóis com outro nome",
+        "A Horda Dourada compartilha algumas características econômicas dos Mongóis, mas avança melhorando a Tenda Dourada e constrói uma rede de postos fortificados que recebe efeitos dos éditos. O recrutamento de grupos torna seus reforços descontínuos. [hordeOfficial] Se observar apenas a quantidade de tropas presentes, pode imaginar que a próxima batalha está segura quando um lote está prestes a chegar. Ao jogar com ela, mantenha renda para financiar os lotes sem paralisar a produção de trabalhadores. Ao defender, atualize a visão entre as ondas."
+      ],
+      [
+        "2. O recurso que sustenta o líder",
+        "Ovoos fornecem pedra; seu número permitido cresce com a progressão. A referência comunitária indica 60 pedra/min por Ovoo, Khan a 140 pedra e Torguud a 75 alimento + 100 pedra. [hordeGuide] Com apenas um Ovoo e sem estoque inicial, acumular pedra para Khan e dois guarda-costas exigiria 340/60, ou 5 min 40 s, ignorando outras fontes e gastos. A conta não é um cronograma de ataque: mostra o preço de perder essa força. Se um Ovoo é destruído, o rival pode demorar mais para reconstruir a combinação. Pressione quando acessível, sem trocar uma força inteira por infraestrutura."
+      ],
+      [
+        "3. Tenda e escolhas de éditos",
+        "O avanço de era não passa pela escolha entre dois marcos tradicionais. A Tenda concentra avanço, recrutamento do líder e seleção de éditos; os postos projetam benefícios conforme a escolha. [hordeOfficial] Como jogador, planeje uma posição que proteja coleta ou rota de reforço. Não é necessário colocar posto em todo lugar onde pretende atacar. Como adversário, descubra quais áreas são favorecidas e onde o exército pode mover-se sem apoio. Um posto distante não protege automaticamente a mineração inicial. O primeiro objetivo deve ser uma área que você consiga sustentar com visão e produção."
+      ],
+      [
+        "4. Khan, guarda-costas e foco de ataque",
+        "Torguuds próximos ao Khan redirecionam dano do líder. Kharash oferecem suporte defensivo à força próxima; identifique a escolta e o efeito ativo antes de escolher alvo. [hordeOfficial] O jogador iniciante pode perder tempo clicando repetidamente no Khan sem perceber por que ele permanece vivo. Use lanceiros para bloquear aproximação, mantenha dano contra armadura disponível quando a era permitir e ataque unidades vulneráveis quando houver acesso. Se a força adversária está agrupada e protegida, recuar e reconstruir pode ser melhor que aceitar a luta. Não presuma que matar um líder é condição de vitória."
+      ],
+      [
+        "5. Abertura e alternativas",
+        "Um roteiro comunitário de novembro mira Feudal em 5:01 e Castelos em 14:10 com Khan e Torguuds; há também uma abertura de segundo TC próxima de seis minutos. [hordeGuide] A tabela usa eventos para o treino, não reproduz uma build validada. Procure o primeiro Ovoo e a construção de produção antes de escolher agressão. Existe janela de pressão nas Trevas, mas estábulo e cavalaria precoce podem punir lanceiros isolados ou ameaçar sua própria coleta. Se você ainda não controla incursões simultâneas, uma abertura segura com defesa preparada tende a ser treino mais útil do que um rush avançado."
+      ],
+      [
+        "6. Stockyards e a guerra por alimento",
+        "Currais podem sustentar alimentação próxima da base. Avalie o custo de madeira e a quantidade de trabalhadores atendidos no cliente. O espaço protegido e a continuidade da renda têm valor mesmo quando a taxa teórica não é a maior. O defensor deve investigar o que acontece após a primeira fonte natural acabar: mais currais, coleta externa ou comércio. Se a produção rival está concentrada dentro da cobertura, tome posições e recursos alternativos. Uma linha de comércio desprotegida pode ser alvo para cavaleiros franceses, Rus ou Sipahis, desde que não atravessem lanças."
+      ],
+      [
+        "7. O risco dos lotes e da transição",
+        "Imagine uma estrutura hipotética que produz três unidades a cada minuto e outra que produz uma a cada 20 segundos. Ambas têm média de três/min, mas aos 59 segundos a primeira pode ainda não ter entregue nenhuma. Em vez de interpretar estoque militar como fluxo contínuo, planeje a chegada em blocos. O exemplo não corresponde ao ciclo real da Horda. A referência descreve um pico de lotes após Yasak em Castelos; os efeitos dependem de requisitos e versão. [hordeGuide] Faça scouting antes da transição inimiga, prepare counters e não envie sua força para longe enquanto a próxima onda pode atingir sua base."
+      ],
+      [
+        "8. Castelos, Imperial e cerco",
+        "Kipchak é uma opção móvel à distância. O trabuquete de tração permite pressão estrutural; outras tecnologias modificam arietes e postos. [hordeOfficial] Quando jogar contra a Horda, não se limite a produzir lanças caso a retaguarda adversária as elimine: acrescente apoio capaz de enfrentar unidades à distância. Se o rival está atacando uma passagem com cerco, tente negar visão ou ameaçar a escolta em vez de perseguir o Khan pelo mapa. Em Imperial, preserve capacidade de reposição e use cerco protegido para remover posições fortificadas. O domínio de recursos precisa sobreviver a contra-incursões."
+      ],
+      [
+        "9. Protocolo de defesa por fase",
+        "Antes da Feudal, proteja recursos críticos e avalie pressão seletiva ao Ovoo se for segura. O guia de confronto identifica essa estrutura como vulnerabilidade inicial. [hordeCounter] Na Feudal, mantenha lanças em pontos de coleta e não concentre toda a defesa em uma única mina se há outra rota. Em Castelos, investigue a composição e prepare besteiros ou equivalente especializado, com resposta ao apoio à distância. Para Otomanos, janízaros protegidos podem enfrentar montados, mas não toda a composição rival; para Malianos, Donso e dardos podem cumprir papéis complementares. Em FFA, evite gastar seu exército inteiro contra uma rede defensiva enquanto outro jogador cresce. O DLC não é exigido para enfrentar a civilização em multiplayer. [dlcFAQ]"
+      ]
+    ],
+    "units": [
+      [
+        "Batu Khan",
+        "Feudal",
+        "140 pedra (referência comunitária)",
+        "Liderança e suporte montado",
+        "Anticavalaria; Torguuds alteram foco"
+      ],
+      [
+        "Torguud",
+        "Feudal",
+        "75 F + 100 pedra (referência)",
+        "Proteção do Khan",
+        "Anticavalaria e desgaste seletivo"
+      ],
+      [
+        "Keshik",
+        "Feudal",
+        "Consultar custo atual; fonte apresenta inconsistência de recurso",
+        "Pressão pesada",
+        "Lanças, besteiros e counters próprios"
+      ],
+      [
+        "Kharash",
+        "Feudal",
+        "50 F (referência)",
+        "Suporte defensivo",
+        "Dano à distância"
+      ],
+      [
+        "Kipchak",
+        "Castelos",
+        "80 F + 70 M (referência)",
+        "Ataque móvel à distância",
+        "Alcance e acesso à retaguarda"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "TC ativo, coleta e Tenda Dourada.",
+        "Localize pedra e madeira."
+      ],
+      [
+        "Primeiros minutos",
+        "Primeiro Ovoo e ger; prepare defesa se houver ameaça.",
+        "Não deixe a pedra sem proteção."
+      ],
+      [
+        "~5:01",
+        "Feudal de referência; disponibilize Khan, guarda-costas e produção conforme recursos.",
+        "Confira pedra e lote antes de sair."
+      ],
+      [
+        "~6:00–10:00",
+        "Pressione coleta acessível ou expanda se seguro.",
+        "Evite lanças concentradas."
+      ],
+      [
+        "~14:10",
+        "Castelos de referência da rota Yasak; prepare a próxima onda.",
+        "Não trate bônus temporários como permanentes."
+      ],
+      [
+        "Após estabilização",
+        "Amplie Ovoos, posição e produção quando viável.",
+        "Mantenha renda e defesa das rotas."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Trevas",
+        "Tenda Dourada",
+        "Estrutura central de avanço e éditos"
+      ],
+      [
+        "Feudal",
+        "Melhoria da Tenda",
+        "Desbloquear nova era"
+      ],
+      [
+        "Castelos",
+        "Melhoria da Tenda",
+        "Desbloquear nova era e opções"
+      ],
+      [
+        "Imperial",
+        "Melhoria da Tenda",
+        "Desbloquear opções tardias"
+      ],
+      [
+        "Todas as eras aplicáveis",
+        "Ovoo / posto fortificado",
+        "Pedra e influência conforme requisitos"
+      ]
+    ],
+    "adapt": [
+      [
+        "Ovoo exposto",
+        "Pressão pequena se segura; procure reação."
+      ],
+      [
+        "Khan com Torguuds",
+        "Não presuma foco fácil no líder; bloqueie acesso à retaguarda."
+      ],
+      [
+        "Muitos montados",
+        "Lanças e dano antiarmadura conforme era."
+      ],
+      [
+        "Kipchak e apoio leve",
+        "Resposta à retaguarda sem retirar toda a anticavalaria."
+      ],
+      [
+        "Rede fortificada",
+        "Cerco escoltado ou controle de recursos fora da cobertura."
+      ]
+    ],
+    "practice": [
+      "Sem DLC: observe um replay público e anote chegada do Khan, guarda-costas, primeiro lote e posição dos Ovoos.",
+      "Treine proteção de duas linhas de coleta contra cavalaria em civilização disponível; registre perdas e ociosidade.",
+      "Se tiver acesso, compare abertura agressiva e segundo TC, registrando a disponibilidade real de pedra."
+    ],
+    "quiz": [
+      [
+        "O rival chega com Khan, Torguuds e Keshiks, enquanto outro grupo ameaça madeira. Qual prioridade?",
+        [
+          "Concentrar tudo no Khan e ignorar madeira.",
+          "Proteger coleta por aproximação, manter anticavalaria e investigar a escolta antes de escolher o alvo.",
+          "Fazer apenas arqueiros comuns contra todos os montados pesados."
+        ],
+        1,
+        "O líder é protegido e o dano econômico pode ocorrer em outra rota. Defesa local e composição coerente importam mais que foco automático."
+      ],
+      [
+        "Você pode atacar um Ovoo exposto, mas vê lanceiros e cavalaria chegando. O que fazer?",
+        [
+          "Permanecer até destruir a estrutura mesmo perdendo todo o grupo.",
+          "Avaliar retirada e mudar o alvo se a troca se tornou ruim.",
+          "Cancelar toda produção econômica."
+        ],
+        1,
+        "Negar pedra é útil apenas quando o custo da ação é aceitável."
+      ]
+    ],
+    "refs": [
+      "hordeOfficial",
+      "hordeGuide",
+      "hordeCounter",
+      "patch",
+      "dlcFAQ"
+    ]
+  }
+});

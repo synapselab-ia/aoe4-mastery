@@ -14,7 +14,7 @@ Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensiv
 
 ## Estado atual
 
-v0.7.4: 20/20 lições, 14/25 manuais de civilizações (10/10 base; 6/6 adversários prioritários), 48/60 confrontos aprofundados. Os demais conteúdos continuam preliminares. Próximo lote: Sultanato de Déli contra os seis adversários. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
+v0.7.5: 20/20 lições, 14/25 manuais de civilizações (10/10 base; 6/6 adversários prioritários), 54/60 confrontos aprofundados. Os demais conteúdos continuam preliminares. Próximo lote: Malianos contra os seis adversários. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
 
 ## Tecnologia
 
@@ -166,3 +166,11 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Consulta em 30/11/2026: notas oficiais 17.0.12260, documentação oficial das civilizações, guia chinês e cinco páginas específicas de confronto. Dados históricos da série 17.0 sem período exato da amostra. Vikings sem percentual comparável; orientação baseada nas mecânicas. AoE4 World Explorer apresentou conteúdo dinâmico incompleto na abertura; números de supervisão, Song e unidades são identificados como referências comunitárias, não como teste direto no cliente. Modelos de produção e dano explicitam premissas e limites.
 - Validador executado sobre os dados e a versão atualizada: zero erros, aviso anterior HRE × Vikings. Cobertura protegida elevada para 48 pares; remoção simulada de Chineses × Vikings detectada. Interface e chaves preservadas. Sem teste completo de navegador, validação no jogo, análise de replays específicos ou confirmação do CI remoto nesta rodada.
 - Próximo lote: Sultanato de Déli contra os seis adversários prioritários.
+
+## v0.7.5: confrontos do Sultanato de Déli
+
+- Déli contra Abássidas, Macedônicos, Mongóis, Horda Dourada, Ordem do Dragão e Vikings: 3.556 palavras teóricas adicionais, 11 entradas de fontes, seis questões e 18 atividades.
+- Total: 54/60 confrontos aprofundados, 31.394 palavras teóricas e 91 entradas de fontes nos confrontos. Total global: 54.241 palavras teóricas e 122 questões aprofundadas. Contagem mecânica, não medida de qualidade.
+- Consulta em 30/11/2026: notas oficiais 17.0.12260 e hotfix, guia Déli de 21/11, seis páginas específicas de confronto, guia de locais sagrados e índices do Explorer. Estatísticas 1v1 de 06/11, período exato não informado; Vikings sem percentual publicado. O Explorer apresentou conteúdo dinâmico incompleto; o histórico de Ghazi indica bônus contra pesados, mas a ficha completa não foi validada no cliente. Valores de elefantes omitidos por inconsistências na fonte comunitária. Distinção entre relíquias, locais sagrados e bosques após Gullinn Temple registrada. Exemplos quantitativos são modelos, não resultados de partidas.
+- Validador executado sobre arquivos reais e versão 0.7.5: zero erros, aviso anterior HRE × Vikings. Cobertura protegida elevada para 54 pares; remoção simulada de Déli × Vikings detectada. Interface e chaves preservadas. Sem teste completo de navegador, validação no jogo, análise de replays específicos ou confirmação do CI remoto nesta rodada.
+- Próximo lote: Malianos contra os seis adversários, encerrando a primeira matriz prioritária.

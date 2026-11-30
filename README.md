@@ -14,7 +14,7 @@ Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensiv
 
 ## Estado atual
 
-v0.7.6: 20/20 lições, 14/25 manuais de civilizações (10/10 base; 6/6 adversários prioritários), 60/60 confrontos prioritários aprofundados. As 11 civilizações restantes e os demais módulos não revisados continuam preliminares. Próximo lote: Bizantinos e Japoneses, iniciando a revisão das expansões. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
+v0.7.7: 20/20 lições, 16/25 manuais de civilizações (10/10 base; 6/6 adversários prioritários), 60/60 confrontos prioritários aprofundados. As nove civilizações restantes e os demais módulos não revisados continuam preliminares. Próximo lote: Aiúbidas e Joana d'Arc. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
 
 ## Tecnologia
 
@@ -182,3 +182,10 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Consulta em 30/11/2026: descrição oficial dos Malianos, notas 17.0.12260 e hotfix 17.0.12303, guia comunitário, seis páginas específicas e descrição de Farimba com histórico 16.1.9737. Dados históricos de 06/11, período exato não informado; Vikings sem percentual publicado. Explorer abriu sem fichas completas; custos inconsistentes de Musofadi e dardos omitidos. Recomendações genéricas de besteiros e homens de armas foram adaptadas ao elenco real. Exemplos de renda e combate explicitamente hipotéticos.
 - Validador executado sobre arquivos reais e versão 0.7.6: zero erros, aviso anterior HRE × Vikings. Proteção elevada aos 60 pares; remoção simulada de Malianos × Vikings detectada. Rótulo da matriz atualizado e chaves preservadas. Sem teste completo de navegador, validação no jogo, análise de replays específicos ou confirmação do CI remoto nesta rodada.
 - Próxima fase: aprofundar as 11 civilizações restantes das expansões, começando por Bizantinos e Japoneses; depois doutrinas, mapas, crises e formatos. Antes de alterar conteúdo, confirme estado e patch no HANDOFF.
+
+## v0.7.7: manuais bizantino e japonês
+
+- Bizantinos e Japoneses: 2.754 palavras teóricas adicionais (1.358 e 1.396), nove entradas de fontes, quatro questões com justificativa de cada alternativa e oito missões. Total: 16/25 manuais, 15.737 palavras teóricas nas civilizações e 32 questões de civilização; 60.583 palavras e 132 questões aprofundadas no projeto. Contagem mecânica, não medida de qualidade.
+- Pesquisa de 30/11/2026: notas oficiais 17.0.12260/hotfix 17.0.12303, 16.2.10604 e 16.1.9737, documentação oficial das duas civilizações e expansão, guias comunitários série 17.0 e índices Explorer. Diferenciados rendimento de olivais (15% na nota 16.2.10604), dano de atropelamento, deflexão (15 s fora de combate), Onna-Musha como substituta do besteiro e restrições de sabotagem Shinobi. Não transferidos efeitos de marcos macedônicos aos Bizantinos; omitidos custos de lotes mercenários inconsistentes e atributos não verificados. Explorer apresentou apenas estrutura dinâmica na abertura; valores comunitários identificados como referências, não medições. Timings adaptados e modelos quantitativos com hipóteses explícitas.
+- Validador original executado sobre arquivos reais antes e depois: zero erros; aviso anterior HRE × Vikings. Cobertura mínima elevada a 16 manuais, remoção simulada de cada novo guia detectada, guias e fontes anteriores comparados sem alteração. Interface alterada somente no número da versão; chaves e índices de progresso preservados. Sem teste completo em navegador, partidas, replays específicos ou confirmação de CI remoto no momento da preparação do commit.
+- Próximo lote: Aiúbidas e Joana d'Arc. Permanecem nove manuais preliminares.

@@ -2,7 +2,7 @@
 'use strict';
 function validate(read) {
   const errors=[], warnings=[], check=(ok,msg)=>{if(!ok)errors.push(msg)};
-  const baseline={lessons:20,civs:14,pairs:60};
+  const baseline={lessons:20,civs:16,pairs:60};
   const priorities=["Dinastia Abássida","Dinastia Macedônica","Mongóis","Horda Dourada","Ordem do Dragão","Vikings"];
   const load=(path,names)=>new Function(read(path)+"\nreturn {"+names.join(",")+"};")();
   const html=read("index.html");
@@ -67,7 +67,7 @@ function validate(read) {
     check(Array.isArray(g.quiz)&&g.quiz.length>=2,a+": questões insuficientes");
     for(const q of g.quiz){quiz(q,a);counts.civQuestions++}
   }
-  check(counts.civs>=baseline.civs&&base.every(a=>civDeepGuides[a])&&priorities.every(a=>civDeepGuides[a]),"Civilizações: regressão de cobertura");
+  check(counts.civs>=baseline.civs&&base.every(a=>civDeepGuides[a])&&priorities.every(a=>civDeepGuides[a])&&["Bizantinos","Japoneses"].every(a=>civDeepGuides[a]),"Civilizações: regressão de cobertura");
   for(const [a,group] of Object.entries(matchupDeepGuides))for(const [b,g] of Object.entries(group)){
     const ctx=a+" × "+b;counts.pairs++;counts.pairWords+=shared(g,matchupDeepSources,ctx,500);
     check(!!matchupPlans[a]?.[b]&&isText(g.summary),ctx+": par não existe na matriz");

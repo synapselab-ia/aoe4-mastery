@@ -3104,3 +3104,504 @@ Object.assign(civDeepGuides,{
     ]
   }
 });
+
+/* v0.7.7: Bizantinos e Japoneses. Consulta 30/11/2026; revisão documental, não teste no jogo. */
+Object.assign(civDeepSources, {
+  "byzOfficial": [
+    "Bizantinos: apresentação oficial",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/byzantines/"
+  ],
+  "byzGuide": [
+    "Layla Coach: Bizantinos, série 17.0",
+    "https://www.laylacoach.com/learn/civs/how-to-play-byzantines"
+  ],
+  "byzData": [
+    "Explorer: Bizantinos (índice; fichas dinâmicas indisponíveis)",
+    "https://www.aoe4world.com/explorer/civs/byzantines/"
+  ],
+  "byzBalance": [
+    "Notas oficiais 16.2.10604: azeite, cisternas e catafractos",
+    "https://www.ageofempires.com/news/age-of-empires-iv-patch-16-2-10475/"
+  ],
+  "japOfficial": [
+    "Japoneses: apresentação oficial",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/japanese/"
+  ],
+  "japGuide": [
+    "Layla Coach: Japoneses, série 17.0, 21/11/2026",
+    "https://www.laylacoach.com/learn/civs/how-to-play-japanese"
+  ],
+  "japData": [
+    "Explorer: Japoneses (índice; fichas dinâmicas indisponíveis)",
+    "https://www.aoe4world.com/explorer/civs/japanese"
+  ],
+  "japBalance": [
+    "Notas oficiais 16.1.9737: samurais, deflexão e templo",
+    "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/"
+  ],
+  "sultanExpansion": [
+    "The Sultans Ascend: escopo oficial",
+    "https://www.ageofempires.com/games/age-of-empires-iv/the-sultans-ascend/"
+  ]
+});
+Object.assign(civDeepGuides, {
+  "Bizantinos": {
+    "name": "Bizantinos",
+    "summary": "Aprenda a financiar duas linhas militares com recursos diferentes, conectar cisternas úteis e escolher contratos por ameaça real. A força de Castelos depende de sobreviver ao investimento inicial, não de decorar uma sequência fixa.",
+    "essential": [
+      "Construa cisternas onde a influência alcança trabalhadores e edifícios úteis; conecte a rede e selecione o modo apropriado.",
+      "Azeite paga mercenários, não substitui automaticamente alimento, ouro ou madeira. Escolha um contrato depois de investigar o adversário.",
+      "Lanceiros limítanes e apoio à distância protegem a abertura; catafractos só entram com orçamento e escolta. Sem DLC, aprenda a identificar esses sinais."
+    ],
+    "sections": [
+      [
+        "1. Identidade: infraestrutura e dois orçamentos",
+        "Bizantinos transformam localização em produtividade e fontes alimentares em uma moeda adicional para tropas estrangeiras. [byzOfficial] A decisão central não é construir a maior rede possível, mas financiar uma força que cubra o investimento enquanto ele amadurece. Ao jogar, escolha um objetivo para os próximos dois minutos: defender bagas, disputar ouro, concluir a transição ou abrir uma incursão. A rede deve financiar esse objetivo. Ao enfrentar Bizantinos, procure a diferença entre uma base cheia de infraestrutura e um exército efetivamente presente. Um adversário ainda sem tropas pode ser pressionado mesmo quando seus bônus econômicos parecem fortes. Não confunda esta civilização com a Dinastia Macedônica: prata e campeões macedônicos não são o sistema bizantino de azeite."
+      ],
+      [
+        "2. Cisternas: desenhe a economia antes de gastar",
+        "O nível de água aumenta com cisternas conectadas por aquedutos; a influência abrange trabalhadores e edifícios nas respectivas áreas. [byzOfficial] A nota 16.2.10604 reduziu o custo da cisterna de 125 para 100 pedra. [byzBalance] O guia comunitário indica bônus nominais de coleta de 10, 14, 18, 22 e 24% conforme o nível. [byzGuide] Trate-os como referência a conferir, não como renda líquida. Exemplo: se oito trabalhadores efetivamente coletam 35 recursos/min cada, o fluxo-base é 280/min. Passar de um bônus efetivo hipotético de 10% a 18% representa 22,4 adicionais/min. Se a nova rede alcança também quatro trabalhadores previamente fora da influência, o retorno muda. O exemplo ignora deslocamento, custo da conexão, construção e realocação; não converta pedra em alimento como se fossem intercambiáveis. Antes de construir, selecione a cisterna e confira a cobertura visual sobre o local de trabalho, deixando rotas de circulação."
+      ],
+      [
+        "3. Três modos, um gargalo de cada vez",
+        "A influência pode priorizar treinamento, pesquisa ou proteção, além do benefício de coleta. [byzGuide] Se há alimento e ouro acumulados e a cavalaria sai devagar, produção é uma escolha coerente. Se a fila militar está vazia por falta de alimento, aumentar a velocidade de treinamento não cria recursos. Use pesquisa quando a melhoria escolhida vai estar pronta antes da luta; depois retorne ao modo útil. Se um ataque ameaça a infraestrutura, avalie proteção e reposicione os coletores. Não troque modos a cada clique: observe por um intervalo, por exemplo sessenta segundos, se o gargalo mudou. Com dois pontos de produção distantes, confirme quais edifícios de fato recebem influência; uma conexão no desenho da base não garante que um quartel distante esteja dentro da área."
+      ],
+      [
+        "4. Azeite: transforme comida em força complementar",
+        "Bagas, olivais e outras fontes elegíveis fornecem azeite em paralelo à renda convencional; confira os detalhes do depósito no cliente. A Grande Vinícola potencializa a geração local de azeite e a documentação oficial também apresenta olivais como substitutos das fazendas. [byzOfficial] A versão 16.2.10604 reduziu o rendimento de azeite dos olivais de 20% para 15% do alimento coletado. [byzBalance] Em um modelo isolado, 600 alimento vindo de olivais gera 90 azeite à taxa de 15%, antes de outros modificadores. Não aplique essa taxa às bagas, pesca ou comércio. Se um lote custa hipoteticamente 300 azeite e você tem 120, com renda observada de 60/min, faltam três minutos para financiar o lote, além de seu tempo de treinamento. Se a renda cai para 30/min por pressão inimiga, espere seis minutos. Essa conta mostra por que uma segunda fonte de alimento deve ser descoberta antes de esgotar as bagas iniciais."
+      ],
+      [
+        "5. Contratos: a resposta vem do que você viu",
+        "A Casa de Mercenários habilita linhas de contratação e unidades de outras civilizações. O guia aponta arcos longos, arremessadores de dardos e Keshiks entre as opções; o índice do Explorer lista contratos ocidental, oriental e da Rota da Seda. [byzGuide] [byzData] Escolha conforme a composição que falta, não por gosto: arcos longos ajudam a eliminar lanças e infantaria leve; arremessadores de dardos lidam com arqueiros rivais; cavalaria ajuda a ameaçar retaguarda exposta, mas não substitui a defesa anticavalaria. Confira a lista, o lote, os desbloqueios por era e o custo total no menu antes de contratar. As fichas dinâmicas do Explorer não exibiram os atributos completos nesta consulta, e o guia mistura custos de unidades nativas e mercenárias; por isso não usamos seu preço unitário como custo garantido de lote. Depois do contrato, reserve a produção convencional para resolver a próxima ameaça que o elenco mercenário não cobre."
+      ],
+      [
+        "6. Limítanes, Guarda Varangiana e catafractos",
+        "Limítanes substituem lanceiros e dispõem de uma postura de escudo que deve ser usada conforme a ameaça à distância. Guardas Varangianos são infantaria pesada, com opção de trocar proteção por ofensiva. Catafractos substituem cavaleiros e usam investida com dano de atropelamento. [byzOfficial] A atualização 16.2.10604 reduziu o dano de atropelamento de 12 para 10 e o efeito de Numeri de 15% por 12 s para 10% por 10 s. [byzBalance] Não confunda o dano de atropelamento com o dano total da investida. Evite atravessar uma linha de lanças posicionadas para receber carga; retire montados feridos e use arqueiros para abrir passagem. Contra arqueiros, não deixe a Guarda desnecessariamente vulnerável por ativar sua postura ofensiva. Contra blindados, combine dano especializado disponível e posição, em vez de presumir que qualquer unidade mercenária serve como counter (contramedida)."
+      ],
+      [
+        "7. Abertura: escolha a janela, não o recorde",
+        "Uma referência comunitária da série 17.0 descreve Vinícola com coleta inicial de pedra, Feudal perto de 4:38 e Castelos por volta de 13:05; nela há opção de pressão com aríetes entre 8 e 10 minutos. Outra rota usa Hipódromo, e outra investe em várias cisternas e segundo TC. [byzGuide] São planos diferentes. Use 4:38 como relógio de observação, não como aprovação obrigatória. Se o explorador detecta cavaleiros franceses ou Keshiks, prepare quartel e limítanes antes de gastar pedra em uma nova conexão. Se o adversário investe em segundo TC, e sua força pode sair sem deixar bagas desprotegidas, ameace os construtores ou o próximo depósito de alimento. Se não consegue causar dano, preserve o exército e acumule recursos para Castelos. O custo da transição concorre diretamente com a reposição durante a janela Feudal."
+      ],
+      [
+        "8. Castelos e Imperial: planeje o primeiro minuto após avançar",
+        "A Torre do Corno de Ouro oferece reforços mercenários periódicos; a Cisterna da Primeira Colina oferece sustentação de tropas. Na Imperial, a Escola Palatina complementa a produção de unidades próprias, enquanto a Companhia de Engenharia Estrangeira dá acesso a opções de cerco e mercenários. [byzGuide] Não importe números da Palatine School macedônica, que utiliza prata. Cheirosiphon e outras fontes de fogo grego podem negar espaço; posicione a escolta antes de avançar o cerco. [byzOfficial] Se sua força tem catafractos caros, mantenha uma reserva para reposição e use o azeite em tropas que abram a passagem. Se o oponente protege a base com lanças e besteiros, ataque recursos externos ou use cerco apoiado, não uma carga frontal automática. Contra um inimigo móvel, deixe limítanes perto de trabalhadores enquanto o grupo de ataque opera longe."
+      ],
+      [
+        "9. Como jogar contra Bizantinos com o jogo base",
+        "Scout (explorador) deve anotar marco Feudal, primeira Casa de Mercenários, fonte alimentar e extensão da cobertura. Se identificar Vinícola e bagas avançadas, ameaçar a coleta pode atrasar simultaneamente alimentação e contratação. Se identificar Hipódromo, não conclua que catafractos já estão disponíveis na Feudal: investigue cavaleiros leves e outras tropas reais. Ingleses podem pressionar com arcos e lanças onde não há defesa, mas precisam reagir se a Guarda Varangiana blindada se torna maioria. Franceses devem atacar coletores fora do alcance das lanças, não insistir contra limítanes. Ao atingir Castelos, proteja besteiros com linha de frente e impeça acesso da cavalaria à retaguarda. Em um ataque bem-sucedido, prefira negar a próxima fonte de alimento a perseguir unidades protegidas até o TC. Se a pressão falha, recupere a economia; uma base bizantina estabelecida exige visão, cerco e reforços, não sacrifícios."
+      ],
+      [
+        "10. Laboratório: medir o investimento",
+        "Com a expansão, compare duas partidas personalizadas de dez minutos no mesmo mapa e contra IA equivalente. Na A, limite a expansão da rede após a cisterna inicial; na B, conecte outra cisterna útil. Anote a cada dois minutos aldeões vivos, TC ocioso, recursos, azeite, tempo do primeiro lote e tropas em campo. Registre também o tempo dedicado a pedra e construção. A rede melhor é a que sustenta a força necessária sem sacrificar sua defesa; uma amostra isolada não prova vantagem universal. Sem a expansão, observe um replay público compatível com o patch, anotando os mesmos sinais quando visíveis. Se não tiver replay, pratique com Ingleses a proteção de bagas e ataques contra recursos externos. O treino transferível não comprova o desempenho do confronto. A licença da expansão é necessária para selecionar Bizantinos, não para enfrentar um jogador que a possui. [sultanExpansion] [dlcFAQ]"
+      ]
+    ],
+    "units": [
+      [
+        "Limítanes",
+        "Trevas / melhorias",
+        "Anticavalaria; postura defensiva",
+        "Proteger economia e mercenários",
+        "Arqueiros e infantaria pesada; postura importa"
+      ],
+      [
+        "Guarda Varangiana",
+        "Feudal",
+        "80 F + 40 O (referência 17.0 comunitária)",
+        "Frente blindada; ofensiva situacional",
+        "Besteiros e counters especializados"
+      ],
+      [
+        "Catafracto",
+        "Castelos",
+        "180 F + 150 O; 40 s (referência comunitária, sem bônus)",
+        "Cavalaria pesada e investidas",
+        "Lanças, besteiros e camelos"
+      ],
+      [
+        "Arco longo mercenário",
+        "Feudal, contrato aplicável",
+        "Azeite; consultar lote",
+        "Eliminar infantaria leve e escoltar montados",
+        "Cavalaria e blindados"
+      ],
+      [
+        "Arremessador de dardos mercenário",
+        "Contrato aplicável",
+        "Azeite; consultar lote e era",
+        "Resposta a arqueiros",
+        "Infantaria pesada e acesso à retaguarda"
+      ],
+      [
+        "Cheirosiphon",
+        "Consultar desbloqueio no cliente",
+        "Fogo grego, equipamento de cerco",
+        "Negar posição e atacar estruturas",
+        "Ataques corpo a corpo sem escolta"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "TC ativo, scout para ovelhas, bagas e possíveis rotas de ataque; encaminhe pedra conforme plano.",
+        "Não atrase toda produção de trabalhadores pela primeira cisterna."
+      ],
+      [
+        "Trevas",
+        "Posicione primeira cisterna cobrindo coleta e futura infraestrutura; use coleta de alimento e ouro para marco.",
+        "Se há ameaça precoce, reserve madeira e comida para quartel."
+      ],
+      [
+        "~4:38",
+        "Referência de Feudal da rota Vinícola; coloque Casa de Mercenários e escolha contrato após scouting.",
+        "Se houver cavalaria, faça limítanes antes de pressão; não dependa de lote ainda indisponível."
+      ],
+      [
+        "~8:00–10:00",
+        "Janela de observação para aríetes com força mista; ataque somente se a posição permitir.",
+        "Se inimigo tem resposta ou ameaça sua base, preserve tropas e recupere renda."
+      ],
+      [
+        "~13:05",
+        "Castelos da referência; selecione marco conforme exército e plano de reposição.",
+        "Catafractos exigem alimento e ouro; mercenários exigem azeite."
+      ],
+      [
+        "Após estabilização",
+        "Amplie rede em pontos úteis, melhore unidades e proteja a próxima fonte alimentar.",
+        "Imperial e segundo TC são investimentos condicionais, não passos automáticos."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal",
+        "Grande Vinícola (Grand Winery)",
+        "Renda de azeite e transição alimentar"
+      ],
+      [
+        "Feudal",
+        "Hipódromo Imperial",
+        "Cavalaria e Triumph (habilidade de reforço temporário)"
+      ],
+      [
+        "Castelos",
+        "Torre do Corno de Ouro",
+        "Reforços mercenários"
+      ],
+      [
+        "Castelos",
+        "Cisterna da Primeira Colina",
+        "Sustentação militar e infraestrutura"
+      ],
+      [
+        "Imperial",
+        "Escola Palatina",
+        "Produção de unidades próprias"
+      ],
+      [
+        "Imperial",
+        "Companhia de Engenharia Estrangeira",
+        "Cerco e mercenários"
+      ]
+    ],
+    "adapt": [
+      [
+        "Pressão sobre bagas e pedra",
+        "Mantenha limítanes em defesa, priorize coleta segura e adie rede adicional."
+      ],
+      [
+        "Rival em segundo TC com poucos soldados",
+        "Avalie pressão sobre expansão; não marche sob TC sem objetivo."
+      ],
+      [
+        "Lanças e besteiros contra catafractos",
+        "Use dano à distância contra lanças, outras respostas contra blindados e rotas alternativas."
+      ],
+      [
+        "Azeite acumulado e fila vazia",
+        "Confira contrato, lote, população, produção e composição necessária."
+      ],
+      [
+        "Rede extensa mas renda baixa",
+        "Confira cobertura, realoque trabalhadores e reduza deslocamento."
+      ],
+      [
+        "Sem acesso à expansão",
+        "Treine defesa e pressão sobre fontes alimentares; observe partida pública quando possível."
+      ]
+    ],
+    "practice": [
+      "Com DLC, faça duas aberturas de dez minutos, com uma e duas cisternas conectadas úteis; registre TC ocioso, azeite e primeira força. Critério: explicar o retorno sem esconder perdas ou atraso de produção.",
+      "Treine uma defesa de bagas com limítanes e apoio contra cavalaria seguida de arqueiros; critério: preservar trabalhadores e ajustar a composição depois de identificar a segunda ameaça.",
+      "Em partida personalizada com DLC, compare um catafracto isolado e uma força mista contra lanças, em terreno aberto e com retirada. Registre perdas e unidades sobreviventes, sem usar o resultado como ranking universal.",
+      "Sem DLC, observe uma partida de Bizantinos e registre marco, contrato observado e duas fontes de alimento; formule uma pressão e uma condição explícita de retirada. Se não houver replay, pratique a habilidade com civilização base e rotule-a como transferível."
+    ],
+    "quiz": [
+      [
+        "Você dispõe de 120 azeite, um lote hipotético exige 300 e a renda observada caiu de 60 para 30 azeite/min. O inimigo está atacando agora. Qual ação?",
+        [
+          "Esperar três minutos sem produzir nada, pois o tempo anterior ainda vale.",
+          "Proteger a renda e fazer defesa convencional enquanto faltam cerca de seis minutos para financiar o lote.",
+          "Pagar o lote com ouro sem verificar o menu."
+        ],
+        1,
+        "A: usa uma taxa que deixou de existir e perde tempo de defesa. B: correto, 180/30 = 6 min antes do treinamento; a ameaça exige ação agora. C: ouro não substitui automaticamente a moeda do contrato."
+      ],
+      [
+        "O adversário tem lanças posicionadas e besteiros, e você tem catafractos e azeite. Qual plano?",
+        [
+          "Carregar frontalmente porque a investida anula lanças.",
+          "Contratar qualquer unidade e atacar sem conferir o lote.",
+          "Usar apoio adequado para retirar a proteção inimiga, preservar cavalaria e procurar rota ou objetivo alternativo."
+        ],
+        2,
+        "A: lanças preparadas continuam perigosas. B: contrato e composição precisam atender ao alvo. C: correto; use a mobilidade após criar uma abertura."
+      ]
+    ],
+    "refs": [
+      "byzOfficial",
+      "byzGuide",
+      "byzData",
+      "byzBalance",
+      "patch",
+      "sultanExpansion",
+      "dlcFAQ"
+    ]
+  },
+  "Japoneses": {
+    "name": "Japoneses",
+    "summary": "Domine o planejamento de fazendas e melhorias Daimyo, o primeiro impacto dos samurais e a cobertura dos estandartes. Castelos rápido só vale se houver economia viva e recursos para a primeira força.",
+    "essential": [
+      "Kura favorece economia; Koka oferece Shinobi e pressão. Investigue a ameaça antes de comprometer o avanço.",
+      "Armadura de deflexão bloqueia um golpe; a recuperação de 15 segundos indicada nas notas oficiais é fora de combate.",
+      "Onna-Musha substitui o besteiro. Mantenha o estandarte correto com as tropas que beneficia e proteja-o."
+    ],
+    "sections": [
+      [
+        "1. O que diferencia os Japoneses",
+        "A civilização combina infraestrutura multifuncional, melhorias do centro urbano e unidades que ganham força por lutar juntas. O sistema Daimyo permite melhorar o TC e beneficiar fazendas próximas, além de liberar estandartes militares. [japOfficial] Isso recompensa organização, mas não torna qualquer abertura segura. Para um iniciante, é melhor executar uma rota com poucas tarefas simultâneas do que tentar usar Shinobi, estandartes, religião e cavalaria antes de dominar produção. Como adversário, aprenda a distinguir os Japoneses da variante Sengoku Daimyo; não presuma que bônus de clã ou sua árvore de unidades se aplicam aqui. As duas civilizações possuem algumas unidades parecidas, não a mesma estratégia."
+      ],
+      [
+        "2. Economia e layout: preserve o anel de fazendas",
+        "Farmhouse combina alojamento e depósito de alimento; Forge combina depósito de mineração e tecnologias. O guia comunitário descreve geração adicional de pedra ao minerar ouro, e vice-versa. [japGuide] Coloque os depósitos onde economizem deslocamento; planeje o TC e Kura para que a futura área de fazendas não fique ocupada por quartéis. Se construir o depósito no lado errado, cada viagem adicional se multiplica ao longo da partida. Imagine doze aldeões perdendo cinco segundos de coleta por minuto: são sessenta segundos de trabalho por minuto, equivalentes a um trabalhador ocioso no modelo. Se a taxa efetiva é 40 alimento/min, a perda aproximada é 40/min. Isso não é um bônus ou taxa medida dos Japoneses. Use o exemplo para justificar posições de depósito, não para prever renda exata."
+      ],
+      [
+        "3. Quando pagar a melhoria Daimyo",
+        "A melhoria do TC amplia a economia agrícola, a defesa e o acesso a estandartes, conforme estágio. [japOfficial] Não é um segundo TC e não cria automaticamente uma segunda fila de trabalhadores. Antes de comprar, pergunte: quantas fazendas já estão em área beneficiada, quantos estandartes posso aproveitar, e qual ameaça exige a pedra agora? Um cálculo hipotético com dez trabalhadores de 40 alimento/min e ganho líquido de 10% resulta em 40 alimento adicional/min. Com apenas três fazendeiros, seriam 12/min. O benefício defensivo e militar não está nessa conta, e a pedra pode ser escassa para outros objetivos. Anote o número de fazendas e a composição do exército antes de decidir. Se seus aldeões estão em ovelhas e o inimigo ameaça ouro, o retorno agrícola imediato pode ser pequeno; adie a melhoria ou justifique-a pela defesa real."
+      ],
+      [
+        "4. Kura ou Koka: renda futura versus interrupção",
+        "Kura Storehouse (armazém) cria fazendas ao redor quando há espaço. O guia 17.0 de 21/11 informa intervalo de 50 segundos. [japGuide] Se esse intervalo se mantiver, e a primeira fazenda surgir após o primeiro ciclo, cinco minutos de produção permitem seis fazendas no máximo sob essas premissas. Não trate o cálculo como garantia: confirme a primeira geração e se a área está livre. Koka Township libera Shinobi, usados para disfarce e sabotagem. [japOfficial] Na versão 16.2.10604, Shunshin ganhou alcance de 4 para 5 quadrículas; na 17.0, a sabotagem deixou de funcionar em Tendas Douradas e TCs capitais templários. [byzBalance] [patch] Contra essas civilizações, procure alvos elegíveis e não baseie o plano em desativar a estrutura proibida. Como defensor, observe unidades estranhas e produção interrompida; se a sabotagem atrasa seu próximo lote, priorize outro ponto de treinamento e proteja coleta."
+      ],
+      [
+        "5. Armadura de deflexão: não é invulnerabilidade",
+        "Samurais e outras unidades do conjunto com deflexão bloqueiam periodicamente um ataque. A versão 16.1.9737 elevou o intervalo de recuperação de 8 para 15 segundos fora de combate; também reduziu o custo dos Samurai, Katana Bannerman e Yumi Bannerman para 90 alimento e 30 ouro. [japBalance] A expressão fora de combate importa: não presuma que ficar lutando por quinze segundos restaura o bloqueio. Exemplo hipotético: um ataque de dano efetivo 18 completamente bloqueado preserva 18 HP; se o primeiro golpe for de 5, a proteção inicial vale 5. Os golpes seguintes devem ser resolvidos normalmente no modelo. Não é previsão de dano nem garante qual golpe será bloqueado. Com samurais montados, procure uma incursão curta, recue para posição segura, confirme o estado da habilidade e retorne. Contra eles, uma primeira salva seguida de fogo coordenado pode consumir a deflexão; não envie um cavaleiro caro sozinho para testar a linha de frente."
+      ],
+      [
+        "6. Estandartes: o bônus exige presença e unidade compatível",
+        "Katana Bannerman apoia infantaria corpo a corpo, Yumi Bannerman apoia infantaria à distância e Uma Bannerman acompanha cavalaria. O limite de estandartes depende das melhorias apropriadas do TC. [japOfficial] [japGuide] Se você tem oito Yumi e três Samurai, escolha o apoio conforme o dano que precisa produzir, não apenas o preço do estandarte. Imagine um bônus hipotético de 10% sobre oito unidades com dano efetivo médio de 10: uma rodada teria 88 de dano em vez de 80, antes de arredondamento e regras de armadura. Com metade delas fora da aura, seriam 84. Não use esse percentual como atributo do jogo. Coloque o porta-estandarte atrás da primeira linha mas dentro da distância de cobertura; verifique o indicador de aura ao mover os grupos. Se ele cai, reagrupe e avalie reposição, não mande toda a força atrás da unidade inimiga que o matou."
+      ],
+      [
+        "7. Elenco real e escolhas de counters",
+        "Samurai é infantaria pesada; Yumi Ashigaru é arqueiro leve de custo baixo segundo a referência comunitária. Onna-Bugeisha oferece infantaria leve e alcance corpo a corpo, enquanto Onna-Musha é cavalaria de tiro especializada contra unidades pesadas e substitui besteiros convencionais. [japOfficial] [japGuide] Por isso não siga um conselho genérico de construir besteiros ao jogar com Japoneses. Contra guardas pesados, prepare Onna-Musha e espaço para atacar e recuar; contra cavaleiros, mantenha lanceiros para proteger a retaguarda. Contra massa de arqueiros, use mobilidade ou infantaria adequada sem deixar as Yumi isoladas. Ozutsu é infantaria de pólvora com dano de área e papel contra construções; não separe a unidade cara da escolta. [japOfficial] A disponibilidade e os atributos detalhados variam por era e atualização; o índice do Explorer abriu sem as fichas completas, então o menu do jogo é a referência final. [japData]"
+      ],
+      [
+        "8. Castelos rápido: o relógio precisa incluir tropas",
+        "O guia comunitário descreve Kura em cerca de 5:41 e Castelos por volta de 7:40, com Floating Gate e cavalaria pesada; há alternativa com pressão Feudal e avanço posterior. [japGuide] Um marco terminado não é um exército. Suponha, apenas como planejamento, que um estábulo comece a trabalhar às 8:00 e que o tempo sem modificadores seja 35 s por Samurai Montado, como informa a referência. Em três minutos completos, cabem cinco unidades, desde que haja população e renda. A 140 alimento e 110 ouro por unidade na referência, cinco exigem 700 alimento e 550 ouro, sem contar estábulo, aldeões ou estandarte. O fluxo teórico para produção contínua é cerca de 240 alimento/min e 189 ouro/min só para esse estábulo. Se o rival ameaça sua mineração antes do avanço, use quartel e unidades defensivas; o relógio da build fica em segundo plano. Se chega a Castelos com ouro vazio, não construa três estábulos imediatamente: ajuste renda primeiro."
+      ],
+      [
+        "9. Escolha religiosa e transição tardia",
+        "O Floating Gate (portal flutuante) concede acesso a sacerdotes xintoístas e Yorishiro, objetos que reforçam edifícios elegíveis. O Temple of Equality (Templo da Igualdade) segue a linha budista, útil quando a redução da eficácia inimiga e a disputa de relíquias interessam. [japGuide] A nota 16.1.9737 estabelece que Five Mountain Ministries é concedida ao concluir o templo. [japBalance] Antes de escolher onde depositar um Yorishiro, confira a descrição do bônus no edifício e seu gargalo. Produção reforçada em prédio sem recursos não cria um exército. Em Imperial, Tanegashima Gunsmith oferece ferramentas de pólvora e Ozutsu; Castle of the Crow atende uma rota distinta de fortificação e comércio associado a postos neutros. [japGuide] Decida pelo mapa: em corredor estreito, dano em área e cerco protegido podem valer mais que outra massa de cavalaria; em território aberto, preserve mobilidade e rotas de retirada."
+      ],
+      [
+        "10. Enfrentar Japoneses sem possuir expansão",
+        "Identifique Kura ou Koka e quantos edifícios militares existem. Contra Kura com poucos soldados, ameace ouro e alimento na janela de avanço; não sacrifique tropas sob o TC se o recurso já está protegido. Contra Koka, prepare reação à sabotagem e preserve redundância de produção. Se surgem Samurai na Feudal, evite insistir com arco contra armadura e faça transição quando a defesa permitir. Ao surgirem montados de Castelos, prepare lanceiros nos recursos e besteiros nas civilizações que os possuem; apoie ambos com visão, evitando deixar a retaguarda isolada. Identifique o Uma Bannerman e foque-o apenas quando a linha de frente permitir. Se detectar Onna-Musha, não envie apenas homens de armas lentos em perseguição; combine ameaça à distância e bloqueio de rotas. Se não conseguiu negar Castelos, reorganize: é melhor defender duas fontes de coleta e disputar a próxima relíquia que perder todo o exército tentando recuperar a janela passada. A expansão é necessária para selecionar Japoneses, não para enfrentar seus jogadores. [sultanExpansion] [dlcFAQ]"
+      ]
+    ],
+    "units": [
+      [
+        "Samurai",
+        "Trevas / melhorias",
+        "90 F + 30 O (nota 16.1.9737); verificar versão da era",
+        "Infantaria pesada com deflexão",
+        "Besteiros, dano especializado e concentração"
+      ],
+      [
+        "Yumi Ashigaru",
+        "Feudal",
+        "30 F + 35 M (referência comunitária)",
+        "Dano à distância contra leves",
+        "Cavalaria e blindados"
+      ],
+      [
+        "Onna-Bugeisha",
+        "Feudal",
+        "Infantaria leve; conferir atributos",
+        "Flanquear e perseguir alvos acessíveis",
+        "Arqueiros e concentração de dano"
+      ],
+      [
+        "Samurai Montado",
+        "Castelos",
+        "140 F + 110 O; 35 s (referência comunitária)",
+        "Carga, incursão e retaguarda",
+        "Lanças, besteiros e camelos"
+      ],
+      [
+        "Onna-Musha",
+        "Castelos",
+        "80 F + 60 O (referência comunitária)",
+        "Ataque móvel contra pesados; substitui besteiro",
+        "Arqueiros, cavaleiros leves e bloqueio de rotas"
+      ],
+      [
+        "Katana / Yumi / Uma Bannerman",
+        "Melhoria Daimyo e requisitos de era",
+        "Aura por classe; limite de produção",
+        "Apoio às tropas compatíveis",
+        "Foco de dano e separação da força"
+      ],
+      [
+        "Shinobi",
+        "Feudal, Koka",
+        "Sabotagem e disfarce; conferir custo e limite",
+        "Interromper produção elegível",
+        "Detecção e proteção"
+      ],
+      [
+        "Ozutsu",
+        "Imperial / requisitos de marco",
+        "Pólvora e dano de área; consultar ficha",
+        "Estruturas e grupos concentrados",
+        "Flancos e acesso à retaguarda"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "TC ativo; scout busca ovelhas e produção rival; planeje Farmhouse e Forge.",
+        "Reserve espaço para fazendas futuras."
+      ],
+      [
+        "Trevas",
+        "Alimento e ouro para Kura; quartel se o scout revelar agressão.",
+        "Koka é alternativa de pressão, não etapa da mesma abertura."
+      ],
+      [
+        "~5:41",
+        "Feudal de referência Kura: decida defesa e Castelos conforme ameaça.",
+        "Lanças e Yumi se necessário; não avance sem proteção."
+      ],
+      [
+        "~7:40",
+        "Castelos de referência; Floating Gate se a rota for apropriada.",
+        "Prepare estábulo, população e renda para o primeiro Samurai Montado."
+      ],
+      [
+        "Após Castelos",
+        "Use Yorishiro em edifício útil, estandarte compatível e mobilidade.",
+        "Se inimigo tem lanças e besteiros, adapte com apoio e alvos alternativos."
+      ],
+      [
+        "Após estabilização",
+        "Ajuste melhorias Daimyo, fazendas e escolha religiosa; considere Imperial.",
+        "Registre o primeiro exército utilizável, não só horário de marco."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal",
+        "Kura Storehouse",
+        "Fazendas e economia"
+      ],
+      [
+        "Feudal",
+        "Koka Township",
+        "Shinobi e sabotagem"
+      ],
+      [
+        "Castelos",
+        "Floating Gate",
+        "Xintoísmo e Yorishiro"
+      ],
+      [
+        "Castelos",
+        "Temple of Equality",
+        "Budismo e apoio religioso"
+      ],
+      [
+        "Imperial",
+        "Castle of the Crow",
+        "Fortificação e caravanas"
+      ],
+      [
+        "Imperial",
+        "Tanegashima Gunsmith",
+        "Pólvora e Ozutsu"
+      ]
+    ],
+    "adapt": [
+      [
+        "Rush Feudal enquanto junta ouro",
+        "Adie Castelos, faça lanças ou Yumi conforme a ameaça e preserve a mineração."
+      ],
+      [
+        "Samurais inimigos blindados",
+        "Use Onna-Musha se joga de Japoneses; besteiros quando seu elenco os possui."
+      ],
+      [
+        "Lanças contra montados",
+        "Remova a escolta com Yumi ou ameace rota alternativa; não force carga."
+      ],
+      [
+        "Estandarte fora da aura",
+        "Reagrupe tropas compatíveis antes de iniciar combate."
+      ],
+      [
+        "Ouro em excesso, alimento insuficiente",
+        "Redirecione coleta; não construa nova produção sem conseguir financiá-la."
+      ],
+      [
+        "Horda Dourada ou Templários",
+        "Não tente sabotar Tenda Dourada nem TC capital templário com Shinobi na série 17.0."
+      ]
+    ],
+    "practice": [
+      "Com DLC, compare duas aberturas Kura no mesmo mapa, uma sem pressão e outra contra IA agressiva. Registre Feudal, Castelos, aldeões perdidos e hora do primeiro Samurai Montado. Critério: explicar quando adiar avanço preserva a economia.",
+      "Em partida personalizada, observe a deflexão após um ataque e após retirada de combate; cronometre a recuperação com o indicador visual. Não confunda regeneração de HP com retorno do bloqueio.",
+      "Monte grupo de Yumi e Samurai com estandarte compatível. Verifique visualmente a aura antes e depois de separar o grupo; compare composição e posição, sem tratar uma única luta como teste controlado.",
+      "Sem DLC, observe replay dos Japoneses e registre marco, primeiro grupo militar, presença de estandarte e transição. Se indisponível, pratique defesa de ouro contra cavalaria com civilização base, registrando a habilidade como transferível."
+    ],
+    "quiz": [
+      [
+        "Você joga de Japoneses e o rival mistura homens de armas e cavalaria pesada. Qual adaptação?",
+        [
+          "Construir besteiros comuns como em todas as civilizações.",
+          "Produzir Onna-Musha para pressionar pesados, com lanceiros protegendo a retaguarda quando necessário.",
+          "Fazer só Yumi, pois todo ataque à distância tem o mesmo efeito contra armadura."
+        ],
+        1,
+        "A: a árvore japonesa substitui besteiros por Onna-Musha. B: correto, dano especializado e proteção se complementam. C: dano genérico à distância pode ser ineficiente contra armadura."
+      ],
+      [
+        "Seu grupo de Samurai Montado perdeu a deflexão no primeiro choque contra lanceiros. Qual decisão?",
+        [
+          "Permanecer em contato por quinze segundos esperando restauração garantida.",
+          "Recuar por rota segura, verificar recuperação fora de combate e usar apoio para abrir passagem.",
+          "Atacar com o estandarte sozinho para recuperar a aura."
+        ],
+        1,
+        "A: a nota oficial especifica recuperação fora de combate. B: correto; a deflexão não elimina o counter anticavalaria. C: expõe uma unidade de apoio e não resolve a linha de lanças."
+      ]
+    ],
+    "refs": [
+      "japOfficial",
+      "japGuide",
+      "japData",
+      "japBalance",
+      "byzBalance",
+      "patch",
+      "sultanExpansion",
+      "dlcFAQ"
+    ]
+  }
+});

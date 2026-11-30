@@ -4145,3 +4145,528 @@ Object.assign(civDeepGuides, {
     ]
   }
 });
+
+/* v0.7.9: Zhu Xi e Lancaster, revisão documental em 30/11/2026. */
+Object.assign(civDeepSources, {
+  "zhuOfficial": [
+    "Legado de Zhu Xi: apresentação oficial histórica",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/zhu-xis-legacy/"
+  ],
+  "zhuGuide": [
+    "Layla Coach: Zhu Xi, série 17.0, 21/11/2026",
+    "https://www.laylacoach.com/learn/civs/how-to-play-zhu-xis-legacy"
+  ],
+  "zhuData": [
+    "Explorer: Legado de Zhu Xi (índice dinâmico)",
+    "https://www.aoe4world.com/explorer/civs/zhuxi/"
+  ],
+  "reworkSixteen": [
+    "Notas oficiais 16.1.9737: reformas de Zhu Xi e Lancaster",
+    "https://www.ageofempires.com/news/age-of-empires-iv-update-16-1-9737-and-yue-feis-legacy-dlc-release-preview/"
+  ],
+  "lanOfficial": [
+    "Casa de Lancaster: apresentação oficial histórica",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/house-of-lancaster/"
+  ],
+  "lanGuide": [
+    "Layla Coach: Casa de Lancaster, guia comunitário",
+    "https://www.laylacoach.com/learn/civs/how-to-play-house-of-lancaster"
+  ],
+  "lanManor": [
+    "Explorer: Manor (resultado indexado; ficha dinâmica incompleta)",
+    "https://www.aoe4world.com/explorer/civs/lancaster/buildings/manor"
+  ],
+  "lanRework": [
+    "Notas oficiais 15.1.6970: reforma das propriedades",
+    "https://www.ageofempires.com/news/age-of-empires-iv-season-twelve-update-15-1-6970/"
+  ],
+  "lanLevies": [
+    "Notas oficiais 15.2.7380: mobilizações e Lords",
+    "https://www.ageofempires.com/news/age-of-empires-iv-patch-15-2-7380/"
+  ]
+});
+Object.assign(civDeepGuides, {
+  "Legado de Zhu Xi": {
+    "name": "Legado de Zhu Xi",
+    "summary": "Converta impostos e supervisão em uma força Feudal útil, escolha os marcos pela mecânica reformulada e diversifique o exército quando a armadura adversária limitar os Zhuge Nu.",
+    "essential": [
+      "Comece com o Oficial Imperial disponível e mantenha o centro urbano (TC) ativo. Zhuge Nu não depende de Song nesta variante.",
+      "Jiangnan acumula progresso para exércitos por investimento militar em sua influência; Jardins de Meditação ampliam depósitos, não geram a antiga renda passiva contínua.",
+      "Use lanceiros contra cavalaria, Guardas do Palácio como frente e transição contra armadura. Não confunda bônus de Song com os dos Chineses."
+    ],
+    "sections": [
+      [
+        "1. A variante não é a civilização chinesa com outro nome",
+        "A variante começa com um Oficial Imperial e tem acesso a Guardas do Palácio já na Feudal. [zhuOfficial] O desconto inicial de Tang é associado aos marcos, enquanto a passagem a Song favorece infraestrutura econômica. Zhuge Nu não exige completar Song, e granadeiros também não precisam da dinastia que os habilitaria na civilização original, respeitada a era. [zhuGuide] A escolha mais importante é decidir se a primeira força será produzida antes do segundo marco. Se você possui madeira suficiente para uma arquearia e casas, mas ainda não tem proteção contra cavaleiros, não comprometa alimento e ouro em uma dinastia só porque a interface oferece essa opção. Um iniciante deve aprender primeiro a manter produção e um oficial útil; os sistemas adicionais entram quando a execução básica estiver estável."
+      ],
+      [
+        "2. Impostos: contabilize geração, saldo e recebimento",
+        "A nota 16.1.9737 mudou os impostos de depósitos para um cálculo proporcional: 8% dos recursos entregues por aldeões e 4% no caso de barcos de pesca. [reworkSixteen] Assim, em um modelo sem arredondamento, sem limites de imposto acumulado e sem outras fontes, a entrega de 500 recursos por aldeões gera 40 de imposto; por barcos, 20. A geração ainda não significa ouro disponível no estoque: o oficial precisa coletar e entregar a arrecadação. Faça sua rota próxima ao TC ou a um ponto elegível de depósito. Ao avaliar uma falha de renda, distinga depósito ocioso, imposto acumulado e oficial sem rota segura. Um segundo oficial ocupa recursos e possivelmente tempo de produção; não o treine se o primeiro fica ocioso. Quando uma incursão ameaça o coletor, preserve-o e planeje retornar à tarefa assim que possível."
+      ],
+      [
+        "3. Supervisão: capacidade não é produção realizada",
+        "O guia de novembro apresenta supervisão militar de +150% de velocidade, e supervisão econômica com acréscimo nominal de 20% nos recursos entregues. [zhuGuide] Confira o indicador e o patch, pois tecnologias podem alterar o efeito. Considere uma unidade hipotética de 20 segundos e custo de 60 alimento e 30 madeira: sem supervisão, três unidades/min consomem 180 alimento e 90 madeira. Se +150% de velocidade se aplicar, o intervalo teórico é 8 segundos, ou 7,5 unidades/min em média, exigindo 450 alimento e 225 madeira por minuto. Isso ignora discretização, atrasos, outras tecnologias e população; não representa o custo de Zhuge Nu. Se a fila para por falta de madeira, o oficial pode ser mais útil no depósito. Antes de construir nova arquearia, verifique se a existente realmente produz o tempo todo."
+      ],
+      [
+        "4. Jiangnan: o sistema de exércitos foi reformulado",
+        "Desde 16.1.9737 a Torre Jiangnan deixou de oferecer uma unidade gratuita simplesmente ao construir cada edifício militar. Agora, investimentos em construções e treinamento dentro de sua influência alimentam o progresso de exércitos, com exigências crescentes até doze exércitos. [reworkSixteen] A referência comunitária descreve escolhas de grupos com papéis distintos. [zhuGuide] Não atribua um número fixo de tropas a cada quartel novo nem considere os grupos ilimitados. Planeje a posição do marco de modo que arquearias e quartéis úteis estejam dentro da área sem impedir o movimento de aldeões. Se o rival possui armadura, procure a opção de grupo que ajuda contra pesados quando disponível. Registre o progresso antes e depois de uma construção e de um treinamento; compare com uma estrutura fora da influência para entender o sistema. Não compre unidades inúteis exclusivamente para avançar a barra."
+      ],
+      [
+        "5. Jardins de Meditação: estoque futuro, não renda por minuto",
+        "O material oficial de lançamento apresenta renda baseada nos recursos vizinhos, mas o patch 16.1.9737 substituiu esse modelo. Os depósitos próximos crescem gradualmente até 60%, com bônus na conclusão do crescimento e no esgotamento; árvores têm metade da eficácia. [zhuOfficial] [reworkSixteen] Em um depósito hipotético que começa com 1.000 ouro, a expansão máxima de 60% corresponderia a 600 de estoque extra se completada sem outras interferências. Isso não é 600 ouro imediatamente creditado, nem inclui os pagamentos adicionais. Coloque o marco próximo a depósitos que conseguirá manter e efetivamente explorar. Um depósito distante e indefensável pode beneficiar pouco sua estratégia mesmo com grande capacidade teórica. Se você precisa de tropas agora, crescimento gradual de recursos não substitui uma fila militar ativa. Para avaliar o marco em treino, anote a quantidade do depósito, o estoque global e o instante dos bônus separadamente."
+      ],
+      [
+        "6. Dinastias e custo de oportunidade",
+        "O guia comunitário lista Tang com desconto de 15% de marcos; trate-o como referência sujeita à versão. [zhuGuide] Em um exemplo com marco-base de 400 alimento e 200 ouro, o desconto nominal daria 340 alimento e 170 ouro, antes de outras regras. Use o custo mostrado pelo cliente, especialmente ao comprar o segundo marco. Song favorece edifícios econômicos, Yuan auxilia a produção militar e Ming beneficia unidades exclusivas, conforme descrição oficial. [zhuOfficial] Não use a taxa de produção de aldeões Song dos Chineses como se fosse desta variante. Uma Vila permite economizar espaço e organizar população, enquanto celeiros e pagodes atendem fases econômicas diferentes. A segunda construção de uma era compete com defesa e avanço seguinte: só faça se o bônus for aplicável ao plano, a coleta estiver protegida e a pressão não exigir recursos imediatos."
+      ],
+      [
+        "7. Abertura agressiva de Jiangnan",
+        "A referência comunitária de 21/11 indica Feudal por volta de 3:50 e primeira onda de Zhuge Nu entre 5:30 e 6:00. [zhuGuide] Não é uma build testada pelo projeto. Nas Trevas, mantenha o TC e use o oficial inicial para arrecadar ou supervisionar a coleta conforme a necessidade. Explore ouro e madeira adversários antes de decidir a composição. Após Jiangnan, instale arquearia dentro da influência e reserve madeira para quartel se houver cavalaria. Guardas do Palácio precoces custam 90 alimento e 25 ouro segundo a nota 16.1.9737; o tempo-base informado é 20,5 segundos. [reworkSixteen] Eles absorvem dano e perseguem alvos, mas lanceiros são a proteção especializada contra montados. Se o oponente reúne infantaria pesada, não ataque apenas com rajadas pequenas. Procure recurso exposto ou preserve a força até chegar a uma resposta apropriada."
+      ],
+      [
+        "8. Combate e a transição de Castelos",
+        "Zhuge Nu divide dano em projéteis pequenos, portanto a armadura à distância tem grande importância. Contra cavaleiros, posicione lanceiros entre a retaguarda e a rota de carga. Contra homens de armas, evite trocar toda a massa em uma frente blindada; use mobilidade, posição defensiva e besteiros quando disponíveis em Castelos. Ninho de Abelhas e granadeiros punem concentração, mas a escolta precisa impedir acesso de tropas móveis. O guia de Zhu Xi apresenta custos em azeite para Zhuge Nu e Ninho de Abelhas; esse recurso pertence ao sistema bizantino, então os preços não foram usados. [zhuGuide] Mount Lu Academy melhora o trabalho dos oficiais; Shaolin Monastery libera monges de combate, úteis para disputar terreno e relíquias. [zhuOfficial] Se o rival tem besteiros, não faça uma frente exclusivamente de Guardas ou monges; observe o tipo de dano e reorganize."
+      ],
+      [
+        "9. Imperial: a Biblioteca exige escolha",
+        "A Biblioteca de Zhu Xi habilita tecnologias exclusivas e a opção Dynastic Protectors, que libera Guarda Imperial e Yuan Raider; a descrição oficial salienta que há um limite de escolhas. [zhuOfficial] O guia comunitário indica duas tecnologias. [zhuGuide] Escolha antes de pesquisar: se o mapa exige alcançar equipamento ou trabalhadores distantes, a mobilidade do Yuan Raider pode ser valiosa; se a necessidade é enfrentar infantaria corpo a corpo, a Guarda Imperial oferece outra abordagem, mas continua vulnerável a anticavalaria. O Templo do Sol oferece modos de melhorias para unidades específicas; leia a categoria e selecione a que atende ao grupo em campo. Não trate Imperial como garantia de vitória. Preserve ouro externo, controle relíquias e mantenha produção de reforços; se não consegue defender o cerco, adie uma batalha decisiva."
+      ],
+      [
+        "10. Enfrentamento e avaliação prática sem DLC",
+        "Com Ingleses, proteja arcos longos com lanças e investigue Guardas do Palácio; evite duelo de arcos contra rajadas sem verificar alcance e posição. Com Franceses, cavaleiros podem ameaçar oficiais ou coletores externos, mas não carregue através de lanceiros. Com HRE, use armadura para reduzir o dano de rajadas e prepare resposta a cerco. Se vir Jiangnan, observe estruturas dentro da influência e o primeiro grupo adicional; se vir Jardins, conteste o acesso aos depósitos, não apenas o marco. Com DLC, compare duas partidas desde Trevas, uma com cada marco, anotando primeira força, imposto efetivamente recebido e recursos acessíveis. Sem DLC, observe replay público ou treine defesa contra arqueiros e pressão sobre trabalhadores com civilização base; não rotule esse treino como validação do confronto. O Explorer abriu sem as fichas completas nesta consulta. [zhuData]"
+      ]
+    ],
+    "units": [
+      [
+        "Oficial Imperial",
+        "Trevas",
+        "Impostos e supervisão; custo a conferir",
+        "Renda e capacidade produtiva",
+        "Incursões e ociosidade"
+      ],
+      [
+        "Zhuge Nu",
+        "Feudal",
+        "Rajadas; sem requisito de Song",
+        "Dano contra leves",
+        "Armadura e cerco de área"
+      ],
+      [
+        "Guarda do Palácio",
+        "Feudal",
+        "90 F + 25 O; 20,5 s (nota 16.1.9737)",
+        "Frente blindada móvel",
+        "Besteiros e dano especializado"
+      ],
+      [
+        "Lanceiro",
+        "Trevas / melhorias",
+        "Consultar ficha",
+        "Anticavalaria",
+        "Arqueiros"
+      ],
+      [
+        "Monge Shaolin",
+        "Castelos / marco",
+        "Religioso de combate",
+        "Relíquias e controle local",
+        "Foco e dano à distância"
+      ],
+      [
+        "Granadeiro / Ninho de Abelhas",
+        "Castelos / requisitos",
+        "Dano de área; conferir ficha",
+        "Grupos concentrados",
+        "Flanqueamento"
+      ],
+      [
+        "Guarda Imperial",
+        "Imperial / Dynastic Protectors",
+        "Cavalaria pesada",
+        "Combate corpo a corpo",
+        "Lanças e besteiros"
+      ],
+      [
+        "Yuan Raider",
+        "Imperial / Dynastic Protectors",
+        "Cavalaria móvel",
+        "Incursão e acesso a cerco",
+        "Lanças e bloqueio de rotas"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "TC ativo, oficial inicial com tarefa, scout em ovelhas e rotas.",
+        "Não duplique oficial sem necessidade."
+      ],
+      [
+        "Trevas",
+        "Colete alimento e ouro para Jiangnan; prepare madeira para produção.",
+        "Observe ameaça e custo efetivo do marco."
+      ],
+      [
+        "~3:50",
+        "Feudal de referência; arquearia dentro da influência e supervisão.",
+        "Quartel cedo se há montados."
+      ],
+      [
+        "~5:30–6:00",
+        "Primeira onda de referência; escolha alvo exposto.",
+        "Retire se há armadura e counters."
+      ],
+      [
+        "Feudal estabilizada",
+        "Avalie Jardins e Song ou reserva para Castelos.",
+        "Segundo marco só com defesa."
+      ],
+      [
+        "Castelos / Imperial",
+        "Diversifique, dispute relíquias e escolha tecnologias relevantes.",
+        "Não compre melhorias sem composição que as aproveite."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal",
+        "Torre Jiangnan",
+        "Progresso de exércitos por investimento na influência"
+      ],
+      [
+        "Feudal",
+        "Jardins de Meditação",
+        "Aumento gradual de depósitos e pagamentos condicionais"
+      ],
+      [
+        "Castelos",
+        "Academia do Monte Lu",
+        "Impostos e melhorias de oficiais"
+      ],
+      [
+        "Castelos",
+        "Mosteiro Shaolin",
+        "Monges de combate"
+      ],
+      [
+        "Imperial",
+        "Templo do Sol",
+        "Modos de aprimoramento militar"
+      ],
+      [
+        "Imperial",
+        "Biblioteca de Zhu Xi",
+        "Escolhas limitadas de tecnologias e unidades"
+      ]
+    ],
+    "adapt": [
+      [
+        "Cavalaria precoce",
+        "Lanças junto a oficiais e arqueiros; preserve rota de retirada."
+      ],
+      [
+        "Infantaria pesada",
+        "Reduza produção exclusivamente de Zhuge Nu, prepare transição."
+      ],
+      [
+        "Oficial sem tarefa",
+        "Arrecade saldo ou supervisione gargalo verificável."
+      ],
+      [
+        "Jiangnan sem progresso esperado",
+        "Confira influência, gasto elegível e limite de exércitos."
+      ],
+      [
+        "Depósito ampliado sob ameaça",
+        "Proteja acesso ou realoque; não confunda estoque com renda."
+      ],
+      [
+        "Cerco de área inimigo",
+        "Disperse retaguarda e mantenha frente protegida."
+      ]
+    ],
+    "practice": [
+      "Com DLC, construa Jiangnan e compare progresso antes e depois de treinar unidades dentro e fora da influência. Critério: explicar o que gera progresso sem recorrer à antiga regra de unidade grátis por prédio.",
+      "Compare Jardins em dois locais desde Trevas; anote estoque de dois depósitos, pagamentos e coleta até o minuto 10. Critério: separar estoque adicional de renda recebida.",
+      "Treine uma abertura de Jiangnan com TC ativo e retirada de Zhuge Nu diante de armadura; registre primeira força e ociosidade de produção.",
+      "Sem DLC, observe replay público e registre marco, oficiais, escolta e transição; alternativamente, treine lanceiros e cavalaria contra arqueiros como habilidade transferível."
+    ],
+    "quiz": [
+      [
+        "O inimigo cerca o depósito ampliado pelos Jardins. O que a expansão do estoque garante?",
+        [
+          "O ouro extra entra integralmente na conta mesmo sem coleta.",
+          "O depósito pode conter mais recursos, mas o acesso e os pagamentos condicionais importam.",
+          "O marco gera automaticamente o mesmo fluxo contínuo de sua versão inicial."
+        ],
+        1,
+        "A: confunde estoque com liquidez. B: correto, o benefício exige considerar a reforma e o controle do recurso. C: a nota 16.1.9737 retirou a antiga renda por minuto."
+      ],
+      [
+        "Sua arquearia supervisionada está parada por falta de madeira. Qual decisão?",
+        [
+          "Construir outras duas arquearias.",
+          "Manter supervisão e ignorar coleta.",
+          "Corrigir o fluxo de madeira e usar o oficial em tarefa útil até financiar a fila."
+        ],
+        2,
+        "A: capacidade adicional não resolve falta de insumo. B: supervisão sem fila é improdutiva. C: correto, resolva o gargalo de recursos."
+      ],
+      [
+        "O rival começa a usar homens de armas contra Zhuge Nu. Qual resposta?",
+        [
+          "Aumentar exclusivamente a mesma unidade.",
+          "Preservar o grupo para alvos leves, investigar armadura e preparar resposta adequada.",
+          "Ativar Song porque isso automaticamente ignora armadura."
+        ],
+        1,
+        "A: rajadas sofrem com armadura. B: correto, adapte a composição. C: dinastia não elimina essa interação."
+      ]
+    ],
+    "refs": [
+      "zhuOfficial",
+      "zhuGuide",
+      "zhuData",
+      "reworkSixteen",
+      "patch"
+    ]
+  },
+  "Casa de Lancaster": {
+    "name": "Casa de Lancaster",
+    "summary": "Posicione propriedades onde trabalhadores realmente permanecem, use mobilizações para sobreviver ao investimento econômico e organize tropas conforme os bônus das fortalezas.",
+    "essential": [
+      "Propriedades têm renda-base e benefício por aldeões próximos; a aura não acumula com propriedades sobrepostas.",
+      "Mobilizações do Castelo de Lancaster custam recursos e recebem desconto por propriedade ativa; não são tropas gratuitas instantâneas por avançar.",
+      "Yeomen e Hobelars substituem arqueiros e cavaleiros leves; Demilancers e Earl's Guards têm sinergia com fortalezas. Reserve defesa antes de expandir."
+    ],
+    "sections": [
+      [
+        "1. Uma economia diferente da inglesa",
+        "A Casa de Lancaster, variante dos Ingleses da expansão Knights of Cross and Rose, combina propriedades senhoriais (Manors), mobilizações e fortificações com benefícios militares. [lanOfficial] Não importe automaticamente a abertura inglesa de fazendas e arcos longos: Yeomen e Hobelars mudam a composição e a coleta inicial de ovelhas recebe incentivo. O guia comunitário cita +20% de velocidade de coleta de ovelhas e quatro ovelhas geradas ao construir TC. [lanGuide] Confira o cliente. Uma abertura econômica só é útil quando sua defesa consegue proteger a próxima fonte de alimento. Pense na propriedade como investimento territorial, não como razão para abandonar a produção de tropas. O primeiro objetivo é manter trabalhadores vivos enquanto a infraestrutura começa a gerar renda."
+      ],
+      [
+        "2. Reforma dos Manors: presença real de aldeões",
+        "A versão 15.1.6970 alterou o funcionamento das propriedades: a renda-base passou a 30 alimento e 10 madeira por minuto e a aura passou a acrescentar 4 alimento e 2 madeira por aldeão próximo por minuto, sem acumular com outras propriedades. A construção tornou-se depósito para todos os recursos. [lanRework] O resultado indexado do Explorer coincide com 4/2, mas o guia comunitário informa 3/2; a abertura direta do Explorer não disponibilizou a ficha inteira. [lanManor] [lanGuide] Use o 4/2 como parâmetro histórico explicitamente datado, não como confirmação independente do cliente 17.0. Uma propriedade vazia mantém renda-base, mas não aproveita o mesmo potencial de outra junto à coleta. Verifique a área de influência antes de construir. Evite duas propriedades cobrindo exatamente os mesmos trabalhadores se a intenção é multiplicar a aura; ela não acumula."
+      ],
+      [
+        "3. Modelo econômico por recurso, sem equivalência artificial",
+        "A nota 16.1.9737 reduziu o custo da propriedade para 175 madeira e 100 pedra. [reworkSixteen] No modelo da versão 15.1, oito aldeões continuamente na aura produziriam 62 alimento e 26 madeira/min incluindo a base. Com a taxa alternativa 3/2 do guia, seriam 54 alimento e 26 madeira/min. Em cinco minutos, os dois cenários dão 310 ou 270 alimento e 130 madeira, sem tecnologias, interrupções ou arredondamento. Se todos os oito se afastarem, resta a base de 30 e 10. A 26 madeira/min seriam cerca de 6,73 minutos para repor 175 madeira bruta, mas a pedra não foi reposta e não contabilizamos tempo de construção nem custo de oportunidade; não é amortização integral. Use o cálculo para comparar locais, não para dizer que toda propriedade se paga em um intervalo fixo. Antes de gastar pedra, confira se o segundo TC ou uma defesa resolve um problema mais urgente."
+      ],
+      [
+        "4. Castelo de Lancaster e mobilização: quantidade e preço",
+        "A versão 15.2.7380 substituiu o ganho de unidades adicionais por Manor por desconto de 50 no custo das mobilizações para cada propriedade ativa. [lanLevies] A versão 16.1.9737 aumentou a primeira mobilização para cinco Demilancers, a seguinte para doze Yeomen e o programa tardio para dez Demilancers, dez Yeomen e dez Earl's Guards. [reworkSixteen] Esses números descrevem as notas, não um teste de disponibilidade na versão atual. O custo-base histórico de Muster the Nobles era 250 alimento e 250 ouro em 15.2; duas propriedades representariam redução nominal de 100 recursos segundo a regra documentada, mas confirme a distribuição, limites, custo final e requisitos no painel. Não chame as unidades de gratuitas nem conte com sua presença logo após avançar. Reserve a mobilização para uma ação que seu exército consiga sustentar; se a base está ameaçada, a defesa costuma valer mais que uma incursão longa."
+      ],
+      [
+        "5. Yeoman e Hobelar: controle de alcance e mobilidade",
+        "Yeoman substitui o arqueiro e possui alcance elevado e habilidade de disparo sincronizado, útil contra grupos leves. [lanOfficial] O guia indica custo de 50 alimento e 45 madeira, alcance 6 e bônus de dano contra infantaria leve corpo a corpo e pólvora leve; confira a era e tecnologias. [lanGuide] Hobelar substitui a cavalaria leve e a referência indica 75 alimento e 20 ouro, com bônus contra tropas à distância e cerco. Assim, oito Yeomen e quatro Hobelars, pelos custos de referência, exigiriam 700 alimento, 360 madeira e 80 ouro, sem aldeões, edifícios ou melhorias. O cálculo mostra que renda de Manors não resolve automaticamente ouro. Se o inimigo mistura cavaleiros e lanças, deixe seus Yeomen protegidos e use Hobelars somente onde a rota de acesso estiver aberta. Evite perseguir arqueiros através de uma linha anticavalaria."
+      ],
+      [
+        "6. Fortalezas, Demilancers e Earl's Guards",
+        "A documentação descreve infantaria pesada fortalecida por Keeps (fortalezas). [lanOfficial] Demilancers são montados pesados com carga e dano associado a fortificações, não cavaleiros reais comuns. O guia alerta para seu baixo dano sem o bônus pertinente. [lanGuide] Verifique o indicador da tecnologia House Unified e a quantidade de fortalezas que contribuem antes de concluir que uma posição ou distância ativa o bônus; não presuma que é uma aura local igual à rede inglesa. Earl's Guards têm ataque com adaga e são treináveis, além das concessões de fortalezas. A nota 16.1.9737 reduziu custo para 90 alimento e 20 ouro, tempo para 20,5 segundos e aumentou o intervalo da adaga para 17 segundos. [reworkSixteen] A referência comunitária rotula o custo como gratuito; prefira a distinção entre treinamento pago e concessão. Contra pesados, prepare besteiros, não apenas Earl's Guards."
+      ],
+      [
+        "7. Abbey of Kings e Lords: alternativa de sustentação",
+        "A Abadia dos Reis favorece recuperação fora de combate e permite ordenar Lords of Lancaster, infantaria pesada que aumenta a vida de aliados próximos, limitada a quatro segundo a apresentação oficial. [lanOfficial] A nota 15.2.7380 informa redução de vida e dano dos Lords em todas as eras. [lanLevies] O guia exibe vida diferente para o Lord; não fixe um único valor sem confirmar a ficha e a era. Um bônus hipotético de 5% sobre dez unidades de 100 HP acrescenta 50 pontos de vida máxima no conjunto se todas forem elegíveis. Se só quatro estão em alcance, o valor seria 20, sem considerar regras de cura ou acumulação; não é atributo confirmado. Use o Lord com a força que se beneficia do efeito e preserve a rota de retirada para recuperação. Escolher Abadia significa não escolher Castelo de Lancaster nessa transição; não planeje mobilização do Castelo e Lords como se viessem juntos."
+      ],
+      [
+        "8. Abertura e janela de vulnerabilidade",
+        "A referência comunitária propõe Feudal em 4:07, segundo TC e propriedade, com Torre Branca em 8:30; destaca minutos 5 a 7 como janela de risco. [lanGuide] Trate a rota como hipótese exigente, não ordem universal. Desde Trevas, use scout para buscar ovelhas, localizar pedra e identificar produção inimiga. Se vê dois estábulos ou arquearias, reserve defesa antes de separar trabalhadores para pedra. Construa segundo TC onde o alimento e a madeira sejam defendíveis; uma propriedade próxima a coletores pode apoiar a transição, mas não substitui as duas filas de aldeões. Quando o inimigo investe em aríetes, defenda com tropas apropriadas e use trabalhadores apenas quando há cobertura. Se a janela de risco não passou, não avance para Castelos só para alcançar 8:30. Registre minuto da primeira força, perdas e ociosidade de ambos os TCs."
+      ],
+      [
+        "9. Castelos e Imperial: posição ou tecnologia",
+        "Torre Branca conta como fortaleza e o guia descreve três Earl's Guards concedidos. King's College oferece tecnologias exclusivas e desconto de pesquisa elevado a 20% na versão 16.1.9737. [lanGuide] [reworkSixteen] Em exemplo hipotético, pesquisar quatro tecnologias de custo nominal 200 recursos com 20% de desconto poupa 160 recursos totais, distribuídos nas respectivas moedas; não é renda por minuto. Se sua economia está sob pressão e precisa de posição, Torre Branca pode ser mais útil que desconto futuro. Na Imperial, Berkshire Palace favorece controle defensivo de área; Wynguard Palace permite financiar batalhões. Verifique custo, composição e tempo de cada pacote no cliente. Não invista em fortaleza sem capacidade de defendê-la durante construção. Se o rival muda para cerco de longo alcance, use visão, contra-cerco e mobilidade com escolta."
+      ],
+      [
+        "10. Como enfrentar Lancaster e medir a reforma",
+        "Investigue pedra, madeira e localização dos Manors. Ameaçar trabalhadores próximos reduz a contribuição variável mesmo sem destruir o edifício; não sacrifique toda a força diante de flechas de propriedade protegida. De Ingleses, use arcos longos para negar coleta quando houver distância segura e prepare lanças contra Hobelars. De Franceses, combine cavaleiros com arqueiros e escolha coletores fora da cobertura; não carregue lanças. De HRE, use frente blindada quando apropriada, mas prepare resposta a besteiros e cerco. Se Lancaster estabilizou, conteste recursos externos em vez de tentar invadir uma posição fortificada sem equipamento. Com DLC, compare uma propriedade vazia com outra junto a oito aldeões, sem sobreposição e sem tecnologias, e anote incremento em alimento e madeira. Sem DLC, observe replay público ou pratique pressão sobre expansão de um adversário base; o exercício transferível não valida o confronto. Nenhuma taxa de vitória é prometida."
+      ]
+    ],
+    "units": [
+      [
+        "Yeoman",
+        "Feudal",
+        "50 F + 45 M (referência comunitária)",
+        "Infantaria leve à distância",
+        "Montados e blindados"
+      ],
+      [
+        "Hobelar",
+        "Feudal",
+        "75 F + 20 O (referência comunitária)",
+        "Incursão; anti-retaguarda e cerco",
+        "Lanças e camelos"
+      ],
+      [
+        "Earl's Guard",
+        "Feudal / requisitos",
+        "90 F + 20 O; 20,5 s (nota 16.1.9737)",
+        "Frente blindada e adaga",
+        "Besteiros"
+      ],
+      [
+        "Demilancer",
+        "Mobilização / requisitos",
+        "Consultar versão e forma de obtenção",
+        "Carga e sinergia com fortificações",
+        "Lanças e besteiros"
+      ],
+      [
+        "Lord of Lancaster",
+        "Abadia / requisitos",
+        "Limite 4 (apresentação oficial)",
+        "Apoio à vida de aliados",
+        "Foco e isolamento"
+      ],
+      [
+        "Besteiro",
+        "Castelos",
+        "Consultar ficha",
+        "Antiarmadura",
+        "Cavalaria e Hobelars adversários"
+      ],
+      [
+        "Lanceiro",
+        "Trevas / melhorias",
+        "Consultar ficha",
+        "Proteger coleta e retaguarda",
+        "Arqueiros"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "TC ativo, ovelhas e scout; madeira e ouro para avanço.",
+        "Localize pedra e opções defensivas."
+      ],
+      [
+        "~4:07",
+        "Castelo de Lancaster de referência; confira mobilização e custo.",
+        "Se pressão detectada, faça defesa antes de TC."
+      ],
+      [
+        "~5:00–7:00",
+        "Janela de observação: proteja coleta e investimento.",
+        "Não envie toda força para longe."
+      ],
+      [
+        "Após estabilizar",
+        "Manor junto a trabalhadores e segundo TC se financiável.",
+        "Evite aura sobreposta e ociosidade de TC."
+      ],
+      [
+        "~8:30 ou depois",
+        "Torre Branca de referência, se seguro; alternativa King's College.",
+        "Hora do marco não substitui exército."
+      ],
+      [
+        "Imperial",
+        "Escolha Berkshire ou Wynguard segundo posição e reposição.",
+        "Defenda Manors, ouro e cerco."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal",
+        "Castelo de Lancaster",
+        "Mobilizações e proteção das propriedades"
+      ],
+      [
+        "Feudal",
+        "Abadia dos Reis",
+        "Lords e recuperação"
+      ],
+      [
+        "Castelos",
+        "Torre Branca",
+        "Fortaleza e concessão de guardas"
+      ],
+      [
+        "Castelos",
+        "King's College",
+        "Tecnologias e desconto"
+      ],
+      [
+        "Imperial",
+        "Berkshire Palace",
+        "Defesa territorial"
+      ],
+      [
+        "Imperial",
+        "Wynguard Palace",
+        "Batalhões de composição distinta"
+      ]
+    ],
+    "adapt": [
+      [
+        "Inimigo prepara rush",
+        "Adie pedra e expansão; lanceiros ou Yeomen conforme ameaça."
+      ],
+      [
+        "Manor vazio",
+        "Realocar coleta se seguro ou priorizar propriedade futura em outro local."
+      ],
+      [
+        "Massa de blindados",
+        "Prepare besteiros e proteção; Yeomen contra leves."
+      ],
+      [
+        "Inimigo usa aríetes",
+        "Hobelars ou tropas corpo a corpo com escolta; não atravesse lanças."
+      ],
+      [
+        "Mobilização indisponível",
+        "Confira custo, era, limite e propriedades ativas; use produção regular."
+      ],
+      [
+        "Fortaleza ameaçada por cerco",
+        "Use visão e contracerco; preserve rotas para mobilidade."
+      ]
+    ],
+    "practice": [
+      "Com DLC, compare dois Manors isolados, um vazio e outro com oito aldeões próximos; registre estoque em intervalos de 60 segundos, controlando depósitos comuns e tecnologias. Critério: distinguir renda-base e contribuição variável e verificar divergência 3/2 ou 4/2.",
+      "Em duas partidas desde Trevas, compare segundo TC cedo e produção defensiva antes de expansão. Registre aldeões vivos, ociosidade e primeira força aos 6 e 10 min; explique a decisão.",
+      "Observe preço e quantidade de mobilização antes e depois de uma propriedade ativa, sem inferir custo de versões antigas. Critério: distinguir concessão gratuita, unidade treinada e mobilização paga.",
+      "Sem DLC, observe replay de Lancaster e anote marco, trabalhadores próximos a propriedades e primeira pressão; alternativamente, treine negação de coleta externa contra civilização base."
+    ],
+    "quiz": [
+      [
+        "Duas propriedades cobrem os mesmos oito aldeões. A contribuição variável duplica?",
+        [
+          "Sim, toda aura de edifício acumula.",
+          "Não, a nota da reforma especifica ausência de acumulação; procure outro grupo de trabalhadores.",
+          "Sim, se os aldeões estiverem em dois tipos de recurso."
+        ],
+        1,
+        "A: contraria a regra documentada. B: correto, a renda-base de cada prédio é distinta da aura. C: o tipo de recurso não justifica duplicar a aura."
+      ],
+      [
+        "O adversário chega com cavalaria e você está juntando pedra para outra propriedade. Qual decisão?",
+        [
+          "Terminar todas as propriedades antes de fazer tropas.",
+          "Recuar coletores ameaçados, produzir lanças e reavaliar a expansão após defender.",
+          "Produzir exclusivamente Yeomen, pois têm alcance."
+        ],
+        1,
+        "A: retorno depende de sobreviver. B: correto, defesa resolve o problema imediato. C: alcance não substitui proteção anticavalaria."
+      ],
+      [
+        "Um guia diz que cada Manor acrescenta Demilancers grátis à primeira mobilização. Como interpretar?",
+        [
+          "Adotar como regra atual sem conferir.",
+          "Ignorar o Castelo de Lancaster por completo.",
+          "Consultar o painel e a reforma de 15.2.7380: desconto por Manor ativo substituiu a quantidade adicional."
+        ],
+        2,
+        "A: reproduz mecânica anterior. B: descarta uma ferramenta útil. C: correto, confira também o aumento posterior do tamanho do grupo."
+      ]
+    ],
+    "refs": [
+      "lanOfficial",
+      "lanGuide",
+      "lanManor",
+      "lanRework",
+      "lanLevies",
+      "reworkSixteen",
+      "patch"
+    ]
+  }
+});

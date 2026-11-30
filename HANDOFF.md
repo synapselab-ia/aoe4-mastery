@@ -4,7 +4,7 @@
 Leia este arquivo, AGENTS.md e README.md antes de editar. O repositório é a fonte de verdade; não dependa da memória de um chat. Não publique nomes de amigos, dados pessoais, conversas privadas ou credenciais. A branch main é a linha de desenvolvimento. O checkpoint/v0.7.0-before-handoff preserva a versão anterior à organização. Não altere essa branch.
 
 ## Última entrega registrada
-v0.7.8: 60/60 confrontos prioritários aprofundados, 20 lições e 18/25 civilizações aprofundadas. Aiúbidas e Joana d'Arc concluídos documentalmente; 63.420 palavras teóricas e 138 questões no total. Próximo lote: Legado de Zhu Xi e Casa de Lancaster; sete manuais DLC restantes. Validador sem erros, aviso anterior HRE × Vikings; cobertura mínima elevada a 18 e testes negativos aprovados. CI remoto e navegador não confirmados na preparação do commit. Consulte README e execute o validador novamente antes de continuar.
+v0.7.9: 60/60 confrontos prioritários aprofundados, 20 lições e 20/25 civilizações aprofundadas. Legado de Zhu Xi e Casa de Lancaster concluídos documentalmente; 66.125 palavras teóricas e 144 questões no total. Próximo lote: Cavaleiros Templários e Sengoku Daimyo; cinco manuais DLC restantes. Validador sem erros, aviso anterior HRE × Vikings; cobertura mínima elevada a 20 e testes negativos aprovados. CI remoto e navegador não confirmados na preparação do commit. Consulte README e execute o validador novamente antes de continuar.
 
 ## Estado inicial desta passagem (30/11/2026)
 - v0.7.0. Site: https://synapselab-ia.github.io/aoe4-mastery/ . Commit não é prova de publicação bem-sucedida.
@@ -22,7 +22,7 @@ Ensinar iniciante absoluto a competir entre amigos em português brasileiro. Jog
 
 ## Fila de entregas
 1. Concluído na v0.7.6: 60 confrontos prioritários (10 × 6), incluindo espelhos. Preserve os pares direcionados e não troque o sentido do confronto.
-2. Bizantinos e Japoneses concluídos na v0.7.7; Aiúbidas e Joana d'Arc na v0.7.8. Aprofundar as sete civilizações DLC restantes na ordem do catálogo: Legado de Zhu Xi, Casa de Lancaster, Cavaleiros Templários, Sengoku Daimyo, Dinastia Tughlaq, Dinastia Jin e Escoceses. Confirmar roster e patch antes.
+2. Bizantinos e Japoneses concluídos na v0.7.7; Aiúbidas e Joana d'Arc na v0.7.8. Legado de Zhu Xi e Casa de Lancaster concluídos na v0.7.9. Aprofundar as cinco civilizações DLC restantes na ordem do catálogo: Cavaleiros Templários, Sengoku Daimyo, Dinastia Tughlaq, Dinastia Jin e Escoceses. Confirmar roster e patch antes.
 3. Aprofundar doutrinas, mapas, crises e formatos, depois exercícios e consultas rápidas.
 4. Auditoria técnica e editorial contínua, testes reais no navegador, revisão de fontes e builds no jogo quando houver acesso. Replays só se efetivamente observados. Matriz de todos os pares fora dos 60 prioritários é escopo futuro, não trabalho concluído.
 

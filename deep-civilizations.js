@@ -2684,3 +2684,423 @@ Object.assign(civDeepGuides,{
     ]
   }
 });
+
+/* Revisão 04b: Ordem do Dragão e Vikings. Consulta documental 30/11/2026. */
+Object.assign(civDeepGuides,{
+  "Ordem do Dragão": {
+    "name": "Ordem do Dragão",
+    "summary": "Aprenda a medir poder militar pelo investimento, pela composição e pela população ocupada, não pelo número de soldados. O plano defensivo contra esta civilização depende de antecipar infantaria pesada e proteger sua economia.",
+    "essential": [
+      "Uma unidade dourada costuma custar e ocupar mais população que a equivalente convencional; não compare exércitos contando cabeças.",
+      "Investigue Meinwerk, Aachen e a possibilidade de avanço rápido para Burgrave.",
+      "Contra infantaria pesada, prepare resposta especializada e preserve unidades; não aceite um combate frontal só porque tem superioridade numérica."
+    ],
+    "sections": [
+      [
+        "1. Por que uma força pequena pode ser perigosa",
+        "A Ordem do Dragão é uma variante do Sacro Império Romano. Seus soldados de elite têm características próprias, enquanto trabalhadores dourados são mais caros, resistentes e eficientes. [dragonOfficial] Para o jogador iniciante, uma força de oito soldados pode ser visualmente intimidante ou parecer pequena demais. Nenhuma dessas impressões basta. Conte classes, melhorias, custo aproximado e posição. Se você possui dezoito arqueiros comuns e o adversário tem infantaria pesada com suporte, a vantagem numérica não demonstra uma troca favorável. O objetivo do defensor é tirar proveito de uma fraqueza específica, não lutar contra a qualidade da unidade em condições ideais para ela."
+      ],
+      [
+        "2. População e contabilidade militar",
+        "A referência comunitária indica duas vagas populacionais para a maior parte das unidades douradas de infantaria e cavalaria. Um lanceiro dourado custa 120 alimento e 40 madeira, contra 60 alimento e 20 madeira da referência genérica convencional. [dragonGuide] Assim, cinco dourados representam 800 recursos e dez vagas; dez convencionais representam os mesmos recursos e vagas no exemplo. Isso não implica combate empatado. Alcance, cadência, bônus, foco e ocupação do espaço mudam o resultado. Uma unidade forte continua atacando até ser eliminada; retirar uma unidade ferida pode preservar parcela grande do investimento. Use dados do cliente quando planejar a produção."
+      ],
+      [
+        "3. Economia e escolha do primeiro marco",
+        "A Ordem não deve ser jogada como simples cópia do HRE. Aachen favorece coleta em área, enquanto Meinwerk atende uma rota com melhorias militares. Confira o efeito específico da variante e não suponha que seja necessário reproduzir exatamente a interação de prelados do Sacro Império. O trabalhador dourado perdido é caro e sua ausência reduz renda futura. Como adversário, procure madeira e ouro fora da proteção em vez de atacar coletores sob TC apenas porque valem mais. Como jogador, posicione infraestrutura e visão para preservar os recursos que pagam a próxima unidade."
+      ],
+      [
+        "4. Pressão Feudal: o primeiro alerta",
+        "Homens de armas dourados podem aparecer cedo, com armadura que dificulta a resposta de arqueiros comuns. O guia comunitário cita 180 alimento + 40 ouro e 220 HP para a unidade Feudal. [dragonGuide] Não trate esses valores como estatística universal de todas as eras. Se o scout encontra Meinwerk e quartéis, prepare defesa antes de expandir. Ingleses podem aproveitar homens de armas próprios, proteção defensiva e mobilidade conforme a situação, mas precisam avaliar as trocas; Malianos podem recorrer a Musofadi como resposta a armadura, mantendo proteção contra arqueiros. Evite expor coletores para defender cada edifício. Se não possui counter efetivo, preserve força e escolha posição que permita chegar à alternativa."
+      ],
+      [
+        "5. Fast Castle e o tempo de Burgrave",
+        "O roteiro comunitário de avanço rápido usa Aachen com Feudal de referência aos 4:15 e Burgrave em Castelos perto de 7:20. Há uma alternativa agressiva de Meinwerk que ameaça ainda na Feudal. [dragonGuide] Trate os tempos como alerta para investigação. Se o rival tem ouro e alimento intensos, pouca produção e marco em construção, considere uma janela de pressão ou prepare Castelos e besteiros quando puder. Não faça expansão cega; o investimento em segundo TC pode ficar vulnerável quando a força dourada começa a sair. Como jogador da Ordem, Burgrave só vale se a renda financia suas filas e você tem objetivo para a infantaria."
+      ],
+      [
+        "6. Faça a força de elite trabalhar em conjunto",
+        "Lanceiros dourados bloqueiam montados, arqueiros eliminam infantaria leve e besteiros ameaçam blindados. Landsknechte dourados podem causar dano muito elevado quando alcançam tropas agrupadas, mas precisam evitar exposição a retaguardas inimigas. [dragonData] Não retire toda a proteção para perseguir um cavaleiro; use posição e grupos separados. Como defensor, escolha a ameaça real: arqueiros contra tropa leve, lanças contra cavalaria, besteiros contra pesados. Se o inimigo reúne cavalaria e besteiros, sua resposta também precisa ser combinada. Não confie numa única classe para derrotar todas as unidades douradas."
+      ],
+      [
+        "7. Como explorar a limitação de cobertura",
+        "Uma força cara concentrada pode dominar um ponto e deixar outro sem proteção. Ataques pequenos e reversíveis são úteis quando há uma rota de saída. Ameaçar dois recursos não exige lutar em dois lugares ao mesmo tempo: primeiro observe e pressione um, recue se a defesa chega, depois mude de lado. O adversário precisa decidir se preserva a força reunida ou divide proteção. Se não consegue acompanhar múltiplos grupos, mantenha uma única incursão e volte à própria economia. Evite transformar pressão em sacrifício de cavaleiros contra lanças douradas."
+      ],
+      [
+        "8. Castelos e Imperial: cerco e reforços",
+        "Regnitz oferece uma rota de renda ligada a relíquias; Burgrave concentra produção. Dispute relíquias somente com visão e escolta. A Imperial permite Palácio da Suábia para recuperação e crescimento, ou Elzbach para posição defensiva. Se o rival possui muitas unidades pesadas e cerco, não trate dano em área como solução independente: manganelas ou Ninhos de Abelhas precisam de proteção e alvos adequados. [dragonCounter] O cerco também pode ser ameaçado por cavalaria. Planeje renda e reforços suficientes para sustentar uma batalha longa, sem abandonar a base em busca de uma unidade dourada ferida."
+      ],
+      [
+        "9. Protocolo para enfrentar a Ordem",
+        "Nas Trevas, reconheça a posição de ouro e madeira. Na Feudal, diferencie pressão de infantaria de avanço rápido. Antes de uma batalha, compare classe e custo, escolha a rota de retirada e confira se o rival possui reforços. Se perder a posição, recupere coleta e reúna counters em segurança. Com Franceses ou Rus, use mobilidade seletiva; com Chineses, não confunda rajadas leves com resposta a armadura; com Otomanos, mantenha fluxo pago e gratuito e faça besteiros quando necessário. Não precisa adquirir a expansão para enfrentar seus proprietários em multiplayer. [dlcFAQ]"
+      ]
+    ],
+    "units": [
+      [
+        "Lanceiro dourado",
+        "Trevas",
+        "120 F + 40 M; 2 pop (referência)",
+        "Anticavalaria",
+        "Arqueiros e dano à distância"
+      ],
+      [
+        "Homem de armas dourado",
+        "Feudal",
+        "180 F + 40 O; 220 HP na Feudal (referência)",
+        "Infantaria blindada",
+        "Besteiros e respostas especializadas"
+      ],
+      [
+        "Arqueiro dourado",
+        "Feudal",
+        "60 F + 100 M (referência)",
+        "Eliminar leves",
+        "Cavalaria com acesso"
+      ],
+      [
+        "Besteiro dourado",
+        "Castelos",
+        "160 F + 80 O (referência)",
+        "Antipesados",
+        "Acesso móvel e dano em área"
+      ],
+      [
+        "Cavaleiro dourado",
+        "Castelos",
+        "280 F + 200 O (referência)",
+        "Carga e combate pesado",
+        "Lanças e besteiros"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "TC ativo, alimento, ouro e scout.",
+        "Planeje posição de marco e casas."
+      ],
+      [
+        "Primeiros minutos",
+        "Aachen para economia ou Meinwerk para pressão.",
+        "Confira resposta necessária antes de comprar tecnologias."
+      ],
+      [
+        "~4:15",
+        "Feudal de referência da rota Aachen.",
+        "Proteja recursos e investigue composição rival."
+      ],
+      [
+        "~5:30–6:00",
+        "Janela de referência da rota alternativa de pressão.",
+        "Não trate os dois planos como simultâneos."
+      ],
+      [
+        "~7:20+",
+        "Castelos de referência da rota rápida Burgrave, se segura.",
+        "Prepare renda e produção; se houver ataque, ajuste."
+      ],
+      [
+        "Após Castelos",
+        "Combine infantaria, besteiros e mobilidade.",
+        "Reponha perdas sem enviar unidades isoladas."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal",
+        "Aachen",
+        "Economia"
+      ],
+      [
+        "Feudal",
+        "Meinwerk",
+        "Tecnologias militares"
+      ],
+      [
+        "Castelos",
+        "Burgrave",
+        "Produção de infantaria"
+      ],
+      [
+        "Castelos",
+        "Regnitz",
+        "Relíquias"
+      ],
+      [
+        "Imperial",
+        "Suábia",
+        "Crescimento"
+      ],
+      [
+        "Imperial",
+        "Elzbach",
+        "Posição defensiva"
+      ]
+    ],
+    "adapt": [
+      [
+        "Meinwerk e quartéis",
+        "Prepare resposta a infantaria pesada; não confie apenas em arqueiros."
+      ],
+      [
+        "Aachen e ouro intenso",
+        "Investigue avanço e prepare Castelos ou pressão segura."
+      ],
+      [
+        "Muitos lanceiros dourados",
+        "Ataque com alcance e evite cargas."
+      ],
+      [
+        "Besteiros dourados",
+        "Proteja blindados e procure acesso à retaguarda."
+      ],
+      [
+        "Força concentrada",
+        "Explore recursos expostos sem abandonar a defesa."
+      ]
+    ],
+    "practice": [
+      "Sem DLC: assista um replay público e registre classes, marco e primeira ameaça.",
+      "Compare custos de cinco dourados e dez convencionais de uma mesma classe usando fichas de referência; não conclua vencedor sem combate.",
+      "Treine recuo e resposta à armadura em civilização disponível, registrando perdas e ociosidade."
+    ],
+    "quiz": [
+      [
+        "Você tem 18 soldados e o inimigo oito dourados. Seus arqueiros causam pouco dano à linha pesada. Qual avaliação?",
+        [
+          "Atacar imediatamente porque 18 é maior que oito.",
+          "Comparar classe, armadura, custo e posição; preservar força e preparar counters.",
+          "Produzir apenas mais arqueiros, independentemente do inimigo."
+        ],
+        1,
+        "O número de unidades ignora custo, armadura e população. Resolva a causa do dano ineficiente."
+      ],
+      [
+        "Você venceu uma pequena luta, mas o rival possui Burgrave e sua própria produção está parada. Qual ação?",
+        [
+          "Perseguir até a base inimiga.",
+          "Restabelecer filas, reunir reforços e atualizar visão antes de avançar.",
+          "Construir torres em qualquer ponto."
+        ],
+        1,
+        "A capacidade de reposição altera a próxima batalha. A vitória anterior não garante superioridade futura."
+      ]
+    ],
+    "refs": [
+      "dragonOfficial",
+      "dragonGuide",
+      "dragonData",
+      "dragonCounter",
+      "patch",
+      "dlcFAQ"
+    ]
+  },
+  "Vikings": {
+    "name": "Vikings",
+    "summary": "Reconheça a produção automática de trabalhadores, as Sagas, as casas longas e a infantaria agressiva. Defenda a primeira janela de pressão e negue objetivos que alimentam os próximos picos.",
+    "essential": [
+      "Aldeões surgem automaticamente sem custo até o limite específico de trabalhadores; Longhouses são essenciais.",
+      "Prepare defesa contra Bondi antes da Feudal e investigue Hirdmen, Berserkers e Bosques Sagrados.",
+      "Arqueiros são úteis contra leves, mas Hirdmen blindados exigem outra resposta. Não deixe a infantaria acessar sua retaguarda."
+    ],
+    "sections": [
+      [
+        "1. Por que a economia Viking muda a abertura",
+        "Ao contrário da maioria das civilizações, os Vikings não precisam pagar alimento para produzir aldeões até a capacidade específica de trabalhadores. As casas longas ampliam essa capacidade, além de permitir anexos econômicos. [vikOfficial] Isso permite direcionar alimento inicial para infantaria mais cedo. Não significa que a economia cresce sem restrições: se esquecer o próximo edifício, a produção pode parar sem o alerta habitual de falta de alimento. Como defensor, não espere automaticamente uma janela pacífica até o adversário atingir Feudal. Investigue madeira, quartel e rotas para sua mineração."
+      ],
+      [
+        "2. O custo que substitui a fila",
+        "O guia comunitário da série 17.0 informa 22 segundos por aldeão e 150 madeira por Longhouse, com dez vagas adicionais de trabalhadores. [vikGuide] Em modelo sem interrupções ou modificadores, dez novos trabalhadores consomem 220 segundos de tempo, ou 3 min 40 s. Isso não significa construir a casa exatamente nesse intervalo: capacidade inicial, construção, perdas e regras específicas mudam a necessidade. Observe o indicador de capacidade antes de ficar travado. O alimento poupado pela produção automática pode financiar soldados; a madeira comprometida com infraestrutura ainda precisa ser coletada. Como adversário, pressão seletiva à madeira pode atrasar a capacidade futura sem precisar destruir o TC."
+      ],
+      [
+        "3. Sagas e combate com retorno",
+        "Sagas são objetivos que liberam benefícios econômicos ou militares. [vikOfficial] Antes de iniciar uma incursão, identifique qual ação contribui para o objetivo escolhido. Não sacrifique força inteira apenas para concluir uma tarefa. Se você está defendendo, uma estrutura econômica exposta pode significar mais do que seu custo de reconstrução: ela também pode contribuir para um bônus do atacante. Proteja depósitos úteis e, se não consegue segurar a posição, realoque coleta e reúna defesa. Não mantenha aldeões expostos para preservar um campo de mineração quando a retirada é a opção mais eficiente. O objetivo é impedir dano cumulativo, não defender todo edifício a qualquer preço."
+      ],
+      [
+        "4. Primeira ameaça: Bondi",
+        "Bondi exercem papel anticavalaria e também podem pressionar recursos cedo. O guia de abertura cita uma incursão de duas unidades perto de 3:00. [vikGuide] Não use esse minuto como certeza. Se detectar quartel ou duas unidades a caminho da mina, proteja os trabalhadores e escolha unidades capazes de enfrentar infantaria leve. Cavaleiros não são resposta automática a Bondi, mesmo se sua civilização favorece montados. Ingleses podem preparar unidades à distância e proteção; Franceses devem evitar cargas contra lanças e mudar de alvo. Se o inimigo recuar, mantenha visão para não ser surpreendido pela melhoria da Feudal."
+      ],
+      [
+        "5. Feudal: a infantaria não é toda igual",
+        "Berserker é infantaria de choque que pode recuperar vida e aumentar dano em condições específicas de vida baixa. Hirdman é blindado, enquanto Bondi exerce função anticavalaria. [vikOfficial] Se você produzir exclusivamente arqueiros para combater Bondi e Berserkers, Hirdmen podem dificultar a troca. Se produzir só cavaleiros para atingir blindados, a proteção de lanças pode impedir acesso. Prepare força combinada: dano à distância contra leves, antipesados quando disponível e proteção contra eventual cavalaria. Na ausência de besteiros na Feudal, escolha defesa, mobilidade ou alternativa exclusiva de sua civilização. Não confunda sobreviver à primeira onda com derrotar toda composição Viking."
+      ],
+      [
+        "6. Völur, relíquias e Bosques Sagrados",
+        "Völur é unidade de suporte que atua nas casas longas ou pode ser consumida para estabelecer Bosque Sagrado sobre relíquia. O bosque recruta Berserkers ao longo do tempo. [vikOfficial] Essa possibilidade altera a disputa tradicional de relíquias: não presuma que o objetivo ficará livre até Castelos. Procure a unidade religiosa, a localização do bosque e a força que o protege. Se puder negar uma construção ou destruir uma fonte de reforços sem perdas desproporcionais, isso reduz o poder futuro. Caso contrário, mantenha visão e escolha outra posição. Um ataque ao bosque que perde toda sua força pode favorecer o Viking mesmo que a estrutura seja danificada."
+      ],
+      [
+        "7. Rotas de marco e transições",
+        "Baugr Fort é associado à pressão de infantaria; Konungr Hall oferece alternativa com defesa e economia. Em Castelos, Gullinn Temple explora objetivos religiosos e Valdemar Castle favorece uma posição defensiva e acesso à rota de cavalaria Jylland conforme o plano. Em Imperial, Rikets Nyckel e Kongens Dør representam opções militares e econômicas distintas. [vikGuide] Ao jogar contra Vikings, reconheça a escolha e investigue a produção real: uma abertura de infantaria pode transitar para montados. Não preserve uma composição que funcionou no minuto sete se o adversário já mudou no minuto quinze."
+      ],
+      [
+        "8. O perigo de prolongar trocas improdutivas",
+        "Infantaria Viking pode curar-se usando fontes alimentares por meio de Living off the Land; confira a unidade elegível e as regras. [vikOfficial] Isso torna importante não oferecer repetidamente pequenas trocas que deixam a força rival capaz de recuperar-se. Não persiga sem visão quando ela se retira para outra fonte de alimento. Use alcance e formação para proteger sua retaguarda, recupere as próprias filas e procure controlar a área que permite reforços. Se a força inimiga está agrupada, cerco antipessoal pode ser útil na era adequada, mas a linha de frente deve impedir acesso dos Berserkers ou montados ao equipamento."
+      ],
+      [
+        "9. Protocolo sem DLC e adaptação para amigos",
+        "Nos primeiros minutos, verifique quartel e recursos expostos; na Feudal, identifique Bondi, Berserkers e Hirdmen; depois investigue bosques e escolha de marco. Contra uma composição predominantemente leve, arqueiros e alcance podem ser úteis. Contra blindados, prepare besteiros ou resposta especializada. Com Malianos, Musofadi e dardos cumprem papéis distintos; com Otomanos, não use janízaros como resposta universal à infantaria. Em equipe, comunique a ameaça precoce ao aliado. Em FFA, não permita que uma série de incursões pequenas consuma sua capacidade de defesa contra outros jogadores. É possível enfrentar Vikings em multiplayer sem adquirir a expansão. [dlcFAQ]"
+      ]
+    ],
+    "units": [
+      [
+        "Bondi",
+        "Trevas / melhorias",
+        "75 F + 25 M (referência comunitária)",
+        "Anticavalaria e pressão precoce",
+        "Arqueiros"
+      ],
+      [
+        "Berserker",
+        "Trevas / melhorias",
+        "75 F + 40 O (referência)",
+        "Choque e acesso à retaguarda",
+        "Alcance e proteção adequada"
+      ],
+      [
+        "Hirdman",
+        "Feudal",
+        "120 F + 30 O (referência)",
+        "Infantaria pesada",
+        "Besteiros e antipesados"
+      ],
+      [
+        "Völur",
+        "Feudal",
+        "Consultar custo atual",
+        "Suporte e Bosques Sagrados",
+        "Exposição e perda do objetivo"
+      ],
+      [
+        "Jylland Knight",
+        "Castelos",
+        "Consultar custo e requisitos",
+        "Cavalaria pesada",
+        "Lanças e besteiros"
+      ],
+      [
+        "Skåne Crossbowman",
+        "Castelos",
+        "Consultar custo atual",
+        "Antipesados à distância",
+        "Cavalaria com acesso e cerco"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "Aldeões automáticos; organize alimento, madeira e scout.",
+        "Confira limite específico de trabalhadores."
+      ],
+      [
+        "Primeiros minutos",
+        "Longhouse e quartel se optar por agressão.",
+        "Não deixe capacidade bloquear crescimento."
+      ],
+      [
+        "~3:00",
+        "Janela de referência para pressão com Bondi.",
+        "Retire-se quando a resposta de alcance chegar."
+      ],
+      [
+        "Feudal",
+        "Baugr Fort ou Konungr Hall conforme objetivo.",
+        "Prepare Hirdmen, Berserkers e proteção."
+      ],
+      [
+        "~7:00",
+        "Janela de referência da pressão de infantaria.",
+        "Bosque e reforços apenas se seguros."
+      ],
+      [
+        "Castelos / Imperial",
+        "Escolha objetivo territorial, cavalaria ou economia.",
+        "Mude composição conforme a ameaça."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal",
+        "Baugr Fort",
+        "Pressão de infantaria"
+      ],
+      [
+        "Feudal",
+        "Konungr Hall",
+        "Defesa e economia"
+      ],
+      [
+        "Castelos",
+        "Gullinn Temple",
+        "Bosques e objetivos"
+      ],
+      [
+        "Castelos",
+        "Valdemar Castle",
+        "Posição e rota montada"
+      ],
+      [
+        "Imperial",
+        "Rikets Nyckel",
+        "Melhorias militares"
+      ],
+      [
+        "Imperial",
+        "Kongens Dør",
+        "Economia e capacidade"
+      ]
+    ],
+    "adapt": [
+      [
+        "Bondi nas Trevas",
+        "Proteja mineração; alcance quando disponível; evite cavalaria contra lanças."
+      ],
+      [
+        "Hirdmen com leves",
+        "Adicione resposta a armadura e proteja a retaguarda."
+      ],
+      [
+        "Bosque exposto",
+        "Avalie negação com visão, escolta e retirada."
+      ],
+      [
+        "Jylland Knights",
+        "Prepare anticavalaria sem abandonar resposta à infantaria."
+      ],
+      [
+        "Infantaria recuperando vida",
+        "Controle rotas e recursos; evite trocas repetitivas sem reposição."
+      ]
+    ],
+    "practice": [
+      "Sem DLC: observe um replay público, identifique Longhouse, primeira tropa, marco e bosque.",
+      "Treine uma defesa inicial contra infantaria leve de civilização disponível, depois contra uma força mista com pesados.",
+      "Se tiver acesso, compare produção automática e limite de trabalhadores em duas aberturas; anote quando o TC para."
+    ],
+    "quiz": [
+      [
+        "Você está de Franceses e dois Bondi aparecem perto do ouro antes da Feudal. Qual resposta?",
+        [
+          "Esperar os cavaleiros e carregar frontalmente contra as lanças.",
+          "Proteger coletores, investigar rota e preparar resposta de alcance ou defesa conforme disponibilidade.",
+          "Mandar toda a economia para atacar a base Viking."
+        ],
+        1,
+        "Bondi são anticavalaria e podem pressionar cedo. A defesa precisa ocorrer antes da carga."
+      ],
+      [
+        "Seu plano de arcos funciona contra Berserkers, mas o inimigo adicionou Hirdmen e está formando um bosque. Qual ajuste?",
+        [
+          "Produzir somente arcos até o final.",
+          "Avaliar a linha blindada, preparar antipesados e investigar se é seguro negar o bosque.",
+          "Atacar o bosque com toda a força, independentemente da escolta."
+        ],
+        1,
+        "A composição e a produção futura mudaram. Adapte counters e avalie o objetivo sem sacrificar toda a força."
+      ]
+    ],
+    "refs": [
+      "vikOfficial",
+      "vikGuide",
+      "vikData",
+      "patch",
+      "dlcFAQ"
+    ]
+  }
+});

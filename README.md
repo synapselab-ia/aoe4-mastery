@@ -105,3 +105,10 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Os 54 demais planos permanecem preliminares. A matriz e o seletor distinguem os níveis editoriais e preservam anotações/checklists anteriores.
 - Estatísticas históricas de ranqueadas 1v1: identificação da versão declarada pela página consultada; não extrapolar para o patch atual ou prever vitória individual. Para Vikings, a página consultada não apresentou amostra equivalente. Notas oficiais 17.0 utilizadas para alterações de mecânicas.
 - Verificações: sintaxe JavaScript, correspondência dos seis pares com a matriz 10×6, tabelas, questões, referências e chaves de progresso. Não houve teste de navegador, partidas, validação de builds ou revisão de replays específicos. Roteiros condicionais e exercícios transferíveis não equivalem a validação competitiva.
+
+## v0.6.8: seis confrontos franceses aprofundados
+
+- Franceses contra Abássidas, Macedônicos, Mongóis, Horda Dourada, Ordem do Dragão e Vikings: 3.831 palavras adicionais de fundamentação, nove referências adicionais, seis questões e 18 atividades.
+- Total: 12/60 confrontos aprofundados, 7.701 palavras nos blocos teóricos, 27 referências catalogadas. Os demais 48 continuam preliminares.
+- Estatísticas históricas identificadas conforme versão declarada pela fonte; as amostras não constituem comparação controlada entre versões ou jogadores. Vikings sem amostra equivalente. Consulta documental em 30/11/2026.
+- Rótulos de abertura e estatísticas agora acompanham a civilização selecionada. Validação de sintaxe, cobertura da matriz, tabelas, questões, referências internas e preservação das chaves de progresso realizada. Não houve execução no navegador, teste no jogo, nem análise de replays específicos.

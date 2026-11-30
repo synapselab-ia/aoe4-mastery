@@ -856,3 +856,816 @@ const matchupDeepGuides={
     }
   }
 };
+
+/* Revisão 02: Franceses × seis adversários; 30/11/2026. */
+Object.assign(matchupDeepSources,{
+  "freOfficial": [
+    "World's Edge: Franceses",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/french/"
+  ],
+  "freData": [
+    "Layla Coach: dados franceses e aberturas",
+    "https://www.laylacoach.com/civs/french"
+  ],
+  "freKnight": [
+    "AoE4 World: índice do Cavaleiro Real",
+    "https://www.aoe4world.com/explorer/civs/french/units/royal-knight"
+  ],
+  "freAbb": [
+    "Layla Coach: Franceses × Abássidas",
+    "https://www.laylacoach.com/counters/french-vs-abbasid-dynasty"
+  ],
+  "freMac": [
+    "Layla Coach: Franceses × Macedônicos",
+    "https://www.laylacoach.com/counters/french-vs-macedonian-dynasty"
+  ],
+  "freMon": [
+    "Layla Coach: Franceses × Mongóis",
+    "https://www.laylacoach.com/counters/french-vs-mongols?lang=pt"
+  ],
+  "freHorde": [
+    "Layla Coach: Franceses × Horda Dourada",
+    "https://www.laylacoach.com/counters/french-vs-golden-horde"
+  ],
+  "freDragon": [
+    "Layla Coach: Franceses × Ordem do Dragão",
+    "https://www.laylacoach.com/counters/french-vs-order-of-the-dragon"
+  ],
+  "freVik": [
+    "Layla Coach: Franceses × Vikings",
+    "https://www.laylacoach.com/counters/french-vs-vikings"
+  ]
+});
+Object.assign(matchupDeepGuides,{
+  "Franceses": {
+    "Dinastia Abássida": {
+      "summary": "Use a cavalaria precoce para obrigar o rival a defender a expansão; preserve o investimento montado e converta para infantaria e Arbalétriers quando os camelos tornarem a composição ineficiente.",
+      "stat": [
+        48.1,
+        10204,
+        "16.2.10884; amostra histórica, não necessariamente limitada ao patch",
+        "freAbb"
+      ],
+      "essential": [
+        "Escola de Cavalaria; investigue ala, pedra e lugar do segundo TC antes de sair.",
+        "Cavaleiros contra coleta exposta, arqueiros contra lanças; não ataque o TC guarnecido.",
+        "Se camelos e Ghulams se tornam a força dominante, preserve cavalaria para incursões e prepare infantaria e Arbalétriers."
+      ],
+      "sections": [
+        [
+          "1. A economia que sua primeira incursão deve atrasar",
+          "O Abássida avança pela Casa da Sabedoria e pode manter trabalhadores coletando durante a pesquisa. A reforma das alas e da Idade de Ouro exige cuidado com builds antigas. [abbPatch] Sua vantagem francesa é a capacidade de usar montados pesados na Feudal para ameaçar uma posição antes de o crescimento rival retornar. O objetivo é provocar um gasto em defesa, atrasar construção ou negar coleta, não necessariamente destruir o segundo TC. Se o rival usa uma abertura militar de um TC, inverta o raciocínio: você precisa preservar sua própria economia, não forçar o ataque contra uma força pronta."
+        ],
+        [
+          "2. Uma abertura que reserva espaço para arqueiros",
+          "A Escola de Cavalaria oferece produção montada e a referência comunitária de abertura agressiva aponta Feudal em 3:40. [freData] Para o primeiro treino, mantenha aldeões ativos, garanta alimento e ouro para o marco e reserve madeira para uma arquearia. Observe se há pedra exposta e onde o adversário pretende construir. O primeiro cavaleiro deve confirmar o alvo, não seguir uma ordem de ataque longa até o centro da base. Se encontra lanceiros guardando pedra, conserve o cavaleiro, observe outra fonte e prepare arqueiros. Um estábulo rival junto de uma ala militar exige lanças próprias quando houver ameaça à sua economia."
+        ],
+        [
+          "3. O orçamento de uma força pequena",
+          "Usando os custos-base de referência, dois Cavaleiros Reais de 140 alimento e 100 ouro e quatro arqueiros de 30 alimento e 50 madeira somam 400 alimento, 200 ouro e 200 madeira. Isso exclui edifícios, casas, melhorias e descontos. Se a coleta hipotética de seis mineradores for 40 ouro/min por pessoa, retirar todos por 30 segundos nega 120 ouro potencial. Perder os dois cavaleiros para provocar apenas essa pausa custa 480 recursos nominais. Os tipos de recursos não são intercambiáveis; o cálculo serve para decidir quando retirar o grupo e preservar sua capacidade de atacar novamente. [freKnight] [freData]"
+        ],
+        [
+          "4. A expansão: construção ou economia depois dela",
+          "A referência histórica sugere observar a janela entre os minutos cinco e seis para a construção de um TC adicional. [freAbb] Se trabalhadores constroem fora da proteção e sua saída está livre, ameace-os e faça os arqueiros afastarem lanças isoladas. Se a defesa rival é maior, recue. Quando o TC termina, procure frutas e madeira externas, não permaneça sob fogo tentando destruí-lo. Sua cavalaria pode circular pela periferia, forçando deslocamento da proteção. Se o rival tem duas fontes protegidas e tropas suficientes, faça uma escolha entre expansão própria, avanço seguro e pressão localizada. Não invista arietes sem força que consiga protegê-los."
+        ],
+        [
+          "5. Camelos: por que o plano de cavalaria pura acaba",
+          "O camelo arqueiro pode atacar em movimento, enquanto o cavaleiro de camelo é uma resposta especializada contra montados. Identifique qual unidade está presente. Arqueiros franceses podem ameaçar camelos à distância quando há proteção; lanceiros impedem acesso de unidades montadas, e Arbalétriers lidam com armadura conforme a classe e a era. Se aparecem Ghulams, o dano convencional de arqueiros pode ser insuficiente. Não produza mais cavaleiros só porque a Escola está pronta: considere uma frente de homens de armas ou lanceiros adequados, retaguarda de Arbalétriers e alguns cavaleiros preservados para ameaçar recursos. [freAbb]"
+        ],
+        [
+          "6. Escolha de Castelos e transição econômica",
+          "O Royal Institute oferece acesso a tecnologias francesas; Guild Hall é investimento em renda futura. [freData] Escolha o primeiro se tem uma melhoria específica que pode usar, não porque pretende comprar todas. Se já investiu muito em arqueiros e o rival muda para blindados, priorize a melhoria e produção que respondem à nova força. Enquanto economiza para a era, não envie todos os cavaleiros para um ataque que deixa sua base vulnerável. Mantenha alimento alternativo e ouro protegido, dispute relíquias com escolta e não esqueça madeira para a produção à distância. Uma expansão francesa pode ser útil se o inimigo se comprometeu com defesa passiva."
+        ],
+        [
+          "7. Encerrar sem alimentar a Idade de Ouro",
+          "Ataque posições que realmente abrem uma fonte de renda ou reduzem a produção rival. A rede de edifícios abássida pode perder benefícios quando estruturas relevantes são destruídas, mas não selecione automaticamente a Casa da Sabedoria ou a construção mais próxima. Em Castelos e Imperial, use cerco protegido, frente adequada e Arbalétriers. Se a defesa é muito forte, controle recursos externos e rotas comerciais. Em equipe, coordene com o aliado de alcance para remover lanças antes da carga. Em FFA, não gaste toda a cavalaria tentando romper uma economia fortificada enquanto um terceiro cresce."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Ala, pedra e estábulo",
+          "Investigar expansão ou pressão militar."
+        ],
+        [
+          "4–6 min",
+          "Construtores e lanças",
+          "Escolher incursão segura ou defender."
+        ],
+        [
+          "7–12 min",
+          "Camelos, Ghulams, fontes externas",
+          "Alterar composição e avaliar Castelos."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4",
+          "Escola, alimento e ouro; reserva de madeira",
+          "Scout e TC ativos."
+        ],
+        [
+          "4–6",
+          "Primeiro cavaleiro; arquearia se lanças",
+          "Evitar carga frontal."
+        ],
+        [
+          "6–10+",
+          "Incursões seletivas ou transição",
+          "Conferir reposição e defesa própria."
+        ]
+      ],
+      "responses": [
+        [
+          "Construtores expostos",
+          "Cavaleiro com apoio de arqueiros",
+          "Retirada antes de reforços."
+        ],
+        [
+          "Lanças em todos os recursos",
+          "Arqueiros; mudar alvo",
+          "Não carregar contra lanças."
+        ],
+        [
+          "Camelo arqueiro",
+          "Alcance e proteção",
+          "Não perseguir indefinidamente."
+        ],
+        [
+          "Cavaleiro de camelo",
+          "Lanças e Arbalétriers conforme era",
+          "Reduzir cavalaria pesada."
+        ],
+        [
+          "Ghulams",
+          "Antipesados",
+          "Não depender de arcos comuns."
+        ],
+        [
+          "TC protegido",
+          "Controle territorial e cerco escoltado",
+          "Não mergulhar sob defesa."
+        ]
+      ],
+      "exercise": [
+        "Jogue três aberturas: primeira incursão na pedra, mudança de alvo e defesa contra pressão militar; registre o motivo real da escolha.",
+        "Calcule o custo nominal de suas perdas e compare a ociosidade provocada, sem tratá-la como único valor do ataque.",
+        "Revise uma transição para Arbalétriers, verificando se a cavalaria ficou útil sem comprometer a defesa."
+      ],
+      "quiz": [
+        "Seu primeiro cavaleiro vê pedra abássida protegida por três lanceiros. Você tem madeira para arquearia. Qual plano?",
+        [
+          "Carregar para tentar eliminar um mineiro a qualquer custo.",
+          "Preservar o cavaleiro, explorar outro recurso e produzir apoio à distância.",
+          "Cancelar aldeões e fazer apenas cavaleiros."
+        ],
+        1,
+        "A janela de pressão não exige sacrificar a unidade mais cara. Apoio e mobilidade preservam opções."
+      ],
+      "refs": [
+        "freOfficial",
+        "freData",
+        "freKnight",
+        "freAbb",
+        "abbPatch",
+        "patch"
+      ]
+    },
+    "Dinastia Macedônica": {
+      "summary": "Use cavalaria para ameaçar economia e negar espaço, sem competir frontalmente com reforços contínuos. Prepare lanças, frente adequada e Arbalétriers conforme a rota adversária.",
+      "stat": [
+        49.7,
+        17805,
+        "16.2.10884; amostra histórica, não necessariamente limitada ao patch",
+        "freMac"
+      ],
+      "essential": [
+        "Hipódromo: proteger coleta contra campeões; Fortalezas: identificar Guarda Varangiana.",
+        "Cavaleiros ameaçam recursos, não precisam lutar contra toda a infantaria pesada.",
+        "Se a defesa sustenta, avance para Arbalétriers; dois TCs são alternativa, não abertura obrigatória."
+      ],
+      "sections": [
+        [
+          "1. O duelo entre iniciativa e reposição",
+          "Franceses conseguem enviar cavalaria pesada cedo; Macedônicos têm meios próprios de produzir reforços e tecnologias financiadas por prata. [mac] Se o seu grupo móvel consegue evitar a força adversária, escolha uma fonte externa que financia sua produção. Se entrar em combates repetidos, pode perder a vantagem de escolher quando lutar. O cenário muda quando os campeões montados aparecem: agora o rival também pode ameaçar sua base. Sua primeira saída deve ser acompanhada de informação recente sobre a posição dele e de proteção local."
+        ],
+        [
+          "2. Reconheça dois planos distintos",
+          "Hipódromo sugere campeões e mobilidade; várias Fortalezas Varangianas indicam risco de infantaria blindada. Vinícola pode sinalizar investimento econômico. Por volta da Feudal, volte a observar o marco e a produção. Se o adversário abre três Fortalezas, não suponha que seus cavaleiros conseguem eliminar a Guarda sem perdas; escolha coleta exposta e prepare defesa. Se aparecem montados, construa quartel e organize lanças nas entradas. A abertura francesa pode atrasar alguns cavaleiros para financiar proteção e ainda preservar sua capacidade de incursão."
+        ],
+        [
+          "3. Timings antigos não são um cronômetro",
+          "A fonte histórica menciona pressão de infantaria perto de seis minutos, reforços montados perto de dez e Castelos por volta de doze em determinados planos. [freMac] As notas 17.0 alteraram os ciclos dos campeões e reduziram a velocidade de produção do Corno de Ouro. [patch] Portanto, não conclua que uma onda chegará exatamente nesses instantes. Use os minutos como pontos de nova observação. Se o rival escolhe uma rota econômica, aproveite a ausência confirmada de tropas para pressionar, mas mantenha retirada quando a produção mudar."
+        ],
+        [
+          "4. Enfrentar a Guarda sem perder os cavaleiros",
+          "Seu cavaleiro pesado pode ameaçar unidades isoladas, mas o combate com infantaria depende de armadura, upgrades e escolta. Antes de carregar, procure lanceiros e avalie se o dano recebido durante o contato impedirá a retirada. Se a Guarda ameaça a própria base, mantenha uma força de contenção e prepare Castelos quando a defesa sustenta. Não use arqueiros comuns como resposta exclusiva à armadura. Faça arqueiros para eliminar infantaria leve que protege o alvo e conserve montados para outra rota. Quando disponíveis, Arbalétriers são a ferramenta central contra pesados; precisam de linha de frente."
+        ],
+        [
+          "5. Hipódromo e defesa local",
+          "Contra campeões montados, não aceite um duelo de cavaleiros apenas para provar que sua unidade é superior. Um quartel com lanças custa madeira e desloca recursos da arquearia, mas pode proteger o ouro que sustenta os próximos cavaleiros. Exemplo: dois cavaleiros de custo-base 240 representam 480 recursos nominais; seis lanceiros genéricos de 80 representam os mesmos 480, com composição e mobilidade totalmente distintas. Não é uma relação de vitória. Serve para escolher uma defesa de custo adequado ao objetivo, em vez de treinar apenas a unidade mais cara."
+        ],
+        [
+          "6. Crescer ou chegar à terceira era",
+          "A referência sugere considerar dois TCs para absorver pressão e crescer. [freMac] Antes de gastar em expansão, verifique se existe proteção para construção e para duas filas de aldeões. Quando a Guarda domina a Feudal, uma transição segura para Arbalétriers pode ser mais urgente. Royal Institute facilita acesso a tecnologias próprias, mas não substitui a produção de unidades; Guild Hall demanda horizonte para retorno. Escolha pelo problema observado. Se seu cavaleiro está mantendo a força adversária longe e a construção pode ser protegida, o segundo TC é uma opção razoável, não um requisito."
+        ],
+        [
+          "7. Evite lutar na posição que o Corno de Ouro sustenta",
+          "A Torre do Corno de Ouro é ao mesmo tempo um ponto de defesa e uma fonte de produção. Não envie cavaleiros para atacar sua base quando o objetivo está coberto. Explore veados, ouro e relíquias do outro lado. Se aparecem Riddari e besteiros, combine lanças com Arbalétriers protegidos; cavalaria móvel só deve acessar a retaguarda quando a rota não estiver bloqueada. Em Imperial, escolha cerco para remover a posição que impede controle da renda. Proteja seu equipamento e mantenha os cavaleiros sobreviventes como ameaça móvel em vez de perdê-los em uma luta já resolvida."
+        ]
+      ],
+      "scout": [
+        [
+          "2–5 min",
+          "Hipódromo, Vinícola e Fortalezas",
+          "Identificar ameaça dominante."
+        ],
+        [
+          "5–8 min",
+          "Guarda, montados e escolta",
+          "Preparar defesa e antipesados."
+        ],
+        [
+          "8–13 min",
+          "Reforços e marco de Castelos",
+          "Renovar visão, proteger recursos."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4",
+          "Escola e scout; madeira para quartel",
+          "Não comprometer toda reserva em cavaleiros."
+        ],
+        [
+          "4–7",
+          "Incursão seletiva, lanças na base",
+          "Não enfrentar Guarda protegida."
+        ],
+        [
+          "7–12+",
+          "Castelos ou expansão defendida",
+          "Escolher pela pressão real."
+        ]
+      ],
+      "responses": [
+        [
+          "Campeões montados",
+          "Lanças e cavaleiros preservados",
+          "Não duelar sem apoio."
+        ],
+        [
+          "Guarda Varangiana",
+          "Arbalétriers e frente",
+          "Evitar arcos como único dano."
+        ],
+        [
+          "Lanceiros varangianos",
+          "Arqueiros",
+          "Evitar carga."
+        ],
+        [
+          "Riddari + besteiros",
+          "Lanças e antipesados com acesso à retaguarda",
+          "Não produzir só lanças."
+        ],
+        [
+          "Corno de Ouro",
+          "Contornar e preparar cerco",
+          "Não enfrentar posição forte sem objetivo."
+        ]
+      ],
+      "exercise": [
+        "Observe replays das rotas Hipódromo e Fortalezas; registre a diferença de ameaça inicial.",
+        "Faça três incursões contra uma força de infantaria preservando o cavaleiro, e registre a retirada.",
+        "Treine duas respostas a pressão: expansão adiada e Castelos protegido; compare ociosidade e primeira força antipesados."
+      ],
+      "quiz": [
+        "Você vê várias Fortalezas e Guardas, mas o primeiro cavaleiro chega a uma caça externa desprotegida. Qual ação?",
+        [
+          "Carregar a Guarda para provar superioridade.",
+          "Ameaçar coleta se a retirada for segura, preparar defesa e transição contra armadura.",
+          "Investir em mais cavaleiros sem observar a escolta."
+        ],
+        1,
+        "Mobilidade pode negar renda sem aceitar a luta escolhida pelo adversário."
+      ],
+      "refs": [
+        "freOfficial",
+        "freData",
+        "freKnight",
+        "freMac",
+        "mac",
+        "patch"
+      ]
+    },
+    "Mongóis": {
+      "summary": "Proteja ouro e comida antes de Feudal, sobreviva à possível torre nas Trevas e use mobilidade francesa para contestar comércio sem perseguir Keshiks ou Mangudai inutilmente.",
+      "stat": [
+        47.6,
+        15749,
+        "17.0.x, página consultada em 30/11/2026; período da amostra não especificado",
+        "freMon"
+      ],
+      "essential": [
+        "Procure Ovoo, quartel e construtor avançado; planeje ouro alternativo.",
+        "Quartel e lanças antes de Escola se houver ameaça real.",
+        "Depois da defesa, cavaleiros ameaçam Ovoo, comércio e expansão; arqueiros apoiam contra lanças e Mangudai."
+      ],
+      "sections": [
+        [
+          "1. O ponto fraco da abertura francesa",
+          "O Cavaleiro Real depende de alimento e ouro; uma torre que nega mineração antes de Feudal pode atrasar tanto o marco quanto a primeira unidade. Mongóis têm mobilidade e produção em pares associada ao Ovoo. [mon] Não defenda seu cronograma como se fosse uma condição de vitória. Defenda os trabalhadores e a fonte de renda. A Escola continua sendo um marco útil se a economia consegue financiá-la; se você precisa de lanças antes, a alteração é justificável."
+        ],
+        [
+          "2. Scouting antes do marco",
+          "A fonte de confronto aponta agressão precoce entre os minutos dois e quatro. [freMon] Busque o Ovoo e observe se o rival tem quartel próximo e aldeão saindo da base. Não entre no TC para conseguir uma visão mais detalhada. Marque outra mina e uma rota de retirada dos trabalhadores. Se não confirmou ameaça, mantenha a abertura convencional, mas volte a investigar. Se viu construtor com escolta, prepare quartel e tropas conforme o tempo de chegada. Não espere o primeiro cavaleiro para responder a uma torre que já está sendo construída."
+        ],
+        [
+          "3. Torre em construção: duas respostas viáveis",
+          "Se o construtor está isolado e sua força consegue impedir a obra sem expor os aldeões, pressione a fundação. Caso contrário, transfira os mineiros para fonte segura, mantenha alimento e prepare proteção. Um posto defensivo pode ajudar se cobre a coleta, mas também consome madeira que pode faltar para quartel. Depois de estabilizar, decida se a torre precisa ser destruída ou se perdeu utilidade porque sua coleta mudou. Uma posição bloqueada não justifica perder toda a força para retomá-la. Registre o atraso do marco como consequência aceitável se preservou economia."
+        ],
+        [
+          "4. Feudal: cavaleiros contra uma força móvel",
+          "Keshiks são cavalaria pesada com recuperação de vida ao atacar; Mangudai disparam em movimento. [mon] Use lanceiros para impedir acesso de Keshiks à mineração e arqueiros para ameaçar Mangudai quando estão ao alcance. Um Cavaleiro Real pode aproveitar um alvo isolado, mas perseguir uma unidade veloz através de território desconhecido abre sua base. Escolha uma rota de incursão com retorno claro. Ao observar lanças mongóis perto de um Ovoo, pare a carga e traga apoio. Não confunda a capacidade de vencer uma troca isolada com uma vitória de composição no mapa."
+        ],
+        [
+          "5. Aproveitar a vantagem depois do ataque",
+          "Ovoo, segundo TC e rota comercial são alvos com valor estratégico. [freMon] Priorize trabalhadores que sustentam coleta externa ou comerciantes vulneráveis, sem deixar o próprio ouro desprotegido. Exemplo: um cavaleiro de 240 recursos-base pode ameaçar um grupo de seis coletores por 30 segundos; a 40 recursos/min cada, o potencial de renda negada é 120. Se o cavaleiro sai vivo, pode repetir a ação. Se perde a unidade para lanças e torre, o investimento pode superar o benefício. Nem todo ataque precisa causar abates, mas precisa preservar uma possibilidade útil de retorno."
+        ],
+        [
+          "6. Prepare a terceira era pela informação",
+          "A referência identifica o Kurultai como sinal de pressão de Castelos; Redoubt oferece outra direção econômica. [freMon] Não lute deliberadamente perto de uma posição de suporte inimiga se pode atacar outra região. Use Arbalétriers contra unidades pesadas e lanças para cobrir retaguarda e cerco. Se o rival tem muitos Mangudai, procure alcance e acesso seguro, não mande só cavaleiros perseguir. Royal Institute é opção se tecnologias relevantes ajudam a composição; Guild Hall pode financiar uma fase mais longa se a defesa permite. Não compre melhorias de cavalaria que só beneficiam unidades já inadequadas à força rival."
+        ],
+        [
+          "7. Comércio e encerramento",
+          "Uma rota comercial protegida por postos e tropas exige mais do que um cavaleiro. Localize o trajeto, escolha onde pode entrar e sair, e use arqueiros contra proteção leve. Quando o comércio está fortificado, controle minas e alimento do outro lado e prepare cerco escoltado. Se o mongol empacota estrutura para fugir, avalie se perseguir vale mais do que ocupar o território deixado. Em equipe, informe a torre avançada e a localização do mercado ao aliado. Se o rival investe em defesa enquanto você cresce, preserve renda e escolha um objetivo de vitória em vez de atacar cada torre do mapa."
+        ]
+      ],
+      "scout": [
+        [
+          "1–3 min",
+          "Ovoo, quartel, construtor",
+          "Preparar ouro alternativo."
+        ],
+        [
+          "4–8 min",
+          "Keshik ou Mangudai, escolta",
+          "Distribuir lanças e alcance."
+        ],
+        [
+          "8–12 min",
+          "TC, comércio, Kurultai/Redoubt",
+          "Mudar alvo ou avançar seguro."
+        ]
+      ],
+      "opening": [
+        [
+          "0–3",
+          "Scout e renda do marco; quartel se ameaça",
+          "Não ignorar torre por timing."
+        ],
+        [
+          "3–5",
+          "Escola quando segura; proteção do ouro",
+          "Retomar coleta."
+        ],
+        [
+          "5–10+",
+          "Cavaleiros + arqueiros/lanças conforme scout",
+          "Incursões curtas, Castelos se útil."
+        ]
+      ],
+      "responses": [
+        [
+          "Torre precoce",
+          "Negar construtor se seguro ou realocar",
+          "Preservar aldeões."
+        ],
+        [
+          "Keshik",
+          "Lanças, Arbalétriers em Castelos",
+          "Evitar duelo repetido."
+        ],
+        [
+          "Mangudai",
+          "Arqueiros e visão local",
+          "Não perseguir sem saída."
+        ],
+        [
+          "Lanças no Ovoo",
+          "Arqueiros de apoio",
+          "Não carregar frontalmente."
+        ],
+        [
+          "Comércio",
+          "Incursão seletiva ou cerco",
+          "Manter defesa própria."
+        ]
+      ],
+      "exercise": [
+        "Repita a abertura com quartel antecipado em treino contra agressão, anotando diferença de tempo e perdas.",
+        "Defenda duas rotas com lanças e use um cavaleiro apenas após estabilizar a economia.",
+        "Observe um replay de Mongóis e indique dois possíveis alvos com retirada, sem presumir que estavam acessíveis na visão original."
+      ],
+      "quiz": [
+        "Você detectou torre no ouro antes de Feudal e não consegue interromper a construção. Qual prioridade?",
+        [
+          "Esperar a Escola e a primeira cavalaria sem mover os mineiros.",
+          "Realocar ouro, proteger coleta e ajustar avanço.",
+          "Atacar a base mongol com todos os aldeões."
+        ],
+        1,
+        "O avanço depende de renda segura; preservar trabalhadores abre a possibilidade de recuperar a iniciativa."
+      ],
+      "refs": [
+        "freOfficial",
+        "freData",
+        "freKnight",
+        "freMon",
+        "mon",
+        "patch"
+      ]
+    },
+    "Horda Dourada": {
+      "summary": "Neutralize a primeira força montada com lanças, conserve Cavaleiros Reais para objetivos acessíveis e negue pedra ou comércio quando a escolta permite.",
+      "stat": [
+        48.4,
+        12990,
+        "17.0.x, página consultada em 30/11/2026; período da amostra não especificado",
+        "freHorde"
+      ],
+      "essential": [
+        "Investigue Ovoo e estábulo; pressione nas Trevas apenas se tiver visão, execução e retirada.",
+        "Khan com Torguuds exige escolha de alvo pela proteção, não foco automático.",
+        "Arbalétriers e lanças em Castelos contra montados pesados; apoio contra Kipchaks e cerco contra postos."
+      ],
+      "sections": [
+        [
+          "1. Não transformar a partida num duelo de cavalaria",
+          "A força da Horda combina unidades montadas, guarda-costas do líder e posições fortificadas. [horde] A cavalaria francesa oferece mobilidade comparável para ameaçar recursos, mas não responde sozinha a toda a combinação. Seu primeiro objetivo é defender a economia suficiente para produzir uma força com duas funções. Se você envia os primeiros cavaleiros e deixa ouro sem lanças, uma contra-incursão pode cancelar a reposição. A saída deve depender de proteção, visão e retirada, não apenas do tempo de Feudal."
+        ],
+        [
+          "2. Oportunidade nas Trevas e alternativa mais simples",
+          "O guia de confronto sugere pressão precoce sobre Ovoo e ouro com lanceiros. [freHorde] Isso exige produção antes da abertura convencional e atenção adicional. Para um jogador aprendendo, a rota principal deste manual é Escola com quartel conforme scout; só teste a agressão nas Trevas separadamente quando dominar TC e grupos. Caso faça a pressão inicial, não atravesse uma posição defendida para atingir um Ovoo. Retire a força quando surgir resposta; o investimento precisa gerar atraso econômico sem entregar seu próprio avanço."
+        ],
+        [
+          "3. Identificar Khan, Torguuds e a escolta",
+          "O Khan pode ser protegido por Torguuds que redirecionam dano, conforme a mecânica oficial. [horde] O guia de matchup propõe foco no líder, mas a presença dos guarda-costas impede tratá-lo como alvo automático. Antes de ordenar a carga, examine a escolta e onde estão suas lanças. Use o Cavaleiro Real para ameaçar unidades desprotegidas e a economia; proteja arqueiros com lanças quando houver montados. Se a Horda reúne força superior, recue para uma posição onde possa impedir acesso aos trabalhadores. Não precisa eliminar o líder para defender bem."
+        ],
+        [
+          "4. Como usar a pedra adversária como objetivo",
+          "Ovoos sustentam parte da produção especial. Destruir uma fonte acessível pode atrasar reposição, mas uma posição protegida por lanças ou postos não justifica sacrificar cavaleiros. [freHorde] Faça nova passagem quando a primeira força rival estiver em outra região. Se há apenas uma abertura momentânea, ameace coleta e retire; se tem apoio de arqueiros e superioridade local, considere uma ação sobre infraestrutura. A proteção dos postos depende de posição e éditos, portanto procure recursos fora dela. Não use a mesma regra para cada Ovoo em qualquer mapa."
+        ],
+        [
+          "5. O custo de lutar sem proteção",
+          "Dois Cavaleiros Reais representam 280 alimento e 200 ouro antes de descontos. Quatro lanceiros genéricos representam 240 alimento e 80 madeira. O segundo grupo não substitui cavalaria de incursão, mas pode guardar uma mina enquanto os cavaleiros ameaçam outro lado. Se não possui renda para ambos, priorize defesa diante da ameaça confirmada e só amplie a força móvel quando seguro. Quando a Horda adiciona apoio leve à distância, lanças sozinhas podem falhar; acrescente resposta de alcance ou mobilidade sem retirar toda anticavalaria."
+        ],
+        [
+          "6. Castelos e a próxima onda",
+          "O guia histórico destaca a passagem para Castelos e produção em grupos em torno de 13–18 minutos. [freHorde] Não presuma que essa janela vale para todas as builds da série 17.0. Observe a Tenda, postos e saída de unidades. Prepare Arbalétriers para blindados e lanças para impedir que montados alcancem a retaguarda. Royal Institute pode apoiar tecnologias próprias quando úteis; o marco econômico é alternativa se a defesa já sustenta o retorno. Contra uma Horda de dois TCs, não tente compensar a expansão com uma carga frontal em postos: dispute renda externa e escolha a composição antes de aumentar o cerco."
+        ],
+        [
+          "7. Desmontar a rede territorial",
+          "Se a Horda possui posições fortificadas, selecione aquela cuja queda abre uma mina, rota comercial ou passagem. O cerco precisa de escolta, visão e reforços. Se os Kipchaks ameaçam a retaguarda, use alcance ou cavaleiros somente quando o caminho estiver livre de lanças. Em Imperial, College of Artillery pode apoiar o plano estrutural; Red Palace é alternativa de consolidação defensiva. Preserve coleta e produção enquanto ataca. Em FFA, não gaste todos os recursos contra um posto fortificado quando um objetivo de vitória está sendo disputado por outro jogador."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Ovoo, estábulo, expansão",
+          "Defesa local ou pressão segura."
+        ],
+        [
+          "4–8 min",
+          "Khan, Torguuds e montados",
+          "Lanças e seleção de alvo."
+        ],
+        [
+          "8–15 min",
+          "Tenda, postos, composição e lotes",
+          "Preparar Arbalétriers e escolta."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4",
+          "Escola; quartel conforme ameaça",
+          "Spear rush é variante de treino separada."
+        ],
+        [
+          "4–7",
+          "Lanças defendem; cavaleiros ameaçam alvos acessíveis",
+          "Não deixar ouro exposto."
+        ],
+        [
+          "7–12+",
+          "Castelos quando defesa sustenta",
+          "Responder a blindados e novas ondas."
+        ]
+      ],
+      "responses": [
+        [
+          "Khan com Torguuds",
+          "Lanças e alvos vulneráveis",
+          "Não focar automaticamente o líder."
+        ],
+        [
+          "Keshiks e montados pesados",
+          "Lanças + Arbalétriers",
+          "Não duelar sem apoio."
+        ],
+        [
+          "Ovoo exposto",
+          "Incursão com saída",
+          "Abortar se escolta chega."
+        ],
+        [
+          "Kipchak",
+          "Alcance e mobilidade adequada",
+          "Manter anticavalaria."
+        ],
+        [
+          "Posto fortificado",
+          "Cerco protegido ou desvio",
+          "Não sacrificar cavaleiros."
+        ]
+      ],
+      "exercise": [
+        "Compare em replay uma Horda agressiva e outra econômica; registre o primeiro Ovoo e a força efetiva.",
+        "Treine manter quatro lanças como reserva enquanto cavaleiros ameaçam outro recurso.",
+        "Faça uma composição de Castelos com lanças e Arbalétriers e teste proteção de cerco contra cavalaria em uma partida acessível."
+      ],
+      "quiz": [
+        "Seu cavaleiro vê um Ovoo desprotegido, mas o Khan e guarda-costas aparecem perto do seu ouro. Qual decisão?",
+        [
+          "Enviar tudo ao Ovoo e ignorar a mineração.",
+          "Proteger sua renda com lanças e avaliar se a incursão ainda pode ser feita com retirada.",
+          "Focar o Khan com todos os cavaleiros sem verificar a escolta."
+        ],
+        1,
+        "O ataque só é vantajoso se não destruir a capacidade de repor a força. O líder pode estar protegido."
+      ],
+      "refs": [
+        "freOfficial",
+        "freData",
+        "freKnight",
+        "freHorde",
+        "horde",
+        "patch"
+      ]
+    },
+    "Ordem do Dragão": {
+      "summary": "Evite batalhas frontais contra unidades douradas de elite, use mobilidade para ameaçar coleta e faça Arbalétriers protegidos assim que uma transição segura permitir.",
+      "stat": [
+        46.6,
+        22329,
+        "17.0, dados atualizados em 06/11/2026; período da amostra não especificado",
+        "freDragon"
+      ],
+      "essential": [
+        "Meinwerk indica risco de pressão; Aachen com mineração intensa pode sinalizar Castelos rápido.",
+        "Cavaleiros ameaçam trabalhadores e unidades isoladas, não toda a linha dourada.",
+        "Arbalétriers contra pesados, lanças contra montados e cerco de área apenas com proteção."
+      ],
+      "sections": [
+        [
+          "1. Medir a força antes da carga",
+          "A Ordem do Dragão possui unidades de elite que custam e ocupam mais população que as convencionais. [dragon] Uma força pequena pode conter investimento muito elevado. Seu Cavaleiro Real também é caro; a troca deve atender um objetivo específico. Compare armadura, classe, proteção e capacidade de retirada. Se vê oito soldados dourados, não conclua que dois cavaleiros e vários arqueiros vencem só porque sua contagem é maior. A vantagem francesa consiste em escolher o ponto de contato, não em lutar contra toda a força adversária de uma vez."
+        ],
+        [
+          "2. Identificar Meinwerk e Aachen",
+          "A referência distingue pressão de homens de armas dourados por volta de cinco a seis minutos e uma rota rápida de Burgrave perto de 7:20. [freDragon] São hipóteses de abertura, não eventos garantidos. Investigue o marco, quartéis e distribuição de ouro. Se vê força militar chegando, reserve alimento e madeira para defesa; se o inimigo acumula para Castelos e não ameaça, pode haver oportunidade de pressionar mineiros e atrasar a transição. O primeiro cavaleiro deve manter visão e retirar antes que a linha de lanças o alcance."
+        ],
+        [
+          "3. Feudal contra homens de armas",
+          "Os arqueiros convencionais podem ser úteis contra infantaria leve e coletores, porém o dano comum perde eficiência frente à armadura. O Cavaleiro Real pode ameaçar uma unidade pesada isolada ou forçar o inimigo a voltar, mas não presuma que qualquer carga contra um grupo de homens de armas dourados é lucrativa. Se a força ameaça ouro ou alimento, use posições defensivas, contenção adequada e retirada de trabalhadores. Preserve ouro para a transição que habilita Arbalétriers quando seguro. Se a pressão não permite avançar, produza resposta imediata em vez de morrer com a reserva para o marco."
+        ],
+        [
+          "4. Uma conta de custo antes de insistir",
+          "Exemplo didático: se dois cavaleiros custam 480 recursos nominais e uma incursão força quatro aldeões a parar por 30 segundos, com taxa hipotética de 40/min a renda negada seria 80. Não vale concluir que sacrificar dois cavaleiros por essa pausa é eficiente. Já a mesma pausa com os cavaleiros preservados pode contribuir para negar mineração necessária a uma transição. Considere também defesa forçada e posição conquistada. A cura via Chivalry pode ajudar a manter unidades úteis quando conseguem se retirar em segurança. Não use cura como motivo para prolongar uma luta desfavorável."
+        ],
+        [
+          "5. O erro do segundo TC automático",
+          "Uma expansão protegida pode usar o tempo enquanto o rival investe em tropa cara, mas se Burgrave já produz infantaria, um TC em construção pode ser vulnerável. Compare força, rota e tempo de resposta. Não copie uma build econômica de mapa fechado para uma mina exposta. Caso a pressão pesada seja a ameaça principal, Castelos com Arbalétriers pode resolver uma lacuna de composição; entretanto o marco não fornece resposta instantânea. Prepare produção, população e renda para que as primeiras unidades apareçam logo após o avanço. Royal Institute é opção militar quando suas tecnologias são úteis; Guild Hall se horizonte e defesa justificarem."
+        ],
+        [
+          "6. A composição que fecha o espaço",
+          "Arbalétriers respondem a pesados; uma linha de frente impede que a infantaria chegue a eles. Lanceiros adicionais protegem contra cavaleiros dourados, não precisam atacar homens de armas prioritariamente. Se o rival adiciona arqueiros ou besteiros dourados, use cavaleiros para ameaçar a retaguarda somente quando a proteção de lanças permite. Manganelas podem punir agrupamentos, mas não substituem antipesados. [freDragon] Antes de iniciar batalha, confira as melhorias de veterano e a rota de reforços. Se o inimigo ataca por dois lados, defenda a coleta vulnerável antes de perseguir uma unidade dourada ferida."
+        ],
+        [
+          "7. Relíquias, produção e guerra longa",
+          "Regnitz pode indicar interesse em relíquias, enquanto Burgrave exige renda para abastecer infantaria. Explore rotas e pressione recursos fora da cobertura. Não envie religioso sem escolta apenas para disputar uma fonte que não consegue manter. Depois de uma batalha, reúna reforços antes de avançar; uma força dourada sobrevivente pode ser reforçada em pouco tempo se o rival tem produção ativa. Na Imperial, use o cerco para alcançar um objetivo estrutural específico, preservando cavaleiros para ameaçar economia. Em equipe, combine a sua cavalaria com a retaguarda antipesados do aliado para não duplicar a mesma fraqueza."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Meinwerk ou Aachen; quartéis",
+          "Identificar pressão ou avanço."
+        ],
+        [
+          "5–8 min",
+          "Homens de armas dourados ou Burgrave",
+          "Preparar defesa e antipesados."
+        ],
+        [
+          "8–12 min",
+          "Besteiros, cavalaria, relíquias",
+          "Rever proteção e alvos."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4",
+          "Escola; reserva de madeira e scout",
+          "Não gastar tudo em cavalaria."
+        ],
+        [
+          "4–7",
+          "Incursão seletiva; proteger coleta",
+          "Evitar força dourada reunida."
+        ],
+        [
+          "7–12+",
+          "Castelos seguro; Arbalétriers e frente",
+          "Repor proteção conforme classe."
+        ]
+      ],
+      "responses": [
+        [
+          "Homens de armas dourados",
+          "Arbalétriers e contenção",
+          "Evitar arcos como único dano."
+        ],
+        [
+          "Lanças douradas",
+          "Arqueiros e desvio de cavalaria",
+          "Não carregar."
+        ],
+        [
+          "Cavaleiros dourados",
+          "Lanças e antipesados",
+          "Proteger flancos."
+        ],
+        [
+          "Besteiros dourados",
+          "Mobilidade com rota livre",
+          "Não atravessar lanças."
+        ],
+        [
+          "Burgrave",
+          "Ameaçar renda e reforçar produção",
+          "Não aceitar desgaste sem reposição."
+        ]
+      ],
+      "exercise": [
+        "Compare em fichas os custos de duas classes douradas e francesas e anote quais bônus importam.",
+        "Pratique três retiradas de cavaleiros contra infantaria pesada; anote quando identificou a escolta.",
+        "Treine transição para Arbalétriers e linha de frente, registrando primeiro combate depois da mudança."
+      ],
+      "quiz": [
+        "O inimigo chega com homens de armas dourados e algumas lanças, enquanto sua cavalaria está perto da madeira rival. Qual plano?",
+        [
+          "Carregar diretamente a infantaria porque ela é mais lenta.",
+          "Preservar cavaleiros, defender a própria renda e preparar antipesados; pressionar madeira só se seguro.",
+          "Fazer apenas mais arqueiros comuns."
+        ],
+        1,
+        "A ameaça blindada pede resposta específica; a mobilidade serve para escolher alvos, não para ignorar a escolta."
+      ],
+      "refs": [
+        "freOfficial",
+        "freData",
+        "freKnight",
+        "freDragon",
+        "dragon",
+        "patch"
+      ]
+    },
+    "Vikings": {
+      "summary": "Adapte a abertura ao risco de Bondi antes de Feudal, use cavaleiros contra alvos sem lanças e prepare Arbalétriers quando Hirdmen se tornam a ameaça central.",
+      "stat": null,
+      "essential": [
+        "Scout cedo, ouro protegido; arqueiros assim que disponíveis contra Bondi e Berserkers leves.",
+        "Não carregue contra Bondi; prepare alcance e defesa antes de enviar cavaleiros.",
+        "Observe Völur, Bosques Sagrados e eventual transição para Jylland Knights."
+      ],
+      "sections": [
+        [
+          "1. A economia rival muda o início",
+          "Os Vikings recrutam trabalhadores automaticamente até sua capacidade específica, sem pagar o custo alimentar convencional. Longhouses ampliam esse limite, e Sagas recompensam objetivos. [vik] Isso libera alimento para pressão inicial, enquanto os Franceses precisam de alimento e ouro para seu primeiro marco e cavaleiros. Portanto, o maior risco é descobrir a primeira infantaria tarde demais, quando sua mineração já está ameaçada. Não existe na página consultada uma amostra de vitórias equivalente aos outros confrontos. As recomendações aqui derivam das mecânicas e são hipóteses de treino."
+        ],
+        [
+          "2. Bondi antes da Escola",
+          "O guia menciona possível pressão de dois Bondi perto de três minutos. [freVik] Explore a saída da base adversária e localize a rota provável até seu ouro. Se vê ameaça antes de ter acesso a arqueiros, proteja mineiros, use posição defensiva e prepare uma resposta adequada aos recursos disponíveis. Um posto é opção se cobre a coleta relevante, mas custa madeira e não protege todos os lados. Não espere que um cavaleiro resolva o ataque: Bondi têm especialização anticavalaria. Se a mineração fica insustentável, realoque para fonte segura e ajuste seu avanço."
+        ],
+        [
+          "3. Primeira incursão: cavaleiro e arqueiros têm funções distintas",
+          "Depois de Feudal, use arquearia para produzir dano contra infantaria leve e mantenha a cavalaria ameaçando recursos que não estão protegidos por Bondi. A ordem do primeiro ataque importa: não envie o cavaleiro à frente da escolta enquanto a rota está bloqueada. Se os arqueiros afastam a proteção, escolha uma janela para aproximar-se dos coletores. Se a força rival permanece reunida, ataque em outra direção ou recue para proteger a base. Os Berserkers podem ameaçar a retaguarda rapidamente; preserve uma frente e não deixe arqueiros presos numa floresta."
+        ],
+        [
+          "4. Hirdmen exigem mudar a proporção",
+          "Hirdmen são infantaria blindada, enquanto Bondi e Berserkers cumprem funções diferentes. [vik] Se você vê Hirdmen em quantidade crescente, não trate arqueiros comuns como resposta universal. Os cavaleiros podem aproveitar mobilidade para evitar o contato com a força reunida, mas isso não protege sua base automaticamente. Prepare defesa que sustente Castelos e Arbalétriers. Quando disponíveis, use antipesados atrás de uma frente adequada; se o adversário ainda tem muitos Bondi, mantenha arqueiros úteis contra esses leves. A composição deve refletir a ameaça real, não apenas a unidade mais característica de cada civilização."
+        ],
+        [
+          "5. Bosques Sagrados e Sagas como objetivos de mapa",
+          "Völur podem estabelecer Bosques Sagrados ligados a relíquias, permitindo reforços de Berserkers. [vik] Não suponha que as relíquias ficarão desocupadas até Castelos. Observe se existe uma construção acessível, qual força a protege e se sua retirada continua livre. Se não pode negar o bosque sem perder cavaleiros, mantenha visão e procure madeira ou alimento externo. A pressão sobre Longhouses expostas pode atrasar crescimento futuro, mas não ataque a estrutura apenas por ser exclusiva. Proteja seus depósitos: perder edifícios econômicos pode contribuir para objetivos de Saga do adversário."
+        ],
+        [
+          "6. Jylland Knights e a segunda mudança",
+          "A documentação oficial descreve Jylland Knights como cavalaria pesada com custo e reembolso próprios ao morrer. [vik] Não trate a troca de cavaleiros como um duelo entre unidades idênticas. O adversário pode transitar de infantaria para montados após Castelos; investigue a produção e acrescente lanças para proteger Arbalétriers. Se aparecem Skåne Crossbowmen, procure acesso móvel à retaguarda sem atravessar Bondi. Uma rota do Royal Institute pode apoiar melhorias que você realmente utiliza; Guild Hall é alternativa econômica quando a defesa sustenta. A escolha precisa financiar a composição observada, não a ameaça que existia cinco minutos atrás."
+        ],
+        [
+          "7. Convertendo uma defesa em vitória",
+          "Depois de repelir a primeira onda, restaure mineração e filas antes de usar toda a cavalaria para contra-atacar. Explore a segunda fonte de alimento e madeira rival e observe as casas longas e bosques. Se a infantaria inimiga ocupa uma passagem, cerco antipessoal pode ajudar em Castelos, desde que tenha escolta. Na Imperial, use produção, antipesados e cerco estrutural para dominar o objetivo que realmente importa. Em equipe, comunique a pressão de Bondi cedo para evitar que o aliado seja surpreendido. Em FFA, não persiga a infantaria recuperando vida por todo o mapa enquanto outro jogador toma recursos."
+        ]
+      ],
+      "scout": [
+        [
+          "1–3 min",
+          "Quartel, Bondi e rota de ouro",
+          "Proteger coleta antes de Feudal."
+        ],
+        [
+          "4–7 min",
+          "Berserkers e Hirdmen",
+          "Apoio de arqueiros ou transição antipesados."
+        ],
+        [
+          "7–15+ min",
+          "Völur, bosques e marco",
+          "Investigar reforços e cavalaria."
+        ]
+      ],
+      "opening": [
+        [
+          "0–3",
+          "Scout, alimento e ouro seguros",
+          "Responder à ameaça antes do marco."
+        ],
+        [
+          "3–5",
+          "Escola quando segura; arquearia",
+          "Não carregar contra Bondi."
+        ],
+        [
+          "5–10+",
+          "Incursão protegida ou Castelos",
+          "Responder a Hirdmen."
+        ]
+      ],
+      "responses": [
+        [
+          "Bondi",
+          "Arqueiros e proteção da coleta",
+          "Evitar carga frontal."
+        ],
+        [
+          "Berserkers",
+          "Alcance, frente e retirada",
+          "Não expor arqueiros."
+        ],
+        [
+          "Hirdmen",
+          "Arbalétriers e contenção",
+          "Evitar arcos como único dano."
+        ],
+        [
+          "Bosque Sagrado",
+          "Negação se acessível",
+          "Não sacrificar força sob escolta."
+        ],
+        [
+          "Jylland Knights",
+          "Lanças e Arbalétriers",
+          "Considerar custo e reembolso diferentes."
+        ]
+      ],
+      "exercise": [
+        "Observe uma abertura Viking pública e registre o primeiro Bondi, Longhouse, marco e bosque.",
+        "Em partida de treino disponível, defenda ouro de infantaria precoce e anote a decisão de avançar ou adiar.",
+        "Treine mudança de cavaleiros e arqueiros para Arbalétriers e proteção contra uma composição mista."
+      ],
+      "quiz": [
+        "Dois Bondi chegam à sua mineração antes da Feudal, e você está perto de pagar a Escola. O que fazer?",
+        [
+          "Ignorar a pressão, pois cavaleiros derrotam toda infantaria.",
+          "Retirar mineiros ameaçados, preparar proteção e ajustar o avanço se necessário.",
+          "Enviar todos os aldeões para perseguir Bondi."
+        ],
+        1,
+        "A Escola só gera força depois do avanço e da produção. A defesa imediata deve preservar renda e trabalhadores."
+      ],
+      "refs": [
+        "freOfficial",
+        "freData",
+        "freKnight",
+        "freVik",
+        "vik",
+        "vikGuide",
+        "patch"
+      ]
+    }
+  }
+});

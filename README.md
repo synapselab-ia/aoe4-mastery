@@ -14,7 +14,7 @@ Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensiv
 
 ## Estado atual
 
-v0.7.5: 20/20 lições, 14/25 manuais de civilizações (10/10 base; 6/6 adversários prioritários), 54/60 confrontos aprofundados. Os demais conteúdos continuam preliminares. Próximo lote: Malianos contra os seis adversários. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
+v0.7.6: 20/20 lições, 14/25 manuais de civilizações (10/10 base; 6/6 adversários prioritários), 60/60 confrontos prioritários aprofundados. As 11 civilizações restantes e os demais módulos não revisados continuam preliminares. Próximo lote: Bizantinos e Japoneses, iniciando a revisão das expansões. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
 
 ## Tecnologia
 
@@ -174,3 +174,11 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Consulta em 30/11/2026: notas oficiais 17.0.12260 e hotfix, guia Déli de 21/11, seis páginas específicas de confronto, guia de locais sagrados e índices do Explorer. Estatísticas 1v1 de 06/11, período exato não informado; Vikings sem percentual publicado. O Explorer apresentou conteúdo dinâmico incompleto; o histórico de Ghazi indica bônus contra pesados, mas a ficha completa não foi validada no cliente. Valores de elefantes omitidos por inconsistências na fonte comunitária. Distinção entre relíquias, locais sagrados e bosques após Gullinn Temple registrada. Exemplos quantitativos são modelos, não resultados de partidas.
 - Validador executado sobre arquivos reais e versão 0.7.5: zero erros, aviso anterior HRE × Vikings. Cobertura protegida elevada para 54 pares; remoção simulada de Déli × Vikings detectada. Interface e chaves preservadas. Sem teste completo de navegador, validação no jogo, análise de replays específicos ou confirmação do CI remoto nesta rodada.
 - Próximo lote: Malianos contra os seis adversários, encerrando a primeira matriz prioritária.
+
+## v0.7.6: matriz prioritária completa
+
+- Malianos contra Abássidas, Macedônicos, Mongóis, Horda Dourada, Ordem do Dragão e Vikings: 3.588 palavras teóricas adicionais, dez entradas de fontes, seis questões e 18 atividades.
+- Total: 60/60 confrontos prioritários aprofundados, 34.982 palavras teóricas, 101 entradas de fontes nos confrontos e 180 atividades direcionadas. Total global: 57.829 palavras teóricas e 128 questões aprofundadas. Contagem mecânica, não medida de qualidade. A matriz completa é 10 × 6, não todos os pares do jogo.
+- Consulta em 30/11/2026: descrição oficial dos Malianos, notas 17.0.12260 e hotfix 17.0.12303, guia comunitário, seis páginas específicas e descrição de Farimba com histórico 16.1.9737. Dados históricos de 06/11, período exato não informado; Vikings sem percentual publicado. Explorer abriu sem fichas completas; custos inconsistentes de Musofadi e dardos omitidos. Recomendações genéricas de besteiros e homens de armas foram adaptadas ao elenco real. Exemplos de renda e combate explicitamente hipotéticos.
+- Validador executado sobre arquivos reais e versão 0.7.6: zero erros, aviso anterior HRE × Vikings. Proteção elevada aos 60 pares; remoção simulada de Malianos × Vikings detectada. Rótulo da matriz atualizado e chaves preservadas. Sem teste completo de navegador, validação no jogo, análise de replays específicos ou confirmação do CI remoto nesta rodada.
+- Próxima fase: aprofundar as 11 civilizações restantes das expansões, começando por Bizantinos e Japoneses; depois doutrinas, mapas, crises e formatos. Antes de alterar conteúdo, confirme estado e patch no HANDOFF.

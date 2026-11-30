@@ -14,7 +14,7 @@ Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensiv
 
 ## Estado
 
-v0.3 em construção. Disponíveis: 10 lições, 22 questões interativas, treinador de abertura, diário, 25 fichas conceituais de civilização, 6 dossiês prioritários, 14 doutrinas e consulta de counters. As fichas não substituem builds detalhadas. Recomendações práticas são hipóteses de treinamento até serem verificadas em partidas; não há promessa de vitória. Dados de balanceamento devem registrar a versão do jogo.
+v0.4 em construção. Disponíveis: 10 lições, 22 questões interativas, treinador de abertura, diário, 25 fichas conceituais de civilização, 6 dossiês prioritários, 14 doutrinas e consulta de counters. As fichas não substituem builds detalhadas. Recomendações práticas são hipóteses de treinamento até serem verificadas em partidas; não há promessa de vitória. Dados de balanceamento devem registrar a versão do jogo.
 
 ## Tecnologia
 
@@ -35,3 +35,10 @@ Projeto independente, sem afiliação com Microsoft ou World's Edge.
 - [Patch 17.0.12260](https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/)
 
 A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram verificadas. Testes completos em navegador e partidas permanecem pendentes.
+
+## v0.4: Central de confrontos
+
+- `matchup-plans.js`: 60 planos direcionais (10 civilizações base × 6 adversários prioritários), com três fases cada.
+- Seletor de civilizações, matriz navegável, impressão, checklist de preparação e anotação por confronto.
+- Referência: [patch 17.0.12260](https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/) e [mecânicas oficiais](https://www.ageofempires.com/civilizations/), consultados em 30/11/2026.
+- Verificação de sintaxe, cobertura 60/60 e unicidade dos planos concluída. Não foi executado teste de navegador ou teste dentro do jogo. Planos editoriais, não garantias de vitória.

@@ -120,3 +120,10 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Correção do manual HRE: inspiração passou de +35% a +40% de velocidade de coleta nas notas oficiais 17.0.12260. A taxa nominal não equivale necessariamente ao ganho líquido de renda.
 - Consulta em 30/11/2026. Páginas específicas HRE × Abássidas e HRE × Vikings retornaram restrição de acesso; utilizados guias gerais e documentação verificável. Estatísticas da página geral HRE atualizada em 06/11, sem período exato da amostra; Vikings sem percentual comparável.
 - Verificação de sintaxe, cobertura da matriz, tabelas, questões, referências internas e preservação da chave de progresso. Sem teste completo no navegador, validação dentro do jogo ou análise de replays específicos.
+
+## v0.7.0: seis confrontos otomanos aprofundados
+
+- Otomanos contra Abássidas, Macedônicos, Mongóis, Horda Dourada, Ordem do Dragão e Vikings: 3.288 palavras adicionais nos blocos teóricos, nove referências, seis questões e 18 atividades.
+- Total: 24/60 confrontos aprofundados, 14.118 palavras de fundamentação e 43 referências catalogadas nos matchups. Outros 36 permanecem preliminares.
+- Consulta documental em 30/11/2026: notas oficiais 17.0.12260, guia otomano e fontes específicas de confrontos. Mudanças nos janízaros, Sipahis e Field Work incorporadas; estatísticas históricas da página geral otomana, com período exato das partidas não informado. Vikings sem amostra comparável.
+- Verificação de sintaxe, cobertura da matriz, tabelas, questões, referências internas e preservação da chave de progresso. Sem teste completo no navegador, validação no jogo ou análise de replays específicos. Próxima rodada: Dinastia Abássida.

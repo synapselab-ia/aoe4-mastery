@@ -50,3 +50,10 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Três simuladores: produção de aldeões, amortização de TC adicional e saldo de fluxo por recurso.
 - Parâmetros de referência: [produção de aldeões e TC](https://laylacoach.com/learn/start/villager-production), [Explorer](https://aoe4world.com/explorer), [patch 17.0.12260](https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/). Mapas: [documentação oficial](https://www.ageofempires.com/news/age_of_empires_iv_update_24916_season3/) e [guia aquático](https://www.laylacoach.com/learn/maps/water-maps-guide).
 - Validação executada: sintaxe, integração das 20 lições, cobertura das quatro rotas e testes numéricos das funções (36 contra 27 aldeões; TC com custo 700, 20 s, coleta 40/min, aldeão 50, utilização 100%: primeira amortização aos 305 s, saldo no minuto 10 de 3600 recursos; saldo de fluxo [30, -80, -20, 0]). A primeira amortização pode não ser permanente devido a gastos discretos. Modelos simplificados, não simulação exata do jogo. Teste completo em navegador e validação dentro do jogo pendentes.
+
+## v0.6.1: revisão profunda, lições 1–10
+
+- `deep-lessons.js`: dez capítulos revisados, 5.447 palavras de fundamentação, 20 questões contextualizadas e 23 referências catalogadas.
+- Lições 6–10: scouting, pressão econômica, defesa, Castelos/Imperial e formatos multiplayer.
+- O catálogo distingue capítulos revisados de resumos preliminares. A revisão é documental; não implica validação competitiva no jogo.
+- Verificações: sintaxe JavaScript, estrutura dos capítulos, chaves das referências, tabelas e alternativas. Teste de navegador e execução no jogo permanecem pendentes.

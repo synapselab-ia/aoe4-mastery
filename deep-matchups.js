@@ -5563,3 +5563,421 @@ Object.assign(matchupDeepGuides,{
     }
   }
 });
+
+/* Revisão 08a: Chineses, consulta 30/11/2026; roteiros condicionais. */
+Object.assign(matchupDeepSources,{
+  "chinaStats": [
+    "Layla Coach: dados chineses, 06/11/2026; consultados em 30/11",
+    "https://www.laylacoach.com/civs/chinese"
+  ],
+  "chinaGuide": [
+    "Layla Coach: Chineses, dinastias, oficiais e aberturas, série 17.0",
+    "https://www.laylacoach.com/learn/civs/how-to-play-chinese"
+  ],
+  "chinaOfficial": [
+    "World's Edge: Chineses, descrição histórica",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/chinese/"
+  ],
+  "chinaAbb": [
+    "Layla Coach: Chineses × Abássidas",
+    "https://www.laylacoach.com/counters/chinese-vs-abbasid-dynasty"
+  ],
+  "chinaMac": [
+    "Layla Coach: Chineses × Macedônicos",
+    "https://www.laylacoach.com/counters/chinese-vs-macedonian-dynasty"
+  ],
+  "chinaMon": [
+    "Layla Coach: Chineses × Mongóis",
+    "https://www.laylacoach.com/counters/chinese-vs-mongols"
+  ],
+  "chinaHorde": [
+    "Layla Coach: Chineses × Horda Dourada",
+    "https://www.laylacoach.com/counters/chinese-vs-golden-horde"
+  ],
+  "chinaDragon": [
+    "Layla Coach: Chineses × Ordem do Dragão",
+    "https://www.laylacoach.com/counters/chinese-vs-order-of-the-dragon"
+  ],
+  "chinaVik": [
+    "Layla Coach: Vikings, unidades e janelas de pressão",
+    "https://www.laylacoach.com/civs/vikings"
+  ]
+});
+Object.assign(matchupDeepGuides,{
+  "Chineses": {
+    "Dinastia Abássida": {
+      "summary": "Escolha entre pressão supervisionada de um marco e Song com crescimento protegido. Não permita que a expansão abássida ocorra sem scouting, mas evite investir simultaneamente em todos os sistemas chineses.",
+      "stat": [
+        46.4,
+        3148,
+        "Série 17.0; página geral consultada em 30/11/2026; período exato das partidas não informado",
+        "chinaStats"
+      ],
+      "essential": [
+        "Academia Imperial como rota de treino; observe ala, pedra e local do TC rival.",
+        "Um oficial supervisiona produção se houver recursos e alvo; arqueiros podem pressionar antes de Song.",
+        "Song e segundo TC são investimentos separados. Contra Ghulams, prepare besteiros em Castelos."
+      ],
+      "sections": [
+        [
+          "1. O confronto entre dois investimentos",
+          "O Abássida avança pela Casa da Sabedoria e pode dedicar trabalhadores à expansão; o Chinês pode investir em oficiais, dois marcos e centros urbanos. Nenhum desses gastos garante vantagem sozinho. [abbOfficial] [chinaOfficial] A supervisão chinesa permite aumentar capacidade produtiva sem construir tantas estruturas imediatamente. O valor disso depende de ter recursos disponíveis. Se o adversário está guardando pedra para expandir, você pode financiar uma pequena força para ameaçar trabalhadores; não precisa fazer Song para recrutar arqueiros comuns. Se há um TC militar rival, proteja primeiro a própria coleta. O número de marcos não é uma medida suficiente da força econômica."
+        ],
+        [
+          "2. Abertura e decisão de scouting",
+          "A abertura de treino começa com moinho, casa, ouro e Academia Imperial. As referências comunitárias mostram Feudal em 3:12 em rotas específicas e uma rota Song com Barbacã iniciada perto de quatro minutos e TC adicional perto de 6:30. [chinaGuide] Para um iniciante, trate o primeiro objetivo como chegar com TC ativo, oficial útil e madeira disponível. Por volta de dois a quatro minutos, observe a ala abássida, mineiros de pedra e produção. A referência de confronto indica uma janela de construção rival em 4:50–6:00. [chinaAbb] Se a posição está acessível, prepare arqueiros e cobertura contra montados. Se está defendida, não insista por causa do relógio."
+        ],
+        [
+          "3. Supervisão: capacidade não é renda",
+          "O guia da série 17.0 informa +150% de velocidade na supervisão militar, ou fator 2,5 sobre a velocidade base. [chinaGuide] Um Zhuge Nu de 30 alimento, 30 madeira e 20 ouro com ciclo-base de 15 segundos permite, idealmente, quatro unidades por minuto sem supervisão ou dez com supervisão. O segundo caso exige 300 alimento, 300 madeira e 200 ouro por minuto, sem contar aldeões e outras despesas. Se possui apenas metade da renda, a capacidade ficará ociosa. Esse modelo ignora modificadores adicionais, bloqueios e interrupções. Use o oficial num depósito quando o gargalo é renda e na arquearia quando precisa de reforços imediatamente e consegue pagá-los."
+        ],
+        [
+          "4. Como pressionar sem alimentar a defesa",
+          "Se construtores do TC estão expostos, arqueiros com proteção podem forçar retirada. Se aparecem lanças, Zhuge Nu em Song são úteis contra essa classe leve. Não envie ginetes para um alvo protegido por lanças ou cavaleiros de camelo. Depois que o TC termina, mude para frutas, madeira ou outra fonte de renda vulnerável. A sugestão comunitária de destruir edifícios da rede da Casa da Sabedoria deve ser condicionada à possibilidade de retirar e ao efeito real sobre a influência. [chinaAbb] Se a defesa rival absorve a pressão, mantenha a força viva e reavalie seu próprio crescimento. Não construa arietes sem uma frente que consiga proteger o investimento."
+        ],
+        [
+          "5. Song, segundo TC e a janela de retorno",
+          "Construir os dois marcos Feudais soma, em custo nominal, 800 alimento e 400 ouro. Song acelera o recrutamento de aldeões em 33%. [chinaGuide] Com ciclo convencional de 20 segundos, uma fila ideal passa de três para aproximadamente quatro trabalhadores por minuto. Isso significa cerca de um trabalhador adicional por minuto por TC ativo, não 33% a mais de toda a economia imediatamente. O TC adicional ainda exige construção, renda alimentar e proteção. Se o rival ameaça a Barbacã ou seu ouro, adie um dos gastos. Escolha posição que proteja coleta sustentável, não apenas os recursos iniciais."
+        ],
+        [
+          "6. Castelos e controle do mapa",
+          "Ghulams blindados e cavaleiros de camelo exigem antipesados, e camelos arqueiros pedem alcance e proteção local. Evite tentar resolver todas as ameaças com Zhuge Nu. A Torre do Relógio Astronômico é opção quando pretende usar cerco protegido; o Palácio Imperial oferece informação para localizar coleta e expansão. [chinaGuide] Ninhos de Abelhas podem punir arqueiros agrupados, mas não substituem besteiros contra toda a frente pesada. Guarde lanças para impedir montados de alcançar o equipamento. Em jogo longo, ataque recursos que sustentam o boom e mantenha oficiais em tarefas úteis; revise o primeiro investimento que atrasou sua defesa ou ficou ocioso."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Ala, pedra, estábulo",
+          "Distinguir expansão de pressão."
+        ],
+        [
+          "4:50–7 min",
+          "TC, construtores e escolta",
+          "Pressionar se seguro ou defender Song."
+        ],
+        [
+          "7–12+ min",
+          "Camelos, Ghulams e frutas",
+          "Escolher antipesados e próximo objetivo."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:30+",
+          "Academia, oficial em tarefa útil",
+          "Scout e fila de aldeões ativos."
+        ],
+        [
+          "4–7",
+          "Arqueiros/lanças ou Barbacã para Song",
+          "Não pagar segundo marco sob ameaça."
+        ],
+        [
+          "7–12+",
+          "TC protegido, pressão ou Castelos",
+          "Supervisão conforme renda e classe."
+        ]
+      ],
+      "responses": [
+        [
+          "TC em construção",
+          "Arqueiros e proteção",
+          "Retirar se a escolta chega."
+        ],
+        [
+          "Lanças",
+          "Arqueiros/Zhuge Nu",
+          "Evitar carga de montados."
+        ],
+        [
+          "Camelo arqueiro",
+          "Alcance e proteção local",
+          "Não perseguir com lanças."
+        ],
+        [
+          "Cavaleiro de camelo",
+          "Lanças e besteiros",
+          "Evitar cavalaria pura."
+        ],
+        [
+          "Ghulam",
+          "Besteiros e frente",
+          "Não usar só Zhuge Nu."
+        ],
+        [
+          "Boom defendido",
+          "Controle de alimento e cerco escoltado",
+          "Não perder força sob TC."
+        ]
+      ],
+      "exercise": [
+        "Compare em duas partidas uma abertura de Academia com arqueiros e outra Song, registrando primeiro grupo útil e trabalhadores preservados.",
+        "Observe um replay abássida e identifique ala, mineração de pedra e a primeira defesa do TC.",
+        "Durante um minuto de treino, supervisione uma arquearia e registre tempo ocioso por falta de recursos; redistribua coleta e repita."
+      ],
+      "quiz": [
+        "A expansão abássida está começando e você tem recursos para Barbacã, mas ainda não treinou tropas e o rival tem ginetes saindo. Qual decisão?",
+        [
+          "Completar Song e enviar todos os oficiais para cobrar impostos longe da base.",
+          "Proteger coleta com lanças e produção adequada; completar Song quando a defesa permitir.",
+          "Treinar ginetes exclusivamente para atacar o TC."
+        ],
+        1,
+        "O retorno de Song não é instantâneo. Ameaça confirmada exige proteção e renda antes de outro investimento."
+      ],
+      "refs": [
+        "chinaStats",
+        "chinaGuide",
+        "chinaOfficial",
+        "chinaAbb",
+        "abbOfficial"
+      ]
+    },
+    "Dinastia Macedônica": {
+      "summary": "Sobreviva à primeira Guarda ou aos campeões com Barbacã e produção supervisionada. Evite pagar Song e segundo TC juntos quando falta resposta a armadura, preparando Castelos e controle fora do Corno de Ouro.",
+      "stat": [
+        39.6,
+        5461,
+        "Série 17.0; página geral consultada em 30/11/2026; período exato das partidas não informado",
+        "chinaStats"
+      ],
+      "essential": [
+        "Observe Hipódromo, Vinícola e Fortalezas Varangianas. Barbacã deve proteger recurso realmente importante.",
+        "Lanças contra campeões; Zhuge Nu contra leves, não contra toda Guarda blindada.",
+        "Castelos com besteiros e frente; não dispute Corno de Ouro sem superioridade."
+      ],
+      "sections": [
+        [
+          "1. A ameaça que o plano de Song não resolve sozinho",
+          "Macedônicos usam prata para melhorias e mecanismos de reposição de Varangianos. [mac] A força chinesa de Zhuge Nu distribui o ataque em três projéteis, o que a torna sensível à armadura. Assim, mesmo uma produção rápida pode entregar unidades com dano inadequado. A referência de confronto sugere dois TCs para crescimento defensivo, mas também identifica Guardas como motivo para chegar a Castelos. [chinaMac] Não tente cumprir os dois objetivos quando falta defesa. Um TC com produção supervisionada e avanço condicionado pode ser mais coerente do que dois TCs e Song sem antipesados."
+        ],
+        [
+          "2. A primeira observação define a posição",
+          "Procure o Hipódromo, a Vinícola e o número de Fortalezas Varangianas. Hipódromo pode indicar campeões montados; várias Fortalezas aumentam o risco de Guarda. Vinícola não garante passividade. Se pretende Academia primeiro, reserve madeira para quartel e localize um ouro alternativo antes de enviar os oficiais a depósitos externos. Se a rota inimiga é curta e confirma pressão, Barbacã primeiro é alternativa defensiva, embora adie benefícios da Academia. Coloque a Barbacã onde bloqueia acesso à coleta, não numa posição avançada cuja construção obriga todos os aldeões a ficar expostos."
+        ],
+        [
+          "3. A armadura muda a prioridade",
+          "O guia chinês indica dano Feudal de quatro por projétil do Zhuge Nu, três por ataque. [chinaGuide] Em um modelo simplificado, contra armadura à distância três, cada projétil causaria um de dano, total de três; contra armadura zero, doze. Um bônus de ataque de um elevaria o primeiro caso a seis. O exemplo ignora mínimos, bônus e melhorias adversárias e não é uma ficha da Guarda. Ele mostra por que uma melhoria pode ser útil, mas não elimina a necessidade de melhor counter. Use Zhuge Nu para alvos leves e apoio; contra a frente blindada, contenha perto das estruturas e prepare besteiros."
+        ],
+        [
+          "4. O relógio do Hipódromo",
+          "A página de confronto descreve pressão de Guarda perto de seis minutos e campeões montados mais tarde. [chinaMac] As notas 17.0 aumentaram o intervalo de geração do Champion Horseman de 120 para 130 segundos e do Champion Riddari de 195 para 205. [patch] Esses intervalos não indicam o instante em que tropas chegam à sua base. Use lanças perto do ouro, oficiais e madeira; evite concentrar todos na retaguarda do grupo que pretende atacar. Se a cavalaria aparece durante a construção da Barbacã, retire trabalhadores que não podem ser protegidos. Um oficial salvo pode reassumir supervisão e ajudar a reconstruir a força."
+        ],
+        [
+          "5. Financiar Castelos com um objetivo definido",
+          "O avanço convencional exige 1.200 alimento e 600 ouro, além do período de construção. O segundo marco Feudal consome parte da mesma reserva; Song não é requisito para besteiros. [chinaGuide] Se a Guarda domina a luta e não consegue defender o tempo de um avanço, produza contenção imediatamente. Se a Barbacã, TC e linha de frente sustentam o intervalo, prepare arquearia e supervisão para os primeiros antipesados. A Torre do Relógio permite construir cerco resistente, mas o Ninho de Abelhas é ferramenta de área e exige escolta. Guardas do Palácio são frente móvel, não counter automático para outra infantaria blindada. Não deixe a era terminar sem população e recursos para a fila necessária."
+        ],
+        [
+          "6. O Corno de Ouro e a economia externa",
+          "O ciclo de besteiros do Corno de Ouro passou de 112 para 135 segundos no patch 17.0. [patch] A posição ainda pode sustentar produção e combate. Em vez de enviar Guardas do Palácio contra besteiros protegidos, procure outra mina, caça e relíquias. Se Riddari e besteiros estão juntos, use lanças e antipesados com uma frente que impeça acesso à retaguarda; Ninho de Abelhas pode punir apoio agrupado. Proteja o caminho de retirada do cerco e mantenha oficiais perto da produção segura. Se sobreviveu à primeira onda, reavalie Song e expansão, mas não avance por todo o mapa só porque a primeira luta terminou."
+        ]
+      ],
+      "scout": [
+        [
+          "2–5 min",
+          "Hipódromo, Vinícola, Fortalezas",
+          "Definir Barbacã, lanças e proteção."
+        ],
+        [
+          "5–8 min",
+          "Guarda, campeões e apoio",
+          "Preparar antipesados ou defesa imediata."
+        ],
+        [
+          "8–13+ min",
+          "Corno de Ouro, Riddari, besteiros",
+          "Contornar posição e disputar recursos."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:30+",
+          "Academia ou Barbacã conforme risco",
+          "Reserva de madeira para quartel."
+        ],
+        [
+          "4–7",
+          "Lanças/alcance, oficiais protegidos",
+          "Song só se defesa sustenta."
+        ],
+        [
+          "7–12+",
+          "Castelos e arquearia preparada",
+          "Besteiros com frente; cerco se útil."
+        ]
+      ],
+      "responses": [
+        [
+          "Campeões montados",
+          "Lanças e proteção local",
+          "Não perseguir."
+        ],
+        [
+          "Guarda Varangiana",
+          "Besteiros; contenção até Castelos",
+          "Evitar só Zhuge Nu."
+        ],
+        [
+          "Lanças varangianas",
+          "Alcance",
+          "Não carregar."
+        ],
+        [
+          "Riddari e besteiros",
+          "Anticavalaria, antipesados e apoio",
+          "Proteger cerco."
+        ],
+        [
+          "Corno de Ouro",
+          "Contorno e controle de recursos",
+          "Não lutar em posição favorecida."
+        ]
+      ],
+      "exercise": [
+        "Observe replays públicos de Hipódromo e Fortalezas; registre primeiro sinal e escolha do marco chinês.",
+        "Compare gastar 600 recursos no segundo marco ou reservar para Castelos em dois cenários defensivos; anote a primeira ameaça que muda sua escolha.",
+        "Treine produzir besteiros supervisionados com proteção, registrando tempo de fila ociosa e posição da Barbacã."
+      ],
+      "quiz": [
+        "Você tem Academia e quase pode pagar Barbacã para Song. O scout vê Guardas com apoio leve e sua defesa atual mal segura a coleta. Qual decisão?",
+        [
+          "Completar Song e produzir só Zhuge Nu.",
+          "Financiar defesa imediata, avaliar uma Barbacã defensiva se útil e preparar antipesados quando seguro.",
+          "Investir em dois oficiais adicionais e ignorar a frente."
+        ],
+        1,
+        "O segundo marco deve resolver uma necessidade real. A proteção pode justificar Barbacã, mas o retorno econômico sozinho não resolve armadura."
+      ],
+      "refs": [
+        "chinaStats",
+        "chinaGuide",
+        "chinaMac",
+        "mac",
+        "patch"
+      ]
+    },
+    "Mongóis": {
+      "summary": "Use construção rápida e proteção da Barbacã para responder a torres e incursões. Preserve oficiais e supervisione a produção que bloqueia Keshiks e Mangudai antes de crescer.",
+      "stat": [
+        49.6,
+        5054,
+        "Série 17.0; página geral consultada em 30/11/2026; período exato das partidas não informado",
+        "chinaStats"
+      ],
+      "essential": [
+        "Explore Ovoo, quartel e construtor antes de 3:00; planeje ouro alternativo.",
+        "Barbacã pode proteger posição, mas não funciona antes de terminar. Quartel e defesa conforme urgência.",
+        "Lanças contra Keshiks; arqueiros/Zhuge Nu contra Mangudai acessíveis. Não persiga montados com toda a defesa."
+      ],
+      "sections": [
+        [
+          "1. O alvo mongol pode ser seu oficial",
+          "O Mongol tem mobilidade e produção especial em torno do Ovoo; o Chinês concentra parte da eficiência em oficiais que se deslocam entre edifícios. [monOfficial] Se um oficial supervisiona o ouro externo sem proteção, perder a unidade interrompe a tarefa e exige reposição. No guia de referência, o custo-base é 100 alimento e 50 ouro antes dos descontos da Academia. [chinaGuide] Assim, sua primeira defesa deve proteger tanto coletores quanto a infraestrutura de supervisão. Não envie o oficial buscar pequenas quantidades de imposto através de uma rota ameaçada. Um depósito menos eficiente, mas seguro, pode sustentar a próxima produção."
+        ],
+        [
+          "2. Torre avançada e construção acelerada",
+          "O guia específico identifica TC mongol próximo à madeira, quartel no Ovoo e construtor avançado como sinais de torre entre dois e quatro minutos. [chinaMon] Não conclua que toda posição desses edifícios é ataque confirmado; observe movimento. A construção chinesa é mais rápida, mas estruturas defensivas recebem um modificador distinto. [chinaGuide] Se consegue interromper fundação sem expor trabalhadores, faça isso. Se a escolta é superior, realoque ouro e prepare lanças. Barbacã pode ser opção para proteger nova posição quando a era estiver disponível; não inicie sua construção no alcance de uma força que consegue eliminar os construtores. Um posto mais barato pode ser suficiente."
+        ],
+        [
+          "3. Supervisão sob urgência",
+          "O bônus militar de supervisão pode acelerar a entrega de proteção. Num modelo ideal, uma unidade de 15 segundos passaria a seis segundos com fator 2,5, sem outros modificadores. Não use esse ciclo para assumir que todas as unidades levam 15 segundos. [chinaGuide] Se faltam alimento ou madeira, a produção continua sem fila e o oficial pode ser mais útil supervisionando depósito. Aplique uma rotina: retire ameaçados, confira a fila, desloque o oficial para produção segura e reabasteça a coleta. Não espere o segundo marco para produzir arqueiros comuns se a ameaça de Mangudai já existe. Se precisa de lanças antes da Feudal, pague-as assim que necessário."
+        ],
+        [
+          "4. A primeira incursão montada",
+          "Keshik é cavalaria pesada e Mangudai dispara em movimento. [chinaMon] Lanceiros defendem entradas contra Keshiks, mas correr atrás de Mangudai abandona os coletores. Use arqueiros ou Zhuge Nu com proteção para impedir que o inimigo se aproxime. O simulador comunitário mostra resultados favoráveis de Zhuge Nu contra Mangudai em certas composições e desfavoráveis contra Keshiks sem apoio. [chinaGuide] Não extrapole esses testes para terreno e micro reais. Se o Mongol alterna os tipos, mantenha funções complementares. Paliçadas curtas ajudam a canalizar movimento; não gaste madeira fechando todo o mapa enquanto falta produção."
+        ],
+        [
+          "5. Quando Song e segundo TC passam a ser seguros",
+          "Depois de repelir pressão, confirme onde está o Khan, se o rival investe em comércio ou TC e se possui produção na influência. O guia de confronto aponta essas transições como oportunidades de ataque. [chinaMon] Se a sua defesa cobre madeira, ouro e local de construção, Song e TC podem financiar crescimento. Caso contrário, priorize um dos investimentos. Se pretende pressionar o Ovoo, vá com uma força que possa lidar com a escolta e retornar; não deixe todos os oficiais sem proteção. A Barbacã que protege a primeira mina não protege automaticamente o TC adicional, que deve ter defesa própria."
+        ],
+        [
+          "6. Castelos e as rotas de comércio",
+          "Contra Keshiks pesados, acrescente besteiros à linha de lanças; contra apoio leve, mantenha alcance. Ninho de Abelhas é lento, portanto uma força montada pode contornar a frente e alcançar o equipamento. Posicione lanças nos flancos antes de avançar. Se o rival escolhe Kurultai, evite sua zona de combate quando há comércio ou recursos acessíveis fora dela. O Palácio Imperial pode ajudar a localizar coletores; a Torre do Relógio fortalece o cerco quando a posição precisa ser rompida. Não persiga a infraestrutura móvel até perder o controle de sua coleta. Após a defesa, confirme que oficiais e aldeões voltaram às tarefas."
+        ]
+      ],
+      "scout": [
+        [
+          "1–3 min",
+          "Ovoo, quartel e aldeão avançado",
+          "Preparar defesa e ouro alternativo."
+        ],
+        [
+          "4–8 min",
+          "Keshik, Mangudai, escolta",
+          "Lanças e alcance, oficiais protegidos."
+        ],
+        [
+          "8–12+ min",
+          "Comércio, TC, Kurultai",
+          "Escolher alvo fora da cobertura."
+        ]
+      ],
+      "opening": [
+        [
+          "0–3",
+          "Scout cedo, quartel se ameaça",
+          "Realocar coleta se necessário."
+        ],
+        [
+          "3–6",
+          "Academia ou Barbacã segura; proteção",
+          "Supervisionar fila conforme renda."
+        ],
+        [
+          "6–12+",
+          "Song/TC protegido ou Castelos",
+          "Disputar Ovoo/comércio se acessível."
+        ]
+      ],
+      "responses": [
+        [
+          "Torre em construção",
+          "Negar se seguro ou realocar",
+          "Não expor todos os construtores."
+        ],
+        [
+          "Keshik",
+          "Lanças e besteiros em Castelos",
+          "Proteger oficiais."
+        ],
+        [
+          "Mangudai",
+          "Arqueiros/Zhuge Nu com visão",
+          "Não perseguir com lanças."
+        ],
+        [
+          "Comércio/Ovoo",
+          "Pressão seletiva e retirada",
+          "Manter defesa em casa."
+        ],
+        [
+          "Kurultai",
+          "Contornar ou cerco protegido",
+          "Não lutar na área favorecida."
+        ]
+      ],
+      "exercise": [
+        "Treine uma defesa com realocação do ouro e outra com negação segura da torre; anote perdas, ociosidade e tempo de Feudal.",
+        "Faça um treino de supervisão militar sob ameaça de cavalaria, mantendo um oficial protegido e fila de aldeões.",
+        "Observe replay mongol e localize os sinais de torre, comércio e segunda fonte de pedra; indique quando completar Song."
+      ],
+      "quiz": [
+        "A torre mongol ameaça sua mina supervisionada e a escolta é superior. O que fazer?",
+        [
+          "Manter oficial e mineiros na posição para preservar o bônus.",
+          "Retirar ameaçados, reorganizar depósito e usar supervisão/produção em posição segura.",
+          "Construir segundo TC junto da torre."
+        ],
+        1,
+        "A eficiência econômica não compensa a perda de coletores e oficial. A produção deve continuar em posição defensável."
+      ],
+      "refs": [
+        "chinaStats",
+        "chinaGuide",
+        "chinaMon",
+        "monOfficial",
+        "patch"
+      ]
+    }
+  }
+});

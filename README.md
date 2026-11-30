@@ -73,3 +73,11 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Pesquisa documental em 30/11/2026: documentação oficial, notas da série 17.0, guias comunitários e índices de fichas do Explorer. Algumas fichas dinâmicas não expuseram os atributos completos; valores específicos são referências comunitárias quando indicado. Não são medições próprias nem builds testadas.
 - Verificações: sintaxe, integração do catálogo, cobertura de referências internas, estrutura das tabelas e questões, preservação das chaves de progresso. Teste completo de navegador e validação dentro do jogo continuam pendentes.
 - Revisão de civilizações: 3/25; as outras 22 permanecem marcadas como preliminares.
+
+## v0.6.4: segunda rodada de manuais aprofundados
+
+- Sacro Império Romano, Dinastia Abássida e Rus: 2.858 palavras adicionais de fundamentação, 14 referências adicionais, seis questões e nove missões.
+- Total: 6/25 manuais aprofundados, 5.989 palavras nos blocos teóricos e 29 referências catalogadas.
+- Correções documentais: reforma abássida na versão 16.2.10604 e reformulação da recompensa de caça Rus na versão 11.1.1201. Divergência entre fontes sobre o percentual de inspiração do prelado explicitamente assinalada.
+- Roteiros de abertura adaptados de referências comunitárias; exemplos matemáticos identificados como hipóteses. Não representam builds testadas pelo projeto.
+- Verificações realizadas: sintaxe, correspondência dos seis manuais com o catálogo, integridade das tabelas, questões e referências internas; chave de progresso preservada. Teste completo em navegador e validação no jogo continuam pendentes.

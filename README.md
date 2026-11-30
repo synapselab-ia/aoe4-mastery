@@ -14,7 +14,7 @@ Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensiv
 
 ## Estado
 
-v0.4 em construção. Disponíveis: 10 lições, 22 questões interativas, treinador de abertura, diário, 25 fichas conceituais de civilização, 6 dossiês prioritários, 14 doutrinas e consulta de counters. As fichas não substituem builds detalhadas. Recomendações práticas são hipóteses de treinamento até serem verificadas em partidas; não há promessa de vitória. Dados de balanceamento devem registrar a versão do jogo.
+v0.5 em construção. Disponíveis: 10 lições, 22 questões interativas, treinador de abertura, diário, 25 fichas conceituais de civilização, 6 dossiês prioritários, 14 doutrinas e consulta de counters. As fichas não substituem builds detalhadas. Recomendações práticas são hipóteses de treinamento até serem verificadas em partidas; não há promessa de vitória. Dados de balanceamento devem registrar a versão do jogo.
 
 ## Tecnologia
 
@@ -42,3 +42,11 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Seletor de civilizações, matriz navegável, impressão, checklist de preparação e anotação por confronto.
 - Referência: [patch 17.0.12260](https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/) e [mecânicas oficiais](https://www.ageofempires.com/civilizations/), consultados em 30/11/2026.
 - Verificação de sintaxe, cobertura 60/60 e unicidade dos planos concluída. Não foi executado teste de navegador ou teste dentro do jogo. Planos editoriais, não garantias de vitória.
+
+## v0.5: Domínio estratégico
+
+- `training-lab.js`: 10 novas lições, 6 arquétipos geográficos, 5 formatos de partida, 8 protocolos de crise e funções matemáticas puras.
+- Total: 20 lições, 32 questões interativas, 25 fichas de civilizações, 60 planos direcionais, 14 doutrinas.
+- Três simuladores: produção de aldeões, amortização de TC adicional e saldo de fluxo por recurso.
+- Parâmetros de referência: [produção de aldeões e TC](https://laylacoach.com/learn/start/villager-production), [Explorer](https://aoe4world.com/explorer), [patch 17.0.12260](https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/). Mapas: [documentação oficial](https://www.ageofempires.com/news/age_of_empires_iv_update_24916_season3/) e [guia aquático](https://www.laylacoach.com/learn/maps/water-maps-guide).
+- Validação executada: sintaxe, integração das 20 lições, cobertura das quatro rotas e testes numéricos das funções (36 contra 27 aldeões; TC com custo 700, 20 s, coleta 40/min, aldeão 50, utilização 100%: primeira amortização aos 305 s, saldo no minuto 10 de 3600 recursos; saldo de fluxo [30, -80, -20, 0]). A primeira amortização pode não ser permanente devido a gastos discretos. Modelos simplificados, não simulação exata do jogo. Teste completo em navegador e validação dentro do jogo pendentes.

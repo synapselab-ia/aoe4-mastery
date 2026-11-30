@@ -6772,3 +6772,378 @@ Object.assign(matchupDeepGuides,{
     }
   }
 });
+
+/* Revisão 09b: Déli, consulta 30/11/2026. */
+Object.assign(matchupDeepGuides['Sultanato de Déli'],{
+  "Horda Dourada": {
+    "summary": "Defenda a primeira onda com lanças e alcance, concentre eruditos em tarefas seguras e capture locais apenas quando sua escolta consegue enfrentar a cavalaria. Use Castelos para compor antipesados e cerco protegido.",
+    "stat": [
+      44.3,
+      2230,
+      "Ranqueadas 1v1, todos os elos; página 17.0, dados de 06/11/2026; período exato da amostra não informado",
+      "delhiHorde"
+    ],
+    "essential": [
+      "Explore Ovoo, Tenda, estábulo e rota do Khan. Tenha produção de lanças antes de enviar religiosos.",
+      "Não concentre automaticamente dano no Khan protegido por Torguuds; bloqueie o acesso a eruditos e coletores.",
+      "Sanctity oferece renda territorial, mas não obriga capturar pontos sob ameaça. Prepare besteiros em Castelos."
+    ],
+    "sections": [
+      [
+        "1. Pressão em ondas contra uma economia de pesquisa",
+        "A Horda Dourada usa pedra e sistemas de recrutamento em lotes para reunir forças, além de uma rede territorial associada a postos e éditos. [horde] Déli pode gastar recursos em tropas enquanto pesquisa melhorias gratuitamente, mas o tempo de conclusão continua sendo uma restrição. Se a primeira onda chega antes da tecnologia ou da escolta, você precisa defender com a força que possui agora. A fonte específica identifica a cavalaria da Horda como ameaça relevante. [delhiHorde] Não trate um intervalo sem tropas visíveis como garantia de que pode enviar os religiosos ao centro ou gastar toda a reserva no avanço."
+      ],
+      [
+        "2. O primeiro marco e a defesa imediata",
+        "Dome of the Faith permite financiar mais eruditos com menor custo individual; Tower of Victory é alternativa quando a força principal será infantaria produzida na influência apropriada. [delhiStats] Para a primeira tentativa, use Dome e preserve madeira para quartel e casas. Scout procura o primeiro Ovoo, estábulo e a direção de saída do Khan. Se existe oportunidade de pressão nas Trevas, faça-a apenas com uma rota segura e proteção em casa. Se o adversário já ameaça sua mineração, priorize lanças e retirada dos trabalhadores. Não espere a conclusão de Efficient Production para financiar uma defesa urgente. O erudito inicial deve permanecer em uma função protegida."
+      ],
+      [
+        "3. Como responder ao Khan e aos guarda-costas",
+        "Torguuds podem receber dano destinado ao Khan próximo. [horde] Por isso, a ordem de focar automaticamente o líder nem sempre é adequada. Use lanças para impedir contato dos montados com a coleta, arqueiros para atingir escolta leve e Ghazi para ameaçar alvos acessíveis sem atravessar proteção anticavalaria. Se o líder recua, não arraste todas as lanças para longe do erudito e dos trabalhadores. Considere dois grupos: uma proteção local que não sai da base e uma escolta móvel para o objetivo. Paliçadas de infantaria podem atrasar acessos específicos, mas não substituem a linha militar."
+      ],
+      [
+        "4. A conta de um local sagrado",
+        "Com Sanctity, a captura Feudal torna-se possível e a renda de ouro recebe o bônus indicado no guia. [delhiSites] Em um cenário hipotético de 125 ouro/min, dois minutos de controle rendem 250. Se a tentativa custa dois eruditos de Dome, seriam 160 ouro de reposição, além de escolta perdida e do tempo de pesquisa comprometido. O saldo nominal não mede todo o valor estratégico: uma captura pode obrigar o rival a desviar tropas. Antes de iniciar, verifique se o local fica entre suas rotas de reforço e se a cavalaria consegue contorná-las. Se não há defesa suficiente, mantenha Sanctity concluída e adie a captura."
+      ],
+      [
+        "5. Castelos e a composição que responde à onda seguinte",
+        "Lanças e besteiros atendem à ameaça montada pesada; arqueiros removem apoio leve e Ghazi podem ameaçar a retaguarda em rota livre. Não envie um elefante caro para perseguir cavalaria que consegue evitá-lo. Se a Horda passa a usar infantaria blindada, mantenha antipesados. Confira a conclusão das melhorias de veterano antes de disputar uma batalha planejada. Compound of the Defender é alternativa para consolidar uma passagem; House of Learning oferece tecnologias que precisam terminar antes de produzir efeito. [delhiStats] Escolha pelo objetivo, não por preferência abstrata de marco."
+      ],
+      [
+        "6. Desmontar postos e manter capacidade de reposição",
+        "Se o rival sustenta posições por sua rede de postos, identifique aquele cuja queda abre uma mina, rota comercial ou acesso a local sagrado. Não envie cerco sem lanças contra montados. Se a posição é forte, dispute outro recurso e mantenha visão. Depois de cada onda, retome coleta, confira pesquisas e reúna reforços antes de sair. Em equipe, informe a aproximação da cavalaria ao aliado; em FFA, não comprometa todos os religiosos e tropas numa posição sem retorno. No replay, observe se a falha inicial ocorreu na defesa da coleta, na divisão de escolta ou numa melhoria ainda incompleta."
+      ]
+    ],
+    "scout": [
+      [
+        "2–4 min",
+        "Ovoo, Tenda, estábulo",
+        "Preparar lanças e rota defensiva."
+      ],
+      [
+        "4–8 min",
+        "Khan, Torguuds, escolta",
+        "Proteger eruditos e selecionar alvos."
+      ],
+      [
+        "8–15+ min",
+        "Postos, lotes e apoio",
+        "Preparar antipesados e posição."
+      ]
+    ],
+    "opening": [
+      [
+        "0–4:35+",
+        "Mesquita e Dome; quartel conforme ameaça",
+        "Manter erudito e coleta seguros."
+      ],
+      [
+        "4–7",
+        "Lanças, alcance e Sanctity",
+        "Capturar apenas com proteção."
+      ],
+      [
+        "7–12+",
+        "Castelos quando seguro",
+        "Besteiros, melhorias e escolta."
+      ]
+    ],
+    "responses": [
+      [
+        "Khan protegido",
+        "Lanças e foco seletivo",
+        "Não perseguir líder."
+      ],
+      [
+        "Montados pesados",
+        "Lanças e besteiros",
+        "Proteger religiosos."
+      ],
+      [
+        "Apoio leve",
+        "Arqueiros e Ghazi seletivos",
+        "Não retirar toda anticavalaria."
+      ],
+      [
+        "Ovoo exposto",
+        "Pressão com retirada",
+        "Manter defesa própria."
+      ],
+      [
+        "Posto fortificado",
+        "Contorno ou cerco protegido",
+        "Evitar equipamento isolado."
+      ]
+    ],
+    "exercise": [
+      "Observe replay da Horda e registre primeiro lote, Khan e guarda-costas.",
+      "Treine captura de um local enquanto mantém uma segunda proteção junto ao ouro; anote perdas de eruditos.",
+      "Compare duas escolhas de Castelos, com melhorias concluídas e incompletas; registre a diferença antes do confronto."
+    ],
+    "quiz": [
+      "Sanctity terminou, mas Khan e Torguuds aparecem na rota do local que você pretendia capturar. Sua escolta ainda não chegou. Qual ação?",
+      [
+        "Enviar o erudito imediatamente para começar a renda.",
+        "Manter o religioso seguro, reunir anticavalaria e reavaliar a captura.",
+        "Usar todos os lanceiros para perseguir o Khan até a base."
+      ],
+      1,
+      "A tecnologia permite capturar, mas a escolta e a retirada determinam se a renda poderá ser mantida."
+    ],
+    "refs": [
+      "delhiStats",
+      "delhiGuide",
+      "delhiSites",
+      "delhiHorde",
+      "horde",
+      "patch"
+    ]
+  },
+  "Ordem do Dragão": {
+    "summary": "Ganhe tempo para pesquisas e antipesados, sem aceitar duelos de infantaria contra unidades douradas. Use Ghazi e eruditos em tarefas que preservem sua economia e mantenha controle territorial seletivo.",
+    "stat": [
+      47.7,
+      3772,
+      "Ranqueadas 1v1, todos os elos; página 17.0, dados de 06/11/2026; período exato da amostra não informado",
+      "delhiDragon"
+    ],
+    "essential": [
+      "Scout distingue Meinwerk e quartéis de Aachen com ouro intenso. Não espalhe os eruditos sob pressão.",
+      "Ghazi têm bônus situacional contra pesados, mas não derrotam toda linha dourada protegida. Besteiros são a resposta especializada.",
+      "Aproveite cura e melhoria concluída para preservar a força, não para prolongar um combate desfavorável."
+    ],
+    "sections": [
+      [
+        "1. O valor da tropa não se mede por quantidade",
+        "A Ordem do Dragão utiliza unidades douradas de atributos, custos e população próprios. [dragonOfficial] Déli economiza o custo direto de tecnologias, mas ainda paga por soldados e religiosos. Uma força de doze soldados não vence necessariamente seis dourados, especialmente quando a classe tem armadura ou bônus favorável. Compare composição e posição. A fonte de confronto recomenda atenção a unidades antipesados. [delhiDragon] Use a primeira força para proteger renda e ameaçar alvos vulneráveis, em vez de tentar provar superioridade numérica. Se a batalha é ruim antes de uma melhoria terminar, procure retirada segura."
+      ],
+      [
+        "2. Scout, marco e primeira defesa",
+        "Observe Meinwerk e quartéis ou Aachen e coleta intensa de ouro. A primeira combinação pode indicar pressão Feudal; a segunda pode antecipar Castelos, sem excluir agressão. Se precisa de infantaria e arqueiros, Tower of Victory oferece benefício de ataque nas condições indicadas pela ficha. Se o plano é manter Ghazi, pesquisa e locais, Dome reduz o custo de eruditos. [delhiStats] Para quem está aprendendo, escolha Dome com defesa local e trate Tower como variante a comparar. Se vê homens de armas dourados antes de completar Sanctity, não envie a escolta ao centro. Preserve coleta e avance somente quando a defesa permite."
+      ],
+      [
+        "3. Ghazi não é uma resposta universal à armadura",
+        "A ficha histórica do Explorer registra bônus dos Ghazi contra pesados. [delhiGhazi] A descrição não significa que a cavalaria leve vence todo combate contra homens de armas ou cavaleiros dourados. O bônus pode ajudar em contatos favoráveis, mas lanças inimigas, vida, armadura, melhorias e acesso à retaguarda alteram o resultado. Use Ghazi para atacar trabalhadores, apoio exposto ou cerco quando a rota permite. Arqueiros comuns devem priorizar leves; se a força dourada está reunida, recuar para defesa pode ser mais útil que tentar eliminar uma unidade cara. Preserve o erudito fora do alcance inimigo."
+      ],
+      [
+        "4. Cura e tempo são investimentos",
+        "O guia registra eruditos capazes de curar desde as Trevas. [delhiGuide] A cura pode preservar tropas que conseguem se retirar, mas não neutraliza automaticamente o dano recebido em combate. Exemplo hipotético: se três unidades feridas podem recuperar-se após retirada, você conserva três vagas e investimentos, enquanto a fila de produção entrega reforços. Se continua atacando até perder as três, precisará repô-las e ainda pode perder a posição. Compare a duração da recuperação, a ameaça à base e a próxima melhoria. Não deixe religiosos isolados enquanto o inimigo possui cavalaria. Um erudito em cura de campo também não está guarnecido acelerando a pesquisa."
+      ],
+      [
+        "5. Castelos com objetivo e pesquisas selecionadas",
+        "Prepare arquearia e ouro para besteiros contra a linha dourada. Homens de armas próprios podem compor a frente conforme necessidade, mas não são automaticamente superiores. Lanceiros protegem contra cavaleiros; Ghazi podem ameaçar arqueiros e besteiros quando a escolta deixa acesso. Se Burgrave adversário já produz, não gaste toda a reserva em elefantes ou em avanço sem defesa. Escolha Compound para posição ou House of Learning para tecnologias quando houver tempo de pesquisa. [delhiStats] Confira a conclusão de veterano e ataque à distância antes da ofensiva planejada. Se só precisa defender uma aproximação, uma paliçada e proteção podem comprar o intervalo necessário."
+      ],
+      [
+        "6. Relíquias, cerco e a próxima posição",
+        "Regnitz adversária sugere disputa de relíquias; Burgrave indica produção. Use a vantagem de religiosos disponíveis para planejar objetivos, mas não mande eruditos atravessarem uma força dourada. Se a posição central está perdida, procure outra fonte de renda e mantenha visão. Numa batalha longa, reúna a retaguarda e proteja o cerco; dano de área pode punir leves agrupados, mas não substitui antipesados. Em Imperial, Hisar Academy pode ajudar a economia quando pesquisas estão concluídas, enquanto Palace of the Sultan exige avaliar produção de elefantes e escolta. [delhiStats] Registre o primeiro momento em que sua composição deixou de responder à classe real."
+      ]
+    ],
+    "scout": [
+      [
+        "2–4 min",
+        "Meinwerk, Aachen, quartéis",
+        "Ler pressão ou avanço."
+      ],
+      [
+        "5–8 min",
+        "Homens de armas, Burgrave",
+        "Defender e financiar Castelos."
+      ],
+      [
+        "8–12+ min",
+        "Cavalaria, Landsknechte, relíquias",
+        "Ajustar frente e antipesados."
+      ]
+    ],
+    "opening": [
+      [
+        "0–4:35+",
+        "Mesquita e Dome; proteção",
+        "Scout confirma armadura."
+      ],
+      [
+        "4–7",
+        "Ghazi seletivos e contenção",
+        "Não insistir em arco comum contra pesados."
+      ],
+      [
+        "7–12+",
+        "Castelos seguro; arquearia pronta",
+        "Besteiros e melhoria concluída."
+      ]
+    ],
+    "responses": [
+      [
+        "Homem de armas dourado",
+        "Besteiros e frente",
+        "Não depender só de Ghazi."
+      ],
+      [
+        "Lanças douradas",
+        "Arqueiros e retirada montada",
+        "Evitar carga."
+      ],
+      [
+        "Cavaleiros dourados",
+        "Lanças e antipesados",
+        "Proteger eruditos."
+      ],
+      [
+        "Apoio à distância",
+        "Ghazi com acesso seguro",
+        "Não atravessar lanças."
+      ],
+      [
+        "Burgrave",
+        "Negar renda e reunir counters",
+        "Não aceitar desgaste contínuo."
+      ]
+    ],
+    "exercise": [
+      "Observe replay de Meinwerk e de Aachen; identifique a primeira ameaça blindada.",
+      "Pratique retirada e cura de unidades feridas em treino disponível, comparando quantas permanecem úteis.",
+      "Treine defesa de um local com besteiros e frente, anotando quais tecnologias estavam concluídas antes do contato."
+    ],
+    "quiz": [
+      "Sua força de Ghazi encontra homens de armas dourados protegidos por lanças. A melhoria de veterano ainda está pesquisando. Qual decisão?",
+      [
+        "Carregar porque Ghazi tem bônus contra pesados.",
+        "Preservar a força, preparar besteiros e proteção, e escolher contato quando melhorias e posição permitirem.",
+        "Enviar os eruditos à frente para curar os Ghazi durante a carga."
+      ],
+      1,
+      "O bônus não elimina a proteção anticavalaria, e a tecnologia incompleta ainda não beneficia as tropas."
+    ],
+    "refs": [
+      "delhiStats",
+      "delhiGuide",
+      "delhiGhazi",
+      "delhiDragon",
+      "dragonOfficial"
+    ]
+  },
+  "Vikings": {
+    "summary": "Proteja eruditos da infantaria precoce, use arqueiros contra leves e besteiros contra Hirdmen. Dispute locais sagrados e Bosques Sagrados como objetivos diferentes, antecipando o Gullinn Temple.",
+    "stat": null,
+    "essential": [
+      "Scout procura Bondi e quartel antes da Feudal. Não envie Ghazi frontalmente contra lanças.",
+      "Sanctity habilita locais sagrados; Bosques Viking inicialmente ocupam relíquias. Gullinn Temple amplia a disputa para locais.",
+      "Arqueiros contra Bondi e Berserkers; besteiros contra Hirdmen. Escolta protege eruditos e cerco."
+    ],
+    "sections": [
+      [
+        "1. A pressão começa antes da captura",
+        "Vikings possuem trabalhadores automáticos até o limite de capacidade e podem financiar infantaria cedo. [vik] Déli precisa estabelecer mesquita e manter os eruditos seguros enquanto pesquisa e prepara a Feudal. A fonte específica alerta para Bondi ameaçando ouro e pedra, bem como a relevância de proteger edifícios econômicos. [delhiVik] Use scout antes de comprometer a posição do Dome; se o rival ameaça o moinho, retire os coletores e mantenha outra fonte alimentar. Como Déli não coleta javali, planeje frutas, ovelhas e caça permitida. Não interprete a ausência de taxa de vitória publicada como evidência de equilíbrio ou vantagem."
+      ],
+      [
+        "2. Primeira resposta: não carregar contra Bondi",
+        "Ghazi são cavalaria leve e Bondi são especializados em combate anticavalaria. Se eles chegam antes de Feudal, proteja a coleta, use posição segura e evite perseguir a infantaria com trabalhadores. Ao chegar à era, arqueiros comuns podem ameaçar Bondi e Berserkers leves; mantenha proteção contra aproximação rápida. [delhiVik] Dome oferece eruditos mais baratos, enquanto Tower beneficia um plano de infantaria nas condições apropriadas. [delhiStats] Não envie o primeiro erudito a um local só porque a pesquisa está perto de terminar. Se precisa aumentar produção militar, use Efficient Production após concluída e confirme que há renda para abastecer a fila."
+      ],
+      [
+        "3. Local sagrado não é relíquia",
+        "Déli usa Sanctity para capturar locais sagrados na Feudal e obter ouro por controle. [delhiSites] A mecânica Viking de Bosques Sagrados permite que Völur sejam sacrificados para estabelecer uma estrutura sobre relíquias, criando suporte e recrutamento de Berserkers. [vik] São objetivos diferentes. O guia de locais sagrados identifica Gullinn Temple, marco de Castelos, como forma de permitir que Vikings estabeleçam bosques também nos locais sagrados. [delhiSites] Assim, capturar o ponto cedo pode ser importante, mas não trate o bosque próximo de uma relíquia como se fosse automaticamente o próprio local capturado. Observe o marco escolhido e a posição da estrutura."
+      ],
+      [
+        "4. O momento de contestar um bosque",
+        "Se o adversário estabelece bosque vulnerável, uma força com alcance e proteção pode ameaçá-lo antes que acumule reforços. [delhiVik] Caso Bondi bloqueiem o acesso ou Hirdmen protejam a posição, não mande Ghazi carregar por obrigação. Mantenha visão e procure outro local, madeira ou Longhouse exposta. Se você controla um local que pode ser ameaçado depois de Gullinn Temple, prepare reforços e rota de retirada do religioso. Não assuma que o controle garante exclusividade permanente. Num exemplo de treino, escolha um local e uma relíquia separados no mapa; registre qual força pode sustentar cada objetivo. Priorize aquele que gera renda ou impede reforços com risco aceitável."
+      ],
+      [
+        "5. Hirdmen, eruditos e a terceira era",
+        "A fonte específica recomenda antipesados contra Hirdmen em vez de arqueiros comuns. [delhiVik] Se essa classe cresce, prepare Castelos, besteiros e frente; mantenha arqueiros para Bondi e Berserkers. Ghazi podem ameaçar coleta e apoio acessível, mas não devem ser a única resposta à armadura. O elefante de guerra pode ter função de posição e anticavalaria, porém Bondi e mobilidade adversária exigem escolta. Não invista em elefante sem saber qual objetivo sustentará. Se surgem Jylland Knights, aumente lanças conforme necessidade. Proteja religiosos quando curam: Berserkers podem atravessar uma frente insuficiente e alcançar unidades de apoio."
+      ],
+      [
+        "6. Controle territorial e jogo longo",
+        "Sagas e recuperação de vida da infantaria Viking tornam pouco produtivas trocas repetidas sem objetivo. [vik] Retire unidades feridas, restaure pesquisas e reúna força para impedir acesso à retaguarda. Compound of the Defender pode ajudar a consolidar uma passagem, mas não precisa fortificar todo o mapa; escolha a rota entre coleta e local. House of Learning é alternativa de pesquisa quando o tempo permite. Em Imperial, use composição especializada e cerco protegido. Se a vitória por locais estiver habilitada na sala, observe a contagem e a possibilidade de contestação; possuir um local não basta para vencer automaticamente. Sem DLC, observe partidas públicas ou treine habilidades transferíveis e registre a limitação."
+      ]
+    ],
+    "scout": [
+      [
+        "1–3 min",
+        "Longhouse, quartel, Bondi",
+        "Proteger moinho, ouro e religioso."
+      ],
+      [
+        "4–7 min",
+        "Berserkers, Hirdmen e Völur",
+        "Arqueiros ou transição antipesados."
+      ],
+      [
+        "7–15+ min",
+        "Bosques, Gullinn Temple, cavalaria",
+        "Reavaliar locais e composição."
+      ]
+    ],
+    "opening": [
+      [
+        "0–4:35+",
+        "Mesquita, scout e marco seguro",
+        "Não esperar pesquisa para retirar ameaçados."
+      ],
+      [
+        "4–7",
+        "Arqueiros e proteção; Sanctity",
+        "Capturar local acessível."
+      ],
+      [
+        "7–12+",
+        "Castelos se defesa permite",
+        "Besteiros e escolta de cerco."
+      ]
+    ],
+    "responses": [
+      [
+        "Bondi",
+        "Arqueiros e posição",
+        "Evitar carga montada."
+      ],
+      [
+        "Berserker",
+        "Alcance e frente",
+        "Proteger erudito."
+      ],
+      [
+        "Hirdman",
+        "Besteiros e contenção",
+        "Não insistir só em arqueiros."
+      ],
+      [
+        "Bosque Sagrado",
+        "Contestar se acessível",
+        "Distinguir relíquia de local."
+      ],
+      [
+        "Gullinn Temple",
+        "Reforçar locais relevantes",
+        "Não abandonar coleta."
+      ],
+      [
+        "Jylland Knight",
+        "Lanças e besteiros",
+        "Atualizar anticavalaria."
+      ]
+    ],
+    "exercise": [
+      "Observe replay Viking e anote primeiro Bondi, Hirdman, bosque e escolha de marco.",
+      "Num treino de locais sagrados, marque separadamente os locais e relíquias; planeje duas rotas de escolta e retirada.",
+      "Compare defesa de arqueiros contra leves e besteiros contra pesados; registre pesquisa concluída e sobrevivência dos eruditos."
+    ],
+    "quiz": [
+      "Você controla um local sagrado e vê um bosque Viking sobre uma relíquia próxima. O rival ainda não chegou a Castelos. Qual interpretação?",
+      [
+        "O bosque significa que o rival já capturou automaticamente seu local.",
+        "São objetivos distintos; mantenha visão, verifique escolta e observe se Gullinn Temple muda a ameaça ao local.",
+        "Ignore o bosque porque ele não gera reforços."
+      ],
+      1,
+      "Relíquias e locais sagrados são entidades diferentes. Gullinn Temple permite ampliar a mecânica Viking aos locais; a decisão depende da posição e da proteção."
+    ],
+    "refs": [
+      "delhiStats",
+      "delhiGuide",
+      "delhiSites",
+      "delhiVik",
+      "vik",
+      "patch"
+    ]
+  }
+});

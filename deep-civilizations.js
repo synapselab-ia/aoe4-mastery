@@ -1337,3 +1337,885 @@ Object.assign(civDeepGuides,{
     ]
   }
 });
+
+/* Revisão 03: Mongóis, Chineses, Déli e Malianos. Consulta documental em 30/11/2026. */
+Object.assign(civDeepSources,{
+  "mon": [
+    "World's Edge: Mongóis",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/mongols/"
+  ],
+  "monGuide": [
+    "Layla Coach: Mongóis, 13/11/2026",
+    "https://www.laylacoach.com/learn/civs/how-to-play-mongols"
+  ],
+  "monData": [
+    "AoE4 World: Mongóis, índice de unidades e edifícios",
+    "https://www.aoe4world.com/explorer/civs/mongols/"
+  ],
+  "monTC": [
+    "AoE4 World: Centro Urbano mongol e histórico de custo",
+    "https://www.aoe4world.com/explorer/civs/mongols/buildings/town-center"
+  ],
+  "monCounter": [
+    "Layla Coach: defesa contra pressão mongol",
+    "https://www.laylacoach.com/learn/matchups/beat-mongol-aggression"
+  ],
+  "chi": [
+    "World's Edge: Chineses (descrição histórica)",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/chinese/"
+  ],
+  "chiGuide": [
+    "Layla Coach: Chineses, série 17.0",
+    "https://www.laylacoach.com/learn/civs/how-to-play-chinese"
+  ],
+  "chiData": [
+    "AoE4 World: Chineses, índice de dados",
+    "https://www.aoe4world.com/explorer/civs/chinese/"
+  ],
+  "del": [
+    "World's Edge: Sultanato de Déli",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/delhi-sultanate/"
+  ],
+  "delGuide": [
+    "Layla Coach: Déli, 21/11/2026",
+    "https://www.laylacoach.com/learn/civs/how-to-play-delhi-sultanate"
+  ],
+  "delData": [
+    "AoE4 World: Déli, índice de dados",
+    "https://www.aoe4world.com/explorer/civs/delhi/"
+  ],
+  "sanctity": [
+    "AoE4 World: Sanctity e histórico de alterações",
+    "https://www.aoe4world.com/explorer/civs/delhi/technologies/sanctity"
+  ],
+  "ghazi": [
+    "AoE4 World: Ghazi Raider",
+    "https://www.aoe4world.com/explorer/civs/delhi/units/ghazi-raider"
+  ],
+  "mal": [
+    "World's Edge: Malianos",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/malians/"
+  ],
+  "malGuide": [
+    "Layla Coach: Malianos, 21/11/2026",
+    "https://www.laylacoach.com/learn/civs/how-to-play-malians"
+  ],
+  "malData": [
+    "AoE4 World: Malianos, índice de dados",
+    "https://www.aoe4world.com/explorer/civs/malians/"
+  ],
+  "pit": [
+    "AoE4 World: Pit Mine",
+    "https://www.aoe4world.com/explorer/civs/malians/buildings/pit-mine"
+  ]
+});
+Object.assign(civDeepGuides,{
+  "Mongóis": {
+    "name": "Mongóis",
+    "summary": "Converta pedra do Ovoo, mobilidade e visão em pressão seletiva. Aprenda tanto a usar a economia nômade quanto a sobreviver às aberturas agressivas de um dos adversários prioritários.",
+    "essential": [
+      "Construa Ovoo sobre pedra e posicione produção dentro da influência.",
+      "Treine uma abertura econômica ou uma agressiva; não combine dois investimentos sem orçamento.",
+      "Use Khan e cavalaria para informação e incursões. Ao enfrentar Mongóis, prepare proteção local antes que a torre ou os montados cheguem."
+    ],
+    "sections": [
+      [
+        "Identidade: ganhar pela capacidade de escolher a luta",
+        "Mongóis dispensam casas e podem deslocar grande parte da infraestrutura. Em contrapartida, não possuem o sistema convencional de muralhas e sua economia pode ficar exposta a incursões. Não confunda mobilidade de construção com segurança: um edifício empacotado não executa normalmente suas tarefas e deslocá-lo tem custo de oportunidade. Use o movimento para melhorar coleta e posição, não para mudar toda a base a cada ameaça. Para um iniciante, a habilidade prioritária é manter aldeões ativos enquanto comanda o Khan. [mon] [monData]"
+      ],
+      [
+        "Ovoo: uma fila de recursos separada",
+        "Ovoo gera pedra sobre um depósito e habilita produção em pares e tecnologias aprimoradas na sua influência. A pedra compete consigo mesma: gastá-la em uma tecnologia pode impedir o próximo lote de tropas. Antes de gastar, determine se precisa de força agora ou de eficiência futura. Exemplo hipotético: se possui 200 pedra, um lote custa 100 e uma melhoria custa 150, não consegue pagar os dois. O lote pode salvar a economia; a melhoria pode render mais quando a posição está segura. Verifique os custos reais da unidade selecionada. Organize quartel e estábulo dentro da área indicada e mantenha visão da rota de acesso. [monData]"
+      ],
+      [
+        "A economia sem casas",
+        "Gers são depósitos multiuso; reposicione-os quando a distância de coleta justificar a interrupção. Pastos geram ovelhas em vez de produzir alimento diretamente como uma fazenda. Construa-os antes que a fonte anterior acabe, porque há espera até a próxima ovelha. Reserve madeira para ger, produção, torres e pastos. A referência de custo do TC adicional é 750 madeira, sem pedra. Se você coleta 300 madeira/min e gasta 100/min em infraestrutura e tropas, levaria aproximadamente 3 min 45 s para acumular 750 a partir de zero, com renda constante. Isso não inclui tempo de construção nem defesa. [monTC]"
+      ],
+      [
+        "Khan e flechas de sinal",
+        "O Khan é explorador e suporte militar. Use-o para identificar recursos expostos, acompanhar a primeira força e escolher a habilidade apropriada quando realmente houver benefício. A flecha de movimento ajuda aproximação ou retirada; as opções ofensivas ou defensivas atendem situações de combate diferentes. Não gaste uma habilidade antes de entrar em alcance útil e não deixe o Khan cercado para obter uma observação irrelevante. Durante o treino, faça um grupo de controle próprio. Quando ele estiver buscando ovelhas ou observando o rival, volte ao TC e às filas."
+      ],
+      [
+        "Abertura padrão de treino: pressão controlada",
+        "O roteiro começa com Ovoo e alimentação segura, prepara Feudal com Pedras de Cervo e estabelece estábulo na influência. Use o primeiro lote de cavalaria para reconhecer a defesa. Não há um minuto rígido para a primeira incursão: a saída depende de estoque, fila e composição inimiga. Como referência externa, a build de expansão de S1REN5K catalogada em novembro mira Feudal em 4:50 e Castelos em 10:00. A tabela deste manual é uma adaptação autoral orientada por eventos, não reprodução nem teste dessa build. Se pretende segundo TC, interrompa a pressão dispendiosa e reserve madeira; se quer agressão, use os recursos para tropas e apoio. [monGuide]"
+      ],
+      [
+        "Agressão na Idade das Trevas e como defendê-la",
+        "Estábulo precoce ou quartel próximo ao Ovoo podem sinalizar pressão antes da Feudal. Um posto avançado perto da mina rival tenta negar coleta e forçar gastos defensivos. Só invista quando construtor, proteção e alvo justificarem o custo. Na defesa, investigue o avanço do aldeão e sua escolta: se pode interromper a construção sem perdas desproporcionais, faça isso; caso contrário, retire trabalhadores, encontre ouro alternativo e prepare resposta. Não arrisque toda a economia para recuperar imediatamente uma mina. Se o ataque falhar, o mongol deve voltar a produzir e adaptar, em vez de continuar financiando torres inúteis. [monCounter]"
+      ],
+      [
+        "Keshik e Mangudai: papéis diferentes",
+        "Keshik é cavalaria pesada disponível na Feudal e recupera vida ao atacar. Isso favorece preservar unidades entre ações, mas não torna bom um duelo contra lanceiros preparados. Mangudai disparam em movimento, úteis para ameaçar trabalhadores e evitar alguns confrontos lentos; continuam vulneráveis a unidades à distância e restrições de terreno. Não faça uma massa de Mangudai apenas porque são exclusivos. Se precisa eliminar lanças, arqueiros podem ser mais úteis; se precisa proteger economia de cavaleiros, faça lanceiros. Em Castelos, besteiros complementam a resposta contra armadura. [monData]"
+      ],
+      [
+        "Castelos: escolha o que a próxima fase exige",
+        "Kurultai favorece combate próximo do marco e suporte à força. Steppe Redoubt fortalece a coleta de ouro depositado nele. Se o ouro está exposto, escolha posição protegida e mantenha visão; não coloque o Redoubt em uma mina que não conseguirá defender. Uma rota comercial com Silver Tree ou mercados convencionais exige proteção da trajetória, não só da estrutura. Em Imperial, White Stupa sustenta o sistema de pedra e Khaganate Palace oferece reforços conforme regras atuais. Consulte o efeito real antes de decidir pelo marco. O plano é converter a economia em exército e cerco, não acumular pedra sem aplicação."
+      ],
+      [
+        "Como derrotar Mongóis: roteiro prioritário",
+        "Procure o Ovoo, a produção junto dele e um possível construtor avançado. Defenda ouro e madeira com lanças posicionadas, não perseguindo cavaleiros. Se o rival investe em Mangudai, proteja coletores com alcance e visão; se usa Keshik, mantenha anticavalaria e considere besteiros quando disponíveis. Quando a primeira incursão falha, restaure coleta e investigue se há comércio ou segundo TC. Ataque Ovoo ou infraestrutura apenas quando acessíveis; não entre sob fogo defensivo com toda a força. Em mapas fechados, não presuma que o mongol é incapaz de ganhar: comércio, economia e cerco ainda podem gerar poder. [monCounter]"
+      ]
+    ],
+    "units": [
+      [
+        "Khan",
+        "Trevas",
+        "Suporte; flechas com recarga",
+        "Scouting, habilidades e coordenação",
+        "Cercamento e exposição"
+      ],
+      [
+        "Keshik",
+        "Feudal",
+        "Cavalaria pesada com recuperação ao atacar",
+        "Incursão e combate seletivo",
+        "Lanceiros e besteiros"
+      ],
+      [
+        "Mangudai",
+        "Feudal",
+        "Disparo em movimento",
+        "Pressão contra coleta e alvos lentos",
+        "Arqueiros e restrição de rotas"
+      ],
+      [
+        "Lanceiro",
+        "Trevas",
+        "Produção em pares quando habilitada",
+        "Proteção local de montados",
+        "Arqueiros"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "TC ativo; construa Ovoo e reúna ovelhas com Khan.",
+        "Confira estoques e posição do ger."
+      ],
+      [
+        "~0:20–2:30",
+        "Alimento e ouro para o avanço; madeira para produção.",
+        "Escolha cedo entre pressão ou expansão."
+      ],
+      [
+        "Quando tiver recursos",
+        "Inicie Pedras de Cervo na rota de treino.",
+        "Planeje estábulo na influência e defesa local."
+      ],
+      [
+        "~4:30–5:30",
+        "Feudal: produza a primeira força coerente.",
+        "Keshik ou outra unidade conforme ameaça."
+      ],
+      [
+        "~5:00–8:00",
+        "Investigue alvo e execute incursão curta, ou financie TC adicional se esse é o plano.",
+        "Não force a luta contra lanças."
+      ],
+      [
+        "~8:00–12:00+",
+        "Considere Castelos, comércio seguro ou pressão continuada.",
+        "Confirme renda, pedra e rota de retirada."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal",
+        "Pedras de Cervo",
+        "Mobilidade e controle de rotas"
+      ],
+      [
+        "Feudal",
+        "Silver Tree",
+        "Comércio em rota segura"
+      ],
+      [
+        "Castelos",
+        "Kurultai",
+        "Suporte a combate próximo"
+      ],
+      [
+        "Castelos",
+        "Steppe Redoubt",
+        "Renda de ouro"
+      ],
+      [
+        "Imperial",
+        "White Stupa",
+        "Sustentar pedra e produção"
+      ],
+      [
+        "Imperial",
+        "Khaganate Palace",
+        "Reforços"
+      ]
+    ],
+    "adapt": [
+      [
+        "Torre precoce inimiga",
+        "Interrompa construção se seguro; caso contrário realoque coleta e prepare remoção."
+      ],
+      [
+        "Lanceiros em ouro rival",
+        "Mude alvo ou faça arqueiros; não carregue frontalmente."
+      ],
+      [
+        "Ovoo ameaçado",
+        "Defenda se viável e prepare alternativa; evite perder toda a força."
+      ],
+      [
+        "Comércio seguro",
+        "Expanda gradualmente e proteja o trajeto."
+      ],
+      [
+        "FFA",
+        "Mobilidade serve à visão e retirada; não faça guerras longas em várias frentes."
+      ]
+    ],
+    "practice": [
+      "Faça três aberturas com Ovoo e Khan, registrando TC ocioso e uso de pedra.",
+      "Treine duas incursões com o mesmo grupo montado, retornando sem entrar em lanças.",
+      "Jogue contra Mongóis e reconheça no replay se havia torre precoce, Keshik ou investimento econômico."
+    ],
+    "quiz": [
+      [
+        "Você tem recursos para produzir um lote de Keshik ou uma tecnologia aprimorada. O scout revela pressão montada iminente e seu ouro não tem defesa. Qual decisão?",
+        [
+          "Comprar a tecnologia porque é exclusiva.",
+          "Financiar proteção apropriada agora e reavaliar a tecnologia depois.",
+          "Enviar o Khan sozinho contra toda a força."
+        ],
+        1,
+        "O retorno futuro depende de sobreviver. O gasto em pedra deve atender a ameaça real, não o tipo mais característico de unidade."
+      ],
+      [
+        "Como defensor, você vê um aldeão mongol avançando com escolta para sua mina. Não consegue derrotar a escolta. Qual plano?",
+        [
+          "Mover toda a economia para atacar a construção.",
+          "Aguardar sem mudar nenhuma tarefa.",
+          "Retirar coletores ameaçados, localizar alternativa e reunir força antes de recuperar a área."
+        ],
+        2,
+        "Negar uma torre em construção é bom se seguro. Quando não é, preservar coleta e capacidade de resposta reduz o dano."
+      ]
+    ],
+    "refs": [
+      "mon",
+      "monGuide",
+      "monData",
+      "monTC",
+      "monCounter",
+      "patch",
+      "build"
+    ]
+  },
+  "Chineses": {
+    "name": "Chineses",
+    "summary": "Aprenda a controlar oficiais, impostos e dinastias sem abandonar a produção militar. Use construção acelerada para ganhar tempo e transforme a economia em tropas, não apenas marcos.",
+    "essential": [
+      "Oficiais coletam impostos e supervisionam edifícios; dê a cada um uma tarefa útil.",
+      "Song exige dois marcos da mesma transição. Não invista no segundo sob ameaça que não pode defender.",
+      "Zhuge Nu é forte contra alvos leves; contra armadura ou cavalaria, adapte composição e proteção."
+    ],
+    "sections": [
+      [
+        "Identidade: muitos sistemas, uma prioridade",
+        "Chineses oferecem vantagens econômicas e de construção, mas dependem de várias decisões simultâneas. Se você ainda esquece aldeões enquanto movimenta o scout, comece com uma abertura de um marco e poucos oficiais. Um bônus que não consegue administrar não é uma vantagem efetiva. Defina o próximo investimento e organize os oficiais de modo a financiá-lo. A vitória vem de converter impostos, supervisão, dinastia e construção em força militar ou posição, não de completar todas as opções disponíveis. [chi]"
+      ],
+      [
+        "Oficiais e impostos",
+        "Edifícios geram impostos em atividades elegíveis, e Oficiais Imperiais recolhem essa renda ou supervisionam estruturas. A supervisão de um depósito e a de produção têm funções diferentes. Confira o texto da habilidade, inclusive quais edifícios aceitam supervisão. Planeje rotas curtas de cobrança, mas não passe o tempo inteiro movendo oficiais manualmente enquanto o TC fica sem fila. Se um quartel supervisionado não possui recursos para treinar, aumentar sua capacidade não resolve o gargalo. Se a prioridade é alimento para Feudal, supervisione a atividade relevante até que o marco esteja financiado."
+      ],
+      [
+        "Faça o orçamento do oficial",
+        "Um oficial produzido no TC compete por tempo com aldeões e custa recursos. A Academia Imperial pode mudar as opções de produção e arrecadação. Para avaliar supervisão, imagine um depósito que recebe 300 recursos/min e um bônus efetivo hipotético de 15%: são 45 adicionais/min enquanto a tarefa continua. Se o oficial fica ocioso metade do intervalo, o ganho médio cai aproximadamente para 22,5. Não use esses números como atributos da civilização. O exercício é escolher entre renda adicional, arrecadar imposto acumulado e acelerar produção militar conforme o gargalo. [chiGuide]"
+      ],
+      [
+        "Dinastias: cada segundo marco é uma decisão",
+        "Tang é o estado inicial; construir os dois marcos da passagem à Feudal ativa Song, que permite produção de aldeões mais rápida e acesso ao Zhuge Nu. As duas transições seguintes permitem Yuan e Ming. Os desbloqueios de edifícios foram alterados em atualizações, e a página introdutória oficial conserva descrições antigas. Consulte o Explorer e o jogo antes de repetir uma lista histórica. Para um custo-base de 400 alimento e 200 ouro por marco, os dois somam 800 alimento e 400 ouro. Esse gasto compete com tropas e segundo TC. Se a defesa está incompleta, usar somente o primeiro marco é uma decisão legítima. [chiData] [chi]"
+      ],
+      [
+        "Abertura: Academia Imperial, com Song opcional",
+        "O guia comunitário da série 17.0 apresenta metas rápidas de Feudal em 3:12 em duas aberturas, mas informa mediana observada de 4:51 no conjunto de partidas acompanhadas. Não transforme a meta de uma build em padrão de desempenho de um iniciante. Mire uma execução de 4:00–4:30 como referência inicial flexível, com TC funcionando, oficial útil e população disponível. Comece com alimento, ouro e a infraestrutura necessária. Ao terminar a Academia, investigue se é melhor produzir tropas ou pagar o segundo marco. O roteiro é adaptação, não uma sequência exata aldeão por aldeão. [chiGuide]"
+      ],
+      [
+        "Barbacã e planejamento defensivo",
+        "Barbacã do Sol fortalece uma posição e pode proteger recursos relevantes. Construí-la longe só para atacar o adversário cria risco para trabalhadores e marco. Verifique quais aproximações ficam cobertas e quais permanecem abertas. Uma posição boa protege o recurso que sustenta seu plano, não simplesmente o centro da base. Se pretende Song e segundo TC, não gaste toda a madeira antes de preparar quartel e população. A construção acelerada reduz o tempo de reação, mas não elimina o custo dos materiais nem o risco de escolher uma posição ruim."
+      ],
+      [
+        "Composição Feudal e o erro da repetição",
+        "Zhuge Nu dispara em rajadas de três projéteis, sendo eficaz contra alvos de pouca armadura; cada disparo enfrenta as regras de defesa relevantes. Em um exemplo simplificado, três golpes de dano 4 contra armadura 3 causariam 3 de dano total, contra 12 sem armadura, ignorando bônus e outras regras. Isso explica por que armadura à distância pode ser especialmente importante contra ataques divididos em vários golpes. Proteja a massa com lanças quando houver montados; se detectar homens de armas, prepare transição, defesa ou unidade especializada. Não espere que um único tipo resolva todas as ameaças. [chiGuide] [chiData]"
+      ],
+      [
+        "Castelos e Imperial: equipamento exige proteção",
+        "A Torre do Relógio Astronômico oferece cerco reforçado; o Palácio Imperial acrescenta ferramentas de inteligência e economia conforme versão. Ninho de Abelhas é equipamento de dano em área, útil contra massas de tropas, mas precisa de linha de frente. Não o envie sozinho para derrubar uma torre. Guardas do Palácio estão disponíveis em Castelos para os Chineses, ao contrário de certas aberturas variantes de Zhu Xi. Yuan oferece mobilidade e opções exclusivas; Ming pode beneficiar forças tardias. Spirit Way e Great Wall Gatehouse atendem objetivos diferentes, como tropas de dinastia e defesa. Escolha com base na necessidade de combate, não apenas na vontade de completar a dinastia. [chiData]"
+      ],
+      [
+        "Como derrotar Chineses",
+        "Observe quantos marcos estão construídos, se os oficiais supervisionam produção e quais tropas realmente saem. Um segundo marco pode abrir uma janela de pressão, mas o TC e a Barbacã tornam alguns alvos difíceis. Procure alimento e madeira externos, ameace oficiais desprotegidos e evite enfrentar massa de Zhuge Nu com infantaria leve sem apoio. Cavalaria precisa identificar lanças; unidades blindadas podem reduzir o dano de rajadas. Em Castelos, espalhe a retaguarda contra Ninhos de Abelhas e procure acesso ao cerco quando houver uma abertura. Não presuma que uma civilização econômica ficará passiva: supervisão pode produzir reforços rapidamente."
+      ]
+    ],
+    "units": [
+      [
+        "Oficial Imperial",
+        "Trevas",
+        "100 F + 50 O (referência)",
+        "Impostos e supervisão",
+        "Exposição e ociosidade"
+      ],
+      [
+        "Zhuge Nu",
+        "Feudal / Song",
+        "Rajada de 3; 30 F + 30 M + 20 O (referência)",
+        "Dano contra leves",
+        "Armadura, montados e cerco"
+      ],
+      [
+        "Guarda do Palácio",
+        "Castelos",
+        "Infantaria pesada móvel",
+        "Linha de frente",
+        "Besteiros e counters de pesados"
+      ],
+      [
+        "Ninho de Abelhas",
+        "Castelos",
+        "Cerco de área",
+        "Punir tropas concentradas",
+        "Acesso inimigo à retaguarda"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "TC ativo; priorize alimento, scout e população. Defina tarefa do oficial quando disponível.",
+        "Não confunda oficial e aldeão."
+      ],
+      [
+        "Primeiros minutos",
+        "Alimento e ouro para Academia Imperial; prepare madeira para produção.",
+        "Ajuste coleta com supervisão útil."
+      ],
+      [
+        "~4:00–4:30+",
+        "Feudal: Academia concluída, prepare defesa adequada.",
+        "Tempo de aprendizagem, não recorde."
+      ],
+      [
+        "Depois da Feudal",
+        "Se seguro, reserve recursos para Barbacã e Song; caso contrário faça tropas.",
+        "Verifique ameaça antes de segundo marco."
+      ],
+      [
+        "~6:00–9:00",
+        "Zhuge Nu em Song quando adequado; lanças ou outras respostas. Segundo TC apenas protegido.",
+        "Use supervisão onde houver recursos."
+      ],
+      [
+        "Após estabilização",
+        "Considere Castelos e cerco, ou pressão Feudal.",
+        "Não avance com economia ameaçada."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal",
+        "Academia Imperial",
+        "Impostos e oficiais"
+      ],
+      [
+        "Feudal",
+        "Barbacã do Sol",
+        "Proteção de posição"
+      ],
+      [
+        "Castelos",
+        "Torre do Relógio Astronômico",
+        "Cerco reforçado"
+      ],
+      [
+        "Castelos",
+        "Palácio Imperial",
+        "Informação e economia"
+      ],
+      [
+        "Imperial",
+        "Spirit Way",
+        "Tecnologias e tropas de dinastia"
+      ],
+      [
+        "Imperial",
+        "Great Wall Gatehouse",
+        "Defesa de muralhas"
+      ]
+    ],
+    "adapt": [
+      [
+        "Cavalaria precoce",
+        "Quartel e lanças antes de comprometer recursos em Song."
+      ],
+      [
+        "Blindados em massa",
+        "Reduza dependência de Zhuge Nu e prepare counters."
+      ],
+      [
+        "Rival investe em economia",
+        "Pressione com tropas supervisionadas ou faça expansão protegida."
+      ],
+      [
+        "Oficial ocioso",
+        "Defina coleta de impostos ou supervisão que resolva gargalo."
+      ],
+      [
+        "Cerco adversário",
+        "Proteja retaguarda, use mobilidade e contracerco conforme era."
+      ]
+    ],
+    "practice": [
+      "Faça três aberturas até Feudal com um oficial de tarefa explícita; registre ociosidade.",
+      "Compare uma abertura de um marco contra Song, anotando primeira força, aldeões e risco.",
+      "Treine uma composição mista de Zhuge Nu e lanças, depois transição contra blindados."
+    ],
+    "quiz": [
+      [
+        "Você tem recursos para completar Song, mas o scout revela cavaleiros e seu ouro está aberto. Qual decisão?",
+        [
+          "Completar Song sem defesa porque aldeões mais rápidos recuperam tudo.",
+          "Preparar proteção e adiar o marco se a ameaça excede a defesa.",
+          "Investir em outro oficial e ignorar cavalaria."
+        ],
+        1,
+        "A dinastia precisa de trabalhadores vivos e tempo de retorno. A defesa pode preceder o investimento."
+      ],
+      [
+        "Você usa Zhuge Nu contra uma massa de unidades blindadas e o dano efetivo é baixo. O que fazer?",
+        [
+          "Produzir mais da mesma unidade sem observar a armadura.",
+          "Manter as unidades úteis contra alvos leves e preparar resposta à armadura.",
+          "Abandonar toda produção militar."
+        ],
+        1,
+        "Rajadas de muitos projéteis pequenos não eliminam a importância da armadura. Adapte a composição."
+      ]
+    ],
+    "refs": [
+      "chi",
+      "chiGuide",
+      "chiData",
+      "patch",
+      "build"
+    ]
+  },
+  "Sultanato de Déli": {
+    "name": "Sultanato de Déli",
+    "summary": "Transforme pesquisas gratuitas em vantagem temporal e use eruditos para disputar objetivos. Não confunda economia de recursos com disponibilidade imediata de tecnologias.",
+    "essential": [
+      "Construa mesquita cedo, mantenha pesquisas úteis em andamento e proteja eruditos.",
+      "Sanctity permite disputa Feudal de locais sagrados; confirme a conclusão da tecnologia.",
+      "Ghazi, infantaria e apoio complementam a força. Elefantes só são úteis quando a economia e a escolta sustentam o investimento."
+    ],
+    "sections": [
+      [
+        "Identidade: pagar com tempo",
+        "Déli não gasta recursos diretamente na maior parte da pesquisa tecnológica convencional, mas tem durações maiores. Eruditos aceleram essas pesquisas em estruturas elegíveis. Assim, o jogador precisa planejar não somente o custo, mas quando o efeito ficará disponível. Pesquisar uma tecnologia e atacar antes de ela concluir equivale a lutar sem seu benefício. Procure organizar uma janela de poder em que melhorias, tropas e objetivo estejam prontos juntos. O tempo economizado na coleta de recursos para tecnologias pode financiar produção e eruditos, mas não substitui a decisão de manter a pesquisa ativa. [del]"
+      ],
+      [
+        "Mesquitas e a divisão do trabalho dos eruditos",
+        "Eruditos guarnecidos contribuem para o sistema de pesquisa; podem também servir à produção militar conforme tecnologia, curar e disputar objetivos. Um erudito em campo não está necessariamente acelerando a pesquisa na base. Compare a utilidade das duas tarefas: se enviar todos ao centro, pode atrasar melhorias; se mantiver todos abrigados, pode entregar locais sagrados ao inimigo. Verifique a influência religiosa nos edifícios e a quantidade de espaços disponíveis. Não construa mesquitas apenas para armazenar unidades sem finalidade."
+      ],
+      [
+        "O tempo de pesquisa como recurso",
+        "Exemplo hipotético: uma tecnologia leva 180 segundos sem aceleração e 120 com os eruditos disponíveis. Se a batalha começa daqui a 90 segundos, nenhuma das duas opções entrega o bônus a tempo. Você pode adiar o confronto, usar a posição para defender ou escolher uma unidade que já tenha a melhoria necessária. O cálculo não é fórmula real de aceleração de Déli. Consulte a fila e o tempo restante antes de investir em uma ofensiva. Tecnologias de uma nova era também precisam de tempo; chegar a Castelos não significa que as melhorias de veterano já estejam concluídas. [delGuide]"
+      ],
+      [
+        "Economia de alimento",
+        "Use frutas e ovelhas próximas e planeje pomares e caça permitida; Déli não coleta javali. Antes de comprometer a primeira fonte alimentar, localize a segunda. O erudito treinado custa ouro, ainda que a pesquisa que ele acelera seja gratuita. A referência consultada indica 135 ouro para o erudito comum e desconto de 55 com Dome of the Faith; confirme no jogo. Com esses valores, três custariam 405 ou 240 ouro, respectivamente. A diferença de 165 pode financiar outras necessidades, mas você ainda precisa de alimento, madeira, população e proteção. [delGuide] [delData]"
+      ],
+      [
+        "Dome of the Faith e Tower of Victory",
+        "Dome atende um plano com eruditos mais baratos e estrutura religiosa adicional. Tower of Victory atende uma composição de infantaria beneficiada pela velocidade de ataque nas condições habilitadas. Não escolha Torre se sua força principal será apenas cavalaria e você não tem plano para infantaria. A alternativa precisa mudar sua distribuição, produção e decisão de combate. Na primeira abertura, use Dome e mantenha pesquisas em estruturas adequadas; depois teste Torre em uma partida separada e compare o tempo da primeira força útil."
+      ],
+      [
+        "Abertura de treino: Ghazi e controle territorial",
+        "O roteiro comunitário de novembro mira Feudal em 4:35 e Castelos em 9:55, com Dome of the Faith e Ghazi. O nosso roteiro é uma adaptação de treino: garanta mesquita, pesquisas iniciais, fonte de alimento e ouro para o marco. Depois, construa produção conforme a composição rival e investigue as aproximações dos locais sagrados. Não mande o primeiro erudito disponível para capturar um objetivo se não há escolta. Se a pressão rival impede a saída, estabilize economia e faça tropas. O avanço para Castelos depende de uma janela segura, não do relógio. [delGuide]"
+      ],
+      [
+        "Sanctity e locais sagrados",
+        "A pesquisa Sanctity permite captura de locais sagrados antes do acesso religioso convencional de Castelos. O histórico do Explorer registra redução do bônus de renda de 50% para 25%; confirme o efeito atual, não repita guias antigos que prometem ouro dobrado. Um objetivo capturado pode fornecer renda e forçar o rival a reagir, mas exige manter controle. Defenda o acesso com força mista e visão, e recue o erudito se a ameaça superar a escolta. Capturar todos os pontos só leva à vitória se as condições da sala habilitarem essa modalidade e a contagem for cumprida. [sanctity]"
+      ],
+      [
+        "Ghazi e elefantes: composições, não substitutos universais",
+        "Ghazi Raider é cavalaria rápida com perfil distinto do ginete convencional, incluindo bônus contra unidades pesadas registrado no Explorer. Não transforme isso em resposta universal a armadura: classe, vida, defesa e escolta importam. Use lanças contra montados inimigos e arqueiros contra leves. Elefantes de guerra e de torre cumprem funções diferentes e custam investimento considerável; sua baixa mobilidade permite que o rival ataque outra região. Use-os com força que proteja flancos, alcance e caminho de reforço. Besteiros e outras respostas apropriadas continuam necessários conforme o inimigo. [ghazi] [delData]"
+      ],
+      [
+        "Castelos e Imperial: pesquisa, território e logística",
+        "House of Learning oferece tecnologias exclusivas; Compound of the Defender favorece construção defensiva por infantaria. Se precisa consolidar uma passagem, compare o benefício do marco defensivo com a vantagem das pesquisas que realmente concluirá. Hisar Academy vincula renda alimentar à pesquisa; Palace of the Sultan oferece elefantes de torre especiais. Não escolha o segundo para resolver instantaneamente uma derrota militar: a produção demanda tempo. Quando a economia sustenta tropas, mantenha grupos de proteção e leve eruditos a objetivos com escolta. Atualize filas e tecnologias após o avanço."
+      ],
+      [
+        "Como derrotar Déli",
+        "Investigue mesquitas, eruditos em campo, produção e locais sagrados. Pressione antes de as melhorias relevantes concluírem ou conteste os pontos com força capaz de recuar. Não entregue o mapa esperando apenas um avanço de era. Contra Ghazi, use anticavalaria e mantenha apoio para evitar que arqueiros inimigos eliminem suas lanças. Contra elefantes, escolha counters pelo tipo e armadura, controle distância e evite comprometer toda a força em um duelo frontal. Ameaçar recursos ou eruditos expostos pode atrasar mais de um sistema ao mesmo tempo. [del]"
+      ]
+    ],
+    "units": [
+      [
+        "Erudito",
+        "Trevas",
+        "135 O; 80 O com Dome (referência)",
+        "Acelerar pesquisa, cura, objetivos",
+        "Incursões e exposição"
+      ],
+      [
+        "Ghazi Raider",
+        "Feudal",
+        "Cavalaria rápida; bônus contra pesados conforme ficha",
+        "Pressão e controle do mapa",
+        "Lanceiros e counters de montados"
+      ],
+      [
+        "Elefante de guerra",
+        "Castelos",
+        "Consulte custo e classes",
+        "Combate corpo a corpo",
+        "Anticavalaria, dano especializado e mobilidade"
+      ],
+      [
+        "Elefante de torre",
+        "Castelos",
+        "Consulte custo e versão",
+        "Apoio à distância e pressão",
+        "Counters apropriados, escolta insuficiente"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "TC ativo; ovelhas e frutas próximas; mill e mesquita quando possível.",
+        "Scout busca alimento e rotas centrais."
+      ],
+      [
+        "Primeiros minutos",
+        "Inicie pesquisas úteis, organize erudito e ouro para avanço.",
+        "Não deixe pesquisa ociosa sem motivo."
+      ],
+      [
+        "Quando tiver recursos",
+        "Construa Dome of the Faith; prepare madeira para produção.",
+        "Verifique ameaça e rotas de captura."
+      ],
+      [
+        "~4:35+",
+        "Feudal de referência; estábulo ou quartel/arquearia conforme scout.",
+        "Ghazi e proteção conforme necessidade."
+      ],
+      [
+        "~5:00–8:00",
+        "Pesquise Sanctity, capture somente com escolta e tecnologia pronta.",
+        "Mantenha eruditos úteis na economia."
+      ],
+      [
+        "~9:55+",
+        "Castelos se a economia e defesa permitem; prepare melhorias e composição.",
+        "Não conte com bônus antes de concluir pesquisa."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal",
+        "Dome of the Faith",
+        "Eruditos e pesquisa"
+      ],
+      [
+        "Feudal",
+        "Tower of Victory",
+        "Infantaria beneficiada"
+      ],
+      [
+        "Castelos",
+        "House of Learning",
+        "Tecnologias exclusivas"
+      ],
+      [
+        "Castelos",
+        "Compound of the Defender",
+        "Construção defensiva"
+      ],
+      [
+        "Imperial",
+        "Hisar Academy",
+        "Alimento ligado a pesquisas"
+      ],
+      [
+        "Imperial",
+        "Palace of the Sultan",
+        "Elefantes de torre especiais"
+      ]
+    ],
+    "adapt": [
+      [
+        "Rival pressiona cedo",
+        "Priorize tropas e proteção; mantenha pesquisas relevantes."
+      ],
+      [
+        "Local sagrado fortemente defendido",
+        "Preserve erudito e concentre força; escolha outro objetivo."
+      ],
+      [
+        "Rival produz lanças",
+        "Ghazi precisa de apoio de arqueiros ou rota diferente."
+      ],
+      [
+        "Blindados",
+        "Prepare counter e melhorias quando concluídas."
+      ],
+      [
+        "FFA",
+        "Escolha objetivos que consegue sustentar; confira regra de vitória."
+      ]
+    ],
+    "practice": [
+      "Faça três aberturas registrando ociosidade do TC e das pesquisas.",
+      "Compare a conclusão de uma tecnologia com diferentes números de eruditos disponíveis; anote condições.",
+      "Capture um local sagrado com escolta e retire o religioso diante de uma ameaça."
+    ],
+    "quiz": [
+      [
+        "Você concluiu o marco de Castelos, mas a melhoria de veterano ainda pesquisa. O inimigo quer lutar agora. Qual avaliação?",
+        [
+          "A era por si só concede todas as melhorias.",
+          "Compare a força atual, não a futura, e escolha defender ou esperar se necessário.",
+          "Cancele todas as pesquisas porque são lentas."
+        ],
+        1,
+        "O tempo de conclusão faz parte da estratégia de Déli. Uma melhoria incompleta ainda não afeta a batalha."
+      ],
+      [
+        "Você tem dois eruditos e pode enviá-los a dois locais sagrados sem escolta. O scout mostra cavalaria inimiga. Qual ajuste?",
+        [
+          "Enviar ambos porque captura é gratuita.",
+          "Concentrar proteção em um objetivo ou adiar; mantenha o outro erudito em tarefa útil.",
+          "Produzir elefantes imediatamente, independentemente da era."
+        ],
+        1,
+        "Religiosos expostos podem ser perdidos e o ganho potencial não compensa uma captura insustentável."
+      ]
+    ],
+    "refs": [
+      "del",
+      "delGuide",
+      "delData",
+      "sanctity",
+      "ghazi",
+      "patch",
+      "build"
+    ]
+  },
+  "Malianos": {
+    "name": "Malianos",
+    "summary": "Aprenda a financiar tropas especializadas com minas passivas e gado, sem confundir renda futura com defesa atual. Esta civilização exige atenção à população e aos counters exclusivos.",
+    "essential": [
+      "Priorize mina a céu aberto em posição útil e casas suficientes; ela gera ouro passivamente.",
+      "Gado pode servir de alimento imediato ou de renda em ranchos. Escolha conforme segurança e prazo.",
+      "Donso contra cavalaria, dardos contra tropas à distância e Musofadi contra pesados. Não presuma que os Malianos possuem os mesmos counters de uma civilização convencional."
+    ],
+    "sections": [
+      [
+        "Identidade: renda que muda a distribuição",
+        "Malianos têm fontes de ouro e alimento próprias. Isso permite distribuir trabalhadores de maneira diferente, mas não elimina a necessidade de madeira, casas ou proteção. A mina passiva em funcionamento não exige aldeões para gerar sua renda; mineradores convencionais são um investimento separado. Antes de enviar mais trabalhadores ao ouro, veja quanto a infraestrutura já fornece e qual fila ficará parada por falta de outro recurso. A melhor abertura é aquela que transforma renda em tropas ou crescimento sem perder a infraestrutura que a sustenta. [mal]"
+      ],
+      [
+        "Pit Mine e o valor da posição",
+        "A mina a céu aberto custa 150 madeira e gera ouro sem consumir a jazida, conforme referência atual. Edifícios elegíveis nas proximidades podem reforçar o rendimento; confira o raio e a taxa na interface. A mina não deve ficar cercada de casas sem espaço de construção ou saída dos trabalhadores. Se a jazida está muito exposta, considere defesa ou outra posição. Em um cálculo conservador hipotético de 36 ouro/min sem acréscimos, 150 recursos de investimento equivaleriam nominalmente a cerca de 4 min 10 s de renda após a conclusão. Madeira e ouro não são equivalentes na prática, e a renda real depende do bônus. [pit] [malGuide]"
+      ],
+      [
+        "Gado: consumir agora ou manter renda",
+        "Você pode produzir gado no moinho, abatê-lo para coletar alimento ou guarnecê-lo em ranchos. O primeiro uso fornece uma fonte de coleta, o segundo gera renda passiva conforme regras e melhorias. Imagine uma renda hipotética de 25 alimento/min por animal: seis animais representariam 150/min, o suficiente no modelo para uma fila genérica de aldeões. Não é promessa da capacidade de um único rancho nem taxa universal; distribua o gado conforme espaços e valores exibidos. Se está sob ataque e precisa de tropas agora, ampliar os ranchos pode competir com madeira para defesa. Se a posição é segura, investimento gradual sustenta a economia tardia. [malData]"
+      ],
+      [
+        "População e orçamento de expansão",
+        "As casas malianas oferecem menos vagas do que as convencionais; acompanhe o limite com frequência. Isso cria demanda recorrente de madeira, especialmente em aberturas de expansão. O segundo TC maliano usa ouro em vez de pedra, conforme a árvore de dados. Não aplique diretamente a distribuição econômica da abertura inglesa ou abássida. Confira custo vigente no cliente e conte quanto ouro será gasto na expansão em vez de unidades e tecnologias. Se a mina passiva é ameaçada, uma estratégia dependente de duas filas pode parar mesmo com todos os trabalhadores vivos. [malData]"
+      ],
+      [
+        "Abertura de treino: mina e gado",
+        "A referência de novembro apresenta uma rota econômica com Feudal por volta de 4:11 e Castelos em 12:15; uma variante de dois estábulos mira Feudal em 4:24. O roteiro deste manual é adaptado: obtenha madeira para a mina e população, reúna alimento seguro e faça ouro necessário para Mansa Quarry. Ao atingir Feudal, selecione defesa e produção com base no scout. Acrescente ranchos quando houver segurança. Não copie literalmente uma instrução que manda pôr aldeões na mina passiva: trabalhadores podem minerar a jazida separadamente, mas a renda da estrutura não depende disso. [malGuide]"
+      ],
+      [
+        "Counters exclusivos e custo de composição",
+        "Donso tem papel anticavalaria e ataque de arremesso situacional. Lançadores de dardos (Javelin Throwers) são especialistas em unidades à distância, não equivalentes ao besteiro convencional. Musofadi Warrior fornece resposta contra unidades pesadas, mas sua exposição ao dano à distância exige proteção. Sofá é cavalaria que permite incursões e pressão móvel. Warrior Scout serve à exploração e pode assumir função militar com melhorias. Para treinar orçamento, cinco Sofá ao custo-base de referência de 120 alimento e 60 ouro seriam 600 alimento e 300 ouro; avalie o que deixou de financiar e se há lanças inimigas. [mal] [malGuide]"
+      ],
+      [
+        "Mansa Quarry e a rota comercial",
+        "Mansa Quarry permite renda passiva e alternância de recurso conforme as opções exibidas. Saharan Trade Network favorece comércio e postos especiais. Escolha o primeiro para aprender renda estável, e o segundo apenas se houver rota que possa ser explorada e defendida. A vantagem comercial não é garantida em mapa pequeno ou com cavalaria adversária perto do mercado. Antes de investir em comerciantes, verifique se o trajeto atravessa uma área contestada. Em equipe, coordene defesa e posição do mercado com os aliados. Uma rota interrompida não gera o retorno projetado."
+      ],
+      [
+        "Castelos: Farimba não é a versão antiga",
+        "Farimba Garrison oferece recrutamento de infantaria exclusiva, incluindo variantes Mansa conforme a versão. Guias antigos descrevem a produção em lotes paga somente com ouro; não use essa regra como referência atual sem verificar as opções do cliente. Grand Fulani Corral favorece a economia de gado ao redor do marco. Escolha o primeiro se precisa converter renda em força militar, e o segundo se posição e defesa permitem crescimento. Melhore primeiro as unidades que sua composição realmente utiliza; não compre todos os bônus só porque a economia de ouro está forte. [malGuide] [malData]"
+      ],
+      [
+        "Imperial e operações de cerco",
+        "Griot Bara oferece festivais de efeitos temporários; Fort of the Huntress reforça uma posição defensiva e opções de furtividade. Use um bônus quando tropas ou trabalhadores puderem aproveitá-lo, não durante uma espera longa sem objetivo. Musofadi Gunner é opção de pólvora com capacidade de emboscada; precisa de proteção e acesso adequado. Mantenha cerco escoltado e força capaz de retirar-se. Se o adversário produz blindados, prepare Musofadi apropriados e proteção contra arqueiros, em vez de confiar que lançadores de dardos são besteiros. [malData]"
+      ],
+      [
+        "Como derrotar Malianos",
+        "Investigue mina, casas, gado e marco. Ameaçar renda passiva exposta pode atrasar tropas e expansão, mas não entre sob defesa com toda a força. Contra Donso, use arqueiros e não comprometa cavalaria frontalmente. Contra dardos, mobilidade ou outra resposta capaz de chegar à retaguarda pode ser útil, desde que não haja Donso protegendo. Contra Musofadi leves, dano à distância e visão reduzem a ameaça de aproximação; respeite versões melhoradas. A composição mista maliana é perigosa porque cada unidade preenche uma função diferente. Identifique qual proteção está ausente em vez de decorar um counter para a civilização inteira."
+      ]
+    ],
+    "units": [
+      [
+        "Donso",
+        "Trevas / melhorias por era",
+        "Infantaria anticavalaria",
+        "Proteger coleta e retaguarda",
+        "Arqueiros"
+      ],
+      [
+        "Lançador de dardos",
+        "Feudal",
+        "Especialização contra tropas à distância",
+        "Punir arqueiros e besteiros",
+        "Montados sem proteção"
+      ],
+      [
+        "Musofadi Warrior",
+        "Feudal",
+        "Bônus contra pesados",
+        "Resposta a armadura",
+        "Dano à distância"
+      ],
+      [
+        "Sofá",
+        "Feudal",
+        "120 F + 60 O (referência)",
+        "Incursão e linha móvel",
+        "Lanças e anticavalaria especializada"
+      ],
+      [
+        "Warrior Scout",
+        "Feudal / melhorias",
+        "Consulte tecnologia e versão",
+        "Visão e pressão móvel",
+        "Combate desfavorável contra lanças"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "TC ativo, ovelhas e madeira para mina e casas.",
+        "Scout procura posição defensável."
+      ],
+      [
+        "Primeiros minutos",
+        "Construa Pit Mine quando tiver madeira; garanta alimento e ouro para marco.",
+        "Verifique renda passiva e população."
+      ],
+      [
+        "Quando atingir recursos",
+        "Inicie Mansa Quarry.",
+        "Mantenha aldeões ativos e prepare produção."
+      ],
+      [
+        "~4:11+",
+        "Feudal de referência; faça Donso e dardos se necessário, ou Sofá para pressão.",
+        "Não invista em gado antes de sobreviver."
+      ],
+      [
+        "~5:00–9:00",
+        "Adicione ranchos gradualmente, organize casas e proteção.",
+        "Segundo TC usa ouro; consulte custo real."
+      ],
+      [
+        "~12:15+",
+        "Castelos se seguro; escolha Farimba ou Fulani conforme objetivo.",
+        "Converta renda em tropas adequadas e melhorias."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal",
+        "Mansa Quarry",
+        "Renda passiva"
+      ],
+      [
+        "Feudal",
+        "Saharan Trade Network",
+        "Comércio e postos"
+      ],
+      [
+        "Castelos",
+        "Farimba Garrison",
+        "Infantaria exclusiva"
+      ],
+      [
+        "Castelos",
+        "Grand Fulani Corral",
+        "Economia de gado"
+      ],
+      [
+        "Imperial",
+        "Griot Bara",
+        "Festivais e picos de poder"
+      ],
+      [
+        "Imperial",
+        "Fort of the Huntress",
+        "Defesa e furtividade"
+      ]
+    ],
+    "adapt": [
+      [
+        "Cavaleiros inimigos",
+        "Donso perto dos recursos; proteja dardos."
+      ],
+      [
+        "Muitos arqueiros",
+        "Dardos com escolta; não envie Musofadi expostos."
+      ],
+      [
+        "Infantaria pesada",
+        "Musofadi apropriados e apoio; dardos não são besteiros."
+      ],
+      [
+        "Mina ameaçada",
+        "Defenda se viável, realoque coleta e restaure renda."
+      ],
+      [
+        "Rival faz boom",
+        "Sofá pode pressionar se houver alvo seguro; expansão própria é alternativa."
+      ]
+    ],
+    "practice": [
+      "Repita três aberturas com mina; registre renda exibida, casas e primeira força defensiva.",
+      "Compare uso de gado como alimento com renda em rancho; anote prazo, gasto e ameaça.",
+      "Treine Donso + dardos contra cavalaria e arqueiros, depois adapte contra blindados usando Musofadi."
+    ],
+    "quiz": [
+      [
+        "Você tem renda de ouro elevada, mas falta madeira para casas e produção. Qual ação?",
+        [
+          "Mover todos para ouro porque a civilização usa ouro.",
+          "Realocar parte da coleta para madeira e corrigir população e filas.",
+          "Construir outro TC antes de resolver população."
+        ],
+        1,
+        "Renda passiva permite redistribuir trabalhadores, não ignorar o recurso que limita a produção."
+      ],
+      [
+        "O adversário tem homens de armas e arqueiros. Você pretende fazer apenas lançadores de dardos como se fossem besteiros. Qual ajuste?",
+        [
+          "Manter só dardos, porque todos os ataques à distância são iguais.",
+          "Fazer só Sofá e carregar frontalmente.",
+          "Usar Musofadi contra pesados com proteção e dardos contra arqueiros conforme a composição."
+        ],
+        2,
+        "As unidades malianas têm funções próprias; combinar respostas evita uma composição especializada no alvo errado."
+      ]
+    ],
+    "refs": [
+      "mal",
+      "malGuide",
+      "malData",
+      "pit",
+      "patch",
+      "build"
+    ]
+  }
+});

@@ -57,3 +57,11 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Lições 6–10: scouting, pressão econômica, defesa, Castelos/Imperial e formatos multiplayer.
 - O catálogo distingue capítulos revisados de resumos preliminares. A revisão é documental; não implica validação competitiva no jogo.
 - Verificações: sintaxe JavaScript, estrutura dos capítulos, chaves das referências, tabelas e alternativas. Teste de navegador e execução no jogo permanecem pendentes.
+
+## v0.6.2: academia integralmente aprofundada
+
+- 20 capítulos reescritos; 9.864 palavras nos blocos teóricos, 40 questões comentadas, 20 missões e 33 referências catalogadas.
+- Lições 11–20: gargalos, tecnologias, formações, recursos, cerco, reforços, geografia, crises, equipes e replays.
+- Revisão documental da série 17.0, incluindo o hotfix 17.0.12303 nas notas oficiais. Os valores específicos devem ser conferidos no patch instalado.
+- Verificações realizadas: sintaxe, integridade das tabelas, alternativas, referências internas, integração dos 20 capítulos e preservação da chave de progresso. Não houve teste completo de navegador ou validação dentro do jogo. Referências catalogadas não significam auditoria integral de todas as afirmações anteriores.
+- Próxima prioridade editorial: aprofundar manuais das civilizações base, com mecânicas, números e builds verificáveis, antes de expandir funcionalidades.

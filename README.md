@@ -112,3 +112,11 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Total: 12/60 confrontos aprofundados, 7.701 palavras nos blocos teóricos, 27 referências catalogadas. Os demais 48 continuam preliminares.
 - Estatísticas históricas identificadas conforme versão declarada pela fonte; as amostras não constituem comparação controlada entre versões ou jogadores. Vikings sem amostra equivalente. Consulta documental em 30/11/2026.
 - Rótulos de abertura e estatísticas agora acompanham a civilização selecionada. Validação de sintaxe, cobertura da matriz, tabelas, questões, referências internas e preservação das chaves de progresso realizada. Não houve execução no navegador, teste no jogo, nem análise de replays específicos.
+
+## v0.6.9: seis confrontos do Sacro Império aprofundados
+
+- Sacro Império Romano contra Abássidas, Macedônicos, Mongóis, Horda Dourada, Ordem do Dragão e Vikings: 3.129 palavras adicionais de fundamentação, sete referências, seis questões e 18 atividades.
+- Total: 18/60 confrontos aprofundados, 10.830 palavras de fundamentação e 34 referências catalogadas nos matchups. Outros 42 permanecem preliminares.
+- Correção do manual HRE: inspiração passou de +35% a +40% de velocidade de coleta nas notas oficiais 17.0.12260. A taxa nominal não equivale necessariamente ao ganho líquido de renda.
+- Consulta em 30/11/2026. Páginas específicas HRE × Abássidas e HRE × Vikings retornaram restrição de acesso; utilizados guias gerais e documentação verificável. Estatísticas da página geral HRE atualizada em 06/11, sem período exato da amostra; Vikings sem percentual comparável.
+- Verificação de sintaxe, cobertura da matriz, tabelas, questões, referências internas e preservação da chave de progresso. Sem teste completo no navegador, validação dentro do jogo ou análise de replays específicos.

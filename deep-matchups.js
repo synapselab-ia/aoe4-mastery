@@ -7147,3 +7147,425 @@ Object.assign(matchupDeepGuides['Sultanato de Déli'],{
     ]
   }
 });
+
+/* Revisão 10a: Malianos, consulta 30/11/2026. */
+Object.assign(matchupDeepSources,{
+  "maliOfficial": [
+    "World's Edge: Malianos, descrição de unidades e economia",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/malians/"
+  ],
+  "maliStats": [
+    "Layla Coach: Malianos, dados 1v1 de 06/11/2026",
+    "https://www.laylacoach.com/civs/malians"
+  ],
+  "maliGuide": [
+    "Layla Coach: guia maliano, referência 17.0; fichas de dardos e Musofadi apresentam inconsistências de custo",
+    "https://www.laylacoach.com/learn/civs/how-to-play-malians"
+  ],
+  "maliFarimba": [
+    "AoE4 Helper: Farimba, descrição e histórico 16.1.9737",
+    "https://www.aoe4.club/en/civs/malians/buildings/farimba-garrison"
+  ],
+  "maliAbb": [
+    "Layla Coach: Malianos × Abássidas, 17.0; recomendações genéricas adaptadas ao elenco",
+    "https://www.laylacoach.com/counters/malians-vs-abbasid-dynasty"
+  ],
+  "maliMac": [
+    "Layla Coach: Malianos × Macedônicos, referência histórica 16.2.10884",
+    "https://www.laylacoach.com/counters/malians-vs-macedonian-dynasty"
+  ],
+  "maliMon": [
+    "Layla Coach: Malianos × Mongóis, 17.0",
+    "https://www.laylacoach.com/counters/malians-vs-mongols"
+  ],
+  "maliHorde": [
+    "Layla Coach: Malianos × Horda Dourada, 17.0; recomendações genéricas adaptadas",
+    "https://www.laylacoach.com/counters/malians-vs-golden-horde"
+  ],
+  "maliDragon": [
+    "Layla Coach: Malianos × Ordem do Dragão, 17.0",
+    "https://www.laylacoach.com/counters/malians-vs-order-of-the-dragon"
+  ],
+  "maliVik": [
+    "Layla Coach: Malianos × Vikings, 17.0, sem taxa publicada",
+    "https://www.laylacoach.com/counters/malians-vs-vikings"
+  ]
+});
+Object.assign(matchupDeepGuides,{
+  "Malianos": {
+    "Dinastia Abássida": {
+      "summary": "Use a renda passiva para manter produção de infantaria e pressionar a expansão abássida. Sofá ameaçam coleta desprotegida, mas Donso, arqueiros, dardos e Musofadi assumem funções diferentes quando surgem camelos e Ghulams.",
+      "stat": [
+        42.1,
+        2760,
+        "Ranqueadas 1v1, todos os elos; série 17.0; dados de 06/11/2026, período exato não informado",
+        "maliStats"
+      ],
+      "essential": [
+        "Pit Mine e Mansa Quarry como rota de treino; observe a ala, pedra e estábulo adversários.",
+        "Contra camelos, reduza a dependência de Sofá. Donso contra montados, dardos contra arqueiros e Musofadi contra blindados.",
+        "Escolha Farimba para reforçar a composição ou Fulani para crescimento protegido; não expanda com mina ameaçada."
+      ],
+      "sections": [
+        [
+          "1. A vantagem econômica precisa retornar antes do ataque",
+          "Abássidas podem financiar crescimento por centros urbanos adicionais, enquanto Malianos investem madeira em Pit Mines e ouro em gado. [maliOfficial] Uma mina funcionando não ocupa um trabalhador, mas sua construção e as casas ao redor consomem madeira que poderia financiar produção. Se o rival escolhe uma ala militar e ameaça essa infraestrutura, o plano de gado deve esperar. Se ele coleta pedra intensamente e não tem escolta, sua primeira força pode atacar o ponto de expansão. O objetivo é provocar atraso na renda e preservar o próprio motor econômico, não destruir obrigatoriamente o centro urbano."
+        ],
+        [
+          "2. A primeira janela de observação",
+          "Use Mansa Quarry como referência de abertura econômica simples. Prepare a primeira mina, população e madeira para produção. A página específica recomenda verificar o TC adicional entre 4:50 e 6:00, mas esses horários pertencem a determinadas aberturas. [maliAbb] Observe Casa da Sabedoria, ala, pedra, estábulo e rota de construtores. Se vê defesa de lanças, faça arqueiros antes de enviar Sofá. Se vê ginetes, Donso devem ficar junto das minas e ranchos. Evite gastar ouro com gado enquanto precisa treinar uma força de incursão. Não confunda o saldo acumulado de ouro com capacidade de pagar madeira e alimento."
+        ],
+        [
+          "3. Um orçamento que explica a troca de composição",
+          "A referência de Sofá é 120 alimento e 60 ouro por unidade. [maliGuide] Cinco representam 600 alimento e 300 ouro antes de modificadores. Em um cenário hipotético, o rival deixa de coletar com cinco aldeões por 45 segundos, a 40 recursos/min cada: a renda potencial negada é 150. Se você perde os cinco Sofá contra camelos e lanças, o investimento nominal perdido é 900. O cálculo não inclui abates, defesa forçada nem posição, mas mostra por que uma incursão deve ter retirada. Se o inimigo concentra anticavalaria, conserve os Sofá existentes para ameaçar outra região e redirecione a produção."
+        ],
+        [
+          "4. A árvore de counters maliana",
+          "Camelos arqueiros atacam à distância, portanto lançadores de dardos podem ameaçá-los se entrarem em alcance; sua escolta pode impedir o contato ou forçar retirada. Cavaleiros de camelo exigem Donso e proteção apropriada, não uma massa de Sofá. Ghulams são infantaria blindada; use Musofadi com proteção contra arqueiros. A página de confronto menciona besteiros e homens de armas convencionais, mas eles não são a solução disponível no elenco maliano. [maliAbb] [maliOfficial] Ajuste pela classe observada. Arqueiros comuns continuam importantes para retirar lanças que impedem acesso da cavalaria; dardos especializados não substituem toda essa função."
+        ],
+        [
+          "5. A expansão própria e a escolha de Castelos",
+          "O TC adicional maliano usa ouro em vez de pedra, segundo o guia. [maliStats] Esse mesmo recurso financia gado e parte da força, portanto não compre tudo ao mesmo tempo. Se o rival expandiu e você manteve a mina e a proteção, escolha uma fonte de crescimento que consiga sustentar. Farimba atualmente permite escolher uma unidade aprimorada sem custo de desbloqueio, com as demais opções a custo adicional; não use a regra antiga de lotes exclusivamente em ouro. [maliFarimba] Contra Ghulams, Mansa Musofadi é uma opção a avaliar; contra grande retaguarda à distância, Mansa Javelineer pode atender outra necessidade. A escolha não torna a unidade gratuita para produzir."
+        ],
+        [
+          "6. Encerrar pelo controle de renda",
+          "Se a expansão rival já retornou, procure frutas e madeira externas e pressione a rede de edifícios apenas quando sua força consegue ocupar ou sair da área. Fulani permite ampliar a renda de gado quando a posição é defendida, mas não gera uma resposta militar instantânea. Mantenha Donso protegendo o equipamento de cerco, Musofadi contra pesados e dardos contra apoio à distância. Revise as perdas em cada função: se Musofadi morreram antes do contato, faltou proteção ou acesso; se a mina caiu enquanto Sofá atacavam, faltou defesa local. Corrija a causa no próximo treino, não apenas o minuto de avanço."
+        ]
+      ],
+      "scout": [
+        [
+          "2–4 min",
+          "Ala, pedra e produção",
+          "Escolher pressão ou defesa."
+        ],
+        [
+          "4–7 min",
+          "TC, lanças, camelos",
+          "Atacar coleta acessível; ajustar Sofá."
+        ],
+        [
+          "7–12+ min",
+          "Ghulams e apoio à distância",
+          "Musofadi e dardos conforme classe."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:30+",
+          "Pit Mine, casas, Mansa Quarry",
+          "Scout e TC ativos; madeira de produção."
+        ],
+        [
+          "4–7",
+          "Donso/arqueiros ou Sofá seletivos",
+          "Gado somente com proteção."
+        ],
+        [
+          "7–12+",
+          "Farimba ou Fulani quando seguro",
+          "Preservar composição e renda."
+        ]
+      ],
+      "responses": [
+        [
+          "TC em construção",
+          "Sofá/arqueiros com retirada",
+          "Não atacar escolta superior."
+        ],
+        [
+          "Camelo arqueiro",
+          "Dardos e alcance protegido",
+          "Não perseguir sem visão."
+        ],
+        [
+          "Cavaleiro de camelo",
+          "Donso",
+          "Não insistir em Sofá."
+        ],
+        [
+          "Ghulam",
+          "Musofadi e proteção contra arqueiros",
+          "Dardos não são besteiros."
+        ],
+        [
+          "Boom defendido",
+          "Controle externo e cerco escoltado",
+          "Não perder mina própria."
+        ]
+      ],
+      "exercise": [
+        "Observe replay abássida e anote ala, primeiro TC adicional e composição de escolta.",
+        "Treine três incursões de Sofá com retirada e registre custo das perdas e tempo de coleta negada.",
+        "Monte uma força contra Ghulams, camelos e arqueiros; atribua uma função a cada unidade maliana e revise as perdas."
+      ],
+      "quiz": [
+        "O rival tem camelos, Ghulams e arqueiros. Seus Sofá não conseguem chegar à retaguarda. Qual mudança?",
+        [
+          "Mais Sofá e ataque frontal ao TC.",
+          "Donso para montados, Musofadi para blindados e dardos para a retaguarda à distância.",
+          "Somente dardos como se fossem besteiros."
+        ],
+        1,
+        "A especialização de cada unidade resolve uma classe distinta. Cavalaria pura ou dardos contra toda armadura não atendem à composição."
+      ],
+      "refs": [
+        "maliOfficial",
+        "maliStats",
+        "maliGuide",
+        "maliFarimba",
+        "maliAbb",
+        "abbPatch"
+      ]
+    },
+    "Dinastia Macedônica": {
+      "summary": "Defenda a mina contra campeões montados e use Musofadi na Feudal para responder à Guarda Varangiana. Evite perder infantaria leve para a retaguarda e escolha Farimba quando a composição militar precisa de reforço.",
+      "stat": [
+        45.8,
+        4629,
+        "Ranqueadas 1v1, todos os elos; série 17.0; dados de 06/11/2026, período exato não informado",
+        "maliStats"
+      ],
+      "essential": [
+        "Identifique Hipódromo, Vinícola e Fortalezas; proteja ouro passivo com Donso.",
+        "Musofadi contra Guardas blindadas; dardos contra apoio à distância; não envie Musofadi sem proteção.",
+        "Farimba pode reforçar a função antipesados. Contorne o Corno de Ouro e preserve a renda."
+      ],
+      "sections": [
+        [
+          "1. Uma resposta anterior a Castelos",
+          "O Macedônico dispõe de Guardas Varangianas e mecanismos especiais de reforço. [mac] Muitas civilizações dependem de chegar a Castelos para produzir besteiros; Malianos dispõem de Musofadi na Feudal. [maliOfficial] Essa diferença permite planejar defesa antes da terceira era. Contudo, Musofadi são leves e têm pouca proteção contra disparos. O adversário pode adicionar arqueiros ou concentrar campeões montados em outra aproximação. Não transforme a vantagem de disponibilidade em produção exclusiva. A composição precisa responder também à escolta que protege a Guarda."
+        ],
+        [
+          "2. Abertura condicionada ao marco rival",
+          "Procure Hipódromo e Fortalezas Varangianas, além de observar a Vinícola e a saída das primeiras tropas. A referência histórica 16.2.10884 apresenta pressão de Guardas perto do minuto seis e reforços montados posteriores. [maliMac] Na série 17.0 os ciclos de campeões e do Corno de Ouro foram ajustados. [patch] Use as janelas para repetir scouting, não como cronômetro rígido. Comece com Pit Mine, Mansa Quarry e reserva de madeira para quartel e casas. Se o rival investe em várias Fortalezas, prepare Musofadi e alcance antes de ranchos extras. Se vê Hipódromo, Donso locais são prioridade."
+        ],
+        [
+          "3. Duas linhas, três tarefas",
+          "Donso ficam entre os campeões e a coleta; Musofadi procuram contato com a Guarda; lançadores de dardos ameaçam arqueiros e besteiros. Se o inimigo traz lanceiros, acrescente arqueiros comuns. Não mande todos os Donso à Guarda apenas porque ela aparece primeiro. Use dois grupos de controle: a proteção da mina e a força de combate. O ataque furtivo dos Musofadi pode oferecer acesso favorável quando há uma abertura, mas não conte com invisibilidade permanente durante o combate. Se a retaguarda inimiga está protegida, recue antes de perder todas as unidades antipesados. O objetivo é conservar a capacidade de responder ao próximo grupo."
+        ],
+        [
+          "4. A escolha entre gado e defesa",
+          "Imagine que a mina esteja fornecendo ouro, mas faltem casas e alimento para quartel. Um investimento adicional em gado pode aumentar renda futura, mas não entrega proteção agora. Verifique o saldo por recurso e a próxima unidade necessária. A referência do Donso é 60 alimento e 30 madeira. [maliGuide] Se precisar de seis, reserve 360 alimento e 180 madeira, sem contar casas e melhorias. Essa conta é um orçamento de referência, não uma proporção obrigatória de combate. Se a ameaça é Guarda, reserve também renda para Musofadi e confira os custos reais no cliente; as fichas comunitárias apresentam valores inconsistentes para algumas unidades."
+        ],
+        [
+          "5. Farimba e a disputa de posição",
+          "A versão atual de Farimba oferece a seleção de uma entre Mansa Musofadi, Mansa Javelineer e Freeborn Warrior como desbloqueio sem custo adicional, e as outras opções podem ser desbloqueadas mediante pagamento. [maliFarimba] A escolha depende do inimigo. Musofadi aprimorados têm aplicação contra pesados; dardos aprimorados contra apoio à distância. Confira a ficha de Freeborn antes de definir sua função. Não selecione Farimba supondo que receberá instantaneamente uma força completa. Se a defesa já sustenta a coleta e não precisa de infantaria adicional, Fulani pode apoiar crescimento. Prepare população e veteranos das unidades que usa antes da próxima luta."
+        ],
+        [
+          "6. Corno de Ouro e a retirada que preserva a vantagem",
+          "Evite combater junto ao marco que reforça a posição macedônica. Procure ouro, caça ou relíquias fora de sua cobertura e use Sofá apenas onde a proteção anticavalaria permite. Se a Guarda recua, não persiga até ficar sob disparos de besteiros. Dardos podem disputar a retaguarda à distância, desde que a cavalaria não os alcance. Para romper uma posição, reúna cerco protegido e uma frente adequada. Em Imperial, considere Griot Bara para um festival útil durante a operação, não antes de uma longa espera. Registre quais classes macedônicas chegaram primeiro e quantos defensores malianos ainda estavam vivos na segunda onda."
+        ]
+      ],
+      "scout": [
+        [
+          "2–5 min",
+          "Hipódromo, Vinícola, Fortalezas",
+          "Definir Donso ou Musofadi prioritários."
+        ],
+        [
+          "5–8 min",
+          "Guardas, campeões, escolta",
+          "Proteger mina e ajustar retaguarda."
+        ],
+        [
+          "8–13+ min",
+          "Corno de Ouro, Riddari, besteiros",
+          "Escolher Farimba e objetivos externos."
+        ]
+      ],
+      "opening": [
+        [
+          "0–4:30+",
+          "Pit Mine e Mansa Quarry",
+          "Reserva para quartel e casas."
+        ],
+        [
+          "4–7",
+          "Donso/Musofadi com apoio",
+          "Adiar ranchos se falta proteção."
+        ],
+        [
+          "7–12+",
+          "Castelos quando seguro",
+          "Farimba conforme classe ou Fulani protegido."
+        ]
+      ],
+      "responses": [
+        [
+          "Campeão montado",
+          "Donso e defesa local",
+          "Não perseguir com toda a linha."
+        ],
+        [
+          "Guarda Varangiana",
+          "Musofadi protegidos",
+          "Não expor ao alcance."
+        ],
+        [
+          "Lanças varangianas",
+          "Arqueiros",
+          "Evitar carga de Sofá."
+        ],
+        [
+          "Riddari + besteiros",
+          "Donso, Musofadi e dardos conforme classe",
+          "Proteger flancos."
+        ],
+        [
+          "Corno de Ouro",
+          "Contornar ou cerco escoltado",
+          "Não aceitar desgaste na posição rival."
+        ]
+      ],
+      "exercise": [
+        "Observe duas rotas macedônicas e registre a primeira classe militar e a escolta.",
+        "Treine defesa Feudal contra homens de armas com Musofadi e apoio, antes de Castelos.",
+        "Compare duas escolhas de Farimba conforme a composição adversária; verifique no cliente custo de desbloqueio e de produção."
+      ],
+      "quiz": [
+        "Guardas pesadas chegam com arqueiros. Você já pode produzir Musofadi na Feudal. Qual plano?",
+        [
+          "Esperar obrigatoriamente Castelos para fazer besteiros.",
+          "Produzir Musofadi com proteção contra arqueiros e manter Donso se houver montados.",
+          "Usar apenas dardos contra toda a frente."
+        ],
+        1,
+        "A resposta antipesados já está disponível, mas precisa de apoio para chegar ao contato."
+      ],
+      "refs": [
+        "maliOfficial",
+        "maliStats",
+        "maliGuide",
+        "maliFarimba",
+        "maliMac",
+        "mac",
+        "patch"
+      ]
+    },
+    "Mongóis": {
+      "summary": "Defenda a Pit Mine e as casas que sustentam população contra torre nas Trevas. Use Donso e dardos em conjunto contra Keshik e Mangudai, preservando Sofá para incursões sobre comércio e coleta.",
+      "stat": [
+        49,
+        3900,
+        "Ranqueadas 1v1, todos os elos; série 17.0; dados de 06/11/2026, período exato não informado",
+        "maliStats"
+      ],
+      "essential": [
+        "Scout antes de três minutos: Ovoo, quartel, construtor. Planeje outra fonte de ouro.",
+        "Donso protegem a mina; dardos enfrentam unidades à distância, com escolta contra cavalaria pesada.",
+        "Não comprometa gado antes de defender; use Sofá contra comércio ou Ovoo acessível."
+      ],
+      "sections": [
+        [
+          "1. O alvo mais perigoso não é apenas um aldeão",
+          "Uma torre mongol próxima da Pit Mine pode ameaçar a renda de ouro e as casas concentradas ao seu redor. A descrição oficial confirma que a mina gera ouro sem depender de trabalhadores. [maliOfficial] Isso não a torna invulnerável: perder a estrutura e população pode interromper produção mesmo com aldeões vivos. A abertura mongol usa Ovoo e produção especial, podendo atacar cedo. [maliMon] Explore a rota até a sua mina antes de acrescentar casas vulneráveis. Deixe caminho de retirada e espaço para quartel. Uma posição ligeiramente menos eficiente, mas protegida, pode preservar mais renda ao longo da partida."
+        ],
+        [
+          "2. Resposta nas Trevas com Donso",
+          "Donso estão disponíveis desde as Trevas e combinam função anticavalaria com arremesso periódico de dardo. [maliGuide] Se o construtor mongol está isolado e pode ser impedido sem expor coletores, pressione a fundação. Se a escolta é superior, retire trabalhadores e proteja uma posição alternativa. Não use Donso para perseguir o Khan por todo o mapa. Se a mina passiva está ameaçada, verifique se consegue defendê-la sem perder a força; mineração convencional em outra jazida e Mansa Quarry podem ajudar a recuperar o fluxo. A perda de uma construção não obriga a defender o local até a morte de todos os trabalhadores."
+        ],
+        [
+          "3. Donso e dardos trabalham juntos",
+          "Keshik é cavalaria pesada; Mangudai é cavalaria à distância que pode atirar em movimento. [mon] Donso devem ficar na aproximação dos Keshiks, enquanto lançadores de dardos ameaçam Mangudai quando há contato possível. Não mande dardos desacompanhados atrás de arqueiros montados: Keshiks podem fechar a distância e alcançar a retaguarda. Se o adversário adiciona lanceiros, arqueiros comuns são úteis para removê-los antes de uma incursão de Sofá. Use grupos separados para a defesa da mina e a operação externa. Se não há rota segura, mantenha a força perto da renda e renove visão, em vez de perseguir um grupo que pode recuar indefinidamente."
+        ],
+        [
+          "4. A reconstrução é uma decisão de orçamento",
+          "A ficha comunitária indica 150 madeira para Pit Mine. [maliStats] Se você perder uma, gastar os 150 novamente pode competir com quartel, arquearia e casas. Num cenário de renda hipotética de 60 ouro/min, a interrupção por 90 segundos representa 90 ouro potencial não obtido, além do custo de reconstrução e demais bônus perdidos. Não é a taxa real de toda mina: ela varia com edifícios e versão. Use a renda exibida na partida para medir a perda. Se a nova jazida está exposta ao mesmo ataque, estabeleça defesa antes de reconstruir. O gado deve crescer gradualmente depois que madeira, alimento e população sustentam as filas."
+        ],
+        [
+          "5. De defesa para pressão sobre comércio",
+          "O guia de confronto aponta comércio e Ovoo como objetivos relevantes. [maliMon] Após defender, investigue a saída de tropas e o trajeto de comerciantes; Sofá podem ameaçar recursos sem proteção, mas não atravesse lanças ou postos com toda a cavalaria. Se o rival escolhe Kurultai, procure alvos fora da posição apoiada; se investe em renda, observe mineração e comércio. Farimba pode reforçar dardos contra a retaguarda à distância ou Musofadi contra pesados quando conseguem contato. Fulani é alternativa quando o mapa permite proteger ranchos. Não faça uma grande expansão apenas porque a primeira torre foi repelida."
+        ],
+        [
+          "6. O combate longo sem besteiros convencionais",
+          "Contra Keshiks, mantenha Donso, acrescente Musofadi se a classe e o acesso justificarem e proteja dardos contra a cavalaria. Não traduza literalmente uma recomendação genérica de besteiros para o elenco maliano. [maliOfficial] Em Imperial, cerco precisa de anticavalaria nos flancos e de reforços que cheguem reunidos. Se o inimigo empacota estruturas para fugir, avalie o valor de ocupar a área em vez de perseguir. Mantenha uma fonte alternativa de alimento e acompanhe casas para não travar a reposição. A meta de treino é repelir a primeira pressão com renda preservada e só então atacar comércio; não tentar vencer pelo primeiro contato."
+        ]
+      ],
+      "scout": [
+        [
+          "1–3 min",
+          "Ovoo, quartel, construtor",
+          "Preparar Donso e alternativa de ouro."
+        ],
+        [
+          "4–8 min",
+          "Keshik, Mangudai, lanças",
+          "Definir proteção e alcance."
+        ],
+        [
+          "8–12+ min",
+          "Comércio, TC, Kurultai",
+          "Escolher alvo e reconstrução segura."
+        ]
+      ],
+      "opening": [
+        [
+          "0–3",
+          "Pit Mine e casas protegidas; scout",
+          "Quartel se agressão confirmada."
+        ],
+        [
+          "3–6",
+          "Mansa Quarry, Donso e dardos conforme ameaça",
+          "Realocar se necessário."
+        ],
+        [
+          "6–12+",
+          "Sofá seletivos ou Castelos",
+          "Gado após estabilização."
+        ]
+      ],
+      "responses": [
+        [
+          "Torre precoce",
+          "Donso e negação segura ou retirada",
+          "Não sacrificar trabalhadores."
+        ],
+        [
+          "Keshik",
+          "Donso e apoio antipesados",
+          "Proteger flancos."
+        ],
+        [
+          "Mangudai",
+          "Dardos com visão e escolta",
+          "Não perseguir com Donso."
+        ],
+        [
+          "Lanças",
+          "Arqueiros",
+          "Não carregar com Sofá."
+        ],
+        [
+          "Comércio/Ovoo",
+          "Incursão com retirada",
+          "Manter defesa da mina."
+        ]
+      ],
+      "exercise": [
+        "Treine uma abertura contra agressão precoce, medindo renda da mina, casas perdidas e ociosidade do TC.",
+        "Pratique Donso e dardos contra cavalaria mista; mantenha os dois grupos próximos e revise a retirada.",
+        "Observe replay mongol e localize torre, Ovoo e comércio; indique quando uma incursão de Sofá teria saída."
+      ],
+      "quiz": [
+        "Uma torre ameaça a Pit Mine e as casas; a escolta mongol é superior. O que fazer?",
+        [
+          "Investir todo o ouro em gado e aguardar.",
+          "Preservar trabalhadores, preparar defesa e fonte de ouro alternativa; reconstruir quando seguro.",
+          "Atacar a torre com todos os Donso mesmo sem retirada."
+        ],
+        1,
+        "A infraestrutura é importante, mas trabalhadores, população e produção precisam sobreviver para reconstruir o fluxo."
+      ],
+      "refs": [
+        "maliOfficial",
+        "maliStats",
+        "maliGuide",
+        "maliFarimba",
+        "maliMon",
+        "mon",
+        "patch"
+      ]
+    }
+  }
+});

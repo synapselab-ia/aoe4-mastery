@@ -4,7 +4,7 @@
 Leia este arquivo, AGENTS.md e README.md antes de editar. O repositório é a fonte de verdade; não dependa da memória de um chat. Não publique nomes de amigos, dados pessoais, conversas privadas ou credenciais. A branch main é a linha de desenvolvimento. O checkpoint/v0.7.0-before-handoff preserva a versão anterior à organização. Não altere essa branch.
 
 ## Última entrega registrada
-v0.8.3: 20/20 lições, 25/25 civilizações, 60/60 confrontos prioritários e 4/14 doutrinas aprofundados. 75.629 palavras teóricas e 167 questões no total. Próximo lote: Fast Castle, 2TC Boom, Fast Imperial e Turtle. Validador sem erros, aviso anterior HRE × Vikings; quatro testes negativos de cobertura, teste de explicação ausente e geração de cartões aprovados. Navegador e CI remoto não confirmados na preparação do commit.
+v0.8.4: 20/20 lições, 25/25 civilizações, 60/60 confrontos prioritários e 8/14 doutrinas aprofundados. 78.452 palavras teóricas e 175 questões no total. Próximo lote: Raiding, Timing Push, Attrition e Containment. Validador sem erros, aviso anterior HRE × Vikings; oito testes negativos de cobertura, teste de explicação ausente e geração de cartões aprovados. Navegador e CI remoto não confirmados na preparação do commit.
 
 ## Estado inicial desta passagem (30/11/2026)
 - v0.7.0. Site: https://synapselab-ia.github.io/aoe4-mastery/ . Commit não é prova de publicação bem-sucedida.
@@ -23,7 +23,7 @@ Ensinar iniciante absoluto a competir entre amigos em português brasileiro. Jog
 ## Fila de entregas
 1. Concluído na v0.7.6: 60 confrontos prioritários (10 × 6), incluindo espelhos. Preserve os pares direcionados e não troque o sentido do confronto.
 2. Bizantinos e Japoneses concluídos na v0.7.7; Aiúbidas e Joana d'Arc na v0.7.8. Legado de Zhu Xi e Casa de Lancaster concluídos na v0.7.9. Cavaleiros Templários e Sengoku Daimyo concluídos na v0.8.0. Dinastia Tughlaq e Dinastia Jin concluídos na v0.8.1. Escoceses concluídos na v0.8.2: 25/25 manuais aprofundados. Manter cobertura integral e revisar quando houver evidência de mudança de patch.
-3. Aprofundar as 14 doutrinas na ordem existente em field-manual.js. Primeiro lote concluído na v0.8.3 (Dark Age Rush, Feudal Rush, Feudal All-in, Tower Rush). Próximos lotes: Fast Castle, 2TC Boom, Fast Imperial, Turtle; Raiding, Timing Push, Attrition, Containment; Map Domination, Trade Boom. Use o contrato aditivo já implementado, mantenha os resumos e eleve a cobertura nominal no validador. Priorize leitura essencial curta e exemplos distintos por civilização/mapa. Depois aprofundar mapas, crises e formatos, seguidos de exercícios e consultas rápidas.
+3. Aprofundar as 14 doutrinas na ordem existente em field-manual.js. Primeiro lote concluído na v0.8.3 (Dark Age Rush, Feudal Rush, Feudal All-in, Tower Rush). Segundo lote concluído na v0.8.4 (Fast Castle, 2TC Boom, Fast Imperial, Turtle). Próximos lotes: Raiding, Timing Push, Attrition, Containment; Map Domination, Trade Boom. Use o contrato aditivo já implementado, mantenha os resumos e eleve a cobertura nominal no validador. Priorize leitura essencial curta e exemplos distintos por civilização/mapa. Depois aprofundar mapas, crises e formatos, seguidos de exercícios e consultas rápidas.
 4. Auditoria técnica e editorial contínua, testes reais no navegador, revisão de fontes e builds no jogo quando houver acesso. Replays só se efetivamente observados. Matriz de todos os pares fora dos 60 prioritários é escopo futuro, não trabalho concluído.
 
 ## Contrato de pesquisa

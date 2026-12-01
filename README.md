@@ -14,7 +14,7 @@ Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensiv
 
 ## Estado atual
 
-v0.8.3: 20/20 lições, 25/25 manuais de civilizações, 60/60 confrontos prioritários e 4/14 doutrinas aprofundados documentalmente. Dez doutrinas, mapas, crises e formatos continuam preliminares. Próximo lote: Fast Castle, 2TC Boom, Fast Imperial e Turtle. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
+v0.8.4: 20/20 lições, 25/25 manuais de civilizações, 60/60 confrontos prioritários e 8/14 doutrinas aprofundados documentalmente. Seis doutrinas, mapas, crises e formatos continuam preliminares. Próximo lote: Raiding, Timing Push, Attrition e Containment. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
 
 ## Tecnologia
 
@@ -231,3 +231,10 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Pesquisa em 01/12/2026: índice oficial de atualizações, série 17.0, páginas oficiais de Mongóis, Ingleses, Franceses e Abássidas, guias comunitários de abertura, reconhecimento e cerco, fichas indexadas Explorer e AoE4 Helper, wiki de postos avançados. Distinguidos rush, all-in e negação territorial; corrigida descrição comunitária imprecisa de torre sem ataque automático versus guarnição. Explorer abriu incompleto; custos indexados e horários são referências, modelos explicitamente hipotéticos. Nenhuma partida ou replay executado.
 - Integração aditiva em field-manual.js, preservando 14 resumos e nomes; renderizador existente expande conteúdo, diferencia 4 aprofundadas e 10 preliminares, busca conteúdo e oferece feedback individual de quiz sem persistência nova. Validador verifica cobertura, fontes, decisões, missões e alternativas. Testes antes/depois, quatro remoções simuladas, explicação removida e geração HTML de 14 cartões aprovados. Zero erros; aviso anterior HRE × Vikings. Sem teste completo em navegador, interação real ou confirmação de CI remoto na preparação do commit.
 - Próximo lote: Fast Castle, 2TC Boom, Fast Imperial e Turtle. Preserve contrato e eleve cobertura a oito. Depois Raiding, Timing Push, Attrition, Containment, Map Domination e Trade Boom.
+
+## v0.8.4: avanço, expansão e defesa
+
+- Fast Castle, 2TC Boom, Fast Imperial e Turtle: 2.823 palavras teóricas adicionais, nove entradas de fontes (possíveis repetições), oito questões com feedback por alternativa e 12 missões. Total: 8/14 doutrinas, 5.349 palavras e 16 questões nas doutrinas; 78.452 palavras e 175 questões no projeto. Contagem mecânica, não medida de qualidade.
+- Pesquisa em 01/12/2026: índice oficial de releases, notas 17.0.12260/hotfix 17.0.12303, guias comunitários de planos, aldeões, HRE, marcos e mapas; fichas indexadas de TC, Suábia e Torre Branca. A série 17.0 aumentou tempo-base de TC a 165 s e vida de aríete a 410. Custo comum de TC de 400 M + 300 P e desconto de 10% de Suábia tratados como referências comunitárias e históricos indexados, não medições no cliente. A abertura das fichas Explorer mostrou estrutura dinâmica incompleta; resultados de prévia não usados como versão vigente. Modelos explicitam premissas, moedas e cronograma de prontidão. Sem partidas ou replays observados.
+- Integração aditiva no contrato existente. Oito remoções simuladas detectadas, teste negativo de explicação ausente, geração de 14 cartões (8 aprofundados, 6 preliminares) e validação estrutural aprovados; zero erros, aviso anterior HRE × Vikings. Dados anteriores, renderizador, índices e chaves de progresso preservados; index alterado apenas no número da versão. Sem teste completo em navegador ou confirmação de CI remoto na preparação do commit.
+- Próximo lote: Raiding, Timing Push, Attrition e Containment. Depois Map Domination e Trade Boom.

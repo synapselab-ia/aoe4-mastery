@@ -849,3 +849,441 @@ const doctrineDeepGuides={
     ]
   }
 };
+
+/* v0.8.4: avanço, expansão e defesa; consulta 01/12/2026. */
+Object.assign(doctrineDeepSources, {
+  "castleChoice": [
+    "Layla Coach: Feudal, Fast Castle ou 2TC, série 17.0",
+    "https://www.laylacoach.com/learn/start/feudal-or-fast-castle"
+  ],
+  "villagers": [
+    "Layla Coach: produção de aldeões e segundo TC, novembro de 2026",
+    "https://laylacoach.com/learn/start/villager-production"
+  ],
+  "landmarks": [
+    "Layla Coach: custos e efeitos dos marcos, dados de 06/11/2026",
+    "https://laylacoach.com/landmarks?lang=pt"
+  ],
+  "hreGuide": [
+    "Layla Coach: Sacro Império Romano, guia comunitário",
+    "https://www.laylacoach.com/learn/civs/how-to-play-holy-roman-empire"
+  ],
+  "tcData": [
+    "Explorer: TC do Sacro Império, histórico indexado; ficha dinâmica incompleta",
+    "https://www.aoe4world.com/explorer/civs/hre/buildings/town-center"
+  ],
+  "swabia": [
+    "Explorer: Palácio da Suábia, histórico indexado; ficha dinâmica incompleta",
+    "https://www.aoe4world.com/explorer/buildings/palace-of-swabia"
+  ],
+  "whiteTower": [
+    "Explorer: Torre Branca, índice de era III; ficha dinâmica incompleta",
+    "https://www.aoe4world.com/explorer/civs/english/buildings/the-white-tower"
+  ],
+  "terrain": [
+    "Layla Coach: tipos de mapa e gargalos, novembro de 2026",
+    "https://www.laylacoach.com/pt/learn/maps/map-types-guide"
+  ],
+  "releaseIndex": [
+    "Índice oficial de atualizações consultado em 01/12/2026",
+    "https://www.ageofempires.com/news/category/releases/?game=aoeiv&paged=1"
+  ]
+});
+Object.assign(doctrineDeepGuides, {
+  "Fast Castle": {
+    "summary": "Troque parte da força Feudal por acesso antecipado a unidades, relíquias e marcos de Castelos, mas trate o primeiro benefício utilizável como a meta, não a hora do avanço isoladamente.",
+    "essential": [
+      "Reserve 1.200 alimento e 600 ouro como custo comum do avanço, com exceções. Mantenha produção de aldeões e orçamento de defesa.",
+      "Defina o que pretende obter em Castelos: relíquias, besteiros, cavaleiros, produção de infantaria ou posição defensiva.",
+      "Se a pressão chega antes de sua resposta, faça defesa Feudal e adie o avanço; a hora de conclusão não garante sobrevivência."
+    ],
+    "sections": [
+      [
+        "1. Quando a terceira era realmente resolve a partida",
+        "Fast Castle é o avanço rápido a Castelos. Não é uma corrida de cronômetro independente da composição. Um jogador de Sacro Império pode querer a Catedral de Regnitz para explorar relíquias ou o Palácio de Burgrave para produzir infantaria; Ingleses podem preferir a Torre Branca para defender uma região; Abássidas podem priorizar uma ala que complementa sua economia. O guia comunitário de planos cita 6:30 a 10:00 como intervalo de referência de Castelos rápido em aberturas distintas. [castleChoice] Não transforme esse intervalo em garantia. O plano funciona melhor quando alimento e ouro estão protegidos e a primeira unidade da terceira era tem um objetivo concreto. Se o inimigo tem mais força Feudal e acesso à sua coleta, o avanço pode prolongar justamente a janela em que você está fraco."
+      ],
+      [
+        "2. Orçamento real, além dos recursos do marco",
+        "Para muitas civilizações o marco custa 1.200 alimento e 600 ouro. [landmarks] Imagine que faltam 300 alimento e 150 ouro e que sua renda líquida, após aldeões e defesa, seja 240 alimento e 100 ouro/min. O saldo de alimento exige 75 segundos e o de ouro 90; o primeiro momento teórico de pagamento é 90 segundos. Agora suponha que seja necessário gastar 120 alimento e 60 ouro em defesa: com a mesma renda, os tempos sobem para 105 e 126 segundos. Não inclua construção nessa conta. O atraso de 36 segundos pode ser aceitável se a defesa impedir perdas. Planeje também casas, edifício militar, unidade nova e melhoria veterana quando pertinente. A reserva para a era não paga automaticamente essa primeira força."
+      ],
+      [
+        "3. Rota de referência com Sacro Império",
+        "A Capela de Aachen usa o prelado para inspirar trabalhadores; a série 17.0 registra +40% de velocidade de coleta, não +40% garantidos de renda líquida. [patch] [hreGuide] Coloque a capela em posição de coleta duradoura e mantenha o prelado protegido. Se o mapa está seguro, concentre alimento e ouro e prepare religiosos e escolta para relíquias ao concluir Regnitz. Se o inimigo está exposto e a infantaria pode chegar com reforços, considere Burgrave. Não presuma que toda partida HRE exige o mesmo marco. Se o scout encontra cavaleiros, faça lanceiros e proteja ouro; se encontra múltiplas arquearias e aríetes, aumente defesa antes de avançar. Não use uma abertura de relíquias como se fosse um all-in de infantaria."
+      ],
+      [
+        "4. Cronograma de prontidão",
+        "Em uma hipótese, o marco termina às 8:00, mas falta madeira para a primeira arquearia, que termina às 8:50; um besteiro hipotético de 25 segundos fica pronto às 9:15 e leva 35 segundos ao combate. Sua resposta chega às 9:50, não às 8:00. Se já havia arquearia e recursos reservados, a mesma unidade poderia sair às 8:25 e chegar às 9:00. A diferença é 50 segundos, sem considerar pesquisa, construção acelerada ou perdas. Este exemplo não afirma tempo real de besteiro. Use a mesma conta para o religioso: conclusão da era, disponibilidade de unidade, deslocamento à relíquia e viagem de volta. A vantagem termina quando o adversário consegue contestar a tarefa, não quando ele simplesmente muda de era."
+      ],
+      [
+        "5. Enfrentar quem economiza para Castelos",
+        "Procure muito alimento e ouro, pouco investimento militar e marco em construção. Não trate mineração de ouro isoladamente como prova de Castelos rápido: também pode financiar cavaleiros e tecnologias. [castleChoice] De Franceses, ameace ouro com mobilidade sem atravessar lanças. De Ingleses, pressione comida externa com arqueiros protegidos e acompanhe construtores. Se o marco é defensivo, evite lutar dentro de seu alcance depois de concluído; conteste recursos e relíquias. Se não consegue impedir a transição, prepare sua própria resposta contra armadura e não comprometa toda a Feudal por teimosia. Contra Regnitz, impedir uma relíquia pode valer mais que disparar contra um prédio que não cairá."
+      ],
+      [
+        "6. Decisão de saída",
+        "Antes de clicar, pergunte se a defesa atual pode sustentar a construção e a demora até a primeira unidade útil. Se não, financie counters. Durante o avanço, proteja construtores, alimento e produção de aldeões; cancelar depende da situação e das regras de reembolso, que devem ser conferidas no cliente. Após chegar, execute o objetivo escolhido e revise se o adversário mudou de composição. Se perdeu acesso a ouro, não use a nova era como razão para produzir exclusivamente unidades caras em ouro. Um Castelos tardio com economia íntegra pode ser melhor que um Castelos precoce cercado."
+      ]
+    ],
+    "decisions": [
+      [
+        "Ouro seguro e pouca produção inimiga",
+        "Preparar avanço e primeira força",
+        "Scouting frequente; não abandonar defesa"
+      ],
+      [
+        "Duas estruturas militares adversárias e ameaça próxima",
+        "Investir em defesa Feudal",
+        "Recalcular prazo de prontidão"
+      ],
+      [
+        "Regnitz e relíquias contestadas",
+        "Escoltar prelados e disputar visão",
+        "Não enviar religiosos isolados"
+      ],
+      [
+        "Marco concluído sem insumo militar",
+        "Restaurar renda e filas",
+        "Evitar combate só por ter era superior"
+      ]
+    ],
+    "practice": [
+      "Repita uma abertura HRE com Aachen e Regnitz três vezes, registrando clique, conclusão de Castelos, primeira relíquia depositada e ociosidade do TC. Compare com roteiro adaptado, não com um recorde.",
+      "Em partida personalizada, enfrente pressão Feudal e permita atrasar Castelos para produzir defesa. Compare aldeões vivos e horário da primeira força útil com a tentativa sem defesa.",
+      "Use um replay próprio: anote o momento do marco inimigo, tempo de chegada do counter e oportunidade de negar ouro ou relíquia. Critério: identificar uma janela de ação anterior à resposta."
+    ],
+    "quiz": [
+      {
+        "q": "Você pode concluir Castelos às 8:00, mas não terá madeira para produção e enfrenta aríetes. Qual é o critério correto?",
+        "a": [
+          "Concluir a era a qualquer custo.",
+          "Comparar a sobrevivência até a primeira resposta utilizável e financiar defesa se necessário.",
+          "Assumir que a nova era aumenta automaticamente o dano de todas as tropas."
+        ],
+        "correct": 1,
+        "why": [
+          "O horário não protege uma base indefesa.",
+          "O benefício precisa estar disponível antes da perda crítica.",
+          "Melhorias e unidades podem exigir produção e pesquisa."
+        ]
+      },
+      {
+        "q": "O adversário HRE acabou Regnitz e você não pode destruir o marco. Qual alternativa?",
+        "a": [
+          "Contestar relíquias e rotas de ouro com visão e força adequada.",
+          "Mandar todos os soldados atacar o marco protegido.",
+          "Ignorar a economia adversária porque a era já passou."
+        ],
+        "correct": 0,
+        "why": [
+          "Nega parte do benefício econômico sem exigir destruir o prédio.",
+          "Pode desperdiçar a janela diante de defesa.",
+          "O retorno do avanço ainda pode ser contestado."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "castleChoice",
+      "landmarks",
+      "hreGuide",
+      "whiteTower",
+      "releaseIndex"
+    ]
+  },
+  "2TC Boom": {
+    "summary": "Invista em um segundo centro urbano quando puder construir, defender e alimentar duas filas, e converta a vantagem acumulada de trabalhadores em produção militar antes que seja tarde.",
+    "essential": [
+      "Um segundo TC comum custa 400 madeira e 300 pedra na referência da série 17.0; há custos e tempos diferentes por civilização.",
+      "O retorno começa quando aldeões adicionais trabalham, não quando termina a construção. Duas filas comuns de 20 s gastam 300 alimento/min.",
+      "Priorize alimento defendível e espaço para produção. Se a expansão não é segura, atrase-a em vez de perder TC e trabalhadores."
+    ],
+    "sections": [
+      [
+        "1. O investimento e sua janela vulnerável",
+        "Boom significa ampliar a capacidade econômica para obter vantagem futura. Um TC adicional típico custa 400 madeira e 300 pedra; o tempo-base de construção passou de 150 a 165 segundos em 17.0. [patch] [villagers] A descrição indexada do Explorer registra redução histórica do custo de pedra de 350 para 300; a abertura da ficha não apresentou todos os atributos. [tcData] Não use valores de uma versão de prévia como confirmação do jogo vigente. O custo de construir ainda inclui tempo dos aldeões e unidades que poderiam ser financiadas com madeira. O adversário pode atacar durante coleta de pedra, construção e primeiros minutos de produção dupla. Não trate a conclusão do prédio como fim do risco. A expansão deve defender um recurso que você efetivamente utilizará."
+      ],
+      [
+        "2. Modelar o retorno sem prometer amortização",
+        "Considere dois TCs com ciclo hipotético de 20 s, aldeão adicional de 50 alimento, coleta de 40 recursos/min e nenhuma perda. Cinco minutos após o segundo TC ficar pronto, existem 15 aldeões extras, mas o último acabou de sair. O tempo total de trabalho dos adicionais é 0+20+40 até 280 segundos, totalizando 2.100 segundos ou 35 aldeão-minutos. A coleta bruta seria 1.400 recursos, e o alimento gasto nos 15 trabalhadores, 750. O saldo nominal de 650 ainda não repõe os 700 iniciais, sem contar construção, casas, ociosidade e composição das moedas. Não é um cálculo de lucro real. O Laboratório Econômico do site permite alterar essas hipóteses. Se o novo TC fica ocioso por falta de comida, a curva prevista muda; compare aldeões realmente produzidos, não apenas capacidade."
+      ],
+      [
+        "3. Posicionamento e abastecimento",
+        "Escolha local que cubra comida e outra fonte relevante, com visão e caminho de retirada. Um TC muito distante pode proteger cervos, mas o tempo dos construtores e o reforço lento ampliam risco. Um TC junto ao primeiro protege pouco terreno adicional, mas pode ser aceitável contra cavalaria. Evite construir somente para alcançar um minuto-alvo. Duas filas de 50 alimento a cada 20 s exigem 300 alimento/min, contra 150 do TC único. Com coleta hipotética líquida de 40 alimento/min por aldeão, seriam pelo menos oito trabalhadores só para os TCs, sem exército. Se a comida segura não suporta essa demanda, não comprometa toda madeira e pedra antes de organizar transição alimentar."
+      ],
+      [
+        "4. Civilizações e exceções",
+        "O guia de produção informa Mongóis e Horda Dourada pagando madeira, Malianos usando ouro no lugar de pedra e tempos de construção próprios para Chineses, Zhu Xi e Ordem do Dragão. [villagers] Não copie o modelo comum para cada variante. Para Abássidas, a segunda base deve servir à economia e ao plano da ala escolhida; confira descontos vigentes na ficha e no painel, sem usar automaticamente regras antigas. Para Ingleses, o Palácio do Rei é alternativa de TC na transição a Castelos; não é o mesmo compromisso de construir segundo TC na Feudal. [landmarks] Na prática, compare abrir segundo TC cedo com chegar a Castelos e expandir depois. O melhor roteiro depende de ameaça, acesso alimentar e possibilidade de transformar a expansão em exército."
+      ],
+      [
+        "5. Reconhecer e punir expansão inimiga",
+        "Mineração de pedra precoce, pouco exército e trabalhadores saindo para local de construção sugerem expansão; confirme com scout. A referência comunitária menciona ataques ao segundo TC entre 4:50 e 6:00 contra Abássidas como janela de observação, não horário obrigatório. [castleChoice] De Franceses, pressione construtores e comida exposta sem enfrentar guarnição ou lanças. De Ingleses, ataque coletores afastados com arqueiros e escolta. Se o TC já está concluído e protegido, decida entre cerco com controle de campo, negação de comida ou Castelos. Destruir o prédio não é a única forma de limitar retorno; forçar ociosidade de ambas as filas e falta de alimento também afeta a expansão."
+      ],
+      [
+        "6. Converter população em vantagem",
+        "Se você lidera em trabalhadores mas perde a primeira batalha, examine se coletou recursos inúteis à composição e se as estruturas militares estão prontas. Mude coleta antes de acumular grandes saldos sem função. Uma expansão que não produz tropas pode entregar o mapa a um adversário com um TC. Defina checagens aos 6, 8 e 10 minutos como pontos de treino, ajustadas à partida. Registre aldeões vivos, tempo de fila ociosa, exército, acesso a comida e visão. Se ameaçado, suspenda terceiro TC e pesquisas não essenciais, produza defesa e preserve a base já construída. Não mantenha dois TCs a qualquer preço se isso impedir a sobrevivência imediata; retome produção quando seguro."
+      ]
+    ],
+    "decisions": [
+      [
+        "Pedra e madeira disponíveis, comida segura",
+        "Construir em região defendível",
+        "Reservar alimento para duas filas"
+      ],
+      [
+        "Rival reúne aríetes antes da conclusão",
+        "Defender, adiar ou mudar posição",
+        "Não sacrificar construtores"
+      ],
+      [
+        "TC pronto, mas fila parada",
+        "Realocar para alimento e população",
+        "Não ampliar produção sem insumos"
+      ],
+      [
+        "Adversário com dois TCs protegidos",
+        "Contestar comida, mapa ou preparar Castelos",
+        "Não insistir em cerco sem escolta"
+      ]
+    ],
+    "practice": [
+      "Com jogo base, faça duas partidas de mesma configuração, uma com 1TC e outra com 2TC. Registre conclusão da expansão, aldeões vivos, ociosidade, alimento e força militar aos 6, 8, 10 e 12 min.",
+      "Use Laboratório Econômico para comparar coleta de 30 e 40/min, custo nominal de 700 e níveis diferentes de utilização. Explique por que retorno nominal não repõe automaticamente pedra.",
+      "Em partida com amigo ou IA, defenda a construção contra pressão. Critério: identificar quando deve parar coleta de pedra, salvar construtores e retomar expansão."
+    ],
+    "quiz": [
+      {
+        "q": "Um segundo TC ficou pronto, mas a comida líquida disponível para aldeões é 180/min. O que acontece no modelo de duas filas comuns?",
+        "a": [
+          "As duas filas funcionam continuamente sem mudanças.",
+          "Faltam 120 alimento/min para as duas filas; ajuste renda ou prioridades.",
+          "O TC produz aldeões gratuitamente até recuperar o preço."
+        ],
+        "correct": 1,
+        "why": [
+          "A capacidade excede o orçamento.",
+          "Duas filas comuns exigem 300 alimento/min, antes de tropas.",
+          "O custo de trabalhadores permanece."
+        ]
+      },
+      {
+        "q": "Você tem 15 aldeões extras após cinco minutos, mas o último acabou de nascer. Como medir retorno?",
+        "a": [
+          "Multiplicar todos os 15 por cinco minutos completos de trabalho.",
+          "Somar o tempo efetivo trabalhado por cada um e descontar custos.",
+          "Contar somente a quantidade de TCs."
+        ],
+        "correct": 1,
+        "why": [
+          "Superestima a coleta dos aldeões treinados mais tarde.",
+          "Distingue produção acumulada de capacidade e custo.",
+          "Prédios não garantem fila nem coleta."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "villagers",
+      "tcData",
+      "landmarks",
+      "castleChoice",
+      "releaseIndex"
+    ]
+  },
+  "Fast Imperial": {
+    "summary": "Antecipe a quarta era quando houver segurança e uma melhoria, unidade ou marco que transforme rapidamente a vantagem em resultado; não troque toda a força de Castelos por um rótulo de era.",
+    "essential": [
+      "Imperial normalmente custa 2.400 alimento e 1.200 ouro; some o preço das tecnologias, unidades e produção que tornam a era útil.",
+      "Suábia do Sacro Império é exemplo de avanço com retorno econômico próprio; não transfira seus descontos a outras civilizações.",
+      "Se o rival tem exército de Castelos capaz de romper sua defesa antes do benefício, faça tropas e adie o avanço."
+    ],
+    "sections": [
+      [
+        "1. Diferenciar avanço rápido de Imperial prematura",
+        "Fast Imperial é concentrar recursos no avanço à quarta era antes do que seria comum para o plano adotado. Não há minuto universal: mapa aberto, equipe, perdas e civilização mudam o momento viável. Para muitas civilizações o custo é 2.400 alimento e 1.200 ouro. [landmarks] Isso pode equivaler a deixar de produzir uma força importante em Castelos. Só priorize quando a posição permite e você consegue nomear o benefício pretendido: reconstrução econômica, melhoria elite em um exército existente, unidade de pólvora, equipamento de cerco ou posição defensiva. A idade por si só não cria unidades. Se precisa desesperadamente de besteiros ou lanceiros agora, Imperial não é uma solução imediata."
+      ],
+      [
+        "2. Orçamento de comparação militar",
+        "Em exemplo puramente hipotético, uma tropa de Castelos custa 100 alimento e 50 ouro. Os 2.400/1.200 do marco comprariam 24 dessas unidades, antes de tempo de produção, população e melhorias. Se o seu adversário usa recursos equivalentes para reforçar, sua defesa precisa suportar uma diferença potencial enquanto constrói. Com saldo inicial de 1.800 alimento e 900 ouro e renda líquida de 300 alimento e 100 ouro/min, faltam dois minutos de alimento e três de ouro. O marco só pode começar após três minutos no modelo, sem construção. Acrescentar uma melhoria hipotética de 300 alimento e 300 ouro exige mais orçamento; não conte a tecnologia como disponível no clique. Registre qual moeda limita cada fase e preserve madeira para produção."
+      ],
+      [
+        "3. Exemplo: Palácio da Suábia",
+        "O Sacro Império possui uma exceção de custo: a ficha comunitária da série 17.0 indica 2.160 alimento e 1.080 ouro para Suábia, desconto de 10% em relação ao avanço comum. [landmarks] O histórico indexado do Explorer confirma que houve redução do desconto de 20% para 10%; a ficha aberta não mostrou dados completos. [swabia] A mesma referência comunitária indica produção de aldeões +200% mais rápida e custo 66% menor. [hreGuide] Se um aldeão comum hipotético exige 20 s e 50 alimento, triplicar velocidade resulta em cerca de 6,67 s e reduzir custo em 66% dá 17 alimento antes de arredondamento. Isso corresponderia a nove aldeões e 153 alimento/min em média. Compare com o limite populacional, recursos reais e modificadores. O marco recupera economia apenas se houver espaço e trabalho; não gera vantagem militar instantânea. Elzbach tem outro objetivo, defesa territorial, e não concede a mesma fila econômica."
+      ],
+      [
+        "4. Preparar o ganho militar",
+        "Se o objetivo é uma tecnologia de elite, mantenha as unidades que a aproveitarão vivas e confirme o edifício, custo e tempo de pesquisa. Se a intenção é pólvora ou cerco, prepare produção e proteção. Uma simulação de cronograma: marco termina às 17:00, equipamento hipotético termina às 18:00 e demora 40 s para chegar; o benefício militar chega às 18:40. Caso o adversário possa derrubar seu ouro às 17:20, o plano exige defesa adicional. Não confunda o relógio de pesquisa com o relógio de combate. De Franceses, Colégio de Artilharia e Palácio Vermelho oferecem objetivos distintos de ofensiva e posição. [landmarks] Escolha segundo a composição inimiga, não pela ideia de que todo marco Imperial resolve qualquer situação."
+      ],
+      [
+        "5. Como punir Imperial antecipada",
+        "Se já controla o mapa em Castelos e vê concentração de ouro e alimento, investigue exército, marco e rotas de reforço. Pressione recursos externos ou construtores se tiver acesso seguro. Se o adversário ergue um marco defensivo, mude alvo antes de expor todo o exército. Em jogo 2v2, verifique se o aliado adversário está financiando proteção; enfrentar dois exércitos para impedir uma era pode ser pior que negar o comércio. Se o marco termina, não conclua que perdeu: observe unidades melhoradas, cerco, ouro e população. Uma Suábia recém-concluída ainda precisa produzir e empregar aldeões. Procure interromper a coleta e obrigar o rival a gastar renda em defesa, ou prepare sua própria transição."
+      ],
+      [
+        "6. Critérios para interromper e converter",
+        "Defina uma reserva militar antes de juntar os últimos recursos: quantidade de counters para defender posições e proteção para recursos. Se precisa abandonar ouro para sobreviver, a projeção de avanço deixa de valer; reavalie. Se chegou à Imperial e não possui recursos para nenhuma melhoria útil, mantenha a força em terreno seguro, recupere fluxo e não compre todas as tecnologias simultaneamente. Em mapa fechado, gargalos podem oferecer tempo adicional, mas o adversário ainda pode acumular cerco ou dominar recursos. [terrain] Em partida de equipe, combine o momento com aliados e confirme que a defesa deles não depende da sua força ausente. O sucesso é uma vantagem sustentável após a transição, não apenas ser o primeiro a alcançar a quarta era."
+      ]
+    ],
+    "decisions": [
+      [
+        "Economia segura e objetivo militar definido",
+        "Reservar avanço e pesquisa/unidade subsequente",
+        "Manter defesa enquanto constrói"
+      ],
+      [
+        "Castelos inimigo pressiona sua comida",
+        "Financiar defesa antes de Imperial",
+        "Recalcular renda líquida"
+      ],
+      [
+        "Suábia pronta com população bloqueada",
+        "Construir espaço e empregar aldeões",
+        "Não tratar velocidade como renda automática"
+      ],
+      [
+        "Rival avança com pouca força",
+        "Pressionar coleta e preparar counters",
+        "Evitar marco defensivo sem cerco"
+      ]
+    ],
+    "practice": [
+      "Com HRE, compare uma tentativa de Suábia antecipada e outra com investimento militar de Castelos. Registre conclusão do avanço, aldeões aos 15 e 20 min, perdas, capacidade populacional e primeira tecnologia ou força útil.",
+      "Em partida personalizada, escolha uma melhoria Imperial e registre custo do marco, custo da pesquisa, duração e primeiro combate após conclusão. Critério: distinguir idade de prontidão.",
+      "Observe uma partida própria contra adversário que avança cedo. Anote duas rotas alternativas de pressão e a decisão de recuar se o marco defensivo terminar."
+    ],
+    "quiz": [
+      {
+        "q": "Seu marco Imperial terminará antes do inimigo, mas não há ouro para a primeira melhoria militar. O que isso prova?",
+        "a": [
+          "Que seu exército já tem todas as melhorias de elite.",
+          "Apenas que alcançará a era; precisa financiar e concluir o benefício pretendido.",
+          "Que o oponente perdeu automaticamente."
+        ],
+        "correct": 1,
+        "why": [
+          "A maior parte das melhorias exige pesquisa.",
+          "O objetivo real precisa de orçamento e tempo.",
+          "A força adversária e o mapa continuam relevantes."
+        ]
+      },
+      {
+        "q": "Suábia tem produção de aldeões acelerada, mas você está no limite populacional. Qual prioridade?",
+        "a": [
+          "Ignorar população porque o marco elimina o limite.",
+          "Criar espaço, proteger coleta e usar a produção quando houver capacidade.",
+          "Abandonar todos os trabalhadores comuns."
+        ],
+        "correct": 1,
+        "why": [
+          "O bônus não elimina o limite.",
+          "Só a produção realizada pode ampliar a economia.",
+          "Trabalhadores existentes ainda geram renda."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "landmarks",
+      "swabia",
+      "hreGuide",
+      "terrain",
+      "releaseIndex"
+    ]
+  },
+  "Turtle": {
+    "summary": "Defenda regiões produtivas com obstáculos, visão e tropas suficientes, preservando renda e preparando uma saída coordenada antes de ficar confinado sem recursos.",
+    "essential": [
+      "Turtle é defesa concentrada com objetivo de sobreviver e crescer, não construir muralhas ao redor de tudo.",
+      "Escolha gargalos e proteja alimento, ouro e produção; mantenha scout e tropas móveis para reconhecer ameaças.",
+      "Saia quando puder disputar recursos ou impedir cerco; uma base intacta mas sem renda pode perder a partida."
+    ],
+    "sections": [
+      [
+        "1. Defender para criar vantagem",
+        "Turtle significa concentrar defesa em posições que tornam ataques adversários caros enquanto você acumula economia, tecnologia ou força. Ingleses possuem fazendas mais baratas, rede de estruturas defensivas que beneficia tropas próximas e marcos de fortificação. [english] Isso favorece o plano, mas não autoriza passividade. HRE pode usar reparos emergenciais em estruturas elegíveis; a habilidade não é permanente e exige condição de influência. [hreGuide] Antes de investir em muralha, identifique quais fontes sustentam aldeões, tropas e futuras melhorias. Proteger toda a base igualmente consome recursos e tempo. Em mapa aberto, pode ser melhor usar pequenos grupos de lanças e visão em vez de fechar um perímetro enorme."
+      ],
+      [
+        "2. Desenho de defesa em camadas",
+        "Primeira camada: scout, visão de acessos e informação sobre a composição adversária. Segunda: paliçadas, gargalos e obstáculos que direcionam movimento. Terceira: unidades de counter e estruturas perto da coleta e produção. Quarta: reserva móvel para reforçar outro acesso ou atacar cerco. O guia de mapas recomenda proteger gargalos em vez de murar toda a base. [terrain] Não posicione a linha principal tão longe que os aldeões fiquem entre inimigo e defesa. Reserve saídas para contra-ataque, não bloqueie caminhos de produção e não deixe a madeira se esgotar dentro da proteção sem plano alternativo. Torres comuns exigem distinguir armamento e guarnição; uma estrutura vazia não substitui exército. A Torre Branca é marco de Castelos, conforme ficha indexada, e não prédio disponível gratuitamente na Feudal. [whiteTower]"
+      ],
+      [
+        "3. Custos de defesa e concentração",
+        "Imagine duas regiões a proteger, cada uma com oito aldeões coletando 35 recursos/min. Se uma incursão interrompe uma região por 60 segundos, são 280 recursos de coleta perdida. Uma defesa hipotética de 200 madeira que evita a interrupção pode ser útil, mas não é lucro de 80: o custo é imediato em madeira, a perda evitada poderia ser alimento ou ouro, e a ameaça pode mudar. Se construir quatro estruturas de 200 madeira para proteger uma região que logo ficará vazia, investiu 800 sem garantir renda. Compare com unidades que podem se deslocar. Se usar oito aldeões construindo durante 30 segundos, perdeu quatro aldeão-minutos de coleta, ou 140 recursos nesse modelo. Prefira estruturas que defendam mais de uma tarefa e tenham reforço rápido."
+      ],
+      [
+        "4. Responder a cerco sem sair desordenadamente",
+        "A série 17.0 aumentou vida de aríetes comuns de 370 para 410. [patch] Uma defesa que antes dependia de destruir rapidamente a máquina pode exigir mais tempo. Se a escolta adversária tem arqueiros, não envie todos os aldeões para bater no aríete sem abrir acesso seguro. Lanceiros podem defender montados; arqueiros combatem infantaria leve; unidades corpo a corpo com acesso podem atingir a máquina. Se o oponente traz equipamento de longo alcance em Castelos, proteja visão e prepare contra-cerco ou flanco, conforme elenco. Não conte com reparo como solução infinita; madeira e trabalhadores também são necessários. Decida qual prédio é crítico e qual pode ser sacrificado para preservar a economia e reorganizar a linha."
+      ],
+      [
+        "5. Enfrentar quem joga fechado",
+        "Não invada fortificações sem um objetivo concreto e controle de campo. Investigue se o rival está investindo em fazendas, segundo TC ou avanço. Se os muros bloqueiam acesso imediato, dispute minas, comida externa, relíquias e locais sagrados, e prepare produção e cerco antes de tentar ruptura. De Franceses, use mobilidade para contestar expansões fora da cobertura; de Abássidas, transforme controle militar em cerco e economia quando for seguro. De Ingleses, pressione de posição própria, sem trocar arcos longos contra alcance superior de estruturas. Um adversário fechado pode estar preparando uma ofensiva, portanto mantenha visão de saídas e reserva em casa. Não conceda acesso gratuito a comércio e ouro apenas porque ele não atacou durante dez minutos."
+      ],
+      [
+        "6. O plano de saída deve existir desde o início",
+        "Defina o que permitirá sair: melhoria concluída, grupo misto suficiente, equipamento protegido, abertura em outro acesso ou aliado pronto. Se ouro e alimento estão acabando, a necessidade de romper pode preceder a vantagem ideal. Não envie a primeira pequena força isolada; reúna tropas em ponto defendido e avance para objetivo intermediário como mina ou local sagrado. Se o adversário está acumulando cerco fora da muralha, use scout e grupo móvel para ameaçar reforços e exigir reposicionamento. Se não pode romper sozinho em equipe, solicite apoio antes de perder a economia. Após conquistar uma região, acrescente visão e posição defensiva, sem gastar todo o ganho numa segunda muralha. O critério é preservar renda e ampliar opções, não terminar a partida com o maior número de torres."
+      ]
+    ],
+    "decisions": [
+      [
+        "Mapa fechado com duas entradas",
+        "Proteger gargalos e recursos",
+        "Manter saída e visão"
+      ],
+      [
+        "Aríete com escolta de arqueiros",
+        "Afastar trabalhadores, limpar escolta, atingir máquina",
+        "Não sacrificar aldeões por prédio secundário"
+      ],
+      [
+        "Mina interna prestes a esgotar",
+        "Planejar expansão protegida e força de saída",
+        "Não esperar estoque zerar"
+      ],
+      [
+        "Rival fechado e sem pressão",
+        "Disputar mapa, relíquias e economia",
+        "Cerco com escolta, não ataque frontal por hábito"
+      ]
+    ],
+    "practice": [
+      "Com Ingleses, compare defesa por gargalos e perímetro completo em mapa semelhante. Registre madeira, tempo de construção, aldeões vivos e recurso externo acessível aos 10 min. Critério: justificar cada segmento.",
+      "Defenda um ataque com aríetes em partida personalizada: observe escolta, preserve coletores e use força corpo a corpo quando houver acesso. Anote prédio perdido e tempo de recuperação.",
+      "Faça um treino de saída: reúna força mista, scout e reforços, e conquiste uma fonte externa após estabilizar defesa. Registre quanto tempo ficou sem ouro ou alimento e explique o momento de sair."
+    ],
+    "quiz": [
+      {
+        "q": "Sua base está intacta, mas ouro interno está acabando e o rival controla as saídas. Qual é a prioridade?",
+        "a": [
+          "Construir mais muralhas sem investigar o mapa.",
+          "Planejar ruptura ou nova fonte segura com visão, exército e reforços.",
+          "Esperar até faltar completamente ouro."
+        ],
+        "correct": 1,
+        "why": [
+          "Mais muralhas não criam recursos.",
+          "A defesa precisa sustentar economia e acesso territorial.",
+          "Sem ouro, sua capacidade de resposta pode cair antes da saída."
+        ]
+      },
+      {
+        "q": "Um rival fechado está investindo em economia e você domina o campo. Qual opção evita uma troca ruim?",
+        "a": [
+          "Atacar fortificação sem equipamento.",
+          "Controlar recursos externos, preparar cerco e proteger sua economia.",
+          "Parar toda produção militar."
+        ],
+        "correct": 1,
+        "why": [
+          "Pode perder força diante de defesa concentrada.",
+          "Converte mapa em vantagem e prepara ruptura.",
+          "Concede iniciativa e pode abrir espaço para contra-ataque."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "english",
+      "hreGuide",
+      "terrain",
+      "whiteTower",
+      "releaseIndex"
+    ]
+  }
+});

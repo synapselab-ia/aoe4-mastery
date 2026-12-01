@@ -2,7 +2,7 @@
 'use strict';
 function validate(read) {
   const errors=[], warnings=[], check=(ok,msg)=>{if(!ok)errors.push(msg)};
-  const baseline={lessons:20,civs:25,pairs:60,doctrines:8};
+  const baseline={lessons:20,civs:25,pairs:60,doctrines:12};
   const priorities=["Dinastia Abássida","Dinastia Macedônica","Mongóis","Horda Dourada","Ordem do Dragão","Vikings"];
   const load=(path,names)=>new Function(read(path)+"\nreturn {"+names.join(",")+"};")();
   const html=read("index.html");
@@ -61,7 +61,7 @@ function validate(read) {
     check(Array.isArray(g.quiz)&&g.quiz.length>=2,ctx+": questões insuficientes");
     for(const q of g.quiz){quiz([q.q,q.a,q.correct,q.why[q.correct]],ctx);check(stringList(q.why)&&q.why.length===q.a.length,ctx+": explicações incompletas");counts.doctrineQuestions++}
   }
-  check(counts.doctrines>=baseline.doctrines&&["Dark Age Rush","Feudal Rush","Feudal All-in","Tower Rush","Fast Castle","2TC Boom","Fast Imperial","Turtle"].every(n=>doctrineDeepGuides[n]),"Doutrinas: regressão de cobertura");
+  check(counts.doctrines>=baseline.doctrines&&["Dark Age Rush","Feudal Rush","Feudal All-in","Tower Rush","Fast Castle","2TC Boom","Fast Imperial","Turtle","Raiding","Timing Push","Attrition","Containment"].every(n=>doctrineDeepGuides[n]),"Doutrinas: regressão de cobertura");
   check(js.includes("doctrineCard")&&js.includes("data-doctrine-answer")&&js.includes("doctrineDeepGuides"),"Doutrinas: integração ausente");
   deepLessons.forEach((g,i)=>{
     const ctx="Lição "+(i+1);

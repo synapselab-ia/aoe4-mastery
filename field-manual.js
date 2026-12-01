@@ -1287,3 +1287,457 @@ Object.assign(doctrineDeepGuides, {
     ]
   }
 });
+
+/* v0.8.5: incursões, timing, desgaste e confinamento; consulta 01/12/2026. */
+Object.assign(doctrineDeepSources, {
+  "raidDefense": [
+    "Layla Coach: defesa de incursões, 13/11/2026, série 17.0",
+    "https://www.laylacoach.com/learn/mechanics/defending-raids"
+  ],
+  "armyControl": [
+    "Layla Coach: controle militar e melhorias, 13/11/2026, série 17.0",
+    "https://www.laylacoach.com/learn/mechanics/army-control"
+  ],
+  "reviewMetrics": [
+    "Layla Coach: indicadores de revisão; uso qualitativo, sem assumir validade dos limiares",
+    "https://www.laylacoach.com/aoe4-match-review?lang=pt"
+  ],
+  "sacred": [
+    "Layla Coach: locais sagrados, 13/11/2026, série 17.0",
+    "https://www.laylacoach.com/learn/mechanics/sacred-sites"
+  ],
+  "relics": [
+    "Layla Coach: relíquias, série 17.0",
+    "https://www.laylacoach.com/learn/mechanics/relics-guide"
+  ],
+  "macCounter": [
+    "Layla Coach: enfrentamento da Dinastia Macedônica",
+    "https://www.laylacoach.com/learn/matchups/beat-macedonian-dynasty"
+  ],
+  "hordeOfficial": [
+    "Horda Dourada: mecânicas oficiais",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/golden-horde/"
+  ],
+  "dragonOfficial": [
+    "Ordem do Dragão: mecânicas oficiais",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/order-of-the-dragon"
+  ],
+  "dragonExpansion": [
+    "Documentação oficial: custo, tempo e população de unidades douradas",
+    "https://www.ageofempires.com/news/the-sultans-ascend-everything-in-the-expansion/"
+  ],
+  "vikOfficial": [
+    "Vikings: mecânicas oficiais",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/vikings/"
+  ],
+  "delhiOfficial": [
+    "Déli: mecânicas oficiais",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/delhi-sultanate/"
+  ],
+  "hotfixSupport": [
+    "Suporte oficial: hotfix 17.0.12303 registrado em 12/11/2026",
+    "https://support.ageofempires.com/hc/en-us/articles/4408424670484-Age-of-Empires-IV-Known-Issues-Solutions"
+  ]
+});
+Object.assign(doctrineDeepGuides, {
+  "Raiding": {
+    "summary": "Use grupos móveis para interromper coleta e forçar deslocamentos, preservando tropas e economia própria. A incursão termina quando o alvo deixa de ser rentável, não quando toda a força morre.",
+    "essential": [
+      "Raid é uma incursão curta, normalmente contra economia, e não uma obrigação de destruir o TC.",
+      "Antes de entrar, escolha alvo, caminho de retirada e força suficiente para defender a própria base.",
+      "Meça tempo de coleta negado, trabalhadores perdidos e custo das próprias perdas; não use mortes como única métrica."
+    ],
+    "sections": [
+      [
+        "1. A ameaça deve mudar a decisão econômica",
+        "Uma incursão busca obrigar o rival a parar, deslocar ou proteger trabalhadores. Use mobilidade para alternar recursos, não para perseguir a primeira unidade avistada. Os Franceses têm cavaleiros reais com carga; os Mongóis usam mobilidade, Khan e Mangudai para atacar e retirar. [french] [mongols] Contra Abássidas, procure fonte alimentar externa ou construtores de expansão, mas respeite camelos e lanças. Contra Horda Dourada, observe Stockyards e cobertura dos postos fortificados; a concentração da coleta pode criar alvo importante ou uma região muito defendida. [hordeOfficial] Não entre nela apenas por ser valiosa. A escolha depende da defesa e das rotas alternativas."
+      ],
+      [
+        "2. Preparar incursão e defesa simultaneamente",
+        "Use um grupo de controle para a força principal, outro para montados de incursão e mantenha scout livre. Comece com um grupo que não comprometa a defesa doméstica. O guia de defesa de incursões apresenta primeira ameaça francesa na faixa 3:40 a 4:30 em roteiros comunitários e presença mongol ainda nas Trevas; são janelas de referência, não prazo garantido. [raidDefense] Planeje posição de lanças antes de enviar sua força, verifique população e fila de aldeões. Enquanto o grupo viaja, confira produção; ao chegar, observe se há guarnição, paliçada ou counter. Não ataque às cegas por meio de floresta furtiva. Se a rota fecha, volte por caminho seguro em vez de empurrar todas as unidades por um gargalo."
+      ],
+      [
+        "3. Valor econômico em segundos, não só em mortes",
+        "Modelo hipotético: seis aldeões deixam a coleta por 30 s a uma taxa líquida de 40 recursos/min. Isso nega 120 recursos. Duas incursões iguais somam 240 se os períodos não se sobrepõem. Se perde um cavaleiro hipotético de 140 alimento e 100 ouro, o custo nominal dessa perda também é 240; não implica empate econômico, porque os recursos, tempo de reposição e dano futuro diferem. Um trabalhador morto deixa de coletar até reposição e o substituto consome recursos e fila que poderiam aumentar a população. Não some indefinidamente a renda de um trabalhador que já foi reposto. Compare diferença de trabalhadores vivos no mesmo instante, tarefa negada, perdas militares e objetivos obtidos. Se o rival simplesmente mudou para outra mina e continuou trabalhando, conte apenas o deslocamento, não toda a coleta da mina antiga."
+      ],
+      [
+        "4. Microgerenciamento e escolha de alvo",
+        "Com cavalaria, evite cargas em lanceiros preparados; se a defesa concentra lanças na mina, procure madeira ou comida. Com Mangudai, use tiro em movimento e mantenha distância de arqueiros capazes de concentrar fogo; não prolongue perseguição de alvo rápido que o leva a uma emboscada. Contra Ordem do Dragão, não confunda menor número de tropas com defesa fraca: unidades douradas são caras e resistentes. [dragonOfficial] Uma incursão pode deslocar essa força para longe da frente principal. Preserve os montados feridos e reúna-os em local seguro quando necessário; cura depende da civilização e das tecnologias. Faça duas ações curtas, não uma ordem de ataque que atravessa a base inteira."
+      ],
+      [
+        "5. Defender sem interromper toda a economia",
+        "Quando aparece o alerta, localize o grupo ameaçado e retire só quem está em risco. Lanceiros devem ficar entre o caminho dos montados e coletores; não persiga todos os cavaleiros até a base rival. Paliçada curta, torre e visão podem limitar acesso, mas confirme guarnição e armamento. [raidDefense] Contra arqueiros montados, lanças protegem a região e restringem passagem, enquanto apoio à distância ameaça quem evita contato. Se a coleta mudou de local, dê ordem de trabalho novamente e confira ociosos. Se o adversário retira sua força principal para perseguir incursão, avalie contra-ataque com reserva, sem desproteger o recurso que acabou de salvar."
+      ],
+      [
+        "6. Critérios de continuação e saída",
+        "Ao fim de cada incursão, registre unidades vivas, posição adversária, recurso negado e tempo de TC parado. Se a próxima ação exige enfrentar counter ou abandonar defesa própria, reúna os montados com o exército principal. Se o adversário desloca defesa de ouro para madeira, volte ao primeiro alvo somente após scout confirmar abertura. Em equipe, comunique para que o aliado pressione outra região, mas não suponha ausência de reforços. O resultado desejado é uma força móvel reutilizável que converte a ameaça em avanço, expansão ou controle territorial. O guia de revisão recomenda observar ociosidade, perdas e antecedência de reconhecimento; use essas medidas como diagnóstico, não como nota universal. [reviewMetrics]"
+      ]
+    ],
+    "decisions": [
+      [
+        "Ouro coberto por lanças",
+        "Mudar alvo ou aguardar apoio à distância",
+        "Não carregar pela mesma rota"
+      ],
+      [
+        "Coletores retirados e recurso abandonado",
+        "Verificar alternativa do rival",
+        "Contar somente coleta realmente interrompida"
+      ],
+      [
+        "Força principal inimiga marcha à sua base",
+        "Recuar ou defender com reserva suficiente",
+        "Não trocar sua economia inteira por pequena incursão"
+      ],
+      [
+        "Montados feridos e counter chegando",
+        "Retirar, reagrupar e procurar cura se disponível",
+        "Preservar capacidade de incursão futura"
+      ]
+    ],
+    "practice": [
+      "Com Franceses, faça duas incursões curtas com o mesmo grupo. Registre tempo de ociosidade observado, trabalhadores e montados perdidos, alvo alternativo e TC próprio parado.",
+      "Em partida personalizada, defenda dois ataques a recursos diferentes com lanças locais. Critério: manter trabalhadores não ameaçados coletando e reativar os que se abrigaram.",
+      "Assista ao replay de uma partida própria quando disponível; pause antes de entrar sob defesa e descreva uma retirada melhor. Sem replay, use anotação feita durante treino e identifique a limitação."
+    ],
+    "quiz": [
+      {
+        "q": "Você negou 120 recursos de coleta, mas perdeu um montado de custo nominal 240. Qual conclusão?",
+        "a": [
+          "A incursão sempre deu prejuízo exato de 120.",
+          "O saldo nominal imediato é desfavorável, mas ainda deve avaliar moeda, tempo, mortes e objetivo.",
+          "Toda interrupção vale mais que qualquer tropa."
+        ],
+        "correct": 1,
+        "why": [
+          "Os custos e benefícios não são perfeitamente equivalentes.",
+          "O cálculo é um diagnóstico parcial, não resultado completo.",
+          "Uma perda cara pode eliminar a vantagem da incursão."
+        ]
+      },
+      {
+        "q": "O rival protegeu ouro com lanças, mas tem madeira afastada. Você ainda tem cavaleiros.",
+        "a": [
+          "Carregar nas lanças para manter o plano original.",
+          "Verificar madeira e caminho de saída, atacar se seguro.",
+          "Parar aldeões próprios para controlar melhor a cavalaria."
+        ],
+        "correct": 1,
+        "why": [
+          "O alvo original perdeu atratividade.",
+          "Mobilidade permite explorar a mudança de defesa.",
+          "A ociosidade própria reduz retorno do ataque."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "french",
+      "mongols",
+      "hordeOfficial",
+      "dragonOfficial",
+      "raidDefense",
+      "reviewMetrics"
+    ]
+  },
+  "Timing Push": {
+    "summary": "Concentre força quando uma mudança de tecnologia, composição ou produção gera vantagem temporária e chegue ao objetivo antes de o counter adversário estar efetivamente disponível.",
+    "essential": [
+      "Timing é a janela entre seu benefício utilizável e a resposta inimiga, não simplesmente um minuto de partida.",
+      "Calcule conclusão, reunião, caminhada e tempo de ação. Melhoria em pesquisa ainda não aumenta o poder da força.",
+      "Escolha objetivo que cabe na janela; se ela fechou, não ataque só porque o roteiro dizia para atacar."
+    ],
+    "sections": [
+      [
+        "1. O pico é relativo ao adversário",
+        "Uma melhoria de ataque, acesso a besteiros, primeira máquina de cerco ou lote adicional pode elevar a eficiência de seu exército. Timing Push combina essa mudança com ação concentrada. Difere de Fast Castle: o avanço rápido é a preparação; a ofensiva de timing é o uso do benefício quando ele cria superioridade. O guia comunitário de controle de exército recomenda alinhar conclusão de melhorias e combate. [armyControl] A Dinastia Macedônica tem opções de produção vinculadas a marcos; contra uma torre que concede besteiros, permanecer na região por muito tempo pode entregar reforços gratuitos ao defensor. [macCounter] Não presuma tempo exato de lote sem verificar versão e marco escolhido."
+      ],
+      [
+        "2. Cronograma regressivo da ofensiva",
+        "Hipótese: sua melhoria termina às 8:30, exército está reunido às 8:50 e caminhada leva 40 s. A chegada é 9:30. Se a resposta inimiga chega às 10:10, existem cerca de 40 s antes dela, sem considerar visão e combate. Se a tropa demora mais 25 s para reunir, sobram 15 s. Um plano que depende de destruir uma estrutura resistente nesse intervalo pode ser inviável. Você pode aproximar a força antes da conclusão, desde que não entre em combate prematuro e não seja interceptado. Conte tempo até o alvo, não apenas até o centro do mapa. Reserve população e produção durante a pesquisa; um exército melhorado que não recebe reforços perde a vantagem ao sofrer baixas."
+      ],
+      [
+        "3. Quantificar efeito sem transformar modelo em simulador",
+        "Imagine doze arqueiros com um ataque hipotético de 6 contra armadura 2: cada acerto causaria 4 no modelo de subtração simples. Uma melhoria de +1 elevaria para 5, aumento de 25% no dano por acerto, embora o ataque nominal aumente apenas cerca de 16,7%. Contra armadura 0, iria de 6 a 7. O benefício depende do alvo. Não aplique esse cálculo a cargas, bônus de classe, área ou regras especiais sem confirmar a mecânica; dano mínimo e arredondamentos também importam. A série 17.0 reduziu o alcance de ataque do Sipahi de 0,75 a 0,6 quadrícula. [patch] Isso ilustra que um timing antigo não prova a mesma eficiência de contato. Confira as unidades e a posição, não apenas a quantidade."
+      ],
+      [
+        "4. Exemplos de jogo base e adversários prioritários",
+        "Com Ingleses, use força de arcos longos e lanças para aproveitar uma melhoria pertinente contra leves; escolha terreno onde a linha de tiro funciona. Com HRE, uma transição com infantaria e melhoria pode exigir resposta antes dos besteiros inimigos. O guia de scout indica pressão de homens de armas HRE com Meinwerk entre 5 e 8 minutos e de homens de armas dourados por volta de 5 a 6, como roteiros de referência. [scout] Contra Ordem do Dragão, conte armadura e classe, não número de modelos. Contra Horda Dourada, observe Khan, lotes de recrutamento e capacidade do posto de fortalecer uma carga; a habilidade temporária pode alterar a janela. [hordeOfficial] Contra Abássidas, o momento de conclusão de um segundo TC não é o momento em que o investimento já se pagou; pressione se o campo permite."
+      ],
+      [
+        "5. Defender um pico de poder",
+        "Procure sinais: concentração de exército, marco, ferreiro, produção nova ou reforços. Uma estrutura vista não revela qual pesquisa está em andamento. Se os adversários têm melhoria e você não, evite confronto aberto quando puder recuar para defesa. Produza counter que chega antes da luta, mesmo se isso atrasa a própria era. Se um grupo de aríetes ou cerco ameaça posição crítica, avalie escolta antes de atacar. Não entregue todo o exército tentando proteger um prédio secundário. Se o rival está fora de sua base e tem força lenta, ameaça econômica em outra região pode atrasar reforços, mas mantenha defesa suficiente. Depois de estabilizar, procure recuperar visão e não contra-atacar automaticamente."
+      ],
+      [
+        "6. Converter antes que a janela acabe",
+        "Defina objetivo mínimo: impedir construção, ganhar posição, retirar relíquia do rival ou destruir produção exposta. Se consegue o objetivo antes da resposta, não precisa perseguir mais dano. Se descobre que a resposta já chegou, compare classes e terreno; retire, mantenha unidades melhoradas e reorganize recursos. Déli pesquisa sem pagar recursos, mas demora e depende de Scholars para acelerar; [delhiOfficial] acompanhar tecnologias e locais sagrados é mais útil que aplicar relógio de civilização comum. Não conte com um rival lento em toda partida. A missão é sincronizar decisão e força, anotando o sinal de início e o de encerramento do pico."
+      ]
+    ],
+    "decisions": [
+      [
+        "Melhoria termina antes de chegar ao alvo",
+        "Reunir força e manter visão",
+        "Evitar contato antecipado"
+      ],
+      [
+        "Counter adversário chega antes de você",
+        "Mudar composição, objetivo ou recuar",
+        "Não insistir por causa do minuto planejado"
+      ],
+      [
+        "Vantagem de alcance em terreno aberto",
+        "Usar formação e apoio",
+        "Evitar corredor que impede linha de tiro"
+      ],
+      [
+        "Objetivo mínimo obtido",
+        "Converter para posição ou economia",
+        "Preservar força antes da resposta"
+      ]
+    ],
+    "practice": [
+      "Em partida personalizada, escolha uma melhoria de ferreiro e registre começo, fim, reunião, chegada e primeira luta. Compare com uma tentativa que ataca antes de terminar.",
+      "Com jogo base, observe uma transição de Castelos e planeje ação com primeira unidade de counter. Critério: escolher alvo que cabe no intervalo previsto.",
+      "Treine uma defesa que recua até concluir a própria melhoria ou receber counter. Anote quando a janela inimiga fechou e qual recurso foi preservado."
+    ],
+    "quiz": [
+      {
+        "q": "Sua melhoria acaba 8:30, reunião acaba 8:50, caminhada dura 40 s e o counter inimigo chega 10:10. Qual janela estimada?",
+        "a": [
+          "1 min e 40 s, desde a melhoria.",
+          "40 s, desde chegada estimada às 9:30.",
+          "Nenhuma, pois a melhoria já acabou."
+        ],
+        "correct": 1,
+        "why": [
+          "Desconsidera reunião e caminhada.",
+          "É a diferença entre prontidão no alvo e resposta, sem outras incertezas.",
+          "A conclusão de uma melhoria pode criar vantagem temporária."
+        ]
+      },
+      {
+        "q": "O inimigo revelou a resposta antes de seu exército chegar. Qual decisão?",
+        "a": [
+          "Atacar porque o minuto da build chegou.",
+          "Reavaliar composição, objetivo e retirada.",
+          "Comprar outra melhoria aleatória sem observar."
+        ],
+        "correct": 1,
+        "why": [
+          "O relógio não substitui scouting.",
+          "A janela pode ter fechado; preserve opções.",
+          "Melhoria irrelevante não resolve necessariamente o counter."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "armyControl",
+      "scout",
+      "macCounter",
+      "hordeOfficial",
+      "delhiOfficial"
+    ]
+  },
+  "Attrition": {
+    "summary": "Ganhe uma sequência de trocas sustentáveis mantendo fluxo de recursos, capacidade de reposição e logística superior. Avalie o valor das unidades, não apenas a proporção de mortes.",
+    "essential": [
+      "Desgaste é uma série de trocas, não uma ordem para sacrificar exércitos continuamente.",
+      "Compare custos por recurso, filas, tempo de chegada, população e recuperação dos dois lados.",
+      "Preserve unidades caras ou difíceis de repor; interrompa trocas que esgotam sua economia ou entregam mapa."
+    ],
+    "sections": [
+      [
+        "1. Vencer a guerra depois de uma batalha",
+        "Attrition (desgaste) explora diferenças de renda, produção e reposição. Uma luta aparentemente equilibrada pode favorecer quem recompõe força antes. Mas uma luta perdida com exército essencial destruído pode terminar o jogo antes de o retorno acontecer. A Ordem do Dragão é exemplo de força de elite: documentação oficial indica unidades douradas mais caras e com maior consumo de tempo e população que as convencionais. [dragonExpansion] [dragonOfficial] Matar cinco unidades douradas não equivale necessariamente a matar cinco unidades comuns. Compare o papel perdido: eliminar cerco que sustenta a ruptura pode valer mais que eliminar vários lanceiros quando o cerco não pode ser substituído rapidamente."
+      ],
+      [
+        "2. Modelo de custo e composição",
+        "Imagine uma troca em que perde dez unidades hipotéticas de 60 alimento e 30 madeira e elimina quatro de 120 alimento e 100 ouro. Seu custo é 600 alimento e 300 madeira; o do rival é 480 alimento e 400 ouro. Em soma nominal são 900 contra 880, apesar da proporção de mortes desfavorável ao primeiro. Se o ouro inimigo está quase esgotado, perder 400 ouro pode ser especialmente grave, mas não prova vitória. Se a sua madeira é necessária a casas e cerco, 300 também pode ser gargalo. Registre valores por moeda e classe. Em 17.0, o Gilded Landsknecht teve custo alimentar reduzido de 120 para 100, mantendo 200 ouro. [patch] Em quatro unidades dessa classe, a diferença entre tabelas seria 80 alimento; use versão correta antes de avaliar troca."
+      ],
+      [
+        "3. Produção disponível não é reposição efetiva",
+        "Modelo hipotético: três quartéis com unidades de 20 s têm capacidade de nove/min. Se cada unidade custa 60 alimento e 30 madeira, o fluxo exige 540 alimento e 270 madeira/min. Se renda líquida após outras despesas é 420 e 300, o máximo sustentável pelo alimento é sete/min, antes de estoques e ociosidade. Acrescentar quartel sem comida não aumenta esse fluxo. Se perde oito unidades/min, o saldo militar é negativo apesar de três prédios. Use o laboratório econômico para testar saldos de cada recurso. Quando a produção está bloqueada por população, casas e espaço têm precedência. A Horda Dourada recruta grande parte das tropas em grupos; [hordeOfficial] calcule custo e tempo do grupo inteiro, não assuma uma unidade por fila."
+      ],
+      [
+        "4. Logística, cura e chegada",
+        "A força que sai de produção ainda precisa alcançar a batalha. Se reforço caminha 45 s e o rival 10, ele pode recuperar massa local antes de você, mesmo com menor capacidade de produção. Organize ponto de reunião fora do perigo e, se a região estiver segura, aproxime edifícios. Não os coloque tão perto que sejam destruídos com a primeira derrota. Retire unidades feridas se conseguem sobreviver e voltar, especialmente cavalaria pesada e cerco; não presuma cura fora de combate sem tecnologia correspondente. Escolha lutas onde sua composição funciona. O guia de controle de exército descreve proteção por estruturas, formação e retirada como fatores anteriores ao microgerenciamento. [armyControl] Uma luta em terreno desfavorável pode anular toda vantagem de reposição."
+      ],
+      [
+        "5. Desgaste não afeta toda civilização da mesma maneira",
+        "Vikings possuem aldeões recrutados automaticamente até sua capacidade, Longhouses que ampliam o limite e bosques que produzem Berserkers periodicamente. [vikOfficial] Numa guerra longa, destruir soldados sem observar essas fontes pode subestimar reposição; pressione Longhouses expostas ou bosques contestáveis quando for seguro. Não use o custo nominal de treinamento para uma unidade concedida automaticamente como se fosse despesa real, embora ainda tenha valor militar e custo de oportunidade. Contra Mongóis, observe Ovoo, produção dupla, comércio e mobilidade. Contra Abássidas, impedir acesso a comida e expansão pode importar mais que trocar constantemente em frente ao TC. Não conte renda potencial de qualquer estrutura se ela não estiver ativa ou protegida."
+      ],
+      [
+        "6. Romper um ciclo de trocas ruins",
+        "Se perdeu duas lutas consecutivas, pause ofensiva e compare força remanescente, produção, moedas e mapa; não siga uma regra automática de duas derrotas, use como ponto de revisão. Reposicione para defesa, produza counters e restaure renda. Contra um rival que repõe mais rápido, procure uma ação que reduz capacidade: interceptar reforços, negar recurso ou disputar relíquias, não apenas repetir combate. O guia de revisão usa mortes por perda e recursos acumulados como indicadores; [reviewMetrics] nenhum deles mede sozinho custo por classe, trabalho das filas ou controle territorial. O objetivo é recuperar superioridade sustentável ou forçar uma decisão antes que sua própria reserva acabe."
+      ]
+    ],
+    "decisions": [
+      [
+        "Muitas mortes inimigas, suas perdas caras",
+        "Comparar custo por moeda e papel militar",
+        "Não usar razão de mortes isoladamente"
+      ],
+      [
+        "Quartéis vazios com pouco alimento",
+        "Reorganizar coleta e demanda",
+        "Não construir mais por hábito"
+      ],
+      [
+        "Reforços inimigos chegam antes",
+        "Reunir força, aproximar produção segura",
+        "Evitar tropas isoladas"
+      ],
+      [
+        "Rival recebe unidades sem treinamento pago",
+        "Identificar fonte de concessão e ameaçar quando possível",
+        "Não presumir custo de reposição convencional"
+      ]
+    ],
+    "practice": [
+      "Em partida própria, registre três lutas: unidades perdidas por classe e custo de referência, saldo de cada moeda, tempo até recuperar composição. Critério: explicar qual troca foi sustentável.",
+      "No laboratório econômico, use nove unidades/min a 60 F e 30 M e renda 420 F/300 M. Identifique déficit de alimento e proponha correção sem novo quartel.",
+      "Treine recuar com unidades feridas, reunir reforços e retomar luta em posição defendida. Compare perdas e tempo de retorno com tentativa sem reunião."
+    ],
+    "quiz": [
+      {
+        "q": "Três quartéis conseguem nove unidades/min, mas sua renda permite pagar sete. Qual capacidade sustentável?",
+        "a": [
+          "Nove, porque existem três prédios.",
+          "Sete no modelo, até aumentar renda ou reduzir custo.",
+          "Doze, se construir outro quartel."
+        ],
+        "correct": 1,
+        "why": [
+          "Capacidade física não paga insumos.",
+          "O orçamento alimentar limita a reposição.",
+          "Outra fila não resolve alimento insuficiente."
+        ]
+      },
+      {
+        "q": "Você matou quatro unidades caras e perdeu dez baratas. Como medir a troca?",
+        "a": [
+          "Considerar derrota automática por 4/10.",
+          "Comparar recursos, classe, tempo de reposição e objetivo.",
+          "Considerar vitória automática porque elas eram caras."
+        ],
+        "correct": 1,
+        "why": [
+          "Número de mortes não mede valor econômico.",
+          "A troca tem componentes distintos e depende do que sobrou.",
+          "Unidades caras não garantem que o objetivo foi alcançado."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "dragonOfficial",
+      "dragonExpansion",
+      "hordeOfficial",
+      "vikOfficial",
+      "armyControl",
+      "reviewMetrics"
+    ]
+  },
+  "Containment": {
+    "summary": "Restrinja a circulação do rival e seu acesso a fontes externas sem precisar destruir imediatamente todas as defesas. Transforme posições em renda, informação e opções de vitória.",
+    "essential": [
+      "Confinamento é controle de saídas relevantes e recursos, não um círculo de tropas ao redor de toda a base.",
+      "Observe caminhos alternativos, estoques internos, rotas comerciais e objetivos. Mantenha força concentrável e reserva.",
+      "Para romper confinamento, reúna força com objetivo intermediário e visão; não envie grupos separados a cada saída."
+    ],
+    "sections": [
+      [
+        "1. O objetivo é negar acesso, não ocupar cada quadrícula",
+        "Containment (confinamento) ocorre quando o adversário consegue defender a base, mas tem dificuldade de sair para comida, ouro, relíquias ou comércio. Diferencia-se de Map Domination, que procura superioridade no conjunto do mapa, inclusive objetivos não ligados à base inimiga. Confinar exige que a ameaça permaneça eficaz; se o rival tem renda suficiente dentro da área, ficar imóvel pode beneficiá-lo. O guia de mapas enfatiza que acessos e fontes variam segundo geração e tipo de mapa. [terrain] Identifique duas ou três rotas realmente úteis e observe a força que poderia atravessá-las. Não posicione exército sob uma torre inimiga só para parecer que controla a entrada."
+      ],
+      [
+        "2. Sistema de posições e reação",
+        "Faça uma linha de visão adiante da força principal, proteja pontos de reunião e deixe reserva que possa chegar a diferentes acessos. Em cenário hipotético, dois caminhos estão a 35 segundos do grupo central; se um scout detecta o rival 25 segundos antes de atingir a mina, a reserva chega 10 segundos tarde, sem considerar combate. A solução pode ser avançar visão, aproximar reserva ou abandonar aquela posição, não dividir igualmente as tropas. Se mantém quatro grupos de cinco unidades, um rival com quinze pode vencer cada grupo separadamente. Use obstáculos e scouts para ganhar tempo e concentre combate no acesso escolhido. Não confunda visão de um posto avançado com capacidade de impedir passagem."
+      ],
+      [
+        "3. Relógio econômico do confinamento",
+        "Suponha que o rival tenha 900 ouro interno e seis mineradores com taxa líquida hipotética de 35/min. O depósito duraria cerca de 4,3 minutos a 210/min se não houver interrupção. Se há 300 de ouro em estoque e gasta 240/min, o saldo cai 30/min enquanto a mina produz, e cai 240/min após esgotar. São hipóteses, pois não se conhece o estoque real rival e ele pode ter relíquias, comércio ou outras fontes. O cálculo serve para decidir quando pressionar a segunda mina e não para prometer que o inimigo ficará sem ouro em um minuto específico. Use scout para confirmar depósitos, trabalhadores e expansão. Se possui mapa, utilize recursos externos em vez de deixar suas próprias filas vazias."
+      ],
+      [
+        "4. Converter controle em objetivos",
+        "Relíquias produzem ouro quando usadas em edifícios elegíveis; locais sagrados são outra mecânica, geralmente capturada por religiosos e com possibilidade de vitória se todos forem mantidos nas regras padrão. [relics] [sacred] Escolte o religioso, proteja a área, verifique configurações da partida. Se captura todos, o rival precisa interromper pelo menos um; você precisa sustentar todos. Não disperse sua força só porque cada local está marcado no mapa. Contra Vikings, Völur cria bosques em relíquias e o Gullinn Temple permite bosques em locais sagrados segundo referência comunitária. [vikOfficial] [sacred] Isso não equivale automaticamente a capturar um local para a contagem de vitória. Contra Macedônia, a recomendação comunitária é disputar relíquias e ouro longe da torre, preparando cerco de alcance adequado quando necessário. [macCounter]"
+      ],
+      [
+        "5. Adaptar aos adversários prioritários",
+        "Mongóis podem deslocar edifícios e forças, portanto observe saída e nova coleta; não conte com base fixa como único alvo. [mongols] Horda Dourada usa postos fortificados com éditos e Stockyards; cortar expansão não elimina automaticamente renda já ativa. [hordeOfficial] Abássidas podem estabelecer segundo TC: confirme se controla acesso dos trabalhadores ou só a frente de um prédio. Ordem do Dragão pode reunir grupo pequeno e forte para romper: tenha counters próximos e não deixe cada posto isolado. De jogo base, Franceses ameaçam caminhos com mobilidade, Ingleses defendem posições com infantaria à distância e lanças e Déli pode ocupar objetivos cedo se requisitos forem cumpridos. Essas funções se complementam em equipe, mas cada jogador precisa manter economia e visão."
+      ],
+      [
+        "6. Romper, defender e abandonar",
+        "Se confinado, procure saída com menor força adversária e objetivo que restaure renda, por exemplo uma mina secundária. Prepare grupo misto e escolta, observe a rota e coordene aliado se houver. Não mande aldeões sozinhos para descobrir se a região é segura. Se inimigo divide exército, concentre força para quebrar uma posição e proteger trabalhadores depois. Se você está confinando e percebe que rival estabilizou em renda interna, reúna força para objetivos sagrados, cerco ou expansão; não permaneça imóvel gastando recursos para manter postos sem utilidade. Preserve rotas de retirada quando surgir cerco ou exército mais forte. A vitória exige transformar controle em resultado, não apenas ter unidades espalhadas no mapa."
+      ]
+    ],
+    "decisions": [
+      [
+        "Rival tem mina externa única acessível",
+        "Proteger acesso com visão e reserva",
+        "Usar recursos próprios enquanto nega"
+      ],
+      [
+        "Força inimiga aparece em rota secundária",
+        "Concentrar reação ou ceder posição menos valiosa",
+        "Evitar grupos pequenos isolados"
+      ],
+      [
+        "Confinado e ouro interno acabando",
+        "Preparar ruptura para fonte específica",
+        "Não enviar coletores sem escolta"
+      ],
+      [
+        "Rival mantém renda interna apesar do bloqueio",
+        "Disputar objetivos e preparar cerco/expansão",
+        "Não manter postos inúteis"
+      ]
+    ],
+    "practice": [
+      "Em mapa aberto com jogo base, escolha dois acessos a uma mina e compare tempo de reação a scout e distância da reserva. Critério: impedir acesso sem separar força em grupos incapazes de se apoiar.",
+      "Treine captura de local sagrado ou transporte de relíquia com escolta; observe se a configuração de partida habilita o objetivo e registre onde protege o religioso.",
+      "Em partida personalizada, simule ficar sem ouro interno. Planeje saída, reunindo tropas e abrindo uma região antes de deslocar aldeões. Registre tempo até retomar coleta."
+    ],
+    "quiz": [
+      {
+        "q": "Sua reserva demora 35 s até a mina, e o scout vê a ameaça só 25 s antes. O que fazer?",
+        "a": [
+          "Assumir que o scout garante defesa.",
+          "Antecipar visão, aproximar reserva ou aceitar ceder a posição.",
+          "Dividir tropas igualmente em todas as saídas."
+        ],
+        "correct": 1,
+        "why": [
+          "Visão não reduz automaticamente distância.",
+          "Há atraso previsto de dez segundos; ajuste a reação.",
+          "Divisão pode deixar cada grupo vulnerável."
+        ]
+      },
+      {
+        "q": "Você mantém o rival dentro da base, mas ele tem relíquias e comida interna. Qual passo?",
+        "a": [
+          "Esperar indefinidamente sem investir em mais nada.",
+          "Disputar objetivos e recursos externos, preparar cerco ou outra condição de vitória.",
+          "Enviar todas as tropas contra a fortificação mais próxima."
+        ],
+        "correct": 1,
+        "why": [
+          "Renda interna pode sustentar crescimento rival.",
+          "Converte posição em vantagem e força decisão.",
+          "Ataque frontal sem preparação pode devolver controle."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "terrain",
+      "relics",
+      "sacred",
+      "vikOfficial",
+      "macCounter",
+      "mongols",
+      "hordeOfficial"
+    ]
+  }
+});

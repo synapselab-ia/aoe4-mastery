@@ -14,7 +14,7 @@ Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensiv
 
 ## Estado atual
 
-v0.8.4: 20/20 lições, 25/25 manuais de civilizações, 60/60 confrontos prioritários e 8/14 doutrinas aprofundados documentalmente. Seis doutrinas, mapas, crises e formatos continuam preliminares. Próximo lote: Raiding, Timing Push, Attrition e Containment. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
+v0.8.5: 20/20 lições, 25/25 manuais de civilizações, 60/60 confrontos prioritários e 12/14 doutrinas aprofundados documentalmente. Duas doutrinas, mapas, crises e formatos continuam preliminares. Próximo lote: Map Domination e Trade Boom. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
 
 ## Tecnologia
 
@@ -238,3 +238,10 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Pesquisa em 01/12/2026: índice oficial de releases, notas 17.0.12260/hotfix 17.0.12303, guias comunitários de planos, aldeões, HRE, marcos e mapas; fichas indexadas de TC, Suábia e Torre Branca. A série 17.0 aumentou tempo-base de TC a 165 s e vida de aríete a 410. Custo comum de TC de 400 M + 300 P e desconto de 10% de Suábia tratados como referências comunitárias e históricos indexados, não medições no cliente. A abertura das fichas Explorer mostrou estrutura dinâmica incompleta; resultados de prévia não usados como versão vigente. Modelos explicitam premissas, moedas e cronograma de prontidão. Sem partidas ou replays observados.
 - Integração aditiva no contrato existente. Oito remoções simuladas detectadas, teste negativo de explicação ausente, geração de 14 cartões (8 aprofundados, 6 preliminares) e validação estrutural aprovados; zero erros, aviso anterior HRE × Vikings. Dados anteriores, renderizador, índices e chaves de progresso preservados; index alterado apenas no número da versão. Sem teste completo em navegador ou confirmação de CI remoto na preparação do commit.
 - Próximo lote: Raiding, Timing Push, Attrition e Containment. Depois Map Domination e Trade Boom.
+
+## v0.8.5: incursões, janelas, desgaste e confinamento
+
+- Raiding, Timing Push, Attrition e Containment: 2.728 palavras teóricas adicionais, 12 entradas de fontes (possíveis repetições), oito questões com feedback por alternativa e 12 missões. Total: 12/14 doutrinas, 8.077 palavras e 24 questões nas doutrinas; 81.180 palavras e 183 questões no projeto. Contagem mecânica, não medida de qualidade.
+- Consulta em 01/12/2026: índice oficial de releases, notas 17.0.12260, suporte com registro de 17.0.12303, páginas oficiais de civilizações e expansão, guias de incursões, combate, reconhecimento, mapas, locais sagrados, relíquias, enfrentamento macedônico e indicadores de replay. Mudanças de custo de Gilded Landsknecht e alcance Sipahi registradas. Distinguidos custos e capacidade de reposição da Ordem do Dragão, recrutamento em grupos da Horda Dourada e concessões dos Vikings. Horários comunitários são referências condicionais; modelos de renda, reposição, dano e tempo são hipóteses. Não foi executado jogo ou replay. Evitados atributos dinâmicos não verificados e inferência de vitória a partir de proporções de mortes.
+- Integração aditiva. Doze remoções simuladas detectadas, teste negativo de explicação ausente, geração de 14 cartões (12 aprofundados, dois preliminares) e validação estrutural aprovados. Zero erros; aviso anterior HRE × Vikings. Dados anteriores preservados e index alterado somente na versão, sem novas dependências ou persistência. Sem teste completo em navegador ou confirmação de CI remoto na preparação do commit.
+- Próximo lote: Map Domination e Trade Boom. Após 14/14 doutrinas, aprofundar mapas, crises e formatos conforme HANDOFF.

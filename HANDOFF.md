@@ -4,7 +4,7 @@
 Leia este arquivo, AGENTS.md e README.md antes de editar. O repositório é a fonte de verdade; não dependa da memória de um chat. Não publique nomes de amigos, dados pessoais, conversas privadas ou credenciais. A branch main é a linha de desenvolvimento. O checkpoint/v0.7.0-before-handoff preserva a versão anterior à organização. Não altere essa branch.
 
 ## Última entrega registrada
-v0.8.1: 60/60 confrontos prioritários aprofundados, 20 lições e 24/25 civilizações aprofundadas. Dinastia Tughlaq e Dinastia Jin concluídos documentalmente; 71.697 palavras teóricas e 156 questões no total. Próximo lote: Escoceses, último manual DLC preliminar. Validador sem erros, aviso anterior HRE × Vikings; cobertura mínima elevada a 24 e testes negativos aprovados. CI remoto e navegador não confirmados na preparação do commit. Consulte README e execute o validador novamente antes de continuar.
+v0.8.2: 60/60 confrontos prioritários, 20/20 lições e 25/25 civilizações aprofundadas documentalmente. Escoceses concluídos; 73.103 palavras teóricas e 159 questões no total. Próxima fase: 14 doutrinas, primeiro Dark Age Rush, Feudal Rush, Feudal All-in e Tower Rush. Validador sem erros, aviso anterior HRE × Vikings; cobertura de todos os nomes do catálogo exigida e 25 testes negativos aprovados. CI remoto e navegador não confirmados na preparação do commit. Consulte README e execute o validador novamente antes de continuar.
 
 ## Estado inicial desta passagem (30/11/2026)
 - v0.7.0. Site: https://synapselab-ia.github.io/aoe4-mastery/ . Commit não é prova de publicação bem-sucedida.
@@ -22,8 +22,8 @@ Ensinar iniciante absoluto a competir entre amigos em português brasileiro. Jog
 
 ## Fila de entregas
 1. Concluído na v0.7.6: 60 confrontos prioritários (10 × 6), incluindo espelhos. Preserve os pares direcionados e não troque o sentido do confronto.
-2. Bizantinos e Japoneses concluídos na v0.7.7; Aiúbidas e Joana d'Arc na v0.7.8. Legado de Zhu Xi e Casa de Lancaster concluídos na v0.7.9. Cavaleiros Templários e Sengoku Daimyo concluídos na v0.8.0. Dinastia Tughlaq e Dinastia Jin concluídos na v0.8.1. Aprofundar Escoceses, último manual DLC preliminar. Confirmar roster e patch antes.
-3. Aprofundar doutrinas, mapas, crises e formatos, depois exercícios e consultas rápidas.
+2. Bizantinos e Japoneses concluídos na v0.7.7; Aiúbidas e Joana d'Arc na v0.7.8. Legado de Zhu Xi e Casa de Lancaster concluídos na v0.7.9. Cavaleiros Templários e Sengoku Daimyo concluídos na v0.8.0. Dinastia Tughlaq e Dinastia Jin concluídos na v0.8.1. Escoceses concluídos na v0.8.2: 25/25 manuais aprofundados. Manter cobertura integral e revisar quando houver evidência de mudança de patch.
+3. Aprofundar as 14 doutrinas na ordem existente em field-manual.js. Lotes propostos: Dark Age Rush, Feudal Rush, Feudal All-in, Tower Rush; Fast Castle, 2TC Boom, Fast Imperial, Turtle; Raiding, Timing Push, Attrition, Containment; Map Domination, Trade Boom. Antes de editar, inspecione o renderizador de doutrinas e escolha contrato de dados aditivo, com identificação de conteúdo preliminar, fontes, decisões condicionais, exercícios, questões justificadas e validação de cobertura. Priorize leitura essencial curta e exemplos distintos por civilização/mapa. Depois aprofundar mapas, crises e formatos, seguidos de exercícios e consultas rápidas.
 4. Auditoria técnica e editorial contínua, testes reais no navegador, revisão de fontes e builds no jogo quando houver acesso. Replays só se efetivamente observados. Matriz de todos os pares fora dos 60 prioritários é escopo futuro, não trabalho concluído.
 
 ## Contrato de pesquisa

@@ -5775,3 +5775,291 @@ Object.assign(civDeepGuides, {
     ]
   }
 });
+
+/* v0.8.2: Escoceses; revisão documental em 01/12/2026. */
+Object.assign(civDeepSources, {
+  "scotsOfficial": [
+    "Escoceses: apresentação oficial",
+    "https://www.ageofempires.com/games/age-of-empires-iv/civilizations/scots/"
+  ],
+  "scotsGuide": [
+    "Layla Coach: Escoceses, série 17.0, 21/11/2026",
+    "https://www.laylacoach.com/learn/civs/how-to-play-scots"
+  ],
+  "scotsTree": [
+    "AoE4 Helper: árvore dos Escoceses; versão exata não indicada",
+    "https://www.aoe4.club/en/civs/scots"
+  ],
+  "scotsMuster": [
+    "AoE4 Helper: Mustering Hall, cargas e uso único",
+    "https://www.aoe4.club/en/civs/scots/buildings/mustering-hall"
+  ],
+  "scotsOpening": [
+    "MacroMindGG: abertura Stone of Destiny, adaptação de Beasty, atualizada em 30/11/2026",
+    "https://macromindgg.com/build-orders/scots-beasty-feudal-aggro/"
+  ],
+  "scotsData": [
+    "Explorer: Escoceses, índice dinâmico sem ficha completa",
+    "https://www.aoe4world.com/explorer/civs/scots/"
+  ]
+});
+Object.assign(civDeepGuides, {
+  "Escoceses": {
+    "name": "Escoceses",
+    "summary": "Construa uma economia de gado protegida, escolha marcos pelos benefícios regionais e use mobilizações limitadas para defender ou conquistar objetivos sem interromper a produção convencional.",
+    "essential": [
+      "Gado das Highlands gera alimento junto a bagas sem consumir o arbusto nem população; proteja-o com casas-torre e infantaria.",
+      "O Mustering Hall exige alimento, carga e nível de influência. Cada tipo de mobilização é de uso único; mantenha produção regular.",
+      "Highlands favorecem capacidade de gado; Lowlands ampliam capacidade de viveiros. Escolhas regionais reduzem tecnologias correspondentes, mas não substituem uma composição adequada."
+    ],
+    "sections": [
+      [
+        "1. A economia começa nas bagas",
+        "Escoceses são uma civilização de Raiders of the North, não uma variante inglesa. O gado trabalha junto a arbustos, enquanto casas-torre produzem e abrigam os animais. [scotsOfficial] A referência da série 17.0 informa custo de 75 alimento e 25 ouro por animal, 25 segundos de produção, 75 HP (pontos de vida), 30 alimento/min e nenhuma população. [scotsGuide] O custo e a vida também aparecem na árvore comunitária. [scotsTree] Quatro animais adicionais custam 300 alimento e 100 ouro e rendem nominalmente 120 alimento/min se todos estiverem pastando. A recuperação dos 300 de alimento leva 2,5 minutos após todos começarem a produzir; não recupera ouro e ignora treinamento, deslocamento, interrupções e custo da casa-torre. Não chame isso de amortização integral. Reserve alimento para aldeões e ouro para avançar. O limite inicial informado é nove animais, ampliável por marcos das Highlands; não preencha o limite cegamente se houver pressão."
+      ],
+      [
+        "2. Casa-torre, população e gado sob ataque",
+        "Tower House (casa-torre) substitui posto avançado, acrescenta população e produz gado. [scotsOfficial] O guia comunitário indica 175 madeira, 60 segundos de construção, +15 população e até oito aldeões guarnecidos. O gado possui abrigo próprio, mas não aciona flechas da torre; são os aldeões que o fazem. [scotsGuide] Coloque a primeira casa junto às bagas e a seguinte onde proteja uma região de trabalho, sem bloquear a rota dos coletores. Com 20 segundos por aldeão e uma casa-torre de 60 segundos, iniciar construção com apenas dois espaços livres pode causar atraso mesmo sem treinamento militar; construa antes. Se uma incursão força três animais a ficar 40 segundos abrigados, a perda hipotética é 60 alimento, usando 30/min e produção interrompida. Retomar a coleta quando houver segurança é melhor que deixar a economia indefinidamente escondida. Não envie toda a defesa para perseguir um único cavalo."
+      ],
+      [
+        "3. Feudalização e a escolha entre os dois marcos",
+        "Stone of Destiny (Pedra do Destino, Lowlands) devolve ouro ao concluir edifícios elegíveis em sua área e permite Kirkmen precoces. Abbey of the Isles (Abadia das Ilhas, Highlands) oferece uma relíquia móvel de cura que melhora com as eras. [scotsOfficial] [scotsGuide] O guia indica devolução de 30% do custo em ouro, excluindo marcos. Três edifícios hipotéticos elegíveis de 150 madeira cada exigem os 450 madeira antes de devolver 135 ouro. O reembolso não reduz a madeira necessária e comprar prédio sem função só para receber ouro é ineficiente. Planeje a Pedra com espaço para estábulo, arquearia e Hall, mantendo corredores. Escolha Abadia se a relíquia e a capacidade adicional de gado sustentarem seu plano; não suponha que a mesma abertura com Pedra seja reproduzível sem seus reembolsos. Contra pressão imediata, prefira produção e abrigo antes de uma expansão."
+      ],
+      [
+        "4. Viveiros monásticos e limite regional",
+        "Kirkman é a unidade religiosa que cria Fishponds (viveiros de peixes) para arrecadar ouro e melhorar a coleta de trabalhadores próximos. A quantidade permitida aumenta com marcos das Lowlands. [scotsTree] Coloque um viveiro em área que permaneça produtiva; uma frente de madeira prestes a se esgotar pode deixar seu benefício longe dos trabalhadores. A ficha de Kirkman apresenta custo e tempo incompletos na árvore comunitária, divergindo do guia; consulte o painel em vez de tratar números como confirmados. [scotsGuide] Se 10 aldeões coletam hipoteticamente 35 recursos/min cada e o bônus efetivo fosse 10%, o acréscimo seria 35/min com todos cobertos, ou 14/min com quatro cobertos. O percentual é apenas hipótese e não atributo do jogo. Registre o ouro produzido separadamente do aumento de coleta; não confunda viveiro com relíquia nem com comércio."
+      ],
+      [
+        "5. Mustering Hall: a reserva militar tem limites",
+        "O Salão de Convocação custa 50 madeira na ficha comunitária, vem com uma carga e usa alimento para mobilizar grupos. Cada tipo de mobilização só pode ser escolhido uma vez. Edifícios militares na influência elevam o nível: o primeiro desbloqueia arqueiros e carga adicional; níveis seguintes reduzem o preço e, no terceiro, aumentam a vida dos mobilizados, conforme a árvore. [scotsMuster] [scotsTree] As descrições informam custo-base de 600 alimento para oito Pikemen ou nove Highland Archers; a build transcrita fala em oito unidades genericamente. Confira quantidade e preço no botão, pois nível e modificadores importam. Oito Pikemen convencionais custariam 480 alimento e 200 madeira pelos preços comunitários, enquanto a mobilização-base concentra o gasto em alimento. Não é uma economia uniforme de 80 recursos: você troca madeira, alimento, tempo e uma carga limitada. Se já tem lanças suficientes, preserve a opção de convocá-las para outro momento e escolha apoio. Se o Hall for ameaçado, proteja-o e mantenha quartéis normais."
+      ],
+      [
+        "6. Abertura Stone of Destiny: ameaçar sem perder a base",
+        "A transcrição comunitária atualizada em 30/11 aponta Feudal em 4:50, estábulo e arquearia entre 5:00 e 5:20, viveiro por volta de 5:40 e mobilização em torno de 9:40. [scotsOpening] O guia de 21/11 propõe janela de primeira força entre 6:00 e 6:40 e mobilização por volta de 8:00; são referências distintas, não testes deste projeto. [scotsGuide] Comece com TC (centro urbano) ativo, gado protegido, madeira e ouro para avanço e casas. Se o scout encontra cavaleiros precoces, faça quartel antes do estábulo. Se o oponente concentra lanças, os arqueiros das Highlands ajudam a abrir caminho. Não confunda as contagens agregadas da transcrição com número confirmado de aldeões, pois a tabela inclui categorias econômicas distintas. Registre separadamente aldeões e animais. Ataque apenas com rota de saída; se a base está ameaçada, mantenha parte da força perto das bagas."
+      ],
+      [
+        "7. Composição Feudal e Castelos: função antes de quantidade",
+        "Pikeman substitui lanceiro; Highland Archer tem alcance 4,5 e ataque-base 6 segundo o guia, contra alcance 5 e ataque 5 do arqueiro comum de referência. [scotsGuide] A diferença favorece escolher distância e alvo: o escocês não deve perseguir arqueiros capazes de atirar e recuar continuamente. Cateran custa apenas 90 alimento na referência e tem velocidade para incursões contra trabalhadores; não possui armadura e sofre com tiros. Gallowglass, disponível em Castelos, é infantaria pesada de dano em área que pode preparar a arma contra cargas. [scotsOfficial] A melhoria Lochaber Axes estende a capacidade anticavalaria a homens de armas. Use besteiros contra inimigos blindados quando disponíveis; não confunda resistência de Gallowglass com imunidade a besteiros. Border Reiver é cavalaria leve de pólvora voltada contra cavalaria à distância, também útil em incursões. Não envie Reivers através de lanças."
+      ],
+      [
+        "8. Florestas furtivas, posição e reconstrução",
+        "A infantaria escocesa recebe vantagens de visão e movimento em florestas furtivas. Ghillie pode ocultar-se mesmo em terreno aberto, segundo a árvore. Tower of Skye cria floresta furtiva e habilita esse recurso em casas-torre. [scotsOfficial] [scotsTree] Use o terreno para reunir força e proteger retirada, não como garantia de invisibilidade contra detecção. Antes de mover o exército para fora, observe os flancos com scout e mantenha arqueiros atrás de infantaria. Fortalezas destruídas podem permanecer como ruínas recuperáveis durante uma janela e prejudicar temporariamente inimigos próximos. A árvore indica limite cumulativo de 600 pedra para restaurar a ruína; não trate reconstrução como gratuita desde a primeira tentativa. [scotsTree] Só envie aldeões se o local estiver defendido; recuperar edifício não compensa perder toda a linha de trabalhadores."
+      ],
+      [
+        "9. Tecnologias regionais e escolhas tardias",
+        "Cada marco regional reduz pela metade o custo das tecnologias correspondentes no Hall, conforme a ficha. [scotsMuster] Uma pesquisa hipotética de 800 alimento passaria a 400, 200 e 100 com três reduções sucessivas de metade, se aplicadas conforme a descrição. Confira o custo exibido; não some 50% três vezes. Snowdoun Gate fornece produção de infantaria por seleção, e as tecnologias do Hall aceleram a produção pertinente; Tower of Skye favorece defesa e florestas. [scotsGuide] Em Imperial, Dhùn Èideann oferece canhões defensivos e vantagem a cerco de pólvora; Three Loch Lookout acrescenta três cargas e 75% de guerreiros mobilizados segundo a referência. O segundo marco não torna uma convocação já consumida reutilizável. Tacksman fortalece Highland Warriors compatíveis, incluindo Gallowglass e arqueiros das Highlands, não todo o exército. Proteja-o atrás da linha. Se o inimigo tem fortificações, priorize cerco e acesso à retaguarda, não apenas mais infantaria."
+      ],
+      [
+        "10. Enfrentar Escoceses com as civilizações base",
+        "Localize bagas, casas-torre e Pedra do Destino. De Franceses, ameace gado e ouro, evite Pikemen e mantenha arqueiros para remover proteção. De Ingleses, use a vantagem de alcance dos arcos longos quando houver espaço; não avance cegamente em floresta furtiva. De Abássidas, proteja camelos de lanças e use apoio à distância; evite cercar Gallowglass com cavalaria. Se o rival tiver Hall e alimento acumulado, preserve retirada antes de atacar: mobilizações podem alterar a relação numérica em segundos. Depois de uma convocação observada, anote seu tipo, pois não deve ser repetível. Sem DLC, estude a mecânica ou observe replay público compatível; se indisponível, treine pressão em coleta externa com jogo base e marque como habilidade transferível. A atualização oficial 17.0.12182 mudou o visual dos Pikemen; não confunda alteração cosmética com atributos. O hotfix 17.0.12303 corrigiu problemas gerais, sem nova tabela escocesa. [patch] O Explorer abriu sem fichas completas. [scotsData]"
+      ]
+    ],
+    "units": [
+      [
+        "Highland Cattle",
+        "Trevas",
+        "75 F + 25 O; 25 s (referência)",
+        "Alimento em bagas sem população",
+        "Incursões e interrupções"
+      ],
+      [
+        "Pikeman",
+        "Trevas / melhorias",
+        "60 F + 25 M (referência)",
+        "Anticavalaria",
+        "Arqueiros e dano especializado"
+      ],
+      [
+        "Highland Archer",
+        "Feudal",
+        "45 F + 35 M; alcance 4,5 (referência)",
+        "Anti-infantaria leve",
+        "Cavalaria e alcance superior"
+      ],
+      [
+        "Cateran",
+        "Feudal",
+        "90 F (referência)",
+        "Incursão contra trabalhadores",
+        "Arqueiros e foco"
+      ],
+      [
+        "Kirkman",
+        "Feudal com Pedra / requisitos",
+        "Custo a conferir",
+        "Viveiros e tarefas religiosas",
+        "Isolamento"
+      ],
+      [
+        "Gallowglass",
+        "Castelos",
+        "140 F + 80 O (referência)",
+        "Infantaria pesada, área e brace",
+        "Besteiros e distância"
+      ],
+      [
+        "Border Reiver",
+        "Castelos / requisitos",
+        "120 F + 30 O (referência)",
+        "Cavalaria leve anti-cavalaria de tiro",
+        "Lanças, camelos"
+      ],
+      [
+        "Tacksman",
+        "Imperial",
+        "160 F + 90 O (referência)",
+        "Pólvora e aura Highland Warriors",
+        "Fogo concentrado"
+      ],
+      [
+        "Ghillie",
+        "Consultar requisitos",
+        "Furtividade; conferir ficha",
+        "Visão e informação",
+        "Detecção"
+      ]
+    ],
+    "build": [
+      [
+        "0:00",
+        "TC, scout, gado em bagas e primeira casa-torre.",
+        "Proteja gado sem paralisar aldeões."
+      ],
+      [
+        "Trevas",
+        "Ajuste alimento, ouro e madeira; escolha Pedra ou Abadia.",
+        "Reserve avanço e próxima casa."
+      ],
+      [
+        "~4:50",
+        "Feudal de referência com Pedra; produza Kirkman.",
+        "Quartel primeiro se houver montados."
+      ],
+      [
+        "~5:00–6:40",
+        "Produção dentro da influência e viveiro; cavaleiros leves e Highland Archers.",
+        "Não sacrifique defesa doméstica."
+      ],
+      [
+        "~8:00–9:40",
+        "Janela comunitária de mobilização conforme Hall e saldo.",
+        "Confira nível, carga, população e uso anterior."
+      ],
+      [
+        "Castelos / Imperial",
+        "Escolha Snowdoun ou Skye, depois Dhùn Èideann ou Three Loch.",
+        "Mantenha produção regular e cobertura contra counters."
+      ]
+    ],
+    "landmarks": [
+      [
+        "Feudal",
+        "Stone of Destiny (Lowlands)",
+        "Reembolso em ouro e Kirkmen"
+      ],
+      [
+        "Feudal",
+        "Abbey of the Isles (Highlands)",
+        "Relíquia de cura e capacidade de gado"
+      ],
+      [
+        "Castelos",
+        "Snowdoun Gate",
+        "Produção de infantaria"
+      ],
+      [
+        "Castelos",
+        "Tower of Skye",
+        "Florestas furtivas e defesa"
+      ],
+      [
+        "Imperial",
+        "Dhùn Èideann (Lowlands)",
+        "Canhões e cerco de pólvora"
+      ],
+      [
+        "Imperial",
+        "Three Loch Lookout",
+        "Cargas e tamanho de mobilizações"
+      ],
+      [
+        "Feudal em diante",
+        "Mustering Hall (não é avanço)",
+        "Tecnologias regionais e mobilização"
+      ]
+    ],
+    "adapt": [
+      [
+        "Gado ameaçado",
+        "Abrigue e defenda; reabra coleta com visão."
+      ],
+      [
+        "Cavalaria precoce",
+        "Quartel e Pikemen próximos aos recursos."
+      ],
+      [
+        "Arqueiros de maior alcance",
+        "Use posição e montados com acesso; não persiga indefinidamente."
+      ],
+      [
+        "Hall sem opção disponível",
+        "Confira carga, alimento, nível, era e se o tipo já foi usado."
+      ],
+      [
+        "Gallowglass contra besteiros",
+        "Apoio móvel e retaguarda; não repita infantaria pesada isolada."
+      ],
+      [
+        "Ruína cercada",
+        "Adie reconstrução e preserve aldeões."
+      ]
+    ],
+    "practice": [
+      "Com DLC, compare dois intervalos de 2 minutos com quatro animais pastando e depois abrigados; controle gastos e outras fontes, anotando renda alimentar e ouro investido. Critério: distinguir retorno de alimento e amortização integral.",
+      "Construa Hall e adicione edifícios militares elegíveis um a um. Registre nível, cargas e custos, use uma mobilização e confira a indisponibilidade daquele tipo. Critério: explicar diferença entre carga e opção reutilizável.",
+      "Compare Pedra e Abadia desde Trevas com a mesma configuração. Registre Feudal, aldeões, gado, primeiro grupo e perdas; explique efeito do marco na economia e defesa.",
+      "Observe em partida personalizada a vida e composição de unidades antes e depois de mobilização, e posição dentro e fora de floresta furtiva. Sem DLC, observe replay compatível ou pratique proteção de recursos e retirada diante de reforços, classificando como habilidade transferível."
+    ],
+    "quiz": [
+      [
+        "Você convocou Pikemen e ainda tem duas cargas no Hall. Pode convocar Pikemen novamente?",
+        [
+          "Sim, cargas significam uso ilimitado de cada tipo.",
+          "Não: cada tipo é de uso único; use produção normal ou outra mobilização disponível.",
+          "Sim, desde que pesquise uma tecnologia das Highlands."
+        ],
+        1,
+        "A: confunde carga com permissão de repetir tipo. B: correto, planeje a reserva e reposição convencional. C: desconto regional não revoga limite de uso."
+      ],
+      [
+        "A Pedra devolve 30% do custo elegível em ouro. Você tem 90 madeira e deseja construir um prédio de 150 madeira. Qual decisão?",
+        [
+          "Construir imediatamente, pois o custo líquido seria 105 madeira.",
+          "Esperar madeira suficiente; o reembolso posterior é em ouro, não madeira.",
+          "Comprar um prédio sem função para ganhar madeira."
+        ],
+        1,
+        "A: o pagamento original não muda de recurso. B: correto, financie o preço integral antes do retorno. C: o reembolso não entrega madeira."
+      ],
+      [
+        "Você enfrenta Escoceses com Franceses e encontra gado junto à casa-torre, Pikemen na frente e arqueiros atrás. O que fazer?",
+        [
+          "Carregar todos os cavaleiros diretamente contra as lanças.",
+          "Buscar outro alvo, preservar cavalaria, e usar apoio para abrir passagem se for vantajoso.",
+          "Desistir de toda pressão e produzir apenas mais cavaleiros."
+        ],
+        1,
+        "A: a proteção anticavalaria torna a carga arriscada. B: correto, a pressão deve explorar a região menos defendida. C: a composição não resolve a ameaça observada."
+      ]
+    ],
+    "refs": [
+      "scotsOfficial",
+      "scotsGuide",
+      "scotsTree",
+      "scotsMuster",
+      "scotsOpening",
+      "scotsData",
+      "patch"
+    ]
+  }
+});

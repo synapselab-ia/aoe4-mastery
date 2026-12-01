@@ -1741,3 +1741,291 @@ Object.assign(doctrineDeepGuides, {
     ]
   }
 });
+
+/* v0.8.6: domínio territorial e comércio; consulta 01/12/2026. */
+Object.assign(doctrineDeepSources, {
+  "tradeGuide": [
+    "Layla Coach: comércio, série 17.0; custos e roteiros comunitários",
+    "https://www.laylacoach.com/pt/learn/mechanics/trade-guide"
+  ],
+  "tradeData": [
+    "Explorer: mercador, descrição indexada; abertura incompleta",
+    "https://www.aoe4world.com/explorer/units/trader"
+  ],
+  "caravanData": [
+    "Explorer: caravana comercial, descrição indexada; abertura incompleta",
+    "https://www.aoe4world.com/explorer/units/trade-caravan"
+  ],
+  "mongolTrader": [
+    "AoE4 Helper: mercador mongol e influência Yam; ficha comunitária",
+    "https://www.aoe4.club/en/civs/mongols/units/trader"
+  ],
+  "victoryPatch": [
+    "Notas oficiais 9.1.109/9.1.176: pausa do cronômetro sagrado e paredes",
+    "https://www.ageofempires.com/news/age-of-empires-iv-update-9-1-109/"
+  ],
+  "goldPlan": [
+    "Layla Coach: esgotamento de ouro, 21/11/2026, série 17.0",
+    "https://www.laylacoach.com/learn/mechanics/when-gold-runs-out"
+  ],
+  "sanctityData": [
+    "Explorer: Sanctity, descrição indexada; abertura incompleta",
+    "https://www.aoe4world.com/explorer/civs/delhi/technologies/sanctity"
+  ]
+});
+Object.assign(doctrineDeepGuides, {
+  "Map Domination": {
+    "summary": "Transforme superioridade militar e informação em acesso sustentável a recursos, objetivos e rotas. Não confunda área explorada, posição ocupada e território efetivamente defendido.",
+    "essential": [
+      "Escolha regiões pelo que entregam: alimento, ouro, relíquias, locais sagrados, comércio ou caminho de reforços.",
+      "Use visão, força de reação e produção acessível; não disperse todo o exército para defender pontos sem valor.",
+      "Se houver ameaça de vitória sagrada, conteste um ponto acessível imediatamente. Capturar para si e interromper a contagem inimiga são ações distintas."
+    ],
+    "sections": [
+      [
+        "1. Controle é capacidade de agir, não cor do minimapa",
+        "Map Domination (domínio do mapa) significa poder utilizar regiões importantes enquanto limita o acesso adversário. Diferentemente de Containment, que se concentra nas saídas do inimigo, esta doutrina inclui sua própria expansão, objetivos neutros e caminhos entre aliados. Uma região explorada há três minutos pode já estar ocupada pelo rival; um posto avançado pode enxergar cavaleiros, mas não consegue necessariamente impedi-los. Comece enumerando o que precisa nos próximos minutos: nova comida, segunda mina, relíquia ou rota de comércio. Faça reconhecimento antes de mover trabalhadores. De Franceses, a cavalaria permite ameaçar regiões separadas; de Ingleses, arqueiros e lanças defendem melhor uma posição preparada do que perseguem montados por todo o mapa. Não use a mesma distribuição militar para ambas as civilizações."
+      ],
+      [
+        "2. Prioridade econômica: a próxima fonte antes da atual acabar",
+        "Suponha que oito mineradores extraiam 35 ouro/min cada, sem interrupção. Uma mina com 1.400 restantes duraria cinco minutos. Se uma nova mina exige 60 segundos para reunir escolta, 30 para deslocar trabalhadores e mais tempo para erguer depósito, aguardar o esgotamento cria uma interrupção evitável. Planeje acesso enquanto ainda há estoque. O guia de ouro da série 17.0 distingue minas, comércio, relíquias e locais sagrados como fontes com riscos diferentes. [goldPlan] No modelo, dois depósitos de 1.400 não equivalem a 2.800 de ouro disponível se o segundo está sob controle adversário. Compare a região com alternativas: comida externa pode ser mais urgente que ouro quando dois TCs e o exército dependem dela. Se não há escolta, prepare posição e composição antes de enviar aldeões."
+      ],
+      [
+        "3. Construir uma rede de visão e reação",
+        "Escolha acessos que conectam sua base à próxima fonte e o campo de batalha às estruturas de produção. Em uma hipótese de ameaça detectada 50 segundos antes de atingir os trabalhadores, com reserva a 35 segundos da posição, há margem de 15 segundos para reação, sem contar atraso do jogador e combate. Se muda a rota e a visão só fornece 20 segundos, a margem vira déficit de 15. Antecipe o reconhecimento, aproxime a reserva ou transfira coletores. Use torres e paliçadas curtas onde ganham tempo, mantendo passagem própria. Contra Mongóis, observe mobilidade de edifícios, cavalaria e rotas alternativas; [mongols] não trate uma linha estática como garantia. Contra a Ordem do Dragão, concentre counters para impedir que um grupo pequeno de unidades caras rompa postos isolados. Dividir todas as tropas por número de posições é frequentemente pior do que manter uma reserva concentrável."
+      ],
+      [
+        "4. Relíquias e locais sagrados têm funções distintas",
+        "Relíquia é objeto transportado por religioso elegível até edifício compatível; o benefício econômico depende da entrega e permanência, não da simples posse no mapa. [relics] Local sagrado permanece no terreno e pode gerar renda e condição de vitória conforme configuração da partida. [sacred] Planeje escolta para ida e volta de uma relíquia; para local sagrado, planeje controle após captura. A tecnologia Sanctity de Déli permite aos Scholars capturar antes de Castelos, conforme descrição indexada; [sanctityData] isso não antecipa automaticamente transporte de relíquias. Não adote números universais de rendimento ou requisitos de variantes a partir de uma única ficha. A série 17.0 corrigiu a duplicação de relíquia próxima à construção de bosque sagrado Viking. [patch] Bosque e local sagrado não devem ser contados como o mesmo objetivo de vitória. Se possui apenas força para um objetivo, escolha o que pode efetivamente manter."
+      ],
+      [
+        "5. Interromper vitória sagrada sem esperar religioso",
+        "As notas oficiais da atualização 9.1.109, publicada com número final 9.1.176, estabelecem pausa do cronômetro de vitória sagrada quando unidades inimigas ocupam um local, inclusive com defensores presentes. [victoryPatch] O guia comunitário mistura contestação com captura ao indicar necessidade de religioso para contestar. A nota oficial distingue as ações: use tropas para entrar na área e interromper a contagem; para conquistar o ponto para si, prepare unidade elegível e condições de captura. Matar o religioso inimigo fora da área não é suficiente. Imagine 75 segundos restantes no cronômetro, 40 de caminhada e 20 estimados para conseguir entrar na área: margem de apenas 15 segundos. Não aguarde pesquisa ou religioso se a prioridade é pausar o cronômetro. Verifique o indicador no cliente, pois os números do exemplo não são garantia de acesso nem tempo real de neutralização."
+      ],
+      [
+        "6. Geografia e mudanças de mapa no patch",
+        "Em mapas abertos, controle de recursos exige visão de flancos e força móvel; em fechados, gargalos podem facilitar proteção, mas também impedir acesso a objetivos. Em água ou híbridos, controlar terra não garante acesso naval. [terrain] A série 17.0 mudou Carmel: locais sagrados em mapas maiores passaram a surgir entre equipes, e cervos de partidas em equipe ficaram em zona mais neutra. Danube River recebeu cruzamento adicional em tamanhos maiores e deslocamento de postos comerciais; Oasis ganhou caminhos em floresta furtiva até o lago, com locais sagrados. [patch] Essas mudanças invalidam a ideia de que uma rota de replay antigo sempre existe. Na abertura, procure o terreno da partida real, não apenas a imagem de um mapa. Em equipe, combine fronteiras, objetivos e proteção da retaguarda; um aliado que expande comércio precisa de tempo e espaço, não apenas de aviso quando já perdeu a rota."
+      ],
+      [
+        "7. Converter domínio ou recuperar terreno",
+        "Se domina recursos externos, mantenha produção ativa e transforme renda em composição apropriada, relíquias, expansão ou cerco. Não construa fortalezas em toda região sem tarefa: cada estrutura compete por recursos. Se o rival se fecha mas mantém renda, escolha condição de vitória ou ataque econômico capaz de alterar isso; não espere indefinidamente. Se perdeu domínio, selecione um objetivo intermediário próximo, como ouro lateral; reúna exército, scout e trabalhadores protegidos e só depois desloque a produção. Em partida em equipe, pedir apoio para uma região específica é melhor que pedir ajuda genérica. Ao perder uma posição, preserve o exército e a coleta crítica antes de tentar recuperá-la. O critério é conseguir sustentar acesso e negar uma ação relevante, não possuir todos os pontos ao mesmo tempo."
+      ]
+    ],
+    "decisions": [
+      [
+        "Mina inicial perto de acabar",
+        "Reconhecer e proteger próxima fonte",
+        "Mover trabalhadores somente com rota segura"
+      ],
+      [
+        "Mapa aberto e dois acessos distantes",
+        "Manter visão e reserva móvel",
+        "Ceder posição secundária se não puder reagir"
+      ],
+      [
+        "Contagem de vitória sagrada ativa",
+        "Entrar com força no local acessível e verificar pausa",
+        "Captura posterior exige unidade elegível"
+      ],
+      [
+        "Controle territorial sem retorno econômico",
+        "Ativar coleta, objetivos e produção",
+        "Não gastar em estrutura sem finalidade"
+      ],
+      [
+        "Rival rompe uma posição",
+        "Reunir força e proteger renda crítica",
+        "Não alimentar reforços isolados"
+      ]
+    ],
+    "practice": [
+      "Em mapa aberto, marque três objetivos e priorize-os por necessidade econômica. Registre a hora em que a próxima mina é reconhecida, protegida e utilizada. Critério: transição sem interrupção evitável de ouro.",
+      "Com jogo base, treine entrega de uma relíquia e captura de um local sagrado. Registre ida, volta, escolta e destino. Explique por que as duas mecânicas exigem proteção diferente.",
+      "Em partida personalizada com vitória sagrada habilitada, peça a um amigo que mantenha um local e observe a contagem com tropa adversária dentro da área. Teste separadamente contestação e captura religiosa; registre versão, condição e resultado.",
+      "Em equipe, defina reserva móvel e duas regiões prioritárias; anote tempo de reação e qual posição foi cedida para preservar força. Se jogar sozinho, simule duas rotas em partida contra IA."
+    ],
+    "quiz": [
+      {
+        "q": "A vitória sagrada inimiga está próxima e seu exército pode alcançar um local antes do religioso. Qual ação?",
+        "a": [
+          "Esperar o religioso antes de enviar qualquer tropa.",
+          "Entrar na área com força suficiente, verificar a pausa e preparar captura separadamente.",
+          "Matar um religioso longe do local e assumir que a contagem parou."
+        ],
+        "correct": 1,
+        "why": [
+          "A pausa do cronômetro não depende de possuir religioso.",
+          "As notas oficiais distinguem contestação de captura.",
+          "É necessário afetar o estado do local, não apenas eliminar uma unidade."
+        ]
+      },
+      {
+        "q": "Você tem visão sobre uma mina, mas a reserva leva 35 s e o aviso só chega 20 s antes do ataque. O que isso significa?",
+        "a": [
+          "A mina está defendida porque está visível.",
+          "Existe déficit de reação; aproxime a reserva, melhore visão ou use outra fonte.",
+          "Basta enviar mais aldeões para a mina."
+        ],
+        "correct": 1,
+        "why": [
+          "Visão não é capacidade de combate.",
+          "O modelo prevê chegada tardia, antes mesmo de contar combate.",
+          "Mais trabalhadores aumentam exposição."
+        ]
+      },
+      {
+        "q": "Você controla dois locais sagrados e tem acesso a uma mina externa, mas falta ouro e suas filas estão vazias. Qual prioridade?",
+        "a": [
+          "Construir torres em todas as outras posições.",
+          "Ativar a fonte segura e financiar a força necessária para manter controle.",
+          "Deslocar todo exército para a base inimiga sem scout."
+        ],
+        "correct": 1,
+        "why": [
+          "Estruturas sem tarefa não resolvem o fluxo.",
+          "Converte domínio do mapa em capacidade de reposição.",
+          "Pode entregar posições e renda já conquistadas."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "releaseIndex",
+      "hotfixSupport",
+      "terrain",
+      "goldPlan",
+      "relics",
+      "sacred",
+      "sanctityData",
+      "victoryPatch",
+      "mongols"
+    ]
+  },
+  "Trade Boom": {
+    "summary": "Crie uma rota comercial capaz de entregar recursos continuamente, financie seu crescimento sem sacrificar defesa e calcule retorno pelo ciclo completo, pelas perdas e pelo custo de proteção.",
+    "essential": [
+      "Mercador comum: referência comunitária de 60 madeira + 60 ouro, 30 segundos e uma população; confirme exceções por civilização.",
+      "A distância entre origem e destino aumenta o valor por entrega, mas o tempo de viagem e risco determinam rendimento efetivo. Meça o que chega.",
+      "Comece antes de faltar ouro, com visão e defesa da rota. Suspenda novas filas se o caminho foi cortado."
+    ],
+    "sections": [
+      [
+        "1. Comércio é investimento com atraso de caixa",
+        "Trade Boom é uma expansão econômica baseada em unidades comerciais que realizam viagens repetidas. O mercador parte do mercado de origem, visita posto neutro ou mercado de outro jogador e retorna para entregar recursos. A distância entre os dois pontos influencia o valor da entrega. [tradeData] [tradeGuide] Não confunda comércio com comprar ouro no mercado: o primeiro exige unidades e rota, enquanto a compra troca recursos acumulados com preços variáveis. A referência comunitária indica mercado comum de 100 madeira e mercador de 60 madeira, 60 ouro, 30 segundos e uma população. [tradeGuide] Cinco mercadores e um mercado exigem 400 madeira e 300 ouro, antes da proteção, das casas e de quaisquer descontos. O recurso gasto agora deixa de financiar tropa ou era; o retorno depende da conclusão das viagens. Em 1v1 com pressão próxima, não use comércio como resposta imediata a uma invasão."
+      ],
+      [
+        "2. Montar rota e conferir funcionamento",
+        "Encontre posto neutro ou mercado aliado antes de escolher origem. Construa o mercado em área defendível, distante do destino, com saída livre e caminho que não atravesse força inimiga. Selecione mercadores e dê ordem ao destino; confira mercado de origem e recursos de entrega na interface. Um caminho que contorna terreno ou portões pode demorar mais sem aumentar proporcionalmente a distância usada para calcular o valor. Não presuma fórmula exata do jogo: o guia comunitário não a confirma e as páginas dinâmicas do Explorer abriram incompletas. [tradeGuide] [tradeData] Observe as duas primeiras entregas, tempo entre depósitos e desvios. Em equipe, compare posto neutro com mercado aliado; confira o rendimento exibido e a segurança em vez de presumir mesmo pagamento. A rota é uma decisão revisável. Se o caminho ficou exposto, mude origem ou destino quando disponível, conferindo efeito sobre a viagem em curso."
+      ],
+      [
+        "3. Ouro por minuto importa mais que ouro por viagem",
+        "Modelo hipotético: rota A entrega 100 ouro a cada dois minutos, equivalente a 50/min em operação contínua. Rota B entrega 150 a cada quatro minutos, ou 37,5/min. A maior entrega não é automaticamente a melhor renda. Com cinco mercadores, seriam 250 contra 187,5 ouro/min, antes de interrupções. Se A perde duas unidades antes de entregarem, e B mantém cinco, a comparação muda. Não é a fórmula interna do jogo nem valores testados. Para medir, anote depósito inicial, tempo da primeira entrega e intervalo entre duas entregas completas da mesma unidade. Faça média de várias viagens e inclua períodos sem entrega. Se uma rota de 250/min funciona apenas metade do tempo, no modelo rende 125/min. Escolha pela renda efetivamente entregue e pela possibilidade de manter a rota."
+      ],
+      [
+        "4. Amortização por moeda e cronograma",
+        "Com cinco mercadores comuns e mercado já contabilizado, custo nominal inicial de 700 recursos, sendo 400 madeira e 300 ouro. Se todos entregam 50 ouro/min em média depois de estabilizar, a taxa agregada é 250/min. Dividir 700 por 250 dá 2,8 minutos de operação em regime, não tempo real desde construção. O ouro necessário para repor os 300 gastos retornaria em 1,2 minuto nesse modelo contínuo; madeira não é reposta diretamente. Um mercado com ciclo de 30 s leva 150 s para produzir cinco mercadores sem modificadores, mais viagem de cada um; não conte os cinco como ativos desde o início. Se o primeiro só entrega três minutos depois de produzido, as primeiras receitas chegam ainda mais tarde. Acrescente postos, escolta, população e perdas ao avaliar. Renda futura não paga defesa que precisa estar pronta hoje."
+      ],
+      [
+        "5. Civilizações base e adversários comerciais",
+        "Abássidas podem escolher ala comercial; a apresentação oficial confirma essa especialização. [abbasid] O guia da série 17.0 indica caravana de 40 madeira e 40 ouro, vida de 60 e velocidade de referência 1,5625; são valores comunitários, não medições próprias. [tradeGuide] [caravanData] Cinco caravanas custariam 200 madeira e 200 ouro, antes de concessões e estruturas. Contra Abássidas, não confunda caravanas mais baratas com invulneráveis; pressione a rota se tiver acesso. Franceses podem selecionar recursos de retorno e Câmara de Comércio favorece o plano; [french] compare com o custo de renunciar ao outro marco. Mongóis têm Árvore de Prata e influência Yam, que pode acelerar mercadores perto de postos elegíveis. [mongolTrader] A ficha comunitária apresenta +15% de velocidade por dez segundos; não presuma cobertura integral. Mongóis e Horda Dourada possuem bônus comerciais por quantidade de mercadores segundo o guia, mas confira limiares no painel. Otomanos têm caso especial de Sultanhani: renda de mercador guarnecido, não ciclo de rota; a nota 17.0 aumentou 26 para 28 por unidade guarnecida. [patch] O guia expressa a taxa por minuto. Não transfira automaticamente essa taxa a mercadores em trânsito."
+      ],
+      [
+        "6. Escolher momento e escala",
+        "Antes de treinar, compare saldo da mina, demanda do exército e chegada da primeira entrega. Se a renda líquida de ouro está perto de zero e a próxima tropa exige 120 ouro imediatamente, comprar muitos mercadores pode agravar a falta. Em equipe, um jogador protegido pode investir cedo enquanto aliado mantém campo, desde que ambos concordem sobre objetivo e defesa. Comece com lote pequeno e observe viagens; acrescente unidades se a rota permanece segura e não esgota a madeira de produção. Em mapa aquático, navios mercantes retornam ouro e madeira; [tradeGuide] dependem de defesa naval, e seu custo e população não são os do mercador terrestre. A nota 17.0 corrigiu cálculo de recursos extras de navios comerciais com Grand Bazaar. [patch] Não estime renda naval usando fórmula terrestre. Quando o comércio cresce, ajuste aldeões para alimentos e madeira necessários, sem abandonar minas seguras antes de as entregas sustentarem o fluxo."
+      ],
+      [
+        "7. Defender, interromper e atacar o comércio",
+        "Observe todo o trajeto, não apenas a origem. Coloque visão nos acessos vulneráveis, defesa local contra cavalaria e reserva capaz de reagir. Proteja mercado, passagem e destino; não gaste toda renda construindo torre em cada segmento. Contra Mongóis, Horda Dourada ou Abássidas, identifique se a rota é fonte principal ou complemento. Incursão que elimina mercador também remove entregas futuras até reposição. Em hipótese de três mercadores comuns perdidos, a reposição custa 180 madeira e 180 ouro, além de 90 s de uma fila e deslocamento. Se você não consegue derrotar escolta, ameaçar outra região pode afastá-la; não atravesse lanças só para atingir mercado. Se sua rota foi cortada, suspenda novas unidades, retire sobreviventes e procure alternativa. Use ouro restante para counters ou melhoria decisiva, e recursos sem ouro para composição adequada quando disponível. [goldPlan] Retome a escala apenas quando houver fluxo demonstrado. Comércio é meio para sustentar exército, não objetivo isolado."
+      ]
+    ],
+    "decisions": [
+      [
+        "Rota longa atravessa território inimigo",
+        "Comparar destino protegido ou adiar",
+        "Medir renda por minuto, não só entrega"
+      ],
+      [
+        "Mina acabando antes da primeira viagem",
+        "Usar fonte alternativa e ajustar composição",
+        "Não comprometer todo ouro em mercadores"
+      ],
+      [
+        "Mercadores acumulam sem entregar",
+        "Conferir origem, destino, acesso e ordens",
+        "Suspender novas filas até funcionar"
+      ],
+      [
+        "Rota atacada repetidamente",
+        "Retirar unidades, mudar caminho ou defender",
+        "Não repor automaticamente sem segurança"
+      ],
+      [
+        "Comércio estável e defesa suficiente",
+        "Expandir em lotes e ajustar coleta",
+        "Manter população e produção militar"
+      ]
+    ],
+    "practice": [
+      "Com civilização base, compare duas rotas em partida personalizada. Use mesmo número de mercadores e marque origem, destino, primeiro depósito, intervalo entre entregas e perdas. Critério: justificar escolha pela renda efetiva.",
+      "Treine cinco mercadores em um mercado comum e registre saldo de madeira e ouro desde construção até cinco entregas. Compare com modelo hipotético e explique por que moeda e início escalonado importam.",
+      "Com Abássidas ou Mongóis, compare preço, tempo e efeitos de bônus exibidos no painel com mercador comum de outra civilização base. Registre versão e não transfira descontos entre variantes.",
+      "Simule ataque à rota com amigo ou IA. Retire mercadores, reordene destino se possível e preserve produção militar. Registre tempo de interrupção, unidades salvas e custo de reposição."
+    ],
+    "quiz": [
+      {
+        "q": "Rota A entrega 100 ouro em 2 min; B entrega 150 em 4 min, ambas sem perdas. Qual rende mais por minuto no modelo?",
+        "a": [
+          "B, pois cada entrega é maior.",
+          "A, 50/min contra 37,5/min.",
+          "As duas rendem igual porque a distância sempre compensa."
+        ],
+        "correct": 1,
+        "why": [
+          "Ignora tempo por ciclo.",
+          "Compara rendimento contínuo pelas hipóteses; segurança real pode alterar.",
+          "Não há garantia de igualdade de rendimento."
+        ]
+      },
+      {
+        "q": "Cinco mercadores comuns e mercado custam 400 madeira e 300 ouro. Após receber 700 ouro, o que pode concluir?",
+        "a": [
+          "A madeira foi automaticamente recuperada.",
+          "O retorno nominal somado alcançou 700, mas madeira e ouro são moedas diferentes e faltam custos de proteção.",
+          "Todas as perdas futuras já estão pagas."
+        ],
+        "correct": 1,
+        "why": [
+          "Entrega de ouro não recompõe diretamente madeira.",
+          "O cálculo não é amortização integral de cada recurso.",
+          "Ainda existem custos e riscos posteriores."
+        ]
+      },
+      {
+        "q": "Você perdeu três mercadores e a rota continua controlada pela cavalaria inimiga. Qual ação?",
+        "a": [
+          "Treinar três imediatamente pelo mesmo caminho.",
+          "Suspender a fila, salvar sobreviventes e restaurar acesso ou escolher outra fonte.",
+          "Abandonar todas as unidades militares para financiar comércio."
+        ],
+        "correct": 1,
+        "why": [
+          "Reposição sem segurança pode repetir perdas.",
+          "Resolve a causa da interrupção antes de crescer.",
+          "Sem defesa, comércio e economia ficam vulneráveis."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "releaseIndex",
+      "hotfixSupport",
+      "tradeGuide",
+      "tradeData",
+      "caravanData",
+      "mongolTrader",
+      "abbasid",
+      "french",
+      "goldPlan"
+    ]
+  }
+});

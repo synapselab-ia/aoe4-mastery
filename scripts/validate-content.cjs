@@ -2,7 +2,7 @@
 'use strict';
 function validate(read) {
   const errors=[], warnings=[], check=(ok,msg)=>{if(!ok)errors.push(msg)};
-  const baseline={lessons:20,civs:25,pairs:60,doctrines:14};
+  const baseline={lessons:20,civs:25,pairs:60,doctrines:14,maps:3};
   const priorities=["Dinastia Abássida","Dinastia Macedônica","Mongóis","Horda Dourada","Ordem do Dragão","Vikings"];
   const load=(path,names)=>new Function(read(path)+"\nreturn {"+names.join(",")+"};")();
   const html=read("index.html");
@@ -14,7 +14,7 @@ function validate(read) {
   const catalog=getArray("civs"), base=catalog.filter(x=>x[1]==="Base").map(x=>x[0]), names=catalog.map(x=>x[0]), enemies=getArray("matchups").map(x=>x[0]);
   const {fieldGuides,doctrineGuides,doctrineDeepSources,doctrineDeepGuides}=load("field-manual.js",["fieldGuides","doctrineGuides","doctrineDeepSources","doctrineDeepGuides"]);
   const {matchupPlans}=load("matchup-plans.js",["matchupPlans"]);
-  const lab=load("training-lab.js",["extraLessons","mapManual","formatManual","crisisManual","villagerProjection","tcProjection","tcBreakEven","budgetBalance"]);
+  const lab=load("training-lab.js",["extraLessons","mapManual","mapDeepSources","mapDeepGuides","formatManual","crisisManual","villagerProjection","tcProjection","tcBreakEven","budgetBalance"]);
   const {deepSources,deepLessons}=load("deep-lessons.js",["deepSources","deepLessons"]);
   const {civDeepSources,civDeepGuides}=load("deep-civilizations.js",["civDeepSources","civDeepGuides"]);
   const {matchupDeepSources,matchupDeepGuides}=load("deep-matchups.js",["matchupDeepSources","matchupDeepGuides"]);
@@ -39,7 +39,7 @@ function validate(read) {
   const rows=(v,n)=>Array.isArray(v)&&v.length>0&&v.every(r=>Array.isArray(r)&&r.length===n&&r.every(isText));
   const quiz=(q,ctx)=>{check(Array.isArray(q)&&q.length===4&&isText(q[0])&&stringList(q[1])&&q[1].length>=2&&Number.isInteger(q[2])&&q[2]>=0&&q[2]<q[1].length&&isText(q[3]),ctx+": questão inválida")};
   const wordCount=sections=>sections.map(r=>r[1]).join(" ").trim().split(/\s+/).length;
-  const counts={lessons:0,civs:0,pairs:0,lessonWords:0,civWords:0,pairWords:0,lessonQuestions:0,civQuestions:0,pairQuestions:0,doctrines:0,doctrineWords:0,doctrineQuestions:0};
+  const counts={lessons:0,civs:0,pairs:0,lessonWords:0,civWords:0,pairWords:0,lessonQuestions:0,civQuestions:0,pairQuestions:0,doctrines:0,doctrineWords:0,doctrineQuestions:0,maps:0,mapWords:0,mapQuestions:0};
   function sourceCatalog(s,label){for(const [k,v] of Object.entries(s))check(Array.isArray(v)&&v.length===2&&isText(v[0])&&/^https:\/\/\S+$/.test(v[1]),label+": fonte inválida "+k)}
   function shared(g,s,ctx,minimum){
     check(stringList(g.essential),ctx+": essencial vazio");
@@ -50,7 +50,7 @@ function validate(read) {
     if(n<minimum)warnings.push(ctx+": "+n+" palavras teóricas; revisar profundidade");
     return n;
   }
-  sourceCatalog(deepSources,"Academia");sourceCatalog(civDeepSources,"Civilizações");sourceCatalog(matchupDeepSources,"Confrontos");sourceCatalog(doctrineDeepSources,"Doutrinas");
+  sourceCatalog(deepSources,"Academia");sourceCatalog(civDeepSources,"Civilizações");sourceCatalog(matchupDeepSources,"Confrontos");sourceCatalog(doctrineDeepSources,"Doutrinas");sourceCatalog(lab.mapDeepSources,"Mapas");
   const doctrineNames=doctrineGuides.map(d=>d[0]);
   check(doctrineNames.length===14&&new Set(doctrineNames).size===14,"Doutrinas: catálogo inválido");
   for(const [name,g] of Object.entries(doctrineDeepGuides)){
@@ -63,6 +63,18 @@ function validate(read) {
   }
   check(counts.doctrines>=baseline.doctrines&&doctrineNames.every(n=>doctrineDeepGuides[n]),"Doutrinas: regressão de cobertura");
   check(js.includes("doctrineCard")&&js.includes("data-doctrine-answer")&&js.includes("doctrineDeepGuides"),"Doutrinas: integração ausente");
+  const mapNames=lab.mapManual.map(m=>m[0]);
+  check(JSON.stringify(mapNames)===JSON.stringify(["Aberto","Semifechado","Fechado","Híbrido","Aquático","Recursos disputados"]),"Mapas: ordem ou nomes alterados");
+  for(const [name,g] of Object.entries(lab.mapDeepGuides)){
+    const ctx="Mapa "+name;
+    counts.maps++;counts.mapWords+=shared(g,lab.mapDeepSources,ctx,500);
+    check(mapNames.includes(name)&&isText(g.summary),ctx+": identidade inválida");
+    check(rows(g.decisions,3)&&stringList(g.practice)&&g.practice.length>=3,ctx+": decisões ou missões insuficientes");
+    check(Array.isArray(g.quiz)&&g.quiz.length>=2,ctx+": questões insuficientes");
+    for(const q of g.quiz){quiz([q.q,q.a,q.correct,q.why[q.correct]],ctx);check(stringList(q.why)&&q.why.length===q.a.length,ctx+": explicações incompletas");counts.mapQuestions++}
+  }
+  check(counts.maps>=baseline.maps&&["Aberto","Semifechado","Fechado"].every(n=>lab.mapDeepGuides[n]),"Mapas: regressão de cobertura");
+  check(js.includes("mapCard")&&js.includes("data-map-answer")&&js.includes("mapDeepGuides"),"Mapas: integração ausente");
   deepLessons.forEach((g,i)=>{
     const ctx="Lição "+(i+1);
     counts.lessons++;counts.lessonWords+=shared(g,deepSources,ctx,400);
@@ -93,7 +105,7 @@ function validate(read) {
   check(lab.villagerProjection(6,10,20,0)===36&&lab.villagerProjection(6,10,20,30)===27,"Modelo de aldeões: regressão");
   check(lab.tcBreakEven(700,20,40,50,100)===305&&lab.tcProjection(600,700,20,40,50,100).net===3600,"Modelo de TC: regressão");
   check(JSON.stringify(lab.budgetBalance([2,1,0,2],[40,40,40,40],[50,120,20,80]))===JSON.stringify([30,-80,-20,0]),"Modelo de fluxo: regressão");
-  return {ok:errors.length===0,version:html.match(/Manual de campanha · v([^<]+)/)?.[1],counts,sourceCounts:[Object.keys(deepSources).length,Object.keys(civDeepSources).length,Object.keys(matchupDeepSources).length,Object.keys(doctrineDeepSources).length],errors,warnings};
+  return {ok:errors.length===0,version:html.match(/Manual de campanha · v([^<]+)/)?.[1],counts,sourceCounts:[Object.keys(deepSources).length,Object.keys(civDeepSources).length,Object.keys(matchupDeepSources).length,Object.keys(doctrineDeepSources).length,Object.keys(lab.mapDeepSources).length],errors,warnings};
 }
 if(typeof module!=="undefined")module.exports={validate};
 if(typeof require!=="undefined"&&require.main===module){

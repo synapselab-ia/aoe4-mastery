@@ -386,3 +386,410 @@ const mapDeepGuides={
     ]
   }
 };
+
+/* v0.8.8: mapas híbridos, aquáticos e recursos disputados; consulta 01/12/2026. */
+Object.assign(mapDeepSources, {
+  "water": [
+    "Layla Coach: mapas de água, série 17.0, 13/11/2026; valores comunitários",
+    "https://www.laylacoach.com/pt/learn/maps/water-maps-guide"
+  ],
+  "navalRework": [
+    "Atualização oficial 24916: reforma naval e triângulo de counters",
+    "https://www.ageofempires.com/news/age_of_empires_iv_update_24916_season3/"
+  ],
+  "fishingHistory": [
+    "Atualização oficial 11.0.782: pesca e mudanças navais históricas",
+    "https://www.ageofempires.com/news/age-of-empires-iv-update-11-0-782/"
+  ],
+  "sacredTimer": [
+    "Atualização oficial 9.1.109: pausa do cronômetro sagrado",
+    "https://www.ageofempires.com/news/age-of-empires-iv-update-9-1-109/"
+  ],
+  "relics": [
+    "Layla Coach: relíquias, série 17.0, 13/11/2026",
+    "https://www.laylacoach.com/learn/mechanics/relics-guide"
+  ],
+  "sacred": [
+    "Layla Coach: locais sagrados, série 17.0, 13/11/2026; distinguir contestação de captura",
+    "https://www.laylacoach.com/learn/mechanics/sacred-sites"
+  ],
+  "gold": [
+    "Layla Coach: alternativas ao ouro de minas, consultado 01/12/2026",
+    "https://www.laylacoach.com/learn/mechanics/when-gold-runs-out"
+  ],
+  "hotfix": [
+    "Suporte oficial: registro do hotfix 17.0.12303, 12/11/2026",
+    "https://support.ageofempires.com/hc/en-us/articles/4408424670484-Age-of-Empires-IV-Known-Issues-Solutions"
+  ]
+});
+Object.assign(mapDeepGuides, {
+  "Híbrido": {
+    "summary": "Combine duas economias e duas frentes sem assumir que a posse de um lago vale perder a base. Decida entre pesca protegida, disputa naval e pressão terrestre pelo retorno e pelas ameaças observadas.",
+    "essential": [
+      "Reconheça se a água conecta os jogadores ou se cada um possui pesca separada. A distância até a doca e a exposição terrestre mudam a abertura.",
+      "A pesca cria trabalhadores adicionais consumindo madeira; reserve alimento para TC, ouro para avanço e madeira para defesa.",
+      "Se a água fica insustentável, interrompa novas embarcações, salve a pesca possível e organize comida terrestre antes que a fila de aldeões pare."
+    ],
+    "sections": [
+      [
+        "1. Duas frentes, uma economia",
+        "Um mapa híbrido oferece terra utilizável e água relevante, sem exigir que toda interação passe por navios. Exemplos didáticos incluem Danube River e Oasis, conforme geração. [types] No primeiro, a travessia terrestre e as margens podem determinar acesso à pesca; no segundo, chegar ao lago central exige observar obstáculos. Um lago privado sem ligação com o do adversário não demanda automaticamente a mesma frota que um rio compartilhado. Identifique três coisas: distância da madeira à margem, conexão da água entre as bases e o caminho terrestre mais rápido até seu TC. O scout deve investigar o possível desembarque e a primeira estrutura militar inimiga. Se a margem tem boa pesca mas está fora da cobertura, seu investimento será mais caro de proteger. Não trate toda água visível como recurso seguro."
+      ],
+      [
+        "2. A abertura com doca é uma alocação de madeira",
+        "A referência comunitária de 13/11 indica doca comum a 150 madeira, tempo-base de 30 segundos e barco de pesca a 75 madeira, 30 segundos e uma população. [water] A atualização histórica 11.0.782 mudou o ciclo comum de pesca de 25 para 30 s; confirme a civilização e o patch instalado. [fishingHistory] Doca e três barcos exigem nominalmente 375 madeira, sem contar casas, depósito e construtor. Em hipótese de fila contínua, os três saem aos 30, 60 e 90 s após a doca. Não são três trabalhadores ativos desde o primeiro segundo. Reserve também 400 alimento e 200 ouro para uma transição Feudal comum, com exceções. Se a doca deixa você sem madeira para casa ou quartel diante de cavalaria, o saldo de alimento futuro não evita a ameaça imediata. Abássidas têm desconto de doca citado no guia (75 madeira); não transfira o preço aos demais."
+      ],
+      [
+        "3. Medir a vantagem econômica da pesca",
+        "Modelo hipotético: três barcos coletam 50 alimento/min cada após saírem da fila, sem deslocamento ou interrupções. Aos 3 minutos depois da doca, trabalharam 2,5, 2 e 1,5 minutos: seis barco-minutos, ou 300 alimento. Isso não repõe 375 madeira diretamente, nem inclui o tempo do construtor. Se o peixe está distante, o retorno cai; se um barco passa um minuto abrigado, perdem-se 50 alimento no modelo. Compare duas aberturas com o mesmo mapa e configuração: uma com pesca, outra sem. Registre alimento disponível após pagar aldeões, madeira para defesa e horário da primeira tropa utilizável. Uma taxa de coleta alta não é suficiente quando a margem pode ser atacada. Não invente taxa real de peixe: meça entregas e consumo no painel e ajuste ao tipo de pesca."
+      ],
+      [
+        "4. Quando contestar água e quando pressionar terra",
+        "Em água conectada, identifique a primeira doca inimiga e a classe de navios produzida. O triângulo naval introduzido na atualização 24916 distingue arqueiros, espringaldas e incendiários; [navalRework] detalhes e variantes são tratados no manual Aquático. Se o rival financia muitos barcos de pesca sem escolta, uma pequena frota pode negar renda. Se ele investe em frota pesada enquanto sua própria base terrestre está exposta, uma pressão terrestre com proteção em casa pode ser mais eficiente do que repetir navios que perdem o confronto. De Franceses, considere mobilidade de cavaleiros em terra se o acesso é seguro; de Ingleses, arcos longos e lanças podem contestar a margem acessível, sem presumir que resolvem qualquer frota. Contra Horda Dourada ou Mongóis, mantenha cobertura terrestre porque mobilidade permite alternar frentes. Não ataque uma doca só porque é visível: observe escolta e risco de contra-ataque."
+      ],
+      [
+        "5. Adaptar-se à água modificada por patch",
+        "A atualização 17.0 mudou Danube River para incluir travessia adicional em tamanhos maiores e reposicionou postos comerciais; Oasis recebeu caminhos furtivos até o lago central. [patch] Isso muda a leitura de segurança de uma doca e o caminho para objetivos. Em vez de memorizar um roteiro de replay antigo, marque cada passagem que existe agora e atualize a visão depois de qualquer mudança de posição. Se a geração oferece acesso terrestre à sua margem, posicione tropas para evitar que construtores e coletores sejam isolados. Em equipe, combine quem disputa água e quem segura a travessia; não deixe os dois aliados treinando frota enquanto a base fica aberta. Confirme se compartilham o mesmo corpo de água antes de combinar reforços."
+      ],
+      [
+        "6. Protocolo de perda da pesca",
+        "Se sua primeira frota cai, retire barcos para área segura ou doca se houver capacidade, confira a rota inimiga e suspenda barcos novos. Calcule quanto alimento a pesca entregava e qual despesa precisa continuar. Se três barcos rendiam hipoteticamente 150 alimento/min e sua fila comum de aldeões consome 150/min, a perda pode eliminar todo o orçamento do TC. A uma taxa terrestre hipotética de 35 alimento/min, seriam necessários cinco coletores para cobrir o fluxo, antes de tropas. Realocar aldeões de madeira reduz construção e produção naval, portanto mude prioridades simultaneamente. Use comida segura e counters terrestres, reúna força e só tente recuperar a água se a doca, a composição e o orçamento permitirem. Se o rival domina a água mas não consegue chegar à sua economia terrestre, procure outra condição de vitória. A perda da água em mapa híbrido é uma crise econômica, não derrota automática."
+      ]
+    ],
+    "decisions": [
+      [
+        "Lago privado sem ameaça naval imediata",
+        "Investir pesca gradualmente e observar terra",
+        "Não comprar frota inútil"
+      ],
+      [
+        "Água compartilhada e doca rival",
+        "Preparar visão e counter naval",
+        "Manter produção terrestre"
+      ],
+      [
+        "Margem exposta a cavalaria",
+        "Escoltar construtores e defender acesso",
+        "Adiar doca se necessário"
+      ],
+      [
+        "Perda da pesca",
+        "Suspender barcos, reorganizar alimento e preservar TC",
+        "Não alimentar o mesmo combate"
+      ],
+      [
+        "Rival concentra investimento na água",
+        "Avaliar pressão terrestre e defesa própria",
+        "Não abandonar frente sem scout"
+      ]
+    ],
+    "practice": [
+      "Em duas gerações do mesmo mapa híbrido, desenhe conexões da água, travessias e distância da madeira. Explique por que a abertura com doca é viável ou não em cada caso.",
+      "Compare 1TC com pesca e 1TC sem pesca sob configuração igual. Registre doca, primeiros três barcos, comida entregue, avanço, aldeões e força terrestre aos 5 e 8 min. Critério: distinguir renda alimentar de custo em madeira.",
+      "Simule perda da pesca em partida personalizada e mude trabalhadores para fonte terrestre. Registre ociosidade do TC, alimento antes e depois e tempo de recuperação. Não conte essa simulação como teste já executado."
+    ],
+    "quiz": [
+      {
+        "q": "Você tem madeira para três barcos, mas cavalaria inimiga pode alcançar a doca pelo acesso terrestre. Qual decisão?",
+        "a": [
+          "Treinar os três imediatamente porque pesca paga toda defesa.",
+          "Reservar defesa e visão, investir em pesca apenas se puder proteger a margem.",
+          "Abandonar todos os aldeões de madeira para colher alimento."
+        ],
+        "correct": 1,
+        "why": [
+          "A receita chega depois e não garante segurança.",
+          "Protege as duas frentes e evita perda do investimento.",
+          "Sem madeira pode faltar produção, casas e defesa."
+        ]
+      },
+      {
+        "q": "Três barcos entram em produção em sequência de 30 s. Todos podem ser contados como coletores ativos desde a construção da doca?",
+        "a": [
+          "Sim, porque a fila já está preenchida.",
+          "Não, cada barco começa a produzir depois de sair e alcançar o peixe.",
+          "Sim, desde que haja peixe suficiente."
+        ],
+        "correct": 1,
+        "why": [
+          "Fila é compromisso de recursos, não trabalhador em atividade.",
+          "A renda acumula gradualmente e depende do deslocamento.",
+          "Disponibilidade de peixe não elimina tempo de treino."
+        ]
+      },
+      {
+        "q": "Você perdeu a frota em um mapa com acesso terrestre e alimento seguro. Qual prioridade?",
+        "a": [
+          "Repor a frota inteira imediatamente com toda madeira.",
+          "Manter TC e defesa, recuperar alimento em terra e reavaliar a água.",
+          "Desistir, pois água perdida sempre determina o vencedor."
+        ],
+        "correct": 1,
+        "why": [
+          "Pode repetir uma troca ruim.",
+          "A frente terrestre ainda permite economia e reação.",
+          "Híbrido não exige necessariamente vitória naval."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "index",
+      "hotfix",
+      "types",
+      "water",
+      "fishingHistory",
+      "navalRework"
+    ]
+  },
+  "Aquático": {
+    "summary": "Construa capacidade naval e logística de transporte em mapas nos quais a água separa bases. Proteja a economia de pesca, componha navios por função e prepare desembarques sustentados por reforços.",
+    "essential": [
+      "Reconheça a costa, a água navegável, os locais de pesca e as praias acessíveis antes de investir em uma rota.",
+      "Triângulo naval comum: arqueiros vencem incendiários; incendiários ameaçam espringaldas; espringaldas vencem arqueiros. Verifique classes reais e exceções.",
+      "Controle marítimo deve proteger pesca e permitir objetivos em terra. Transporte precisa de escolta e área de desembarque segura."
+    ],
+    "sections": [
+      [
+        "1. Quando a água é a principal logística",
+        "Archipelago, Warring Islands e Team Islands são exemplos comunitários de mapas com separação aquática relevante. [types] Não são declaração do pool atual. Procure costa útil, madeira segura, peixe e ilha ou margem alternativa. Uma doca na costa mais próxima pode ser ruim se toda madeira precisa atravessar a base. Faça scouting terrestre e, quando disponível, naval. Se a água conecta oponentes, uma frota pode atingir pesca e transporte mesmo que a base terrestre permaneça intacta. Se existem pontes ou travessias, trate-as também como fronteira. Determine qual condição de vitória está habilitada e em que ponto a força naval precisa criar acesso a terra. O objetivo não é fabricar o maior número de navios, mas proteger fluxo de recursos e converter a superioridade em posição."
+      ],
+      [
+        "2. Pesca, filas de doca e capacidade",
+        "Com doca comum de 150 madeira e barco de 75, referências comunitárias, [water] duas docas e quatro barcos representam 600 madeira. Uma doca compartilhada entre pesca e navios militares não produz os dois ao mesmo tempo, salvo mecânica específica. Num modelo sem bônus, quatro barcos em uma fila de 30 s levam 120 s; dois por doca levam 60 s, após construção. A doca adicional custa madeira que poderia proteger a frota. Se você precisa de resposta militar dentro de 45 s, confira a fila, não espere automaticamente terminar quatro trabalhadores. Abássidas possuem doca mais barata na referência; Chineses têm construção acelerada, que muda tempo de implantação e não elimina custo dos barcos. Reserve casas: população naval compete com terrestre. Se o peixe se esgota, mova barcos em grupos protegidos ou mude a fonte antes de abandonar o orçamento de comida."
+      ],
+      [
+        "3. Identificar classe, não aparência do navio",
+        "A reforma oficial da temporada três estabeleceu o ciclo arqueiro > incendiário > espringalda > arqueiro, disponibilizando as classes comuns de combate na Feudal. [navalRework] Galley (galé) costuma pertencer à classe arqueira, Hulk à espringalda e Demolition Ship à incendiária. Nomes e armamentos variam. O guia comunitário cita Galley de 80 alimento e 150 madeira, e Demolition Ship de 80 madeira e 80 ouro; [water] não generalize esses preços nem assuma que números de dano são atuais para todas as variantes. Se o rival reúne espringaldas, não produza só galés para persegui-las. Incendiários ameaçam frotas agrupadas; arqueiros podem interceptá-los antes de contato. Mantenha visão, evite concentrar toda frota em uma pilha e use escolta para evitar que um counter isolado seja destruído. Consulte o painel quando uma unidade exclusiva não pertencer às três classes comuns."
+      ],
+      [
+        "4. Escolher composição por orçamento e ameaça",
+        "Hipótese de treino: você tem 450 madeira, 160 alimento e 160 ouro e usa os preços de referência acima. Duas galés consomem 300 madeira e todo alimento; um incendiário consome mais 80 madeira e 80 ouro, sobrando 70 madeira e 80 ouro. Isso não significa que a combinação vence qualquer frota, nem inclui casa e fila. Se aparecem apenas navios arqueiros inimigos, acrescente espringaldas conforme ficha da sua civilização em vez de fixar essa compra. Se o adversário traz incendiários, separe navios valiosos e mantenha arqueiros protegendo entrada. Recue unidades feridas para área de reparo se existir. Em 17.0 os atributos de TC e cerco terrestre mudaram; [patch] uma vitória no mar não elimina a necessidade de preparar combate terrestre. Não atribua bônus de navio por semelhança de nome entre civilizações."
+      ],
+      [
+        "5. Transporte e desembarque planejado",
+        "A referência comunitária registra transporte comum de 100 madeira, ciclo de 20 s e duas populações, com variações; [water] confira capacidade de carga no cliente. Antes de embarcar, localize margem de saída e destino acessível, observe frota rival e prepare escolta. Não coloque todo exército em um único transporte vulnerável. Reúna primeira onda com objetivo restrito, por exemplo proteger uma área para novas tropas. Desembarque, ganhe visão, retire o transporte de perigo e estabeleça reforço se conseguir manter posição. Em hipótese de viagem de 50 s, desembarque e retorno de 50 s, a segunda onda não pode chegar imediatamente após a primeira. Se o inimigo concentra força antes do próximo reforço, retire ou defenda posição intermediária. Mongóis e Horda Dourada possuem variantes de transporte no guia; velocidade e vida diferentes não garantem passagem segura. Faça o teste com o próprio elenco."
+      ],
+      [
+        "6. Economia de comércio e bloqueio costeiro",
+        "Se há rota naval comercial, confira origem, destino, ouro e madeira efetivamente depositados. A nota 17.0 corrigiu um cálculo de recursos adicionais de navios comerciais associado a Grand Bazaar. [patch] Não use taxa terrestre como fórmula marítima. Um bloqueio de margem pode reduzir pesca e comércio ao mesmo tempo; mantenha fontes de renda alternativas e priorize recuperação que paga a frota. Se você tem renda naval, mas não consegue desembarcar, ocupe posição que permita escolta e produção protegida em vez de navegar sem objetivo. Contra Abássidas, examine docas e comércio; contra Ordem do Dragão, veja se há relíquias empregadas em estruturas ou docas conforme mecânica, e não conte renda antes de confirmar. O guia de relíquias descreve uso defensivo em estruturas compatíveis. [relics] Não trate todos os bônus terrestres de uma civilização como bônus de seus navios."
+      ],
+      [
+        "7. Recuperação e jogo em equipe",
+        "Quando perde a primeira frota, preserve barcos econômicos disponíveis, cesse produção que repete counter desfavorável e confirme onde o adversário mantém visão. Considere outra doca em costa segura somente se houver acesso, proteção e madeira; uma nova doca sob controle inimigo pode virar perda adicional. Se a água é a única rota entre bases, sobreviver em terra ainda pode permitir reconstrução naval, mas não abandone o objetivo de recuperar passagem. Em equipes, informe composição, destino de reforços e tempo de chegada, pois duas frotas isoladas podem perder para uma concentrada. Divida funções entre proteção econômica, combate e transporte conforme necessidade, não por regra fixa de civilização. Registre produção, perdas por classe, comida interrompida e desembarque realizado. A missão final é manter um caminho seguro para reforços, não só levar a primeira tropa até a ilha inimiga."
+      ]
+    ],
+    "decisions": [
+      [
+        "Rival tem espringaldas concentradas",
+        "Misturar incendiários e escolta conforme ameaça",
+        "Não agrupar navios caros"
+      ],
+      [
+        "Pesca segura, doca com fila longa",
+        "Verificar necessidade de segunda doca e orçamento",
+        "Reservar defesa antes de ampliar"
+      ],
+      [
+        "Transporte sem escolta",
+        "Aguardar visão e força naval",
+        "Não embarcar toda força em risco"
+      ],
+      [
+        "Costa sob fogo e pesca perdida",
+        "Salvar sobreviventes, reorganizar alimento e procurar costa segura",
+        "Não reconstruir na mesma posição sem controle"
+      ],
+      [
+        "Vitória naval sem acesso terrestre",
+        "Preparar transporte e objetivo de desembarque",
+        "Manter reforços e produção"
+      ]
+    ],
+    "practice": [
+      "Em partida personalizada, produza representantes das três classes comuns da mesma era; leia a ficha e teste confrontos em condições iguais, registrando vida, perdas e versão. Depois experimente uma composição mista. Critério: explicar o counter sem depender do nome visual.",
+      "Compare uma doca compartilhando pesca e combate com duas docas. Registre custo de madeira, conclusão, primeiro navio de defesa, alimento e população. Não use dados de treino como medição de outra civilização.",
+      "Planeje desembarque com dois grupos: primeiro protege área, segundo reforça. Registre capacidade exibida, tempo de viagem, escolta e resultado. Se a rota não estiver segura, pratique retirada sem sacrificar o transporte.",
+      "Simule perder o domínio naval. Mantenha uma fonte terrestre de alimento, reúna counter e tente retomar somente uma região de pesca. Registre a razão de recuperar ou abandonar."
+    ],
+    "quiz": [
+      {
+        "q": "O inimigo concentra navios de espringalda e você possui apenas arqueiros navais. O que o ciclo comum recomenda?",
+        "a": [
+          "Adicionar apenas mais arqueiros.",
+          "Preparar incendiários com proteção e ajustar posição, conferindo classes e variantes.",
+          "Enviar transportes carregados diretamente contra a frota."
+        ],
+        "correct": 1,
+        "why": [
+          "Espringaldas são counters de arqueiros no ciclo comum.",
+          "A ameaça incendiária explora a classe pesada, mas exige acesso e escolta.",
+          "Transporte vulnerável não resolve a luta naval."
+        ]
+      },
+      {
+        "q": "Sua única doca está treinando barcos de pesca, e a frota inimiga chega em breve. O que verificar?",
+        "a": [
+          "Se há tempo e recursos para concluir uma resposta antes do ataque, ajustando a fila.",
+          "Se a fila pode produzir pesca e combate simultaneamente sem bônus.",
+          "Se consegue investir toda madeira em casas antes do combate."
+        ],
+        "correct": 0,
+        "why": [
+          "A prontidão depende da fila real, custo e deslocamento.",
+          "Filas comuns não treinam dois tipos ao mesmo tempo.",
+          "Casas só são prioridade quando população impede a resposta."
+        ]
+      },
+      {
+        "q": "Você ganhou a primeira luta naval e quer desembarcar. Qual condição falta?",
+        "a": [
+          "Apenas construir qualquer transporte.",
+          "Reconhecer destino, proteger a travessia e garantir reforços para a força em terra.",
+          "Eliminar toda pesca própria para liberar população."
+        ],
+        "correct": 1,
+        "why": [
+          "Um transporte pode ser interceptado.",
+          "Superioridade naval precisa virar logística e posição sustentável.",
+          "Pesca financia a continuação da campanha."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "index",
+      "hotfix",
+      "types",
+      "water",
+      "navalRework",
+      "fishingHistory",
+      "relics"
+    ]
+  },
+  "Recursos disputados": {
+    "summary": "Priorize regiões neutras que alteram a economia ou condição de vitória, garantindo visão, força de reação e logística. Recuse trocas caras por pontos que ainda não consegue utilizar.",
+    "essential": [
+      "Identifique o recurso que limita seu plano: ouro, alimento, pedra, relíquia, local sagrado ou rota comercial. Não trate todos como equivalentes.",
+      "Estime quando precisará da próxima fonte e quando sua escolta poderá chegar; ocupe posição antes do esgotamento, se houver força.",
+      "Se a vitória sagrada estiver habilitada e o cronômetro inimigo ativo, contestar um local com tropas pode pausá-lo; captura exige unidade elegível."
+    ],
+    "sections": [
+      [
+        "1. Geografia de valor e disputa",
+        "Recursos disputados é uma categoria didática transversal, não classificação oficial de mapa. Pode aparecer em mapas abertos, fechados e híbridos: minas centrais, relíquias entre bases, comércio exposto ou locais sagrados perto de travessias. A informação inicial não precisa revelar todo mapa; identifique primeiro o que sua composição exigirá. Um cavaleiro consome ouro, uma expansão comum consome pedra e madeira, e uma massa de arqueiros exige madeira e alimento. Não copie o objetivo de outra civilização sem considerar demanda. O guia de ouro recomenda combinar fontes de renda e deslocar mineradores sem interromper todo fluxo. [gold] Se o rival já ocupa a mina central, reconheça outra fonte antes de construir produção que depende dela."
+      ],
+      [
+        "2. Priorizar pela urgência e possibilidade de defesa",
+        "Imagine três regiões: A contém ouro para sua composição atual, B uma relíquia e C pedra para um futuro TC. Se você tem 240 ouro e gasta 120/min sem nova renda, o estoque cobre dois minutos. Uma relíquia de rendimento hipotético 80/min só reduz o déficit depois de entregue; pedra não resolve o ouro atual. Se A exige luta desfavorável e existe fonte lateral, use a alternativa. Para escolher entre objetivos, estime prazo até escassez, custo de acesso, reforços e benefício após posse. Se sua reserva leva 25 s a A e 70 s a B, não divida força automaticamente. Marque qual região pode ceder. O valor do objetivo é condicionado ao exército, às rotas de reposição e às necessidades do adversário."
+      ],
+      [
+        "3. Relíquias: ida, volta e destino",
+        "Religiosos elegíveis recolhem relíquias normalmente a partir de Castelos e as entregam em edifício compatível. [relics] HRE tem incentivo ligado a Regnitz e Ordem do Dragão dispõe de opções defensivas de guarnição; não assuma o mesmo bônus nem custo em todas as civilizações. Em modelo hipotético, duas relíquias entregues gerando 80 ouro/min cada por cinco minutos dariam 800 ouro. A mesma renda, se o transporte atrasar dois minutos, gera 480 na janela inicial de cinco minutos. Esses valores servem para avaliar atraso, não afirmar taxa de patch. Contra Horda Dourada, a referência comunitária descreve pesquisa Relic Ovoos e consumo de relíquia para erguer Ovoo especial; [relics] confira requisitos, porque negar o objeto pode impedir uma fonte distinta de renda. Contra Vikings, o uso de bosques altera a tarefa; não trate bosque como relíquia entregue em mosteiro comum. Escolte religiosos e mantenha caminho de volta livre."
+      ],
+      [
+        "4. Locais sagrados: captura, controle e contestação",
+        "Locais sagrados geram renda e, sob regras padrão com vitória sagrada habilitada, podem iniciar condição de vitória quando todos são mantidos. [sacred] Déli tem ferramenta de captura antecipada; verifique pesquisa e idade antes de enviar Scholar. Não confunda captura com contestação. A atualização oficial 9.1.109 estabeleceu pausa do cronômetro enquanto unidades adversárias estão dentro de local, mesmo com defensores presentes. [sacredTimer] A orientação comunitária de que somente religiosos capturam não significa que tropas sejam incapazes de pausar a contagem. Se o inimigo tem 60 s restantes, e você estima 35 s de viagem mais 15 s para penetrar a defesa, restam 10 s de margem hipotética. Use a força disponível no ponto mais acessível e confirme o indicador; preparar captura religiosa pode ser tarefa posterior. Se você mantém os locais, não espalhe força em pequenos grupos impossíveis de reforçar. Tenha reserva e visão para reação."
+      ],
+      [
+        "5. Ler mudanças de geração antes de investir",
+        "As notas 17.0 registram correção da quinta relíquia em High View 1v1 e mudanças de Carmel em mapas maiores, com locais sagrados na região entre equipes. Oasis recebeu novos acessos ao lago com locais sagrados. [patch] Essas informações são mudanças documentadas, não promessa de que toda partida tem o mesmo número ou posição. Em uma sala entre amigos, confirme tamanho, geração, modo e objetivos habilitados. Use scout para identificar qual lado da região neutra favorece sua produção e se a força adversária tem rota curta de reforço. Em equipe, escolha primeiro um objetivo compartilhado e um aliado responsável pela visão; se ambos abandonam as bases para pegar relíquias, cavalaria pode punir coleta doméstica. Não tente controlar tudo apenas porque há vários ícones neutros."
+      ],
+      [
+        "6. Transformar posse em renda e posição",
+        "Quando ganha a disputa, não deixe aldeões inativos perto da mina nem religiosos aguardando sem destino. Construa depósito quando necessário, garanta proteção e adapte a distribuição de coleta. Se o próximo recurso está distante, prepare reserva e ponto de reunião. Em cenário hipotético, oito aldeões a 35 ouro/min por três minutos entregam 840 ouro; se ficam 90 s sem coletar porque não há escolta, perdem metade desse fluxo. Um posto avançado que fornece visão mas não consegue enfrentar ataque precisa de unidades de reação. Se a fortificação custa mais do que o benefício esperado antes de o depósito acabar, considere posição temporária ou outra mina. Contra Abássidas, conteste comida necessária à expansão; contra Macedônicos, escolha área onde não precise enfrentar reforços de marco; contra Mongóis e Horda Dourada, observe comércio e caminhos móveis. Contra Ordem do Dragão, preserve massa adequada contra elite concentrada."
+      ],
+      [
+        "7. Recuperar um objetivo sem jogar fora o restante",
+        "Se perde posição central, proteja a economia e verifique fontes alternativas. Escolha objetivo intermediário que restaure capacidade, por exemplo acesso a mina lateral, e reúna scouts, counters e reforços. Não envie trabalhadores antes de ganhar passagem. Se o adversário domina ouro mas não ocupa comida externa, talvez uma composição com menor demanda de ouro permita disputar terreno enquanto restaura a renda. O guia de esgotamento de ouro descreve alternativas de mina, comércio, relíquias e locais sagrados, sem estabelecer uma fórmula única de retorno. [gold] Cada fonte exige tempo e condições próprias. Se o rival está próximo de vitória sagrada, a urgência muda: interromper a contagem tem precedência sobre investimentos econômicos longos. Depois, reavalie a posição e retome produção. O domínio é a capacidade de usar e defender a região; não a simples presença momentânea de uma unidade."
+      ]
+    ],
+    "decisions": [
+      [
+        "Ouro acabando, mina central defendida",
+        "Procurar mina lateral ou composição temporária",
+        "Não sacrificar exército por depósito"
+      ],
+      [
+        "Relíquia fora da visão",
+        "Reconhecer ida, volta e edifício de entrega",
+        "Não enviar religioso isolado"
+      ],
+      [
+        "Cronômetro sagrado adversário ativo",
+        "Contestar local acessível com tropas e conferir indicador",
+        "Não esperar captura quando precisa pausar"
+      ],
+      [
+        "Vários objetivos simultâneos",
+        "Priorizar prazo, renda e defesa",
+        "Manter reserva concentrável"
+      ],
+      [
+        "Posição conquistada mas sem coleta",
+        "Ativar tarefa e reforços",
+        "Não fortificar sem finalidade"
+      ]
+    ],
+    "practice": [
+      "Em três gerações de um mapa com recursos centrais, selecione dois objetivos e uma fonte alternativa. Registre localização, tempo de deslocamento, ameaça e prioridade conforme sua composição. Critério: explicar o que pode ceder.",
+      "Em partida personalizada, transporte uma relíquia com escolta, registre tempo de ida, entrega, receita observada e custo. Compare com tentativa em que caminho fica bloqueado; não assuma taxa universal.",
+      "Com amigo, configure vitória sagrada e observe pausa ao colocar tropas inimigas dentro de um local. Teste separadamente captura com unidade elegível. Registre patch e configurações, não declare teste já realizado.",
+      "Simule esgotamento de ouro: antes de zerar, organize fonte alternativa, tropas e transição econômica. Registre tempo sem produção e primeiro recurso retomado."
+    ],
+    "quiz": [
+      {
+        "q": "Seu ouro acaba em dois minutos, a mina central está defendida e há uma mina lateral reconhecida. Qual decisão?",
+        "a": [
+          "Atacar o centro automaticamente porque é o objetivo principal.",
+          "Comparar acesso e escolta da mina lateral com custo de tomar o centro, priorizando renda sustentável.",
+          "Investir todo ouro em comerciantes sem rota segura."
+        ],
+        "correct": 1,
+        "why": [
+          "O depósito não vale uma derrota militar automática.",
+          "A necessidade de renda pode ser resolvida por outra região.",
+          "A primeira entrega pode não chegar antes da escassez."
+        ]
+      },
+      {
+        "q": "O rival mantém todos os locais sagrados e o cronômetro está quase no fim. Você tem tropa próxima de um local, mas nenhum religioso.",
+        "a": [
+          "Aguardar religioso em qualquer situação.",
+          "Entrar na área com força suficiente para contestar e conferir a pausa.",
+          "Atacar uma mina que não interfere na contagem."
+        ],
+        "correct": 1,
+        "why": [
+          "A regra oficial de pausa não exige religioso.",
+          "Contestação urgente e captura são tarefas diferentes.",
+          "Negar ouro não interrompe por si a condição de vitória."
+        ]
+      },
+      {
+        "q": "Você levou uma relíquia para perto da base, mas ela ainda está com o religioso. Pode contar cinco minutos de renda já recebida?",
+        "a": [
+          "Sim, desde o momento da coleta.",
+          "Não, a renda depende de entrega em edifício compatível ou mecânica específica.",
+          "Sim, desde que o religioso esteja vivo."
+        ],
+        "correct": 1,
+        "why": [
+          "Posse e depósito não são equivalentes.",
+          "É necessário ativar o benefício da civilização.",
+          "Sobreviver protege o objeto, mas não garante renda."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "index",
+      "hotfix",
+      "types",
+      "relics",
+      "sacred",
+      "sacredTimer",
+      "gold"
+    ]
+  }
+});

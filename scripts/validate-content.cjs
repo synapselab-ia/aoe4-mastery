@@ -2,7 +2,7 @@
 'use strict';
 function validate(read) {
   const errors=[], warnings=[], check=(ok,msg)=>{if(!ok)errors.push(msg)};
-  const baseline={lessons:20,civs:25,pairs:60,doctrines:14,maps:3};
+  const baseline={lessons:20,civs:25,pairs:60,doctrines:14,maps:6};
   const priorities=["Dinastia Abássida","Dinastia Macedônica","Mongóis","Horda Dourada","Ordem do Dragão","Vikings"];
   const load=(path,names)=>new Function(read(path)+"\nreturn {"+names.join(",")+"};")();
   const html=read("index.html");
@@ -73,7 +73,7 @@ function validate(read) {
     check(Array.isArray(g.quiz)&&g.quiz.length>=2,ctx+": questões insuficientes");
     for(const q of g.quiz){quiz([q.q,q.a,q.correct,q.why[q.correct]],ctx);check(stringList(q.why)&&q.why.length===q.a.length,ctx+": explicações incompletas");counts.mapQuestions++}
   }
-  check(counts.maps>=baseline.maps&&["Aberto","Semifechado","Fechado"].every(n=>lab.mapDeepGuides[n]),"Mapas: regressão de cobertura");
+  check(counts.maps>=baseline.maps&&mapNames.every(n=>lab.mapDeepGuides[n]),"Mapas: regressão de cobertura");
   check(js.includes("mapCard")&&js.includes("data-map-answer")&&js.includes("mapDeepGuides"),"Mapas: integração ausente");
   deepLessons.forEach((g,i)=>{
     const ctx="Lição "+(i+1);

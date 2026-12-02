@@ -12,3 +12,5 @@ Base: 8d66013e7425cd47a283eea3b2e764225cde70eb. Data 02/12/2026. Ambiente local 
 ## Verificação
 
 Validador estrutural executado sobre arquivos reais antes/depois, zero erros e avisos, contagens iguais. Suíte browser-audit.py deve verificar 59 rotas em desktop, 177 em três larguras, 60 pares e alternativas certas/erradas, conclusão de lição, diário, treinador, tentativas, decisões, filtro, prática de civilização e confronto, modelos econômicos, quizzes de guias, armazenamento inválido/bloqueado e teclado. Resultado do CI deve ser consultado; não declarar teste aprovado antes da execução. Não há teste do jogo, outros navegadores, leitores de tela ou impressão.
+
+Primeira execução [46909986019](https://github.com/synapselab-ia/aoe4-mastery/actions/runs/46909986019): falha de instalação, Playwright 1.51 não suporta Ubuntu 26.04; teste do aplicativo não chegou a executar. Runner fixado em Ubuntu 24.04 para compatibilidade.

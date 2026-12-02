@@ -14,6 +14,7 @@ ROUTES = ["home","academy","training","matchups","civs","quick","build","decisio
 KEYS = ["done","journal","build","attempts","decisions","civPractice","matchupSelection","matchupPractice"]
 def route(page, name):
     page.goto(URL+"#"+name, wait_until="domcontentloaded")
+    page.wait_for_function("() => document.activeElement?.id === 'main'")
     page.locator("main h1").wait_for()
     assert page.locator("main h1").count()==1, name
 def require(test, message):

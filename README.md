@@ -14,7 +14,7 @@ Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensiv
 
 ## Estado atual
 
-v0.9.1.1: 138/138 tópicos preservados. Segunda auditoria dirigida 17.1.12388: errata Steppe Lancers (tecnologia dos Keshiks), orçamento inglês, fichas, 30 respostas de scouting, 20 resumos e distribuição dos 60 quizzes. Nove fontes comunitárias prioritárias reabertas (série 17.0). Consulte [AUDIT-17.1.md](AUDIT-17.1.md). Próxima entrega v0.9.2: auditoria técnica no navegador; revisão factual integral e partidas pendentes. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
+v0.9.2: correções técnicas de navegação, cronômetro, armazenamento e responsividade; 138/138 tópicos, 96.000 palavras e 243 questões preservados. Suíte Chromium isolada em scripts/browser-audit.py e workflow Browser audit. Consulte [AUDIT-TECH.md](AUDIT-TECH.md). A aprovação do navegador depende do resultado do workflow, não apenas deste commit. Próxima fase após aprovação: v0.9.3, engenharia pedagógica. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
 
 ## Tecnologia
 
@@ -299,3 +299,9 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Errata Steppe Lancers: tecnologia dos Keshiks, não unidade. Fontes oficiais 7.0.5861 e 17.1 cruzadas. Corrigidos manuais, crises, doutrinas, confrontos, fichas e resumos. Cinco arcos do Salão e dois lanceiros: 300 F/265 M nominais; treinador e lição atualizados. Horda Dourada e notas de impacto corrigidas. Mehter e Forlorn Hope integrados.
 - 60 pares inspecionados por campos de scouting e quiz; 30 respostas de scouting e 20 resumos ajustados. 60 questões antes com resposta central: agora 20 em cada posição; semântica, estatísticas e roteiros históricos preservados. Nove fontes comunitárias abertas, série 17.0; Explorer incompleto. Relatório AUDIT-17.1.md contém links e limites.
 - Validador: zero erros, zero avisos (HRE × Vikings recebe contexto de Forlorn Hope); três testes negativos aprovados, equivalência de 60 respostas e estatísticas verificada. 96.000 palavras teóricas e 243 questões, 138/138 tópicos. Sem navegador real ou jogo; auditoria integral e referências restantes pendentes. Próxima fase v0.9.2: testes técnicos, persistência, responsividade e acessibilidade.
+
+## v0.9.2: auditoria técnica
+
+- Corrigidos último botão Próxima, ciclo do cronômetro ao mudar de rota, registros malformados de treino, validação de números de tentativas, diário com array inválido e mensagens de falha de armazenamento; dados válidos mantidos nas oito chaves antigas. Adicionado cache de sessão sem persistência nova. Contenção de largura e foco visível, link de salto para conteúdo.
+- Suíte automatizada Chromium em CI (dependência apenas de teste): 59 rotas, 60 confrontos, quizzes, oito chaves, recarga, filtros, três modelos econômicos, viewport 320/390/768, teclado e armazenamento inválido/bloqueado. Status real no workflow Browser audit; não confundir suíte escrita com execução aprovada. Ambiente de preparação sem DNS para GitHub Pages.
+- Validador estrutural antes/depois: zero erros/avisos; dados e contagens idênticos. Próxima fase v0.9.3 condicionada à aprovação técnica. Sem auditoria WCAG integral, teste de outros motores ou validação de jogo.

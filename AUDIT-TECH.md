@@ -1,0 +1,14 @@
+# Auditoria técnica v0.9.2
+
+Base: 8d66013e7425cd47a283eea3b2e764225cde70eb. Data 02/12/2026. Ambiente local dispõe de Chromium, mas DNS externo indisponível. Suíte Python Playwright no GitHub Actions testa os arquivos reais do checkout via HTTP local; sem dados pessoais, rede externa bloqueada durante o teste. Dependências restritas ao CI, site permanece estático.
+
+## Correções por inspeção
+
+- Última lição: desativar Próxima; evitar hash fora do intervalo.
+- Cronômetro: cancelar intervalo em toda troca de rota; impedir callback antigo de atualizar novo cronômetro.
+- Registros: filtrar índices fora do limite, tentativas inválidas; validar números inteiros não negativos; diário rejeita arrays. Preservar oito chaves. Cache de sessão quando escrita falha, com aviso visível e mensagem de anotação verdadeira.
+- Layout: limitar largura de grids e controles; tabelas com rolagem local. Link de salto, foco de teclado visível. Não é certificação WCAG.
+
+## Verificação
+
+Validador estrutural executado sobre arquivos reais antes/depois, zero erros e avisos, contagens iguais. Suíte browser-audit.py deve verificar 59 rotas em desktop, 177 em três larguras, 60 pares e alternativas certas/erradas, conclusão de lição, diário, treinador, tentativas, decisões, filtro, prática de civilização e confronto, modelos econômicos, quizzes de guias, armazenamento inválido/bloqueado e teclado. Resultado do CI deve ser consultado; não declarar teste aprovado antes da execução. Não há teste do jogo, outros navegadores, leitores de tela ou impressão.

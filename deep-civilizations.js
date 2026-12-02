@@ -2942,7 +2942,7 @@ Object.assign(civDeepGuides,{
       [
         "Bondi",
         "Trevas / melhorias",
-        "75 F + 25 M (referência comunitária)",
+        "85 F + 15 M (17.1.12388)",
         "Anticavalaria e pressão precoce",
         "Arqueiros"
       ],
@@ -4982,7 +4982,7 @@ Object.assign(civDeepGuides, {
       ],
       [
         "4. Os feudos Hojo, Takeda e Oda",
-        "Cada feudo concede influência e benefícios de clã, com níveis e tecnologias condicionados ao apoio escolhido. [sengokuOfficial] A árvore comunitária e o guia indicam 125 madeira e 125 pedra por feudo. [sengokuTree] Três custariam nominalmente 375 de cada recurso, sem população ou tropas. Hojo é uma rota de quartel: Samurai Bow permite ataque periódico à distância dos Naginata Samurai; com apoio suficiente, tropas de quartel treinadas na influência podem ganhar deflexão. Takeda oferece tecnologias de movimento e arma Odachi para Samurai Montado, útil contra infantaria. Oda beneficia Yumi e desbloqueia tecnologias de pólvora e Ozutsu precoce. Não trate a escolha como obrigação de fazer uma única classe até o fim: mesmo Oda precisa de lanças quando há cavalaria. Verifique a influência antes de colocar produção; construir quartel do outro lado do mapa pode desperdiçar o benefício. Leia os limites de feudos e requisitos de nível no cliente antes de comprar mais um."
+        "Cada feudo concede influência e benefícios de clã, com níveis e tecnologias condicionados ao apoio escolhido. [sengokuOfficial] No 17.1 os três níveis de Daimyo Estate custam, respectivamente, 100, 200 e 400 de madeira e a mesma quantidade de pedra. [auditPatch] Adquirir os três por esses preços nominais soma 700 de cada recurso, sem tropas; não use o antigo custo uniforme indicado na árvore histórica. Confirme a progressão efetiva exibida antes de construir. Hojo é uma rota de quartel: Samurai Bow permite ataque periódico à distância dos Naginata Samurai; com apoio suficiente, tropas de quartel treinadas na influência podem ganhar deflexão. Takeda oferece tecnologias de movimento e arma Odachi para Samurai Montado, útil contra infantaria. Oda beneficia Yumi e desbloqueia tecnologias de pólvora e Ozutsu precoce. Não trate a escolha como obrigação de fazer uma única classe até o fim: mesmo Oda precisa de lanças quando há cavalaria. Verifique a influência antes de colocar produção; construir quartel do outro lado do mapa pode desperdiçar o benefício. Leia os limites de feudos e requisitos de nível no cliente antes de comprar mais um."
       ],
       [
         "5. Daimyo e levas: presença útil, não sacrifício automático",
@@ -5306,11 +5306,11 @@ Object.assign(civDeepGuides, {
       ],
       [
         "7. Composição por classe de elefante",
-        "O Raider é cavalaria leve, substitui o Horseman e usa atropelamento; aproveite-o contra retaguardas e equipamento quando existe passagem. Não atravesse lanças apoiadas só por possuir ataque em área. Healer é apoio religioso montado de combate, não unidade para perseguir inimigos. Ballista é cerco montado que substitui Springald e atinge múltiplos alvos alinhados. [tugOfficial] A nota 16.2.10604 reduziu o preço de Ballista para 250 alimento e 350 ouro, com 40 s de produção. [tugJinBalance] Dois exigem 500 alimento, 700 ouro e oito espaços populacionais conforme alteração de 15.3. [tugBalance] Isso é investimento de apoio: proteja-os com infantaria e escolha ângulo contra grupos compactos. War Elephant é opção contra cavalaria e estruturas segundo a referência; o custo em azeite publicado na tabela comunitária não é compatível com Tughlaq, então não é utilizado. [tugGuide] Confirme as etiquetas de classe e atributos para escolher counters."
+        "O Raider é cavalaria leve, substitui o Horseman e usa atropelamento; aproveite-o contra retaguardas e equipamento quando existe passagem. Não atravesse lanças apoiadas só por possuir ataque em área. Healer é apoio religioso montado de combate, não unidade para perseguir inimigos. Ballista é cerco montado que substitui Springald e atinge múltiplos alvos alinhados. [tugOfficial] A nota 16.2.10604 reduziu o preço de Ballista para 250 alimento e 350 ouro, com 40 s de produção. [tugJinBalance] Dois exigem 500 alimento, 700 ouro e seis espaços populacionais, pois o 17.1 reduziu o custo de quatro para três por unidade. [auditPatch] Isso é investimento de apoio: proteja-os com infantaria e escolha ângulo contra grupos compactos. War Elephant é opção contra cavalaria e estruturas segundo a referência; o custo em azeite publicado na tabela comunitária não é compatível com Tughlaq, então não é utilizado. [tugGuide] Confirme as etiquetas de classe e atributos para escolher counters."
       ],
       [
         "8. Castelos e Imperial: fortalecer o que sobrevive",
-        "Compound of the Defender libera a quarta melhoria do governador; o desconto de pedra passou de 20% a 25% em 16.2.10604. [tugJinBalance] Aplicando 25% hipoteticamente ao custo de 400 pedra de um forte elegível, ele passaria a 300, economia de 100 pedra; confirme quais edifícios e melhorias entram na regra. House of Learning oferece tecnologias específicas para elefantes e infantaria, com reduções de custo registradas em 15.3. [tugBalance] Escolha se precisa dos benefícios militares e pode pagá-los. Na Imperial, Hisar Academy passou a gerar 70 alimento e 70 ouro por governador ativo, por minuto segundo o guia. Três ativos equivalem a 210 de cada por minuto se mantidos; perder um reduz o fluxo. Palace of the Sultan oferece escolha imediata de governador no nível quatro. [tugOfficial] Prefira renda prolongada quando os fortes são seguros ou benefício imediato quando uma necessidade militar decide a partida."
+        "Compound of the Defender libera a quarta melhoria do governador; o desconto de pedra passou de 25% a 35% no 17.1. [auditPatch] Aplicando 35% hipoteticamente a um forte elegível de 400 pedra, ele passaria a 260, economia de 140 pedra; confirme quais edifícios e melhorias entram na regra. House of Learning oferece tecnologias específicas para elefantes e infantaria, com reduções de custo registradas em 15.3. [tugBalance] Escolha se precisa dos benefícios militares e pode pagá-los. Na Imperial, Hisar Academy passou a gerar 70 alimento e 70 ouro por governador ativo, por minuto segundo o guia. Três ativos equivalem a 210 de cada por minuto se mantidos; perder um reduz o fluxo. Palace of the Sultan oferece escolha imediata de governador no nível quatro. [tugOfficial] Prefira renda prolongada quando os fortes são seguros ou benefício imediato quando uma necessidade militar decide a partida."
       ],
       [
         "9. Enfrentar Tughlaq usando jogo base",
@@ -5339,14 +5339,14 @@ Object.assign(civDeepGuides, {
       [
         "Healer Elephant",
         "Castelos / Feudal com Dome",
-        "150 F + 220 O antes de desconto (referência)",
+        "120 F + 220 O antes de desconto (17.1)",
         "Cura dupla e combate com infantaria",
         "Arqueiros em massa, besteiros"
       ],
       [
         "Ballista Elephant",
         "Castelos",
-        "250 F + 350 O; 40 s (16.2.10604)",
+        "250 F + 350 O; 40 s (16.2); 3 população (17.1)",
         "Cerco de linha contra infantaria",
         "Lanças e antiarmadura com acesso"
       ],
@@ -5530,11 +5530,11 @@ Object.assign(civDeepGuides, {
       ],
       [
         "2. Aldeão montado: um orçamento de reposição",
-        "A ficha comunitária AoE4 Helper informa 65 alimento, 50 ouro, 35 segundos e 85 HP, com limite inicial de 20, aumentado em três por tributário. [jinVillager] O guia confirma custo e duração, mas diverge na armadura (0/0 contra 3/3 na outra ficha); não adotamos um valor de armadura. [jinGuide] Em um exemplo hipotético, se a alternativa comum custa 50 alimento, trocar cinco por montados implica 75 alimento e 250 ouro adicionais, além de diferença de ocupação da fila. Cinco montados exigem 175 segundos de TC sem modificadores. Suponha ganho líquido adicional de 15 recursos/min por montado plenamente empregado: seriam 75/min após todos prontos. Isso não equivale à amortização integral, pois não considera moedas diferentes, fila, perdas e custo temporal. Use a velocidade para reduzir caminhada, e não envie cinco trabalhadores a um recurso distante sem visão. A série 17.0 corrigiu Specialized Pick e Shaft Mining para afetarem corretamente a coleta de ouro do montado. [patch]"
+        "O patch 17.1 fixa 70 alimento e 50 ouro. [auditPatch] A ficha comunitária anterior informa 35 segundos e 85 HP, com limite inicial de 20, aumentado em três por tributário. [jinVillager] O guia histórico diverge na armadura (0/0 contra 3/3 na outra ficha); não adotamos um valor de armadura. [jinGuide] Em um exemplo hipotético, se a alternativa comum custa 50 alimento, trocar cinco por montados implica 100 alimento e 250 ouro adicionais, além de diferença de ocupação da fila. Cinco montados exigem 175 segundos de TC sem modificadores. Suponha ganho líquido adicional de 15 recursos/min por montado plenamente empregado: seriam 75/min após todos prontos. Isso não equivale à amortização integral, pois não considera moedas diferentes, fila, perdas e custo temporal. Use a velocidade para reduzir caminhada, e não envie cinco trabalhadores a um recurso distante sem visão. A série 17.0 corrigiu Specialized Pick e Shaft Mining para afetarem corretamente a coleta de ouro do montado. [patch]"
       ],
       [
         "3. Pastagens: estoque militar e bônus permanente enquanto mantido",
-        "Grasslands são construídas em locais oferecidos a cada avanço. Armazenam até cinco cavalos, com intervalo Feudal reduzido de 90 a 75 s em 16.2.10604. [tugJinBalance] A árvore comunitária informa +2 HP para cavalaria corpo a corpo e +1 para cavalaria à distância por cavalo armazenado; intervalos de 60 s em Castelos e 45 s na Imperial. [jinTree] Com três pastagens cheias, quinze cavalos representariam +30/+15 HP para unidades elegíveis, se as taxas da ficha se aplicarem. Consumir quatro cavalos para mobilização reduziria esse bônus nominal em 8/4 HP até reposição. Não multiplique o bônus por uma unidade e confunda com vida de todo o exército; ele se aplica a cada unidade elegível. Use recrutamento imediato quando uma ameaça exige força agora ou uma oportunidade justifica a perda temporária do bônus. Confira o custo final no estábulo e observe o indicador de cavalos após cada compra."
+        "Grasslands podem ser construídas livremente a partir da Feudal, sem o antigo posto concedido pelo marco; o limite aumenta em uma unidade em Castelos e outra na Imperial. [auditPatch] Armazenam até cinco cavalos, com intervalo Feudal reduzido de 90 a 75 s em 16.2.10604. [tugJinBalance] A árvore comunitária informa +2 HP para cavalaria corpo a corpo e +1 para cavalaria à distância por cavalo armazenado; intervalos de 60 s em Castelos e 45 s na Imperial. [jinTree] Com três pastagens cheias, quinze cavalos representariam +30/+15 HP para unidades elegíveis, se as taxas da ficha se aplicarem. Consumir quatro cavalos para mobilização reduziria esse bônus nominal em 8/4 HP até reposição. Não multiplique o bônus por uma unidade e confunda com vida de todo o exército; ele se aplica a cada unidade elegível. Use recrutamento imediato quando uma ameaça exige força agora ou uma oportunidade justifica a perda temporária do bônus. Confira o custo final no estábulo e observe o indicador de cavalos após cada compra."
       ],
       [
         "4. Great Pasture ou Flower Pagoda",
@@ -5550,11 +5550,11 @@ Object.assign(civDeepGuides, {
       ],
       [
         "7. Tributários e emissários: retorno depende do mapa",
-        "Emissários chegam em Castelos, estabelecem tributários em postos comerciais neutros e podem subornar soldados elegíveis. [jinOfficial] O painel comunitário indica +15% de receita de comerciantes e +3 no limite de trabalhadores montados por tributário. [jinTree] Com dois tributários, o limite de referência passa de 20 a 26; não significa que seis aldeões aparecem gratuitamente. Aos custos indicados, preencher seis vagas exige 390 alimento, 300 ouro e 210 s de produção sem modificadores. Separe o rendimento alimentar do tributário da renda comercial efetivamente entregue. A nota 16.2 corrigiu suborno ou conversão de unidades guarnecidas e a conversão de aldeões montados num espelho Jin; não dependa de comportamento antigo. [tugJinBalance] Escolte o emissário e compare a viagem com o risco de perder controle do centro. Se o posto está dominado, defenda primeiro a própria economia e não sacrifique todo o exército para forçar um tributário."
+        "Emissários chegam em Castelos, estabelecem tributários em postos comerciais neutros e podem subornar soldados elegíveis. [jinOfficial] O painel comunitário indica +15% de receita de comerciantes e +3 no limite de trabalhadores montados por tributário. [jinTree] Com dois tributários, o limite de referência passa de 20 a 26; não significa que seis aldeões aparecem gratuitamente. Aos custos indicados, preencher seis vagas exige 420 alimento, 300 ouro e 210 s de produção sem modificadores. Separe o rendimento alimentar do tributário da renda comercial efetivamente entregue. A nota 16.2 corrigiu suborno ou conversão de unidades guarnecidas e a conversão de aldeões montados num espelho Jin; não dependa de comportamento antigo. [tugJinBalance] Escolte o emissário e compare a viagem com o risco de perder controle do centro. Se o posto está dominado, defenda primeiro a própria economia e não sacrifique todo o exército para forçar um tributário."
       ],
       [
         "8. Castelos: defesa territorial ou religião",
-        "Dragon Pavilion concede posições Meng'an Mouke aos TCs e facilita emissários segundo o guia; as posições chamam defensores quando inimigos se aproximam. Mountain Hall oferece rota monástica com Karma e bênçãos. [jinGuide] A nota 16.2 fixou o Karma inicial do Mountain Hall em 100 e corrigiu respostas dos defensores a monges e unidades não agressivas. [tugJinBalance] Na 17.0 também foram corrigidos defensores de tributários costeiros. [patch] Não use uma defesa automática como garantia contra cerco de longo alcance; mantenha unidades e visão. Se quer disputar relíquias, compare capacidade de escoltar monges e benefício religioso com a proteção de vários TCs. Uma expansão defensiva não é automática: se há muitas lanças rivais, combine Mohe, Bed Crossbow e outras tropas disponíveis. O roteiro agressivo comunitário apresenta Castelos às 14:40, enquanto outra rota aponta 9:02; não misture como se fossem a mesma abertura."
+        "Dragon Pavilion concede posições Meng'an Mouke aos TCs e facilita emissários segundo o guia; as posições chamam defensores quando inimigos se aproximam. Mountain Hall oferece rota monástica com Karma e bênçãos. [jinGuide] A nota 16.2 corrigiu respostas dos defensores a monges e unidades não agressivas. [tugJinBalance] O 17.1 eleva Karma inicial a 300, aumenta geração por trabalhadores em 10% e reduz a penalidade por morte a três. [auditPatch] Na 17.0 também foram corrigidos defensores de tributários costeiros. [patch] Não use uma defesa automática como garantia contra cerco de longo alcance; mantenha unidades e visão. Se quer disputar relíquias, compare capacidade de escoltar monges e benefício religioso com a proteção de vários TCs. Uma expansão defensiva não é automática: se há muitas lanças rivais, combine Mohe, Bed Crossbow e outras tropas disponíveis. O roteiro agressivo comunitário apresenta Castelos às 14:40, enquanto outra rota aponta 9:02; não misture como se fossem a mesma abertura."
       ],
       [
         "9. Imperial: complementar a cavalaria",
@@ -5569,7 +5569,7 @@ Object.assign(civDeepGuides, {
       [
         "Aldeão montado",
         "Trevas",
-        "65 F + 50 O; 35 s (ficha comunitária)",
+        "70 F + 50 O (17.1); 35 s (referência 17.0)",
         "Coleta e construção móveis",
         "Incursões, exposição e custo"
       ],
@@ -5597,7 +5597,7 @@ Object.assign(civDeepGuides, {
       [
         "Emissary",
         "Castelos",
-        "Custo a conferir",
+        "50 F + 100 O (17.1); duração a conferir",
         "Tributários e suborno elegível",
         "Interceptação e postos contestados"
       ],
@@ -5643,7 +5643,7 @@ Object.assign(civDeepGuides, {
       ],
       [
         "~4:40",
-        "Feudal de referência Great Pasture; observe locais de pastagem.",
+        "Feudal de referência Great Pasture; planeje pastagens construíveis desde Feudal.",
         "Flower Pagoda é rota distinta."
       ],
       [
@@ -5815,7 +5815,7 @@ Object.assign(civDeepGuides, {
     "sections": [
       [
         "1. A economia começa nas bagas",
-        "Escoceses são uma civilização de Raiders of the North, não uma variante inglesa. O gado trabalha junto a arbustos, enquanto casas-torre produzem e abrigam os animais. [scotsOfficial] A referência da série 17.0 informa custo de 75 alimento e 25 ouro por animal, 25 segundos de produção, 75 HP (pontos de vida), 30 alimento/min e nenhuma população. [scotsGuide] O custo e a vida também aparecem na árvore comunitária. [scotsTree] Quatro animais adicionais custam 300 alimento e 100 ouro e rendem nominalmente 120 alimento/min se todos estiverem pastando. A recuperação dos 300 de alimento leva 2,5 minutos após todos começarem a produzir; não recupera ouro e ignora treinamento, deslocamento, interrupções e custo da casa-torre. Não chame isso de amortização integral. Reserve alimento para aldeões e ouro para avançar. O limite inicial informado é nove animais, ampliável por marcos das Highlands; não preencha o limite cegamente se houver pressão."
+        "Escoceses são uma civilização de Raiders of the North, não uma variante inglesa. O gado trabalha junto a arbustos, enquanto casas-torre produzem e abrigam os animais. [scotsOfficial] O custo oficial de 17.1 é 70 alimento e 25 ouro por animal. [auditPatch] A referência 17.0 registra 25 segundos de produção, 75 HP (pontos de vida), 30 alimento/min e nenhuma população; confirme os atributos não revisados no cliente. [scotsGuide] [scotsTree] Quatro animais adicionais custam 280 alimento e 100 ouro e renderiam nominalmente 120 alimento/min se a taxa histórica permanecer aplicável. A recuperação dos 280 de alimento leva cerca de 2,33 minutos após todos começarem a produzir; não recupera ouro e ignora treinamento, deslocamento, interrupções e custo da casa-torre. Não chame isso de amortização integral. Reserve alimento para aldeões e ouro para avançar. O limite inicial informado é nove animais, ampliável por marcos das Highlands; não preencha o limite cegamente se houver pressão."
       ],
       [
         "2. Casa-torre, população e gado sob ataque",
@@ -5827,7 +5827,7 @@ Object.assign(civDeepGuides, {
       ],
       [
         "4. Viveiros monásticos e limite regional",
-        "Kirkman é a unidade religiosa que cria Fishponds (viveiros de peixes) para arrecadar ouro e melhorar a coleta de trabalhadores próximos. A quantidade permitida aumenta com marcos das Lowlands. [scotsTree] Coloque um viveiro em área que permaneça produtiva; uma frente de madeira prestes a se esgotar pode deixar seu benefício longe dos trabalhadores. A ficha de Kirkman apresenta custo e tempo incompletos na árvore comunitária, divergindo do guia; consulte o painel em vez de tratar números como confirmados. [scotsGuide] Se 10 aldeões coletam hipoteticamente 35 recursos/min cada e o bônus efetivo fosse 10%, o acréscimo seria 35/min com todos cobertos, ou 14/min com quatro cobertos. O percentual é apenas hipótese e não atributo do jogo. Registre o ouro produzido separadamente do aumento de coleta; não confunda viveiro com relíquia nem com comércio."
+        "Kirkman é a unidade religiosa que cria Fishponds (viveiros de peixes) para arrecadar ouro e melhorar a coleta de trabalhadores próximos. A quantidade permitida aumenta com marcos das Lowlands. [scotsTree] Coloque um viveiro em área que permaneça produtiva; uma frente de madeira prestes a se esgotar pode deixar seu benefício longe dos trabalhadores. O custo oficial do Kirkman é 50 alimento e 100 ouro, e a geração de ouro do viveiro passou a 45/min. [auditPatch] O tempo de treinamento continua a conferir, pois a ficha comunitária é incompleta. [scotsGuide] Se 10 aldeões coletam hipoteticamente 35 recursos/min cada e o bônus efetivo fosse 10%, o acréscimo seria 35/min com todos cobertos, ou 14/min com quatro cobertos. O percentual é apenas hipótese e não atributo do jogo. Registre o ouro produzido separadamente do aumento de coleta; não confunda viveiro com relíquia nem com comércio."
       ],
       [
         "5. Mustering Hall: a reserva militar tem limites",
@@ -5858,7 +5858,7 @@ Object.assign(civDeepGuides, {
       [
         "Highland Cattle",
         "Trevas",
-        "75 F + 25 O; 25 s (referência)",
+        "70 F + 25 O (17.1); 25 s (referência 17.0)",
         "Alimento em bagas sem população",
         "Incursões e interrupções"
       ],
@@ -6063,3 +6063,28 @@ Object.assign(civDeepGuides, {
     ]
   }
 });
+
+/* v0.9.1: revisão dirigida de impacto, não auditoria integral dos capítulos. */
+Object.assign(civDeepSources,{auditPatch:["Patch oficial 17.1.12388, consultado em 02/12/2026","https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/"]});
+const civPatchNotes={
+  "Ingleses": "Salão do Conselho: desconto de 10% para todas as unidades produzíveis no edifício. Revise o orçamento da abertura e confira custo final no painel; a build histórica não foi cronometrada novamente.",
+  "Franceses": "As opções de recursos dos comerciantes passaram ao mercado e à doca, compartilhadas entre edifícios; ativar múltiplas divide a coleta. O Red Palace deixa de conceder armamento a fortalezas e TCs quando destruído. Observe esse efeito antes de investir em cerco.",
+  "Otomanos": "Escola Militar: taxa-base nominal de 72 recursos equivalentes/min, não renda no estoque. Mehter agora custa 100 alimento + 60 ouro, treina em 25 s e tem 180 HP. A aura de marcha beneficia também unidades dentro da área. Recalcule tempo de reforços por unidade e proteja o suporte.",
+  "Sacro Império Romano": "Forlorn Hope, no quartel em Castelos, custa 150 alimento e 350 ouro e amplia em 25% o raio de área de efeito dos Landsknechte. Inspired Warriors também pode ser aplicado pela aura de Aachen e do mosteiro. Contra infantaria agrupada, considere espaçamento; raio maior não é percentual idêntico de dano.",
+  "Dinastia Abássida": "Camel Archers voltam a aplicar corretamente bônus de dano contra Border Reivers. Esta correção é específica de alvo, não aumento universal do dano de camelos. Não extrapole o efeito a todas as classes.",
+  "Mongóis": "Steppe Lancer disponível já na Feudal, custo-base 100 alimento + 250 ouro; melhoria Improved Steppe Lancers custa 350 pedra. Incendiar prédio volta a acionar recompensa imediatamente. Não limite o scouting Feudal a Keshiks e Mangudai; preserve recursos e visão contra ameaça adicional.",
+  "Chineses": "TCs geram impostos por entregas de recursos, treinamento e pesquisa. Academia Imperial: desconto de oficiais passa a 15% (a nota oficial escreve o sinal de forma inconsistente); bônus de imposto em entrega +50%, e em treinamento/pesquisa +100%. Grenadier passa a 13 de dano-base. Reavalie rotas de cobrança, não transforme imposto gerado em ouro já disponível.",
+  "Sultanato de Déli": "Infantaria constrói muralhas 50% mais lentamente que aldeões; Compound of the Defender aumenta desconto de pedra a 35%. Planeje tempo de fechamento e não assuma retorno instantâneo. IA voltou a produzir eruditos corretamente.",
+  "Malianos": "Pit Mine passa a 1750 HP; efeito de veneno dura 8 s com o mesmo dano total. Gado abrigado no rancho não deve morrer pelo bug anterior. Reavalie exposição e duração do ataque sem confundir duração do veneno com aumento de dano total.",
+  "Dinastia Macedônica": "Pattern Welding e Blade Inlaying custam 200, 400 e 800 prata por nível. Planeje reserva por moeda e atrase a melhoria se a resposta militar for mais urgente. Não aplique preço antigo às próximas tecnologias.",
+  "Vikings": "Começam com três ovelhas; Farmstead concede +45% de coleta e permite entrega de alimento na Longhouse. Bondi: 85 alimento + 15 madeira; Hirdman Feudal tem 3 de armadura corpo a corpo. Turnshoes: +20% dano de carga; flechas extras Hagl Brodda sofrem redução de dano de 4. Dreki concede +10% de velocidade de produção de Berserker; Jofurr exige 3000 alimento. Baugr acelera pesquisas de melhoria do Bondi; Shield Maidens mobilizadas pelo Konungr não contam no limite específico e passam a 3 armadura à distância. Valdemar concede 15 ouro por morte de Jylland Knight. Sunstones custa 75 madeira + 125 ouro. Reavalie a abertura com menos ovelhas, scout de infantaria e economia, sem impor timings antigos.",
+  "Japoneses": "Atakebune tem 700 HP. Confira o novo orçamento naval; maior vida não altera por si só a necessidade de escolta nem a composição adequada.",
+  "Joana d'Arc": "Perder o Red Palace desativa o benefício de armamentos das fortalezas e TCs. Não presuma que a defesa permanece igual depois de destruir o marco; a mudança vale também para Franceses.",
+  "Legado de Zhu Xi": "TCs passaram a gerar impostos nas três atividades indicadas pela nota. Jiangnan: primeiro exército exige 2500 recursos investidos; teto de exigência 8500. Jardins: ativação total de 270 s, acréscimo de recursos de 6% a cada 30 s. Grenadier tem 13 de dano. O exemplo anterior de crescimento de 60% continua como hipótese de estoque, não taxa verificada do patch; registre crescimento e pagamentos reais.",
+  "Cavaleiros Templários": "Navio de peregrino: velocidade 0,75; aura de vida de doca +10%; Battle Glory dos Teutonic Knights limitado a 100 acúmulos. Não planeje renda naval com velocidade antiga ou bônus de combate ilimitado.",
+  "Sengoku Daimyo": "Atakebune tem 700 HP; Castle of the Crow concede +20% de dano ao cerco elegível. Koka: projétil de granada Shinobi 10% mais rápido e reconhecimento recarrega em 90 s. Temple of Equality: Ikko-Ikki em 25 s, Mountain Top Training, Kampo Medicine e Nebutsu custam 150 ouro cada. Feudos revisados no corpo do manual.",
+  "Dinastia Tughlaq": "Raider Elephant (Feudal/Castelos/Imperial): HP 225/275/380, dano 16/21/26. Healer: 120 alimento + 220 ouro antes de desconto. Ballista: 3 população, bônus contra infantaria corpo a corpo 15/17, armadura corpo a corpo 4/5 em Castelos/Imperial. Benefactor Fort custa 50 ouro + 100 pedra; Woven Baskets 50 F + 50 M + 200 O, Carrying Frame 100 F + 100 M + 300 O, Elephant Harness 200 F + 200 M + 500 O. Desconto de pedra 35%; infantaria demora mais para construir muralhas.",
+  "Dinastia Jin": "Pastagens livres desde Feudal; +1 limite em cada era posterior. Aldeão montado 70 F + 50 O. Dragon Pavilion não concede emissário gratuito ao concluir. Mountain Hall: Karma inicial 300, geração por trabalhadores +10%, penalidade por morte 3; bônus de fazendas 65%, ouro de relíquias +250%, velocidade de ataque defensiva +40%. Recalcule a expansão e não conte uma concessão que deixou de existir.",
+  "Escoceses": "Mobilização de Border Reivers: 10 tropas; armadura à distância 3 em Castelos, 4 na Imperial. Gado 70 F + 25 O; Fermtouns and Pastures +33% de coleta; abrigo inicial da Tower House para 3 animais, Barmkins acrescenta 3. Kirkman 50 F + 100 O; viveiro 45 O/min. Basket Hilted Broadsword 150 F + 350 O. Saint’s Relic pode ir ao Mustering Hall; gado pode ser visado por defesas ociosas. Destruir Dhun Eideann desativa bônus de cerco. Reavalie proteção do gado, custo religioso e retorno, sem presumir tempos históricos."
+};
+for(const [name,note] of Object.entries(civPatchNotes)){const g=civDeepGuides[name];g.patchImpact={patch:'17.1.12388',reviewed:'02/12/2026',scope:'impacto dirigido; demais atributos e builds pendentes',note};if(!g.refs.includes('auditPatch'))g.refs.push('auditPatch');}

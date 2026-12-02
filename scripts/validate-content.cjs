@@ -18,6 +18,12 @@ function validate(read) {
   const {deepSources,deepLessons}=load("deep-lessons.js",["deepSources","deepLessons"]);
   const {civDeepSources,civDeepGuides}=load("deep-civilizations.js",["civDeepSources","civDeepGuides"]);
   const {matchupDeepSources,matchupDeepGuides}=load("deep-matchups.js",["matchupDeepSources","matchupDeepGuides"]);
+  const {civPatchNotes}=load("deep-civilizations.js",["civPatchNotes"]);
+  const {balanceAudit}=load("training-lab.js",["balanceAudit"]);
+  check(balanceAudit.patch==="17.1.12388"&&/^https:\/\//.test(balanceAudit.source),"Auditoria: metadados ausentes");
+  check(Object.keys(civPatchNotes).length===19&&Object.keys(civPatchNotes).every(n=>names.includes(n)&&civDeepGuides[n]?.patchImpact?.note===civPatchNotes[n]&&civDeepGuides[n].patchImpact.patch===balanceAudit.patch&&civDeepGuides[n].refs.includes("auditPatch")),"Auditoria: notas de civilização inconsistentes");
+  check(Object.keys(balanceAudit.mapNotes).length===6&&Object.keys(balanceAudit.doctrineNotes).length===14&&Object.keys(balanceAudit.lessonNotes).every(n=>Number(n)>=0&&Number(n)<deepLessons.length),"Auditoria: cobertura transversal");
+  check(js.includes("patchNotice")&&js.includes("matchupPatchNotice")&&js.includes("d.patchImpact"),"Auditoria: avisos não integrados");
   const expectedScripts=["field-manual.js","matchup-plans.js","training-lab.js","deep-lessons.js","deep-civilizations.js","deep-matchups.js"];
   const actualScripts=[...html.matchAll(/<script src="([^"]+)">/g)].map(x=>x[1]);
   check(JSON.stringify(actualScripts)===JSON.stringify(expectedScripts),"HTML: ordem ou lista de scripts alterada; revise o validador conscientemente");

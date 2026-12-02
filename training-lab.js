@@ -2345,3 +2345,45 @@ const formatDeepGuides={
     ]
   }
 };
+
+/* Metadados de triagem de impacto v0.9.1; não alteram progresso. */
+const balanceAudit={
+  "patch": "17.1.12388",
+  "reviewed": "02/12/2026",
+  "source": "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/",
+  "mapNotes": {
+    "Aberto": "Distribuição de ovelhas agora mais consistente junto ao início. Lobos dispersos removidos; covis em Ascension, Cliffside, Danube River, Golden Pit, Hideout e Fangs, com recompensa de 20 ouro por lobo. Não aplique contagem de ovelhas histórica como regra geral.",
+    "Semifechado": "Altai tem uma linha grande e uma pequena de madeira por jogador e passagem maior entre penhascos; High View e Hill and Dale receberam correções de posicionamento, acessos e recursos. Reconheça os corredores efetivos.",
+    "Fechado": "Gorge teve ajustes em florestas e agrupamento de recursos; Altai ganhou passagem maior entre penhascos. Glade recebeu correção de passagens em mata densa. Não dependa de fechamento presumido por uma geração anterior.",
+    "Híbrido": "Baltic, Boulder Bay, Golden Heights e Himeyama receberam correções de acesso à água ou pesca. Projéteis dos navios de flechas 15% mais rápidos. Verifique a distribuição real e não trate o bônus como aumento de dano.",
+    "Aquático": "Lake Side e Waterholes receberam ajustes na pesca profunda; Thickets e Himeyama em construção de docas. Navios de flechas: projéteis +15% de velocidade; navios explosivos agrupados voltam a atacar diretamente. Revise controle e escolta, não invente novo triângulo naval.",
+    "Recursos disputados": "Wasteland: mina inicial de 4000 ouro, outra de 4000 adicionada por jogador fora da área inicial; florestas iniciais 2–3 tiles mais distantes e locais sagrados 10–20 tiles mais separados. Hidden Valley ganhou terceiro arbusto de bagas por jogador. Waterlanes e Mountain Lakes receberam correções de depósitos. Planeje transição e visão mais cedo."
+  },
+  "lessonNotes": {
+    "0": "Forest Lords está disponível no jogo base, solo/co-op; matchmaking e metaprogressão do Crucible completo exigem DLC compatível. Pausa com comandos agora disponível no single-player. Replays de versões anteriores podem não carregar.",
+    "1": "Distribuição de ovelhas e lobos mudou; reconfirme rotas de scout, caça e recursos. Ovelhas mais previsíveis perto do início não garantem quantidade fixa.",
+    "3": "Aberturas e tempos da série 17.0 são referências históricas. Salão do Conselho recebe desconto de 10% para todas as unidades; orçamento e tempo devem ser conferidos no cliente.",
+    "5": "Observe ovelhas perto da base, covis e novas passagens; exploração continua necessária. A recompensa de covil é 20 ouro por lobo.",
+    "11": "Forlorn Hope do HRE amplia raio de área; não confunda com aumento percentual de dano. Formação dispersa mudou distribuição de colunas.",
+    "12": "Formação dispersa da infantaria tem mais colunas antes de outra linha; torres de muralha detectam furtividade e disfarce. Revise posição e visão.",
+    "13": "Cervos carregados se deterioram a 1,2 alimento/s; isso não equivale à renda final de caça. Verifique transição de comida e ouro.",
+    "16": "Mapas tiveram redistribuição de ovelhas, remoção de lobos dispersos e correções de recursos e posições; confira os seis manuais de mapas.",
+    "19": "Replays e partidas observáveis de versões anteriores podem não carregar no 17.1. Registre eventos antes de atualizar; não declare replay verificado sem acesso."
+  },
+  "doctrineNotes": {
+    "Dark Age Rush": "Ovelhas iniciais vikings reduzidas a três e Bondi mudou distribuição de custo. Reconheça a abertura; não repita timing pré-patch como garantia.",
+    "Feudal Rush": "Steppe Lancer mongol passou à Feudal; Council Hall tem desconto de 10%. Reavalie primeira ameaça e orçamento.",
+    "Feudal All-in": "Nova oferta Feudal mongol e custos vikings alteram janela; não conte com força pronta baseada em roteiro histórico.",
+    "Tower Rush": "Recompensa mongol ao incendiar prédio corrigida; redistribuição de recursos altera alvos. Confirme posição e acesso.",
+    "Fast Castle": "Forlorn Hope, Jin, Tughlaq e outras alterações de Castelos mudam decisões após avanço. Custo e tempo de prontidão devem ser distinguidos.",
+    "2TC Boom": "Menos ovelhas iniciais vikings e mudança de gado escocês exigem recalcular alimento. Jin e Chineses têm alterações de trabalhadores ou impostos.",
+    "Fast Imperial": "Red Palace perde armamento concedido após destruição; tecnologias e bônus vikings mudaram. Confira o benefício realmente ativo.",
+    "Turtle": "Torres de muralha detectam furtividade/disfarce. Déli/Tughlaq: infantaria constrói muralha 50% mais devagar, desconto de pedra de 35% no marco correspondente.",
+    "Raiding": "Steppe Lancers na Feudal e recompensa mongol corrigida: proteja acesso e identifique classe. Carga de cavaleiros tem indicador de recarga.",
+    "Timing Push": "Escolas otomanas e custos de tropas alterados; a chegada efetiva precisa ser medida em vez de copiar janela anterior.",
+    "Attrition": "Vikings têm recompensa de morte Jylland alterada e Malianos veneno mais longo com mesmo dano total. Recalcule reposição.",
+    "Containment": "Wasteland tem menos ouro inicial e depósitos externos adicionais; não presuma as mesmas rotas de negação.",
+    "Map Domination": "Locais sagrados de Wasteland mais afastados; outros mapas receberam correções de geração. Observe objetivo real.",
+    "Trade Boom": "Franceses: opções de recurso passam ao mercado/doca e são globais; não tente ajustar cada mercador. Navios de peregrinos templários mais lentos."
+  }
+};

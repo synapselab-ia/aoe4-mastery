@@ -30,6 +30,12 @@ function validate(read) {
   check(deepLessons[3].sections[3][1].includes("300 alimento e 265 madeira")&&js.includes("300 alimento e 265 madeira"),"Auditoria: orçamento do Salão divergente");
   const quizSlots=Object.values(matchupDeepGuides).flatMap(g=>Object.values(g)).reduce((acc,g)=>(acc[g.quiz[2]]++,acc),[0,0,0]);
   check(quizSlots.every(x=>x>=15),"Confrontos: viés de posição das alternativas");
+  const {learningTracks,lessonEssentials}=load("deep-lessons.js",["learningTracks","lessonEssentials"]);
+  const trailIds=learningTracks.flatMap(t=>t.ids),studyMinutes=lessonEssentials.reduce((s,t)=>s+t.minutes,0),toolRoutes=["build","economy","counters","matchups","doctrines","crisis","formats","maps","training"];
+  check(learningTracks.length===6&&JSON.stringify(trailIds)===JSON.stringify(deepLessons.map((_,i)=>i)),"Trilha: ordem ou cobertura inválida");
+  check(lessonEssentials.length===20&&lessonEssentials.every((t,i)=>t.id===i&&Number.isInteger(t.minutes)&&t.minutes>=5&&t.minutes<=20&&[t.action,t.evidence,t.exception].every(s=>typeof s==="string"&&s.trim().length>20)&&toolRoutes.includes(t.tool))&&studyMinutes>=180&&studyMinutes<=300,"Trilha: atividade, evidência, exceção, ferramenta ou orçamento inválidos");
+  check(learningTracks.every(t=>[t.title,t.goal,t.gate,t.toolLabel].every(s=>typeof s==="string"&&s.trim())&&toolRoutes.includes(t.tool)),"Trilha: módulo inválido");
+  check(js.includes("learningOverview")&&js.includes("lessonFocus")&&js.includes("id=\"lessonTheory\""),"Trilha: integração ausente");
   const expectedScripts=["field-manual.js","matchup-plans.js","training-lab.js","deep-lessons.js","deep-civilizations.js","deep-matchups.js"];
   const actualScripts=[...html.matchAll(/<script src="([^"]+)">/g)].map(x=>x[1]);
   check(JSON.stringify(actualScripts)===JSON.stringify(expectedScripts),"HTML: ordem ou lista de scripts alterada; revise o validador conscientemente");

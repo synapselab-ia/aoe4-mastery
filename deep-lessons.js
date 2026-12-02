@@ -2454,3 +2454,243 @@ deepLessons.push(...[
 /* v0.9.1.1: fonte do orçamento atualizado. */
 deepSources.auditPatch=["Notas oficiais 17.1.12388, consulta 02/12/2026","https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/"];
 deepLessons[3].refs.push('auditPatch');
+
+/* v0.9.3: trilha essencial; estimativas de estudo guiado, prática integral separada. */
+const learningTracks=[
+  {
+    "title": "Fundamentos: controlar sem travar",
+    "ids": [
+      0,
+      1,
+      2
+    ],
+    "goal": "Controle TC, coleta e explorador sem abandonar tarefas.",
+    "gate": "Repita o primeiro minuto, mantenha a fila ativa e alterne economia e scout.",
+    "tool": "build",
+    "toolLabel": "Abrir treinador"
+  },
+  {
+    "title": "Primeira abertura e leitura do adversário",
+    "ids": [
+      3,
+      4,
+      5
+    ],
+    "goal": "Chegue à Feudal, reconheça unidades e escolha proteção.",
+    "gate": "Execute uma abertura, identifique a ameaça e justifique a composição.",
+    "tool": "counters",
+    "toolLabel": "Consultar counters"
+  },
+  {
+    "title": "Sobreviver, pressionar e avançar",
+    "ids": [
+      6,
+      7,
+      8
+    ],
+    "goal": "Ataque com saída, recupere a economia e use cada era com propósito.",
+    "gate": "Faça uma incursão e uma defesa; explique a próxima decisão.",
+    "tool": "crisis",
+    "toolLabel": "Consultar protocolos"
+  },
+  {
+    "title": "Preparação para jogar com amigos",
+    "ids": [
+      9,
+      10,
+      11
+    ],
+    "goal": "Entenda regras, distribuição econômica e custo de oportunidade.",
+    "gate": "Defina formato, primeiro objetivo e orçamento antes de comprar tropas ou tecnologia.",
+    "tool": "economy",
+    "toolLabel": "Abrir laboratório econômico"
+  },
+  {
+    "title": "Combate e sustentação",
+    "ids": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "goal": "Proteja unidades frágeis, dispute ouro e sustente cerco e reforços.",
+    "gate": "Preserve a retaguarda, identifique fonte alternativa e explique gargalo de reposição.",
+    "tool": "doctrines",
+    "toolLabel": "Consultar doutrinas"
+  },
+  {
+    "title": "Adaptação e revisão",
+    "ids": [
+      16,
+      17,
+      18,
+      19
+    ],
+    "goal": "Ajuste ao mapa, recupere crises, coordene equipe e revise decisões.",
+    "gate": "Registre uma falha com evidência, uma correção e uma métrica para a próxima partida.",
+    "tool": "matchups",
+    "toolLabel": "Abrir dossiê"
+  }
+];
+const lessonEssentials=[
+  {
+    "id": 0,
+    "minutes": 9,
+    "action": "Inicie Ingleses contra IA fácil em mapa terrestre padrão. Selecione o TC, encomende um aldeão, atribua coleta e mova o explorador. Repita o primeiro minuto.",
+    "evidence": "TC produzindo, trabalhadores com tarefas e scout em movimento.",
+    "exception": "Se ficar perdido na interface, retorne ao tutorial e repita uma ordem por vez.",
+    "tool": "build"
+  },
+  {
+    "id": 1,
+    "minutes": 12,
+    "action": "Jogue uma abertura até o minuto 10. Ao minuto 5 e 10, observe trabalhadores vivos e fila do TC. Identifique o primeiro intervalo de ociosidade.",
+    "evidence": "Registre dois totais de aldeões e uma causa de ociosidade; tente reduzir essa causa na próxima abertura.",
+    "exception": "Se houver ataque, sobreviver tem prioridade; registre a interrupção sem tratar toda perda como erro de fila.",
+    "tool": "economy"
+  },
+  {
+    "id": 2,
+    "minutes": 9,
+    "action": "Configure selecionar TC, criar aldeão, achar ociosos e grupos. Alterne TC e explorador cinco vezes; pratique dois grupos de unidades separados.",
+    "evidence": "Consiga selecionar e ordenar os grupos sem mover ambos por engano.",
+    "exception": "Se não lembrar um atalho, consulte sua configuração, não copie teclas presumidas.",
+    "tool": "build"
+  },
+  {
+    "id": 3,
+    "minutes": 15,
+    "action": "Use o treinador com Ingleses. Mantenha produção de aldeões; reúna 400 alimento e 200 ouro para o Salão. Prepare madeira, espaço e defesa para a primeira força.",
+    "evidence": "Anote conclusão Feudal, primeiro arco e se precisava de lanceiros; explique um ajuste.",
+    "exception": "Se houver ameaça ou comida insuficiente, atrase o objetivo; o cronômetro não obriga a atacar.",
+    "tool": "build"
+  },
+  {
+    "id": 4,
+    "minutes": 12,
+    "action": "Observe uma força inimiga. Identifique montados, infantaria leve ou pesada e unidades à distância. Posicione lanceiros entre montados e arcos em um treino.",
+    "evidence": "Identifique quatro relações básicas de counter e preserve a retaguarda em uma luta.",
+    "exception": "Armadura, terreno e escolta podem mudar a resposta; não escolha só pela quantidade.",
+    "tool": "counters"
+  },
+  {
+    "id": 5,
+    "minutes": 12,
+    "action": "Use o scout para ver marco, produção e recursos inimigos. Anote o que viu e qual decisão essa informação altera. Faça nova passagem.",
+    "evidence": "Uma observação confirmada, uma hipótese revista e uma ação baseada na visão.",
+    "exception": "Se o scout estiver ameaçado, recue e procure outro ângulo; ausência de visão não significa ausência de tropas.",
+    "tool": "matchups"
+  },
+  {
+    "id": 6,
+    "minutes": 12,
+    "action": "Com uma força pequena de arcos e proteção, procure coleta exposta. Planeje retirada antes de avançar; depois confira TC, população e visão.",
+    "evidence": "Ameace trabalhadores e saia com a maior parte da força; explique continuar ou recuar.",
+    "exception": "Se encontrar defesa forte, mude alvo; não ataque TC guarnecido por obrigação.",
+    "tool": "doctrines"
+  },
+  {
+    "id": 7,
+    "minutes": 12,
+    "action": "Ao detectar incursão, identifique ameaça, retire apenas trabalhadores expostos, produza resposta e restaure coleta quando seguro.",
+    "evidence": "Registre perdas e a primeira causa de interrupção; retome fila e coleta.",
+    "exception": "Se defender a mina for inviável, use fonte alternativa e preserve trabalhadores.",
+    "tool": "crisis"
+  },
+  {
+    "id": 8,
+    "minutes": 15,
+    "action": "Antes de avançar a Castelos, escolha uma vantagem a usar. Marque uma relíquia ou ouro externo e organize defesa, escolta e reforço.",
+    "evidence": "Explique o propósito do avanço e mantenha reposição ao disputar posição.",
+    "exception": "Se a ameaça imediata superar sua defesa, adie o marco e produza resposta.",
+    "tool": "economy"
+  },
+  {
+    "id": 9,
+    "minutes": 9,
+    "action": "Abra configuração de sala. Confira formato, mapa e condições de vitória; escolha primeiro objetivo e ameaça provável. Compare com um formato diferente.",
+    "evidence": "Explique uma decisão que muda entre 1v1 e equipe ou FFA.",
+    "exception": "Não presuma regras de monarca ou diplomacia; verifique a sala.",
+    "tool": "formats"
+  },
+  {
+    "id": 10,
+    "minutes": 12,
+    "action": "Escolha uma fila militar. Consulte seu custo e tempo; estime demanda por minuto e compare com coleta. Corrija um recurso deficitário.",
+    "evidence": "Identifique um gargalo e não deixe o TC sem alimento ao corrigi-lo.",
+    "exception": "Se a economia real divergir da hipótese, ajuste taxa e distribuição, não force a proporção.",
+    "tool": "economy"
+  },
+  {
+    "id": 11,
+    "minutes": 12,
+    "action": "Leia custo, duração e efeito de uma tecnologia econômica no cliente. Calcule retorno simples a partir da renda adicional esperada.",
+    "evidence": "Explique o retorno aproximado e compare com uma necessidade defensiva.",
+    "exception": "Se houver ameaça, adie pesquisa lucrativa que impeça defesa; ganho teórico não garante retorno.",
+    "tool": "economy"
+  },
+  {
+    "id": 12,
+    "minutes": 12,
+    "action": "Separe linha de frente e retaguarda. Faça recuo controlado e cubra ameaça lateral sem deslocar toda a proteção.",
+    "evidence": "Mantenha retaguarda protegida durante retirada; aponte a primeira exposição em combate.",
+    "exception": "Em passagem estreita ou contra dano em área, reposicione em vez de insistir na formação.",
+    "tool": "counters"
+  },
+  {
+    "id": 13,
+    "minutes": 12,
+    "action": "Antes de perder acesso ao ouro inicial, identifique uma alternativa e duas relíquias. Planeje rota e escolta para uma delas.",
+    "evidence": "Garanta uma alternativa segura ou explique por que precisa mudar a rota.",
+    "exception": "Se a área estiver controlada pelo rival, não envie religioso ou coletores isolados.",
+    "tool": "maps"
+  },
+  {
+    "id": 14,
+    "minutes": 12,
+    "action": "Reconheça uma estrutura defensiva e sua escolta. Escolha cerco estrutural disponível e dois apoios úteis à situação.",
+    "evidence": "Prepare posição protegida e interrompa se perder escolta; registre perdas.",
+    "exception": "Se não puder proteger o equipamento, não compre mais cerco para compensar.",
+    "tool": "counters"
+  },
+  {
+    "id": 15,
+    "minutes": 12,
+    "action": "Calcule consumo de duas filas de tropas e um TC por minuto. Compare com coleta e espaço populacional; marque ponto de reunião seguro.",
+    "evidence": "Diagnostique o limite da reposição e altere uma causa verificável.",
+    "exception": "Se tropas chegam isoladas, não confunda capacidade de produção com força disponível.",
+    "tool": "economy"
+  },
+  {
+    "id": 16,
+    "minutes": 12,
+    "action": "Em mapa terrestre, identifique duas rotas de entrada e uma saída; observe água, madeira e ouro antes de copiar a abertura.",
+    "evidence": "Liste três decisões alteradas pela geração do mapa.",
+    "exception": "Se houver água, compare custo de doca, defesa e retorno antes de investir.",
+    "tool": "maps"
+  },
+  {
+    "id": 17,
+    "minutes": 12,
+    "action": "Escolha uma crise real do treino: perda de exército, alimento, ouro ou ataque. Identifique a causa imediata e preserve produção restante.",
+    "evidence": "Retome uma fila e uma fonte de coleta; registre a próxima ação.",
+    "exception": "Se não for possível manter posição, recue e reorganize; não busque vingança imediata.",
+    "tool": "crisis"
+  },
+  {
+    "id": 18,
+    "minutes": 12,
+    "action": "Em equipe, indique alvo, momento e ameaça. Se estiver com IA, escreva o que comunicaria; estime chegada dos grupos.",
+    "evidence": "Explique uma ação coordenada e como a própria base fica protegida.",
+    "exception": "Se o aliado não chegar a tempo, escolha contenção ou retirada; não conte tropas distantes como prontas.",
+    "tool": "formats"
+  },
+  {
+    "id": 19,
+    "minutes": 12,
+    "action": "Revise uma partida disponível. Anote minuto, evidência, hipótese, consequência, alternativa e métrica. Escolha apenas uma correção.",
+    "evidence": "Na tentativa seguinte, compare a mesma métrica; explique o que mudou.",
+    "exception": "Se o replay for incompatível, use anotações contemporâneas e não invente o que não viu.",
+    "tool": "training"
+  }
+];

@@ -14,7 +14,7 @@ Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensiv
 
 ## Estado atual
 
-v0.9.2: correções técnicas de navegação, cronômetro, armazenamento e responsividade; 138/138 tópicos, 96.000 palavras e 243 questões preservados. Suíte Chromium isolada em scripts/browser-audit.py e workflow Browser audit. Consulte [AUDIT-TECH.md](AUDIT-TECH.md). A aprovação do navegador depende do resultado do workflow, não apenas deste commit. Próxima fase após aprovação: v0.9.3, engenharia pedagógica. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
+v0.9.3: trilha guiada em seis etapas, 20 atividades iniciais, 237 minutos estimados de estudo guiado (prática integral e partidas adicionais), teoria opcional e retomada pelo primeiro índice pendente. 138/138 tópicos, 96.000 palavras teóricas e 243 questões preservados. v0.9.2 aprovada no Chromium ([execução](https://github.com/synapselab-ia/aoe4-mastery/actions/runs/46910819066)). Aprovação da v0.9.3 depende do próprio CI. Próxima etapa após aprovação: v0.9.4, refinamento dos treinadores. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
 
 ## Tecnologia
 
@@ -305,3 +305,9 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Corrigidos último botão Próxima, ciclo do cronômetro ao mudar de rota, registros malformados de treino, validação de números de tentativas, diário com array inválido e mensagens de falha de armazenamento; dados válidos mantidos nas oito chaves antigas. Adicionado cache de sessão sem persistência nova. Contenção de largura e foco visível, link de salto para conteúdo.
 - Suíte automatizada Chromium em CI (dependência apenas de teste): 59 rotas, 60 confrontos, quizzes, oito chaves, recarga, filtros, três modelos econômicos, viewport 320/390/768, teclado e armazenamento inválido/bloqueado. Status real no workflow Browser audit; não confundir suíte escrita com execução aprovada. Ambiente de preparação sem DNS para GitHub Pages.
 - Validador estrutural antes/depois: zero erros/avisos; dados e contagens idênticos. Próxima fase v0.9.3 condicionada à aprovação técnica. Sem auditoria WCAG integral, teste de outros motores ou validação de jogo.
+
+## v0.9.3: engenharia pedagógica
+
+- Rota principal de seis etapas e 20 atividades iniciais, 237 minutos de estudo guiado estimado, não cronometrado com usuários. Missões integrais, partidas, replays e repetições são adicionais. Cada atividade inclui ação, evidência, exceção e atalho para ferramenta existente. A conclusão ainda exige missão integral e acerto das questões; não altera a regra de progresso.
+- Página inicial recomenda primeiro índice pendente; academia agrupa lições sem mudar ordem/índices. Teoria e tabela da lição ficam em detalhes expansíveis, fontes preservadas. Missões e quizzes acessíveis sem abrir teoria. Sem novas chaves ou dependências. Validador estrutural e três testes negativos aprovados; suíte Chromium anterior aprovada, nova regressão em CI precisa ser confirmada.
+- Limites: sem teste com aprendiz real, sem estimativa medida de tempo, sem validação de estratégias em jogo. Próxima fase v0.9.4 após CI: treinamento interativo, diagnóstico e feedback de alternativas.

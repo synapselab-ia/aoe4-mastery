@@ -2337,7 +2337,7 @@ Object.assign(matchupDeepGuides,{
         ],
         [
           "3. A primeira força e a mudança para Hirdmen",
-          "Homens de armas do Sacro Império são ferramenta Feudal de contenção; arqueiros removem leves quando há espaço. Berserkers podem ameaçar a retaguarda e Hirdmen são blindados. [vik] Não envie Landsknechte ou arqueiros isolados para enfrentar uma força que alcança sua linha. Se o adversário mistura Hirdmen e Bondi, prepare besteiros na era adequada, mantendo proteção e dano contra leves. Um avanço rápido só é útil se a defesa consegue sobreviver até a nova produção. Caso contrário, use recursos para estabilizar."
+          "Homens de armas do Sacro Império são ferramenta Feudal de contenção; arqueiros removem leves quando há espaço. Berserkers podem ameaçar a retaguarda e Hirdmen são blindados. [vik] Não envie Landsknechte ou arqueiros isolados para enfrentar uma força que alcança sua linha. Se o adversário mistura Hirdmen e Bondi, prepare besteiros na era adequada, mantendo proteção e dano contra leves. Um avanço rápido só é útil se a defesa consegue sobreviver até a nova produção. Caso contrário, use recursos para estabilizar. Forlorn Hope amplia o raio de dano em área de Landsknechte em 25% a partir de Castelos no 17.1; avalie a pesquisa de 150 alimento e 350 ouro apenas se já consegue proteger e aproximar a unidade. [auditPatch] Não force uma troca ruim só para usar o bônus."
         ],
         [
           "4. O confronto específico de relíquias",
@@ -7948,3 +7948,164 @@ Object.assign(matchupDeepGuides.Malianos,{
     ]
   }
 });
+
+/* v0.9.1.1: ajustes dirigidos de reconhecimento; estatísticas históricas preservadas. */
+matchupDeepSources.auditPatch=["Notas oficiais 17.1.12388, consulta 02/12/2026","https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/"];
+matchupDeepSources.steppeHistory=["Notas oficiais 7.0.5861: natureza da tecnologia Steppe Lancers","https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-0-5861/"];
+const matchupAuditRows=[
+  [
+    "Ingleses",
+    "Dinastia Macedônica",
+    "Pattern Welding e Blade Inlaying custam 200/400/800 prata por nível; observe melhorias concluídas e proteja arcos e prepare Castelos se seguro."
+  ],
+  [
+    "Ingleses",
+    "Mongóis",
+    "Lanças guardam arcos e ouro; se Steppe Lancers estiver pesquisada, Keshiks podem sustentar trocas melhor; não é unidade nova."
+  ],
+  [
+    "Ingleses",
+    "Vikings",
+    "No 17.1, Bondi 85 F + 15 M e Hirdman Feudal com armadura corpo a corpo 3; mantenha alcance e proteja madeira."
+  ],
+  [
+    "Franceses",
+    "Dinastia Macedônica",
+    "Pattern Welding e Blade Inlaying custam 200/400/800 prata por nível; observe melhorias concluídas e pressione mineração exposta sem entrar em lanças."
+  ],
+  [
+    "Franceses",
+    "Mongóis",
+    "Cavaleiros reais não devem prolongar trocas sob lanças; se Steppe Lancers estiver pesquisada, Keshiks podem sustentar trocas melhor; não é unidade nova."
+  ],
+  [
+    "Franceses",
+    "Vikings",
+    "No 17.1, Bondi 85 F + 15 M e Hirdman Feudal com armadura corpo a corpo 3; não confunda armadura reduzida com ausência de lanças."
+  ],
+  [
+    "Sacro Império Romano",
+    "Dinastia Macedônica",
+    "Pattern Welding e Blade Inlaying custam 200/400/800 prata por nível; observe melhorias concluídas e proteja ouro e escolha janela de Castelos."
+  ],
+  [
+    "Sacro Império Romano",
+    "Mongóis",
+    "Defenda coleta de Aachen com lanças; se Steppe Lancers estiver pesquisada, Keshiks podem sustentar trocas melhor; não é unidade nova."
+  ],
+  [
+    "Sacro Império Romano",
+    "Vikings",
+    "No 17.1, Bondi 85 F + 15 M e Hirdman Feudal com armadura corpo a corpo 3; prepare antipesados e avalie rota de relíquias."
+  ],
+  [
+    "Otomanos",
+    "Dinastia Macedônica",
+    "Pattern Welding e Blade Inlaying custam 200/400/800 prata por nível; observe melhorias concluídas e compare reforço pago com tropas disponíveis."
+  ],
+  [
+    "Otomanos",
+    "Mongóis",
+    "Use produção paga para complementar a escola; se Steppe Lancers estiver pesquisada, Keshiks podem sustentar trocas melhor; não é unidade nova."
+  ],
+  [
+    "Otomanos",
+    "Vikings",
+    "No 17.1, Bondi 85 F + 15 M e Hirdman Feudal com armadura corpo a corpo 3; reserve tropas pagas se reforços gratuitos chegarem tarde."
+  ],
+  [
+    "Dinastia Abássida",
+    "Dinastia Macedônica",
+    "Pattern Welding e Blade Inlaying custam 200/400/800 prata por nível; observe melhorias concluídas e condicione segundo TC à defesa."
+  ],
+  [
+    "Dinastia Abássida",
+    "Mongóis",
+    "Proteja a expansão com lanças antes de deslocar construtores; se Steppe Lancers estiver pesquisada, Keshiks podem sustentar trocas melhor; não é unidade nova."
+  ],
+  [
+    "Dinastia Abássida",
+    "Vikings",
+    "No 17.1, Bondi 85 F + 15 M e Hirdman Feudal com armadura corpo a corpo 3; proteja pedra antes do segundo TC."
+  ],
+  [
+    "Rus",
+    "Dinastia Macedônica",
+    "Pattern Welding e Blade Inlaying custam 200/400/800 prata por nível; observe melhorias concluídas e preserve caça e escolta."
+  ],
+  [
+    "Rus",
+    "Mongóis",
+    "Proteja caça e mina antes de deslocar cavaleiros; se Steppe Lancers estiver pesquisada, Keshiks podem sustentar trocas melhor; não é unidade nova."
+  ],
+  [
+    "Rus",
+    "Vikings",
+    "No 17.1, Bondi 85 F + 15 M e Hirdman Feudal com armadura corpo a corpo 3; reconheça caça e preserve saída."
+  ],
+  [
+    "Mongóis",
+    "Dinastia Macedônica",
+    "Pattern Welding e Blade Inlaying custam 200/400/800 prata por nível; observe melhorias concluídas e negue mineração se houver saída."
+  ],
+  [
+    "Mongóis",
+    "Mongóis",
+    "Compare investimento em pesquisa com produção de lanças; se Steppe Lancers estiver pesquisada, Keshiks podem sustentar trocas melhor; não é unidade nova."
+  ],
+  [
+    "Mongóis",
+    "Vikings",
+    "No 17.1, Bondi 85 F + 15 M e Hirdman Feudal com armadura corpo a corpo 3; não troque montados contra Bondi preparados."
+  ],
+  [
+    "Chineses",
+    "Dinastia Macedônica",
+    "Pattern Welding e Blade Inlaying custam 200/400/800 prata por nível; observe melhorias concluídas e não comprometa Song sob pressão."
+  ],
+  [
+    "Chineses",
+    "Mongóis",
+    "Proteja oficiais, ouro e linhas de coleta; se Steppe Lancers estiver pesquisada, Keshiks podem sustentar trocas melhor; não é unidade nova."
+  ],
+  [
+    "Chineses",
+    "Vikings",
+    "No 17.1, Bondi 85 F + 15 M e Hirdman Feudal com armadura corpo a corpo 3; não acumule rajadas sem verificar armadura."
+  ],
+  [
+    "Sultanato de Déli",
+    "Dinastia Macedônica",
+    "Pattern Welding e Blade Inlaying custam 200/400/800 prata por nível; observe melhorias concluídas e priorize locais acessíveis e escolta."
+  ],
+  [
+    "Sultanato de Déli",
+    "Mongóis",
+    "Escolte eruditos e proteja os locais; se Steppe Lancers estiver pesquisada, Keshiks podem sustentar trocas melhor; não é unidade nova."
+  ],
+  [
+    "Sultanato de Déli",
+    "Vikings",
+    "No 17.1, Bondi 85 F + 15 M e Hirdman Feudal com armadura corpo a corpo 3; proteja eruditos e não comprometa todos os locais."
+  ],
+  [
+    "Malianos",
+    "Dinastia Macedônica",
+    "Pattern Welding e Blade Inlaying custam 200/400/800 prata por nível; observe melhorias concluídas e proteja mina e adapte Musofadi à escolta."
+  ],
+  [
+    "Malianos",
+    "Mongóis",
+    "Donso protegem coleta e retaguarda; se Steppe Lancers estiver pesquisada, Keshiks podem sustentar trocas melhor; não é unidade nova."
+  ],
+  [
+    "Malianos",
+    "Vikings",
+    "No 17.1, Bondi 85 F + 15 M e Hirdman Feudal com armadura corpo a corpo 3; use Musofadi contra pesados com proteção contra alcance."
+  ]
+];
+for(const [a,b,t] of matchupAuditRows){const d=matchupDeepGuides[a][b];d.scout[1][2]+=' '+t;d.refs.push('auditPatch');if(b==='Mongóis')d.refs.push('steppeHistory');}
+
+/* Distribuição estável: alternativas não são identificadores persistentes. */
+const matchupQuizSlots=[0,2,1,2,1,0];
+Object.values(matchupDeepGuides).forEach((group,i)=>Object.values(group).forEach((d,j)=>{const [question,options,correct,why]=d.quiz,target=matchupQuizSlots[(i+j)%6],next=options.slice();const [answer]=next.splice(correct,1);next.splice(target,0,answer);d.quiz=[question,next,target,why];}));

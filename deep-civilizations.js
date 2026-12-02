@@ -77,7 +77,7 @@ const civDeepGuides={
       ],
       [
         "Economia alimentar e madeira",
-        "As fazendas inglesas custam menos que as genéricas e recebem vantagem de coleta quando estão próximas ao moinho. Não interprete isso como obrigação de construir fazendas no segundo inicial. Ovelhas disponíveis sob o TC evitam custo de infraestrutura e deslocamento. Durante a abertura, priorize a Feudal e sua produção militar. Depois, introduza fazendas conforme o alimento natural seguro diminui. Reserve madeira para essa transição e organize moinhos perto dos campos. Exemplo de planejamento: se pretende produzir quatro arcos a cada minuto usando o custo-base de 40 alimento e 50 madeira, precisa de 160 alimento e 200 madeira/min apenas para essa fila. Some a demanda do TC e a defesa. Se não tem renda para isso, o Salão ficará ocioso, por mais rápida que seja sua produção. [eng] [engGuide]"
+        "As fazendas inglesas custam menos que as genéricas e recebem vantagem de coleta quando estão próximas ao moinho. Não interprete isso como obrigação de construir fazendas no segundo inicial. Ovelhas disponíveis sob o TC evitam custo de infraestrutura e deslocamento. Durante a abertura, priorize a Feudal e sua produção militar. Depois, introduza fazendas conforme o alimento natural seguro diminui. Reserve madeira para essa transição e organize moinhos perto dos campos. Exemplo: quatro arcos/min custam 160 alimento e 200 madeira pelo preço-base 40/50. Com desconto de 10% do Salão no 17.1, o custo nominal por arco é 36 alimento e 45 madeira, totalizando 144/180 por minuto antes de outros modificadores. [auditPatch] Some a demanda do TC e a defesa; a arquearia comum não recebe automaticamente esse desconto. Se não tem renda para isso, o Salão ficará ocioso, por mais rápida que seja sua produção. [eng] [engGuide]"
       ],
       [
         "Rede de Castelos: use a zona, não apenas a torre",
@@ -116,7 +116,7 @@ const civDeepGuides={
       [
         "Arco longo",
         "Feudal",
-        "40 F + 50 M; alcance 7",
+        "40 F + 50 M base; 36 F + 45 M no Salão (10%); alcance 7",
         "Dano à distância contra leves",
         "Cavalaria, armadura e cerco antipessoal"
       ],
@@ -532,7 +532,7 @@ const civDeepGuides={
       [
         "Mehter",
         "Feudal",
-        "Consultar unidade no jogo",
+        "100 F + 60 O; 25 s; 180 HP (17.1)",
         "Aura de ataque ou defesa",
         "Acesso inimigo ao suporte"
       ],
@@ -772,7 +772,7 @@ Object.assign(civDeepGuides,{
       ],
       [
         "Infantaria e composição",
-        "Homens de armas absorvem ataques convencionais e funcionam como linha de frente, enquanto besteiros respondem a alvos blindados. Landsknechte causam dano em área no corpo a corpo, mas são frágeis: use-os atrás de uma proteção que os permita chegar ao contato, não isolados contra arqueiros. As unidades de apoio e religiosos precisam ficar fora do alcance de incursões. Se detectar uma massa de besteiros inimigos, não faça apenas mais homens de armas; use mobilidade, dano em área ou outras respostas adequadas à situação. Contra montados, mantenha lanças nas rotas que levam à retaguarda."
+        "Homens de armas absorvem ataques convencionais e funcionam como linha de frente, enquanto besteiros respondem a alvos blindados. Landsknechte causam dano em área no corpo a corpo; Forlorn Hope, pesquisa de Castelos de 150 alimento e 350 ouro, amplia o raio em 25% no 17.1. [auditPatch] São frágeis: use-os atrás de uma proteção que os permita chegar ao contato, não isolados contra arqueiros. As unidades de apoio e religiosos precisam ficar fora do alcance de incursões. Se detectar uma massa de besteiros inimigos, não faça apenas mais homens de armas; use mobilidade, dano em área ou outras respostas adequadas à situação. Contra montados, mantenha lanças nas rotas que levam à retaguarda."
       ],
       [
         "Imperial, recuperação e reparos",
@@ -1445,7 +1445,7 @@ Object.assign(civDeepGuides,{
       ],
       [
         "Keshik e Mangudai: papéis diferentes",
-        "Keshik é cavalaria pesada disponível na Feudal e recupera vida ao atacar. Isso favorece preservar unidades entre ações, mas não torna bom um duelo contra lanceiros preparados. Mangudai disparam em movimento, úteis para ameaçar trabalhadores e evitar alguns confrontos lentos; continuam vulneráveis a unidades à distância e restrições de terreno. Não faça uma massa de Mangudai apenas porque são exclusivos. Se precisa eliminar lanças, arqueiros podem ser mais úteis; se precisa proteger economia de cavaleiros, faça lanceiros. Em Castelos, besteiros complementam a resposta contra armadura. [monData]"
+        "Keshik é cavalaria pesada disponível na Feudal e recupera vida ao atacar. Steppe Lancers é sua tecnologia de cura/cadência, não unidade; no 17.1 pode ser pesquisada na Feudal por 100 alimento e 250 ouro. A variante Improved custa 350 pedra. [auditPatch] [steppeHistory] Confira os efeitos no cliente. Isso favorece preservar unidades entre ações, mas não torna bom um duelo contra lanceiros preparados. Mangudai disparam em movimento, úteis para ameaçar trabalhadores e evitar alguns confrontos lentos; continuam vulneráveis a unidades à distância e restrições de terreno. Não faça uma massa de Mangudai apenas porque são exclusivos. Se precisa eliminar lanças, arqueiros podem ser mais úteis; se precisa proteger economia de cavaleiros, faça lanceiros. Em Castelos, besteiros complementam a resposta contra armadura. [monData]"
       ],
       [
         "Castelos: escolha o que a próxima fase exige",
@@ -6067,12 +6067,12 @@ Object.assign(civDeepGuides, {
 /* v0.9.1: revisão dirigida de impacto, não auditoria integral dos capítulos. */
 Object.assign(civDeepSources,{auditPatch:["Patch oficial 17.1.12388, consultado em 02/12/2026","https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/"]});
 const civPatchNotes={
-  "Ingleses": "Salão do Conselho: desconto de 10% para todas as unidades produzíveis no edifício. Revise o orçamento da abertura e confira custo final no painel; a build histórica não foi cronometrada novamente.",
+  "Ingleses": "Salão do Conselho: desconto de 10% para todas as unidades produzíveis no edifício. Campfire (fogueira) aumenta a coleta de caça em 15% (antes 10%). Revise o orçamento da abertura e confira custo final no painel; a build histórica não foi cronometrada novamente.",
   "Franceses": "As opções de recursos dos comerciantes passaram ao mercado e à doca, compartilhadas entre edifícios; ativar múltiplas divide a coleta. O Red Palace deixa de conceder armamento a fortalezas e TCs quando destruído. Observe esse efeito antes de investir em cerco.",
   "Otomanos": "Escola Militar: taxa-base nominal de 72 recursos equivalentes/min, não renda no estoque. Mehter agora custa 100 alimento + 60 ouro, treina em 25 s e tem 180 HP. A aura de marcha beneficia também unidades dentro da área. Recalcule tempo de reforços por unidade e proteja o suporte.",
   "Sacro Império Romano": "Forlorn Hope, no quartel em Castelos, custa 150 alimento e 350 ouro e amplia em 25% o raio de área de efeito dos Landsknechte. Inspired Warriors também pode ser aplicado pela aura de Aachen e do mosteiro. Contra infantaria agrupada, considere espaçamento; raio maior não é percentual idêntico de dano.",
   "Dinastia Abássida": "Camel Archers voltam a aplicar corretamente bônus de dano contra Border Reivers. Esta correção é específica de alvo, não aumento universal do dano de camelos. Não extrapole o efeito a todas as classes.",
-  "Mongóis": "Steppe Lancer disponível já na Feudal, custo-base 100 alimento + 250 ouro; melhoria Improved Steppe Lancers custa 350 pedra. Incendiar prédio volta a acionar recompensa imediatamente. Não limite o scouting Feudal a Keshiks e Mangudai; preserve recursos e visão contra ameaça adicional.",
+  "Mongóis": "A tecnologia Steppe Lancers dos Keshiks passa à Feudal e custa 100 alimento + 250 ouro por pesquisa; Improved Steppe Lancers custa 350 pedra. Não é uma nova unidade. A documentação histórica descreve cura por ataque e cadência; confirme efeitos atuais. Incendiar prédio volta a acionar recompensa imediatamente. Evite trocas prolongadas contra Keshiks reforçados, sem presumir pesquisa concluída.",
   "Chineses": "TCs geram impostos por entregas de recursos, treinamento e pesquisa. Academia Imperial: desconto de oficiais passa a 15% (a nota oficial escreve o sinal de forma inconsistente); bônus de imposto em entrega +50%, e em treinamento/pesquisa +100%. Grenadier passa a 13 de dano-base. Reavalie rotas de cobrança, não transforme imposto gerado em ouro já disponível.",
   "Sultanato de Déli": "Infantaria constrói muralhas 50% mais lentamente que aldeões; Compound of the Defender aumenta desconto de pedra a 35%. Planeje tempo de fechamento e não assuma retorno instantâneo. IA voltou a produzir eruditos corretamente.",
   "Malianos": "Pit Mine passa a 1750 HP; efeito de veneno dura 8 s com o mesmo dano total. Gado abrigado no rancho não deve morrer pelo bug anterior. Reavalie exposição e duração do ataque sem confundir duração do veneno com aumento de dano total.",
@@ -6088,3 +6088,7 @@ const civPatchNotes={
   "Escoceses": "Mobilização de Border Reivers: 10 tropas; armadura à distância 3 em Castelos, 4 na Imperial. Gado 70 F + 25 O; Fermtouns and Pastures +33% de coleta; abrigo inicial da Tower House para 3 animais, Barmkins acrescenta 3. Kirkman 50 F + 100 O; viveiro 45 O/min. Basket Hilted Broadsword 150 F + 350 O. Saint’s Relic pode ir ao Mustering Hall; gado pode ser visado por defesas ociosas. Destruir Dhun Eideann desativa bônus de cerco. Reavalie proteção do gado, custo religioso e retorno, sem presumir tempos históricos."
 };
 for(const [name,note] of Object.entries(civPatchNotes)){const g=civDeepGuides[name];g.patchImpact={patch:'17.1.12388',reviewed:'02/12/2026',scope:'impacto dirigido; demais atributos e builds pendentes',note};if(!g.refs.includes('auditPatch'))g.refs.push('auditPatch');}
+
+/* v0.9.1.1: fonte histórica da tecnologia. */
+civDeepSources.steppeHistory=["Notas oficiais 7.0.5861: criação da tecnologia dos Keshiks (histórico)","https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-0-5861/"];
+civDeepGuides['Mongóis'].refs.push('steppeHistory');

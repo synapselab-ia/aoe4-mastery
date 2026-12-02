@@ -24,6 +24,12 @@ function validate(read) {
   check(Object.keys(civPatchNotes).length===19&&Object.keys(civPatchNotes).every(n=>names.includes(n)&&civDeepGuides[n]?.patchImpact?.note===civPatchNotes[n]&&civDeepGuides[n].patchImpact.patch===balanceAudit.patch&&civDeepGuides[n].refs.includes("auditPatch")),"Auditoria: notas de civilização inconsistentes");
   check(Object.keys(balanceAudit.mapNotes).length===6&&Object.keys(balanceAudit.doctrineNotes).length===14&&Object.keys(balanceAudit.lessonNotes).every(n=>Number(n)>=0&&Number(n)<deepLessons.length),"Auditoria: cobertura transversal");
   check(js.includes("patchNotice")&&js.includes("matchupPatchNotice")&&js.includes("d.patchImpact"),"Auditoria: avisos não integrados");
+  const {matchupAuditRows}=load("deep-matchups.js",["matchupAuditRows"]);
+  check(matchupAuditRows.length===30&&new Set(matchupAuditRows.map(x=>x[0]+" × "+x[1])).size===30&&matchupAuditRows.every(([a,b,t])=>matchupDeepGuides[a]?.[b]?.scout[1][2].includes(t)),"Auditoria: revisão dirigida de confrontos incompleta");
+  check(civDeepGuides["Mongóis"].patchImpact?.note.includes("Não é uma nova unidade")&&civDeepGuides["Mongóis"].refs.includes("steppeHistory"),"Auditoria: distinguir tecnologia Steppe Lancers de unidade");
+  check(deepLessons[3].sections[3][1].includes("300 alimento e 265 madeira")&&js.includes("300 alimento e 265 madeira"),"Auditoria: orçamento do Salão divergente");
+  const quizSlots=Object.values(matchupDeepGuides).flatMap(g=>Object.values(g)).reduce((acc,g)=>(acc[g.quiz[2]]++,acc),[0,0,0]);
+  check(quizSlots.every(x=>x>=15),"Confrontos: viés de posição das alternativas");
   const expectedScripts=["field-manual.js","matchup-plans.js","training-lab.js","deep-lessons.js","deep-civilizations.js","deep-matchups.js"];
   const actualScripts=[...html.matchAll(/<script src="([^"]+)">/g)].map(x=>x[1]);
   check(JSON.stringify(actualScripts)===JSON.stringify(expectedScripts),"HTML: ordem ou lista de scripts alterada; revise o validador conscientemente");

@@ -847,7 +847,7 @@ const crisisDeepGuides={
       ],
       [
         "4. Sinais de escalada e mudanças de versão",
-        "O guia comunitário registra aberturas francesas com cavaleiros reais e incursões mongóis precoces, mas esses horários são históricos, não garantia para sua partida. [raids] No 17.1, os Steppe Lancers mongóis passaram a estar disponíveis na Feudal e tiveram custo reduzido para 100 alimento e 250 ouro. [patch] Portanto, não descarte uma composição diferente porque uma ficha anterior só a apresentava na era seguinte. O erro de recompensa de incursão mongol ao incendiar edifício também foi corrigido: prédios desprotegidos podem fazer parte do objetivo econômico. Contra Horda Dourada, observe grupos efetivos e reforços, não apenas o primeiro cavaleiro. Contra Malianos, a segurança do gado também importa; seus edifícios e produção não são equivalentes a uma economia de fazendas."
+        "O guia comunitário registra aberturas francesas com cavaleiros reais e incursões mongóis precoces, mas esses horários são históricos, não garantia para sua partida. [raids] No 17.1, a tecnologia Steppe Lancers dos Keshiks passou à Feudal e custa 100 alimento e 250 ouro por pesquisa. [patch] [steppeHistory] Não é uma unidade nova. Keshiks podem ter sustentação e cadência melhoradas mais cedo; não presuma que a pesquisa terminou. O erro de recompensa de incursão mongol ao incendiar edifício também foi corrigido: prédios desprotegidos podem fazer parte do objetivo econômico. Contra Horda Dourada, observe grupos efetivos e reforços, não apenas o primeiro cavaleiro. Contra Malianos, a segurança do gado também importa; seus edifícios e produção não são equivalentes a uma economia de fazendas."
       ],
       [
         "5. Volta ao trabalho sem segunda armadilha",
@@ -957,7 +957,7 @@ const crisisDeepGuides={
       ],
       [
         "4. Remoção e próxima onda",
-        "Prepare tropas adequadas para expulsar a escolta e, se necessário, meios de demolir edifícios. Ataque de tocha com infantaria só funciona se a aproximação e retirada forem aceitáveis; um aríete em Feudal depende de requisitos da civilização e exige escolta, recursos e tempo. Não empilhe trabalhadores sob fogo para apressar a remoção. Mantenha visão entre a torre e a base inimiga: a resposta pode chegar depois de sua primeira vitória. No patch 17.1 foi corrigido o registro imediato da recompensa mongol ao incendiar edifícios; também surgem Steppe Lancers mongóis já na Feudal. [patch] Uma torre perdida pelo inimigo não significa que a ameaça de cavalaria terminou. Prepare proteção para a segunda mina e não mova toda a defesa para demolir um posto isolado."
+        "Prepare tropas adequadas para expulsar a escolta e, se necessário, meios de demolir edifícios. Ataque de tocha com infantaria só funciona se a aproximação e retirada forem aceitáveis; um aríete em Feudal depende de requisitos da civilização e exige escolta, recursos e tempo. Não empilhe trabalhadores sob fogo para apressar a remoção. Mantenha visão entre a torre e a base inimiga: a resposta pode chegar depois de sua primeira vitória. No patch 17.1 foi corrigido o registro imediato da recompensa mongol ao incendiar edifícios; a tecnologia Steppe Lancers para Keshiks também pode ser pesquisada na Feudal. [patch] [steppeHistory] Uma torre perdida pelo inimigo não significa que a ameaça de cavalaria terminou. Prepare proteção para a segunda mina e não mova toda a defesa para demolir um posto isolado."
       ],
       [
         "5. Recupere primeiro o que sustenta o plano",
@@ -2372,14 +2372,14 @@ const balanceAudit={
   },
   "doctrineNotes": {
     "Dark Age Rush": "Ovelhas iniciais vikings reduzidas a três e Bondi mudou distribuição de custo. Reconheça a abertura; não repita timing pré-patch como garantia.",
-    "Feudal Rush": "Steppe Lancer mongol passou à Feudal; Council Hall tem desconto de 10%. Reavalie primeira ameaça e orçamento.",
+    "Feudal Rush": "Tecnologia Steppe Lancers dos Keshiks passa à Feudal; Council Hall tem desconto de 10%. Reavalie primeira ameaça e orçamento.",
     "Feudal All-in": "Nova oferta Feudal mongol e custos vikings alteram janela; não conte com força pronta baseada em roteiro histórico.",
     "Tower Rush": "Recompensa mongol ao incendiar prédio corrigida; redistribuição de recursos altera alvos. Confirme posição e acesso.",
     "Fast Castle": "Forlorn Hope, Jin, Tughlaq e outras alterações de Castelos mudam decisões após avanço. Custo e tempo de prontidão devem ser distinguidos.",
     "2TC Boom": "Menos ovelhas iniciais vikings e mudança de gado escocês exigem recalcular alimento. Jin e Chineses têm alterações de trabalhadores ou impostos.",
     "Fast Imperial": "Red Palace perde armamento concedido após destruição; tecnologias e bônus vikings mudaram. Confira o benefício realmente ativo.",
     "Turtle": "Torres de muralha detectam furtividade/disfarce. Déli/Tughlaq: infantaria constrói muralha 50% mais devagar, desconto de pedra de 35% no marco correspondente.",
-    "Raiding": "Steppe Lancers na Feudal e recompensa mongol corrigida: proteja acesso e identifique classe. Carga de cavaleiros tem indicador de recarga.",
+    "Raiding": "Tecnologia Steppe Lancers dos Keshiks na Feudal e recompensa mongol corrigida: proteja acesso e evite trocas longas. Carga de cavaleiros tem indicador de recarga.",
     "Timing Push": "Escolas otomanas e custos de tropas alterados; a chegada efetiva precisa ser medida em vez de copiar janela anterior.",
     "Attrition": "Vikings têm recompensa de morte Jylland alterada e Malianos veneno mais longo com mesmo dano total. Recalcule reposição.",
     "Containment": "Wasteland tem menos ouro inicial e depósitos externos adicionais; não presuma as mesmas rotas de negação.",
@@ -2387,3 +2387,8 @@ const balanceAudit={
     "Trade Boom": "Franceses: opções de recurso passam ao mercado/doca e são globais; não tente ajustar cada mercador. Navios de peregrinos templários mais lentos."
   }
 };
+
+/* v0.9.1.1: fonte histórica e alinhamento aos temas reais das lições. */
+crisisDeepSources.steppeHistory=["Notas oficiais 7.0.5861: tecnologia dos Keshiks (histórico)","https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-0-5861/"];
+for(const n of ['Cavalaria na economia','Tower rush'])crisisDeepGuides[n].refs.push('steppeHistory');
+balanceAudit.lessonNotes[4]=balanceAudit.lessonNotes[11];delete balanceAudit.lessonNotes[11];balanceAudit.lessonNotes[1]+=' Cervos transportados deterioram a 1,2 alimento/s.';balanceAudit.lessonNotes[13]='Wasteland tem ouro inicial de 4000 e depósito externo adicional; confira acesso e reposição.';

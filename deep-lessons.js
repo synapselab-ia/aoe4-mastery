@@ -392,7 +392,7 @@ const deepLessons=[
     "sections": [
       [
         "1. Escolha o plano, não apenas a civilização",
-        "Ingleses são uma boa escola porque possuem uma economia alimentar acessível e ferramentas de defesa e ataque à distância. O Salão do Conselho acelera a produção de unidades de arquearia em relação a uma estrutura normal; a abertura aqui usa arcos longos. A alternativa Abadia dos Reis permite outro tipo de jogo, que não será misturado neste primeiro treino. Uma build order é uma sequência econômica para obter um resultado, e não uma lista rígida que ignora o rival. [english]"
+        "Ingleses são uma boa escola porque possuem uma economia alimentar acessível e ferramentas de defesa e ataque à distância. O Salão do Conselho acelera a produção de unidades de arquearia e, no 17.1, reduz em 10% o custo das unidades disponíveis nele; [auditPatch] a abertura aqui usa arcos longos. A alternativa Abadia dos Reis permite outro tipo de jogo, que não será misturado neste primeiro treino. Uma build order é uma sequência econômica para obter um resultado, e não uma lista rígida que ignora o rival. [english]"
       ],
       [
         "2. O investimento da Feudal",
@@ -404,7 +404,7 @@ const deepLessons=[
       ],
       [
         "4. Seus primeiros soldados",
-        "Arco longo é uma unidade de alcance elevado que custa, como referência fora de descontos específicos de produção, 40 alimento e 50 madeira. Cinco arcos custam 200 alimento e 250 madeira. Dois lanceiros genéricos de 60 alimento e 20 madeira custam 120 alimento e 40 madeira. Logo o pacote base soma 320 alimento e 290 madeira antes de casas, edifícios ou melhorias; se o Salão aplicar desconto, confira a fila real. Este cálculo mostra por que mandar todos os novos trabalhadores ao ouro durante a transição pode sabotar sua primeira pressão. [englishGuide] [reading]"
+        "Arco longo é uma unidade de alcance elevado que custa, como referência fora de descontos específicos de produção, 40 alimento e 50 madeira. Cinco arcos custam 200 alimento e 250 madeira. Dois lanceiros genéricos de 60 alimento e 20 madeira custam 120 alimento e 40 madeira. Logo o pacote sem desconto soma 320 alimento e 290 madeira. No 17.1, cinco arcos no Salão com desconto de 10% custam nominalmente 180 alimento e 225 madeira; somando dois lanceiros de quartel, o pacote passa a 300 alimento e 265 madeira. [auditPatch] Confira a fila real e reserve casas, edifícios e melhorias à parte. Este cálculo mostra por que mandar todos os novos trabalhadores ao ouro durante a transição pode sabotar sua primeira pressão. [englishGuide] [reading]"
       ],
       [
         "5. Qual é um bom tempo?",
@@ -2450,3 +2450,7 @@ deepLessons.push(...[
     ]
   }
 ]);
+
+/* v0.9.1.1: fonte do orçamento atualizado. */
+deepSources.auditPatch=["Notas oficiais 17.1.12388, consulta 02/12/2026","https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/"];
+deepLessons[3].refs.push('auditPatch');

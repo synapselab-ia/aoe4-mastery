@@ -321,3 +321,6 @@ const matchupPlans = {
     ]
   }
 };
+
+/* v0.9.1.1: resumos de defesa, sem alterar índices. */
+for(const group of Object.values(matchupPlans)){group['Mongóis'][1]+=' A tecnologia Steppe Lancers pode melhorar Keshiks desde a Feudal; não é unidade nova.';group['Vikings'][0]+=' No 17.1, menos ovelhas iniciais e Bondi com custo alterado: confirme o ritmo real.';}

@@ -37,7 +37,7 @@ Além das correções, as notas por civilização foram incorporadas no início 
 - **Otomanos:** Escola Militar: taxa-base nominal de 72 recursos equivalentes/min, não renda no estoque. Mehter agora custa 100 alimento + 60 ouro, treina em 25 s e tem 180 HP. A aura de marcha beneficia também unidades dentro da área. Recalcule tempo de reforços por unidade e proteja o suporte.
 - **Sacro Império Romano:** Forlorn Hope, no quartel em Castelos, custa 150 alimento e 350 ouro e amplia em 25% o raio de área de efeito dos Landsknechte. Inspired Warriors também pode ser aplicado pela aura de Aachen e do mosteiro. Contra infantaria agrupada, considere espaçamento; raio maior não é percentual idêntico de dano.
 - **Dinastia Abássida:** Camel Archers voltam a aplicar corretamente bônus de dano contra Border Reivers. Esta correção é específica de alvo, não aumento universal do dano de camelos. Não extrapole o efeito a todas as classes.
-- **Mongóis:** Steppe Lancer disponível já na Feudal, custo-base 100 alimento + 250 ouro; melhoria Improved Steppe Lancers custa 350 pedra. Incendiar prédio volta a acionar recompensa imediatamente. Não limite o scouting Feudal a Keshiks e Mangudai; preserve recursos e visão contra ameaça adicional.
+- **Mongóis:** ERRATA v0.9.1.1: A tecnologia Steppe Lancers dos Keshiks passa à Feudal e custa 100 alimento + 250 ouro por pesquisa; Improved Steppe Lancers custa 350 pedra. Não é uma nova unidade. A documentação histórica descreve cura por ataque e cadência; confirme efeitos atuais. Incendiar prédio volta a acionar recompensa imediatamente. Evite trocas prolongadas contra Keshiks reforçados, sem presumir pesquisa concluída.
 - **Chineses:** TCs geram impostos por entregas de recursos, treinamento e pesquisa. Academia Imperial: desconto de oficiais passa a 15% (a nota oficial escreve o sinal de forma inconsistente); bônus de imposto em entrega +50%, e em treinamento/pesquisa +100%. Grenadier passa a 13 de dano-base. Reavalie rotas de cobrança, não transforme imposto gerado em ouro já disponível.
 - **Sultanato de Déli:** Infantaria constrói muralhas 50% mais lentamente que aldeões; Compound of the Defender aumenta desconto de pedra a 35%. Planeje tempo de fechamento e não assuma retorno instantâneo. IA voltou a produzir eruditos corretamente.
 - **Malianos:** Pit Mine passa a 1750 HP; efeito de veneno dura 8 s com o mesmo dano total. Gado abrigado no rancho não deve morrer pelo bug anterior. Reavalie exposição e duração do ataque sem confundir duração do veneno com aumento de dano total.
@@ -72,3 +72,31 @@ As contagens abaixo são linhas candidatas por expressão de busca no commit ant
 2. Auditar fichas resumidas, consultas rápidas e quizzes antigos por consistência com os manuais. Confirmar identificação de civilizações em seções oficiais cuja extração não trouxe títulos (Expilatores/Yatai, madeira inicial/Triumph, Campfire e outras). Não atribuir números a uma variante sem evidência. Conferir também se as referências comunitárias anteriores abrem e se a versão declarada corresponde ao texto.
 3. Medir builds, scouting e efeitos em partida/replay compatível. Replays anteriores ao patch podem não carregar. Sem teste, preservar indicação de hipótese e datas históricas.
 4. Executar teste real de navegador (rotas, quizzes, localStorage, responsividade, acessibilidade). Verificar publicação e CI separadamente. A atualização de impacto não autoriza rotular todo o conteúdo como validado.
+
+## v0.9.1.1 | Segunda passagem (02/12/2026)
+
+Base: 7378b68339c99851ed4865ebea5859effe16c2d3. Errata: a v0.9.1 interpretou erroneamente Steppe Lancers como unidade. A [nota histórica 7.0.5861](https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-0-5861/) identifica tecnologias dos Keshiks; a [17.1](https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/) altera era e custo de pesquisa. Corrigidos manual, crises, doutrinas, resumos e confrontos; efeitos exatos devem ser conferidos no cliente. Não adicionar unidade ao catálogo.
+
+Orçamento inglês nominal: 40 F + 50 M base; Salão 10% = 36 F + 45 M. Cinco arcos = 180 F + 225 M, mais dois lanceiros comuns = 300 F + 265 M. Quatro arcos/min no Salão = 144 F + 180 M. Ajustados manual, lição e treinador; horários históricos não testados. Horda Dourada: retiradas referências genéricas a Tenda Dourada e éditos; priorizar Ovoos, Khan e Torguuds. Notas de lições alinhadas aos temas. Mehter, Forlorn Hope e Campfire integrados. HRE × Vikings recebeu conteúdo pertinente.
+
+### Matriz
+
+60 pares inspecionados por campos de scouting e quiz e ocorrências dirigidas; 30 respostas de scouting (dez para cada adversário Mongóis, Vikings e Macedônia) e 20 resumos ajustados. As 60 respostas corretas estavam na posição central: redistribuição estável 20/20/20, sem modificar a resposta correta, enunciado ou explicação. Estatísticas e roteiros cronometrados preservados. Não equivale à leitura e validação integral de todos os atributos.
+
+### Fontes prioritárias abertas em 02/12/2026
+
+| Fonte | Estado |
+|---|---|
+| [Ingleses](https://www.laylacoach.com/learn/civs/how-to-play-english) | Abriu; 17.0, build histórica ~4:00 |
+| [Abássidas](https://www.laylacoach.com/learn/civs/how-to-play-abbasid-dynasty) | Abriu; 17.0, 13/11 |
+| [Macedônia](https://www.laylacoach.com/learn/civs/how-to-play-macedonian-dynasty) | Abriu; 17.0, 21/11 |
+| [Mongóis](https://www.laylacoach.com/learn/civs/how-to-play-mongols) | Abriu; 17.0, 13/11 |
+| [Horda Dourada](https://www.laylacoach.com/learn/civs/how-to-play-golden-horde) | Abriu; 17.0, 21/11 |
+| [Ordem do Dragão](https://www.laylacoach.com/learn/civs/how-to-play-order-of-the-dragon) | Abriu; 17.0, 21/11 |
+| [Vikings](https://www.laylacoach.com/learn/civs/how-to-play-vikings) | Abriu; 17.0, armadura histórica |
+| [Leitura de builds](https://www.laylacoach.com/learn/start/build-order-basics) | Abriu; 17.0, desconto antigo 5% |
+| [Defesa contra Mongóis](https://www.laylacoach.com/learn/matchups/beat-mongol-aggression) | Abriu; 17.0, 13/11 |
+| [Explorer tecnologia](https://www.aoe4world.com/explorer/civs/mongols/technologies/steppe-lancers) | Indexação identifica tecnologia; abertura trouxe shell sem atributos; nota oficial histórica confirma. |
+| [Explorer arco longo](https://www.aoe4world.com/explorer/civs/english/units/archer) | Indexação indica base 40/50; abertura sem ficha completa. |
+
+Validador: zero erros e zero avisos. Três testes negativos (linha removida, respostas concentradas, classificação errada); equivalência de 60 respostas e estatísticas confirmada. 138 tópicos e 243 questões mantidos. Próxima fase proposta v0.9.2: auditoria técnica; revisão factual integral, demais referências, atribuições ambíguas e medições no jogo continuam pendentes. Sem navegador real nesta rodada.

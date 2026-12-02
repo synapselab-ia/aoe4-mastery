@@ -2392,3 +2392,162 @@ const balanceAudit={
 crisisDeepSources.steppeHistory=["Notas oficiais 7.0.5861: tecnologia dos Keshiks (histórico)","https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-0-5861/"];
 for(const n of ['Cavalaria na economia','Tower rush'])crisisDeepGuides[n].refs.push('steppeHistory');
 balanceAudit.lessonNotes[4]=balanceAudit.lessonNotes[11];delete balanceAudit.lessonNotes[11];balanceAudit.lessonNotes[1]+=' Cervos transportados deterioram a 1,2 alimento/s.';balanceAudit.lessonNotes[13]='Wasteland tem ouro inicial de 4000 e depósito externo adicional; confira acesso e reposição.';
+
+/* v0.9.4: diagnóstico de treino, sem alterar as respostas corretas ou chaves existentes. */
+const tacticalFeedback=[
+  {
+    "id": 0,
+    "skill": "Informação e reconhecimento",
+    "lesson": 5,
+    "why": [
+      "Investigar protege a janela de expansão: descubra se pode ameaçar construtores sem ser interceptado e conserve uma saída.",
+      "O TC principal oferece guarnição e defesa; você ignora o investimento exposto e pode perder tropas sem atrasar a expansão.",
+      "Esperar a Imperial entrega tempo para o segundo TC produzir aldeões. Se não houver alvo seguro, mantenha visão e converta sua força em controle de recursos."
+    ]
+  },
+  {
+    "id": 1,
+    "skill": "Composição e armadura",
+    "lesson": 4,
+    "why": [
+      "Arcos comuns perdem eficiência contra armadura pesada; aumentar a quantidade sem mudar a resposta pode ampliar o desperdício.",
+      "Preserve os arcos, descubra a escolta inimiga e escolha uma frente ou avanço seguro. Besteiros respondem a pesados quando disponíveis.",
+      "Atacar TC para forçar luta acrescenta defesa estrutural à vantagem de armadura rival. Escolha posição segura e não provoque uma troca que já parece desfavorável."
+    ]
+  },
+  {
+    "id": 2,
+    "skill": "Defesa e recuperação",
+    "lesson": 7,
+    "why": [
+      "Sem saber a escolta, enviar todos os aldeões expõe a economia. Negue construção apenas quando a superioridade local e a retirada forem viáveis.",
+      "Parar o TC amplia o dano econômico da torre. Realocar mineiros ou proteger outra fonte pode permitir produção e recuperação.",
+      "Verifique a escolta; se não puder negar a torre, preserve trabalhadores e procure ouro alternativo. Retome o objetivo após produzir força suficiente."
+    ]
+  },
+  {
+    "id": 3,
+    "skill": "Defesa e recuperação",
+    "lesson": 7,
+    "why": [
+      "Distribuir proteção e visão limita incursões simultâneas sem entregar seus arcos. Reúna a força se uma ameaça principal surgir.",
+      "Lanças são mais lentas do que a cavalaria que perseguem. Mover todas deixa o outro recurso livre e expõe a retaguarda.",
+      "Investir no marco agora consome recursos para defesa. Sobreviva à incursão e só avance quando houver proteção suficiente."
+    ]
+  },
+  {
+    "id": 4,
+    "skill": "Composição e armadura",
+    "lesson": 4,
+    "why": [
+      "Dezoito contra dez não informa custo, vida, armadura ou bônus. Você pode aceitar uma troca desvantajosa só por contar unidades.",
+      "Avalie classes, investimento e proteção. Escolha counters e posição antes do combate, não uma proporção universal.",
+      "Grupos isolados facilitam derrotas locais e comprometem a proteção. Divida a força apenas se houver objetivo, visão e capacidade de reunir novamente."
+    ]
+  },
+  {
+    "id": 5,
+    "skill": "Composição e armadura",
+    "lesson": 4,
+    "why": [
+      "Cavaleiros podem encontrar Bondi ou outras lanças preparadas. Identifique anticavalaria antes de gastar todos os recursos em montados.",
+      "Infantaria Viking inclui unidades de classes e armaduras distintas. Arcos podem funcionar contra leves, mas não resolvem automaticamente uma frente blindada.",
+      "Inspecione classe e melhorias; use alcance contra leves e prepare antipesados conforme a era. Lanças inimigas também condicionam seu uso de cavalaria."
+    ]
+  },
+  {
+    "id": 6,
+    "skill": "Defesa e recuperação",
+    "lesson": 7,
+    "why": [
+      "Proteger a economia permite repor a força. Separe defesa só quando ela for suficiente; do contrário, recue com os arcos protegidos.",
+      "Continuar sem defesa pode custar trabalhadores, renda e a próxima reposição. Só mantenha pressão se houver proteção local suficiente.",
+      "Arcos longos não conseguem perseguir cavaleiros com segurança. Coloque lanças nas rotas de acesso e preserve a posição de disparo."
+    ]
+  },
+  {
+    "id": 7,
+    "skill": "Composição e armadura",
+    "lesson": 4,
+    "why": [
+      "Lanceiros isolados são vulneráveis a flechas e não fecham distância com eficiência. Preserve lanças necessárias para proteger contra montados.",
+      "Cavalaria leve pode fechar distância quando há poucas lanças; confirme terreno e reforços antes da carga. Acrescente apoio conforme a composição.",
+      "Trabuquetes são cerco estrutural, não resposta primária a arqueiros em massa. Use uma força capaz de alcançar ou dispersar a retaguarda."
+    ]
+  },
+  {
+    "id": 8,
+    "skill": "Economia e investimento",
+    "lesson": 11,
+    "why": [
+      "Segundo TC longe da proteção expõe construtores e investimento. A expansão não compensa se perder a economia antes do retorno.",
+      "Parar toda a produção deixa você sem aldeões e defesa durante a ameaça. Redirecione recursos para o que impede a derrota imediata.",
+      "Adiar expansão compra capacidade defensiva. Reavalie após obter visão, segurança de construção e renda suficiente para manter os TCs."
+    ]
+  },
+  {
+    "id": 9,
+    "skill": "Reposição e objetivos",
+    "lesson": 15,
+    "why": [
+      "Reative filas, reúna reforços e use visão para escolher objetivo que pode sustentar. Vitória tática não basta sem continuidade.",
+      "A pausa entrega ao rival a chance de repor tropas. Use o intervalo para restabelecer produção e investigar o próximo alvo.",
+      "Casas resolvem bloqueio populacional, não todos os gargalos. Verifique fila, renda, população e posição antes de gastar o excedente."
+    ]
+  },
+  {
+    "id": 10,
+    "skill": "Informação e reconhecimento",
+    "lesson": 9,
+    "why": [
+      "Atacar o primeiro jogador visível pode prolongar uma guerra que favorece quem cresce livremente. Compare ameaças e custo de intervir.",
+      "Observar o terceiro e manter defesa permite escolher alvo pelo efeito na sua posição relativa, respeitando as regras da sala.",
+      "Desativar scout reduz informação sobre crescimento e mobilidade dos rivais. Faça exploração segura para evitar decisões baseadas apenas no último combate."
+    ]
+  },
+  {
+    "id": 11,
+    "skill": "Reposição e objetivos",
+    "lesson": 14,
+    "why": [
+      "Arcos longos não são cerco estrutural eficiente. Disparar indefinidamente consome tempo e permite reposição defensiva.",
+      "Entrar no alcance sem capacidade de romper a posição oferece perdas sem objetivo. Mantenha saída e prepare a ferramenta adequada.",
+      "Escolha cerco disponível na era, proteja com composição compatível e mantenha reposição. Se perder escolta, recue em vez de comprar equipamento isolado."
+    ]
+  }
+];
+function normalizeTactical(raw){
+  const result={};
+  if(!raw||typeof raw!=="object"||Array.isArray(raw))return result;
+  for(const t of tacticalFeedback){
+    const row=raw[t.id];
+    if(!row||!Array.isArray(row.first)||row.first.length===0)continue;
+    const first=row.first.filter(i=>Number.isInteger(i)&&i>=0&&i<t.why.length).slice(-20);
+    if(first.length)result[t.id]={first};
+  }
+  return result;
+}
+function recordTactical(raw,id,answer){
+  const result=normalizeTactical(raw);
+  if(!Number.isInteger(id)||!tacticalFeedback[id]||!Number.isInteger(answer)||answer<0||answer>=tacticalFeedback[id].why.length)return result;
+  result[id]={first:[...(result[id]?.first||[]),answer].slice(-20)};
+  return result;
+}
+function tacticalDiagnosis(raw,cases){
+  const history=normalizeTactical(raw),groups={};
+  for(const t of tacticalFeedback){
+    const first=history[t.id]?.first||[];
+    const g=groups[t.skill]??={skill:t.skill,n:0,correct:0,cases:0,misses:[]};
+    if(first.length)g.cases++;
+    g.n+=first.length;g.correct+=first.filter(a=>a===cases[t.id][3]).length;
+    const errors=first.filter(a=>a!==cases[t.id][3]).length;
+    if(errors)g.misses.push({id:t.id,lesson:t.lesson,errors,n:first.length});
+  }
+  return Object.values(groups).map(g=>({...g,errors:g.n-g.correct,misses:g.misses.sort((a,b)=>b.errors-a.errors||a.id-b.id)}));
+}
+function buildDiagnosis(raw){
+  const entries=(Array.isArray(raw)?raw:[]).filter(a=>a&&typeof a.f==="string"&&/^\d{1,2}:[0-5]\d$/.test(a.f)&&Number.isSafeInteger(a.i)&&a.i>=0&&Number.isSafeInteger(a.l)&&a.l>=0).slice(-3);
+  const seconds=f=>{const [m,s]=f.split(":").map(Number);return m*60+s};
+  const last=entries.at(-1),prev=entries.at(-2);
+  return {entries,last:last||null,delta:prev?{feudal:seconds(last.f)-seconds(prev.f),idle:last.i-prev.i,loss:last.l-prev.l}:null};
+}

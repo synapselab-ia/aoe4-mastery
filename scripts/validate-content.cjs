@@ -36,6 +36,14 @@ function validate(read) {
   check(lessonEssentials.length===20&&lessonEssentials.every((t,i)=>t.id===i&&Number.isInteger(t.minutes)&&t.minutes>=5&&t.minutes<=20&&[t.action,t.evidence,t.exception].every(s=>typeof s==="string"&&s.trim().length>20)&&toolRoutes.includes(t.tool))&&studyMinutes>=180&&studyMinutes<=300,"Trilha: atividade, evidência, exceção, ferramenta ou orçamento inválidos");
   check(learningTracks.every(t=>[t.title,t.goal,t.gate,t.toolLabel].every(s=>typeof s==="string"&&s.trim())&&toolRoutes.includes(t.tool)),"Trilha: módulo inválido");
   check(js.includes("learningOverview")&&js.includes("lessonFocus")&&js.includes("id=\"lessonTheory\""),"Trilha: integração ausente");
+  const {tacticalFeedback,normalizeTactical,recordTactical,tacticalDiagnosis,buildDiagnosis}=load("training-lab.js",["tacticalFeedback","normalizeTactical","recordTactical","tacticalDiagnosis","buildDiagnosis"]);
+  const cases=getArray("decisionCases");
+  check(tacticalFeedback.length===12&&tacticalFeedback.every((t,i)=>t.id===i&&t.why.length===cases[i][2].length&&new Set(t.why).size===t.why.length&&t.why.every(x=>typeof x==="string"&&x.length>35)&&Number.isInteger(t.lesson)&&t.lesson>=0&&t.lesson<deepLessons.length&&typeof t.skill==="string"),"Treino: feedback específico ou vínculo de revisão inválido");
+  const sample=recordTactical(recordTactical({},0,1),0,0),diagnosis=tacticalDiagnosis(sample,cases);
+  check(diagnosis.reduce((s,g)=>s+g.n,0)===2&&diagnosis.reduce((s,g)=>s+g.correct,0)===1&&Object.keys(normalizeTactical({0:{first:[99,null,-1]},99:{first:[0]}})).length===0,"Treino: contagem de primeiras respostas ou dados inválidos");
+  const comparison=buildDiagnosis([{f:"04:30",i:12,l:1},null,{f:"04:40",i:5,l:0}]);
+  check(comparison.delta?.feudal===10&&comparison.delta.idle===-7&&comparison.delta.loss===-1&&buildDiagnosis([]).delta===null,"Treino: comparação incorreta");
+  check(js.includes("journal.tacticalFirst")&&js.includes("seen.has(n)")&&js.includes("buildDiagnosis(attempts)"),"Treino: integração ausente");
   const expectedScripts=["field-manual.js","matchup-plans.js","training-lab.js","deep-lessons.js","deep-civilizations.js","deep-matchups.js"];
   const actualScripts=[...html.matchAll(/<script src="([^"]+)">/g)].map(x=>x[1]);
   check(JSON.stringify(actualScripts)===JSON.stringify(expectedScripts),"HTML: ordem ou lista de scripts alterada; revise o validador conscientemente");

@@ -44,6 +44,12 @@ function validate(read) {
   const comparison=buildDiagnosis([{f:"04:30",i:12,l:1},null,{f:"04:40",i:5,l:0}]);
   check(comparison.delta?.feudal===10&&comparison.delta.idle===-7&&comparison.delta.loss===-1&&buildDiagnosis([]).delta===null,"Treino: comparação incorreta");
   check(js.includes("journal.tacticalFirst")&&js.includes("seen.has(n)")&&js.includes("buildDiagnosis(attempts)"),"Treino: integração ausente");
+  const {civQuizFeedback}=load("deep-civilizations.js",["civQuizFeedback"]);
+  const {matchupQuizFeedback}=load("deep-matchups.js",["matchupQuizFeedback"]);
+  const feedbackMatches=(q,r)=>!!r&&r.question===q[0]&&JSON.stringify(r.options)===JSON.stringify(q[1])&&Array.isArray(r.why)&&r.why.length===q[1].length&&new Set(r.why).size===r.why.length&&r.why.every(s=>typeof s==="string"&&s.trim().length>=12);
+  check(Object.keys(civQuizFeedback).length===Object.keys(civDeepGuides).length&&Object.entries(civDeepGuides).every(([a,g])=>civQuizFeedback[a]?.length===g.quiz.length&&g.quiz.every((q,i)=>feedbackMatches(q,civQuizFeedback[a][i]))),"Feedback: civilização ausente ou desalinhada");
+  check(Object.keys(matchupQuizFeedback).length===Object.keys(matchupDeepGuides).length&&Object.entries(matchupDeepGuides).every(([a,g])=>Object.keys(matchupQuizFeedback[a]||{}).length===Object.keys(g).length&&Object.entries(g).every(([b,d])=>feedbackMatches(d.quiz,matchupQuizFeedback[a]?.[b]))),"Feedback: confronto ausente ou desalinhado");
+  check(js.includes("civQuizFeedback[d.name][j].why[k]")&&js.includes("matchupQuizFeedback[a][b].why[i]"),"Feedback: renderização específica ausente");
   const expectedScripts=["field-manual.js","matchup-plans.js","training-lab.js","deep-lessons.js","deep-civilizations.js","deep-matchups.js"];
   const actualScripts=[...html.matchAll(/<script src="([^"]+)">/g)].map(x=>x[1]);
   check(JSON.stringify(actualScripts)===JSON.stringify(expectedScripts),"HTML: ordem ou lista de scripts alterada; revise o validador conscientemente");

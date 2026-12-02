@@ -6092,3 +6092,824 @@ for(const [name,note] of Object.entries(civPatchNotes)){const g=civDeepGuides[na
 /* v0.9.1.1: fonte histórica da tecnologia. */
 civDeepSources.steppeHistory=["Notas oficiais 7.0.5861: criação da tecnologia dos Keshiks (histórico)","https://www.ageofempires.com/news/age-of-empires-iv-season-five-update-7-0-5861/"];
 civDeepGuides['Mongóis'].refs.push('steppeHistory');
+
+/* v0.9.4.1: feedback por alternativa, alinhado ao enunciado e à ordem original. */
+const civQuizFeedback={
+  "Ingleses": [
+    {
+      "question": "Você chegou à Feudal e tem 300 ouro, pouca madeira e nenhum quartel. O rival tem cavalaria. Qual decisão?",
+      "options": [
+        "Produzir apenas arcos até acabar o alimento.",
+        "Realocar para madeira e financiar quartel, lanças e arcos conforme a ameaça.",
+        "Construir segundo TC antes de preparar defesa."
+      ],
+      "why": [
+        "Arcos sem lanças ficam expostos à cavalaria; a madeira do quartel é o gargalo, não o ouro acumulado.",
+        "O gargalo é madeira e proteção; o Salão não elimina a necessidade de composição.",
+        "Outro TC consome madeira que deveria financiar a defesa; só expanda quando a ameaça estiver controlada."
+      ]
+    },
+    {
+      "question": "Você está longe da rede defensiva e a cavalaria adversária chega pelo flanco. O que fazer?",
+      "options": [
+        "Recuar os arcos atrás das lanças em direção segura.",
+        "Permanecer porque todo arco inglês recebe o bônus em qualquer posição.",
+        "Perseguir cavaleiros com arcos."
+      ],
+      "why": [
+        "A proteção e o alcance são úteis apenas se a força preservar a geometria da luta.",
+        "A rede defensiva exige posição adequada; fora dela, os arcos não recebem automaticamente o bônus.",
+        "Perseguir cavaleiros abre a formação e expõe unidades lentas. Recuar para as lanças preserva o alcance."
+      ]
+    }
+  ],
+  "Franceses": [
+    {
+      "question": "Três cavaleiros custam 420 alimento e 300 ouro antes de descontos. Dois estão feridos e a mina inimiga está protegida por lanças. Qual decisão?",
+      "options": [
+        "Carregar porque já investiu muitos recursos.",
+        "Preservar os cavaleiros, investigar outro alvo e preparar apoio.",
+        "Cancelar a produção de aldeões para fazer mais cavaleiros."
+      ],
+      "why": [
+        "O investimento passado não justifica perder cavaleiros feridos contra lanças. Preserve a possibilidade de outra incursão.",
+        "A unidade cara que sobrevive mantém pressão futura; custo passado não obriga uma troca ruim.",
+        "Cancelar aldeões compromete alimento e ouro futuros sem corrigir a proteção anticavalaria."
+      ]
+    },
+    {
+      "question": "Você tem cavaleiros e o adversário adicionou muitas lanças, mas não tem arqueiros. Qual ajuste?",
+      "options": [
+        "Arqueiros de apoio e pressão móvel seletiva.",
+        "Mais cavaleiros para carregar frontalmente.",
+        "Apenas fortificações em casa."
+      ],
+      "why": [
+        "Arqueiros ajudam a remover lanças, permitindo que cavalaria volte a exercer mobilidade.",
+        "Mais cavaleiros não removem o counter das lanças preparadas; a carga frontal tende a desperdiçar investimento.",
+        "Fortificar tudo abandona a oportunidade de usar arqueiros para pressionar a escolta inimiga."
+      ]
+    }
+  ],
+  "Otomanos": [
+    {
+      "question": "Você tem madeira e pedra para outra escola, mas o rival chega de cavalaria e sua primeira escola ainda não entregou defesa suficiente. Qual ação?",
+      "options": [
+        "Investir em outra escola imediatamente.",
+        "Fazer proteção e produção paga necessária, reavaliar a escola após sobreviver.",
+        "Treinar só Mehters."
+      ],
+      "why": [
+        "A nova escola demora a entregar unidades e consome recursos de proteção imediata.",
+        "O retorno de escola é futuro; defender a economia é condição para aproveitá-lo.",
+        "Mehter apoia tropas, mas não substitui uma linha de lanceiros contra cavaleiros."
+      ]
+    },
+    {
+      "question": "Sua força de janízaros enfrenta muitos arqueiros, com poucos montados inimigos. O que ajustar?",
+      "options": [
+        "Mais janízaros sem linha de frente.",
+        "Trocar a composição: proteção, Sipahis se houver acesso e resposta ao dano à distância.",
+        "Enviar as bombardas sozinhas."
+      ],
+      "why": [
+        "Janízaros sem proteção continuam vulneráveis à massa de arqueiros; o bônus anticavalaria não resolve esse alvo.",
+        "A especialização anticavalaria não resolve uma massa de arqueiros; adapte a composição.",
+        "Bombardas desacompanhadas podem ser cercadas ou destruídas antes de cumprir sua função de cerco."
+      ]
+    }
+  ],
+  "Sacro Império Romano": [
+    {
+      "question": "Você está acumulando para Castelos e o scout confirma cavaleiros chegando ao ouro. Qual prioridade?",
+      "options": [
+        "Avançar imediatamente, independentemente da defesa.",
+        "Proteger mineração e financiar lanças; só avançar quando a defesa suportar.",
+        "Enviar o prelado sozinho para investigar."
+      ],
+      "why": [
+        "Durante a construção do marco, os mineradores continuam expostos; Castelos não entrega automaticamente uma defesa pronta.",
+        "O avanço não substitui proteção imediata. Preservar renda mantém aberta a opção de Castelos.",
+        "Um prelado sem escolta pode morrer e interromper tanto a inspiração quanto a preparação religiosa."
+      ]
+    },
+    {
+      "question": "Você possui Burgrave, mas sua fila fica parada por falta de alimento. O que fazer?",
+      "options": [
+        "Realocar coleta e ajustar demanda militar.",
+        "Construir mais quartéis sem corrigir renda.",
+        "Trocar toda infantaria por religiosos."
+      ],
+      "why": [
+        "A capacidade acelerada depende de renda efetiva. Adicionar estruturas não resolve falta de alimento.",
+        "Mais quartéis competem pelo mesmo alimento insuficiente; capacidade ociosa não aumenta a reposição.",
+        "Religiosos auxiliam economia e combate, mas não substituem a força necessária para sustentar a frente."
+      ]
+    }
+  ],
+  "Dinastia Abássida": [
+    {
+      "question": "O guia antigo manda escolher Ala Comercial para receber comerciantes gratuitos. O que fazer?",
+      "options": [
+        "Seguir a build sem conferir.",
+        "Consultar a Ala Administrativa atual e reavaliar a rota econômica.",
+        "Não usar comércio em nenhuma partida."
+      ],
+      "why": [
+        "A build depende de benefícios que foram reformulados; confirme a árvore antes de reservar recursos e escolher ala.",
+        "A atualização 16.2 reformulou a ala. Comércio continua uma possibilidade, mas não com as mesmas regras antigas.",
+        "A mudança da ala não torna comércio inútil; avalie rota, segurança e retorno real."
+      ]
+    },
+    {
+      "question": "Você vê vários mineiros de pedra abássidas, mas nenhum TC adicional. Qual ação?",
+      "options": [
+        "Atacar imediatamente o TC inicial com todo o exército.",
+        "Concluir que não haverá tropas.",
+        "Investigar local de construção e defesa; preparar pressão sem apostar tudo nessa hipótese."
+      ],
+      "why": [
+        "Atacar o TC inicial pode ignorar a fundação vulnerável em outro lugar e expor o exército à guarnição.",
+        "Mineração de pedra é indício de expansão, não prova de ausência de produção militar.",
+        "Pedra sugere expansão, mas não a confirma. Scouting adicional permite escolher o alvo certo."
+      ]
+    }
+  ],
+  "Rus": [
+    {
+      "question": "Você matou vários veados com o scout, mas o contador de recompensa não subiu. Qual explicação?",
+      "options": [
+        "É preciso construir outro Kremlin.",
+        "A mecânica atual depende de coleta e depósito de alimento animal pelos trabalhadores.",
+        "O scout precisa atacar o mesmo veado duas vezes."
+      ],
+      "why": [
+        "Outro Kremlin não restabelece a antiga recompensa imediata por matar animais.",
+        "A reforma removeu o ganho imediato por matar animais. Priorize a coleta segura.",
+        "Repetir o ataque do scout não transforma caça abatida em alimento depositado por trabalhador."
+      ]
+    },
+    {
+      "question": "O inimigo ocupa a segunda caça. Você tem dois cavaleiros e poucos lanceiros. Qual plano?",
+      "options": [
+        "Enviar todos os caçadores sem visão.",
+        "Atacar a posição com cavaleiros mesmo se protegida por lanças.",
+        "Investigar proteção, preparar apoio ou fonte alternativa e só mover trabalhadores quando seguro."
+      ],
+      "why": [
+        "Mover todos os caçadores sem visão oferece alvos econômicos à força que controla a caça.",
+        "Cavaleiros contra lanças preparadas podem perder a força que permitiria disputar a fonte depois.",
+        "O controle de uma fonte só é econômico se os trabalhadores puderem coletar com segurança."
+      ]
+    }
+  ],
+  "Mongóis": [
+    {
+      "question": "Você tem recursos para produzir um lote de Keshik ou uma tecnologia aprimorada. O scout revela pressão montada iminente e seu ouro não tem defesa. Qual decisão?",
+      "options": [
+        "Comprar a tecnologia porque é exclusiva.",
+        "Financiar proteção apropriada agora e reavaliar a tecnologia depois.",
+        "Enviar o Khan sozinho contra toda a força."
+      ],
+      "why": [
+        "A tecnologia exclusiva não vale se consumir a reserva necessária para impedir perdas imediatas.",
+        "O retorno futuro depende de sobreviver. O gasto em pedra deve atender a ameaça real, não o tipo mais característico de unidade.",
+        "O Khan isolado não substitui anticavalaria; perder apoio de liderança reduz suas opções."
+      ]
+    },
+    {
+      "question": "Como defensor, você vê um aldeão mongol avançando com escolta para sua mina. Não consegue derrotar a escolta. Qual plano?",
+      "options": [
+        "Mover toda a economia para atacar a construção.",
+        "Aguardar sem mudar nenhuma tarefa.",
+        "Retirar coletores ameaçados, localizar alternativa e reunir força antes de recuperar a área."
+      ],
+      "why": [
+        "Concentrar trabalhadores na construção sem superar a escolta pode destruir a economia que você quer proteger.",
+        "Aguardar deixa o ouro exposto quando ainda há tempo para realocar coletores e preparar resposta.",
+        "Negar uma torre em construção é bom se seguro. Quando não é, preservar coleta e capacidade de resposta reduz o dano."
+      ]
+    }
+  ],
+  "Chineses": [
+    {
+      "question": "Você tem recursos para completar Song, mas o scout revela cavaleiros e seu ouro está aberto. Qual decisão?",
+      "options": [
+        "Completar Song sem defesa porque aldeões mais rápidos recuperam tudo.",
+        "Preparar proteção e adiar o marco se a ameaça excede a defesa.",
+        "Investir em outro oficial e ignorar cavalaria."
+      ],
+      "why": [
+        "Song precisa de tempo para recuperar investimento; perder mineradores antes do retorno compromete o plano.",
+        "A dinastia precisa de trabalhadores vivos e tempo de retorno. A defesa pode preceder o investimento.",
+        "Outro oficial aumenta capacidade econômica, mas não protege a mina de cavaleiros."
+      ]
+    },
+    {
+      "question": "Você usa Zhuge Nu contra uma massa de unidades blindadas e o dano efetivo é baixo. O que fazer?",
+      "options": [
+        "Produzir mais da mesma unidade sem observar a armadura.",
+        "Manter as unidades úteis contra alvos leves e preparar resposta à armadura.",
+        "Abandonar toda produção militar."
+      ],
+      "why": [
+        "Mais rajadas pequenas contra blindados repetem o problema de dano efetivo por projétil.",
+        "Rajadas de muitos projéteis pequenos não eliminam a importância da armadura. Adapte a composição.",
+        "Abandonar produção oferece liberdade ao rival; mantenha as unidades úteis e financie a resposta que falta."
+      ]
+    }
+  ],
+  "Sultanato de Déli": [
+    {
+      "question": "Você concluiu o marco de Castelos, mas a melhoria de veterano ainda pesquisa. O inimigo quer lutar agora. Qual avaliação?",
+      "options": [
+        "A era por si só concede todas as melhorias.",
+        "Compare a força atual, não a futura, e escolha defender ou esperar se necessário.",
+        "Cancele todas as pesquisas porque são lentas."
+      ],
+      "why": [
+        "Concluir o marco não conclui pesquisa em andamento; avalie atributos disponíveis naquele momento.",
+        "O tempo de conclusão faz parte da estratégia de Déli. Uma melhoria incompleta ainda não afeta a batalha.",
+        "Cancelar todas as pesquisas abandona benefícios futuros que podem ser mantidos enquanto você defende."
+      ]
+    },
+    {
+      "question": "Você tem dois eruditos e pode enviá-los a dois locais sagrados sem escolta. O scout mostra cavalaria inimiga. Qual ajuste?",
+      "options": [
+        "Enviar ambos porque captura é gratuita.",
+        "Concentrar proteção em um objetivo ou adiar; mantenha o outro erudito em tarefa útil.",
+        "Produzir elefantes imediatamente, independentemente da era."
+      ],
+      "why": [
+        "Captura sem custo direto não significa sem risco: cavalaria pode eliminar os dois eruditos isolados.",
+        "Religiosos expostos podem ser perdidos e o ganho potencial não compensa uma captura insustentável.",
+        "Elefantes dependem de era e requisitos; a decisão atual é proteção ou adiamento dos religiosos."
+      ]
+    }
+  ],
+  "Malianos": [
+    {
+      "question": "Você tem renda de ouro elevada, mas falta madeira para casas e produção. Qual ação?",
+      "options": [
+        "Mover todos para ouro porque a civilização usa ouro.",
+        "Realocar parte da coleta para madeira e corrigir população e filas.",
+        "Construir outro TC antes de resolver população."
+      ],
+      "why": [
+        "Aumentar ouro não fornece a madeira que falta para casas e edifícios; a fila continuará travada.",
+        "Renda passiva permite redistribuir trabalhadores, não ignorar o recurso que limita a produção.",
+        "Um novo TC também exige espaço e recursos; primeiro restaure capacidade de produção."
+      ]
+    },
+    {
+      "question": "O adversário tem homens de armas e arqueiros. Você pretende fazer apenas lançadores de dardos como se fossem besteiros. Qual ajuste?",
+      "options": [
+        "Manter só dardos, porque todos os ataques à distância são iguais.",
+        "Fazer só Sofá e carregar frontalmente.",
+        "Usar Musofadi contra pesados com proteção e dardos contra arqueiros conforme a composição."
+      ],
+      "why": [
+        "Dardos e besteiros não são equivalentes; contra a frente blindada falta dano especializado.",
+        "Sofá frontal pode aceitar a luta escolhida pelo inimigo em vez de usar Musofadi e apoio contra arqueiros.",
+        "As unidades malianas têm funções próprias; combinar respostas evita uma composição especializada no alvo errado."
+      ]
+    }
+  ],
+  "Dinastia Macedônica": [
+    {
+      "question": "O rival escolheu Hipódromo, mas agora produz várias Guardas Varangianas. Você tem arcos e poucos lanceiros. Qual decisão?",
+      "options": [
+        "Produzir exclusivamente arcos porque o primeiro marco era de cavalaria.",
+        "Manter proteção contra montados, investigar armadura e preparar uma resposta específica.",
+        "Cancelar toda defesa e construir segundo TC."
+      ],
+      "why": [
+        "O Hipódromo não garante composição montada; Guardas observadas exigem rever a eficiência dos arcos.",
+        "A composição observada supera a hipótese inicial. Adapte-se à infantaria pesada sem abandonar proteção contra cavalaria.",
+        "Outro TC consome recursos que poderiam preparar a resposta às Guardas e aos montados."
+      ]
+    },
+    {
+      "question": "Você venceu uma troca pequena, mas o rival continua recebendo reforços e você está sem alimento. Qual ação?",
+      "options": [
+        "Atacar imediatamente porque o placar mostra vantagem.",
+        "Recompor renda e produção, renovar visão e escolher o objetivo depois.",
+        "Treinar apenas scout."
+      ],
+      "why": [
+        "Uma vitória pequena não repõe alimento; avançar sem reforços pode devolver a vantagem.",
+        "A próxima batalha depende de força disponível e reposição, não apenas de mortes anteriores.",
+        "Exploração ajuda a decidir, mas só scouts não recuperam a fila nem substituem tropas perdidas."
+      ]
+    }
+  ],
+  "Horda Dourada": [
+    {
+      "question": "O rival chega com Khan, Torguuds e Keshiks, enquanto outro grupo ameaça madeira. Qual prioridade?",
+      "options": [
+        "Concentrar tudo no Khan e ignorar madeira.",
+        "Proteger coleta por aproximação, manter anticavalaria e investigar a escolta antes de escolher o alvo.",
+        "Fazer apenas arqueiros comuns contra todos os montados pesados."
+      ],
+      "why": [
+        "Concentrar tudo no Khan deixa madeira exposta e pode desperdiçar dano em guarda-costas.",
+        "O líder é protegido e o dano econômico pode ocorrer em outra rota. Defesa local e composição coerente importam mais que foco automático.",
+        "Arqueiros comuns não são resposta universal a cavalaria pesada; falta proteção que impeça contato."
+      ]
+    },
+    {
+      "question": "Você pode atacar um Ovoo exposto, mas vê lanceiros e cavalaria chegando. O que fazer?",
+      "options": [
+        "Permanecer até destruir a estrutura mesmo perdendo todo o grupo.",
+        "Avaliar retirada e mudar o alvo se a troca se tornou ruim.",
+        "Cancelar toda produção econômica."
+      ],
+      "why": [
+        "Perder todo o grupo por um Ovoo pode custar mais do que a negação de pedra obtida.",
+        "Negar pedra é útil apenas quando o custo da ação é aceitável.",
+        "Cancelar economia reduz sua própria reposição e não resolve o risco da incursão."
+      ]
+    }
+  ],
+  "Ordem do Dragão": [
+    {
+      "question": "Você tem 18 soldados e o inimigo oito dourados. Seus arqueiros causam pouco dano à linha pesada. Qual avaliação?",
+      "options": [
+        "Atacar imediatamente porque 18 é maior que oito.",
+        "Comparar classe, armadura, custo e posição; preservar força e preparar counters.",
+        "Produzir apenas mais arqueiros, independentemente do inimigo."
+      ],
+      "why": [
+        "Dezoito contra oito ignora valor individual, armadura e custo; a relação numérica não garante vitória.",
+        "O número de unidades ignora custo, armadura e população. Resolva a causa do dano ineficiente.",
+        "Mais arcos contra a mesma linha pesada repetem a deficiência de dano efetivo."
+      ]
+    },
+    {
+      "question": "Você venceu uma pequena luta, mas o rival possui Burgrave e sua própria produção está parada. Qual ação?",
+      "options": [
+        "Perseguir até a base inimiga.",
+        "Restabelecer filas, reunir reforços e atualizar visão antes de avançar.",
+        "Construir torres em qualquer ponto."
+      ],
+      "why": [
+        "Perseguir sem reforços enfrenta a reposição do Burgrave com uma força já desgastada.",
+        "A capacidade de reposição altera a próxima batalha. A vitória anterior não garante superioridade futura.",
+        "Torres sem objetivo não reativam filas nem revelam a nova posição do exército rival."
+      ]
+    }
+  ],
+  "Vikings": [
+    {
+      "question": "Você está de Franceses e dois Bondi aparecem perto do ouro antes da Feudal. Qual resposta?",
+      "options": [
+        "Esperar os cavaleiros e carregar frontalmente contra as lanças.",
+        "Proteger coletores, investigar rota e preparar resposta de alcance ou defesa conforme disponibilidade.",
+        "Mandar toda a economia para atacar a base Viking."
+      ],
+      "why": [
+        "Cavaleiros produzidos depois não impedem a pressão inicial e Bondi preparados são anticavalaria.",
+        "Bondi são anticavalaria e podem pressionar cedo. A defesa precisa ocorrer antes da carga.",
+        "Enviar a economia à base Viking abandona a coleta ameaçada e expõe trabalhadores à escolta."
+      ]
+    },
+    {
+      "question": "Seu plano de arcos funciona contra Berserkers, mas o inimigo adicionou Hirdmen e está formando um bosque. Qual ajuste?",
+      "options": [
+        "Produzir somente arcos até o final.",
+        "Avaliar a linha blindada, preparar antipesados e investigar se é seguro negar o bosque.",
+        "Atacar o bosque com toda a força, independentemente da escolta."
+      ],
+      "why": [
+        "Arcos que funcionaram contra Berserkers podem ter rendimento muito menor contra Hirdmen.",
+        "A composição e a produção futura mudaram. Adapte counters e avalie o objetivo sem sacrificar toda a força.",
+        "Atacar o bosque sem verificar escolta pode perder a força necessária para contestar os reforços."
+      ]
+    }
+  ],
+  "Bizantinos": [
+    {
+      "question": "Você dispõe de 120 azeite, um lote hipotético exige 300 e a renda observada caiu de 60 para 30 azeite/min. O inimigo está atacando agora. Qual ação?",
+      "options": [
+        "Esperar três minutos sem produzir nada, pois o tempo anterior ainda vale.",
+        "Proteger a renda e fazer defesa convencional enquanto faltam cerca de seis minutos para financiar o lote.",
+        "Pagar o lote com ouro sem verificar o menu."
+      ],
+      "why": [
+        "Usa uma taxa que deixou de existir e perde tempo de defesa.",
+        "180/30 = 6 min antes do treinamento; a ameaça exige ação agora.",
+        "Ouro não substitui automaticamente a moeda do contrato."
+      ]
+    },
+    {
+      "question": "O adversário tem lanças posicionadas e besteiros, e você tem catafractos e azeite. Qual plano?",
+      "options": [
+        "Carregar frontalmente porque a investida anula lanças.",
+        "Contratar qualquer unidade e atacar sem conferir o lote.",
+        "Usar apoio adequado para retirar a proteção inimiga, preservar cavalaria e procurar rota ou objetivo alternativo."
+      ],
+      "why": [
+        "Lanças preparadas continuam perigosas.",
+        "Contrato e composição precisam atender ao alvo.",
+        "Use a mobilidade após criar uma abertura."
+      ]
+    }
+  ],
+  "Japoneses": [
+    {
+      "question": "Você joga de Japoneses e o rival mistura homens de armas e cavalaria pesada. Qual adaptação?",
+      "options": [
+        "Construir besteiros comuns como em todas as civilizações.",
+        "Produzir Onna-Musha para pressionar pesados, com lanceiros protegendo a retaguarda quando necessário.",
+        "Fazer só Yumi, pois todo ataque à distância tem o mesmo efeito contra armadura."
+      ],
+      "why": [
+        "A árvore japonesa substitui besteiros por Onna-Musha.",
+        "Dano especializado e proteção se complementam.",
+        "Dano genérico à distância pode ser ineficiente contra armadura."
+      ]
+    },
+    {
+      "question": "Seu grupo de Samurai Montado perdeu a deflexão no primeiro choque contra lanceiros. Qual decisão?",
+      "options": [
+        "Permanecer em contato por quinze segundos esperando restauração garantida.",
+        "Recuar por rota segura, verificar recuperação fora de combate e usar apoio para abrir passagem.",
+        "Atacar com o estandarte sozinho para recuperar a aura."
+      ],
+      "why": [
+        "A nota oficial especifica recuperação fora de combate.",
+        "A deflexão não elimina o counter anticavalaria.",
+        "Expõe uma unidade de apoio e não resolve a linha de lanças."
+      ]
+    }
+  ],
+  "Aiúbidas": [
+    {
+      "question": "Você precisa sobreviver à pressão imediata e pensa em Growth porque três aldeões hipoteticamente rendem 105 recursos/min. Qual decisão?",
+      "options": [
+        "Escolher Growth sempre, porque retorno futuro compensa qualquer perda.",
+        "Avaliar defesa presente; escolher uma ala e produção que resolvam a ameaça antes do retorno econômico.",
+        "Escolher Advancement e ignorar produção até Castelos."
+      ],
+      "why": [
+        "O cálculo exige trabalhadores vivos e tempo.",
+        "Escolha condicionada à ameaça e à capacidade de defesa.",
+        "Avançar sem unidades não elimina a pressão."
+      ]
+    },
+    {
+      "question": "Seis Saqueadores em arco encontram cavalaria e vários arqueiros inimigos. Como agir?",
+      "options": [
+        "Trocar para espada e atacar todos sem olhar a escolta.",
+        "Manter arco a qualquer custo, mesmo se os cavaleiros alcançarem o grupo.",
+        "Avaliar retirada e posição; usar espada contra cavalaria separada e evitar fogo concentrado dos arqueiros."
+      ],
+      "why": [
+        "O bônus anticavalaria não protege de toda composição.",
+        "A postura de arco pode deixar a unidade vulnerável ao contato.",
+        "Postura e seleção do combate importam juntas."
+      ]
+    },
+    {
+      "question": "Você iniciou a partida de treino diretamente em Castelos e faltam alas. Qual ação?",
+      "options": [
+        "Concluir que a civilização não possui as opções.",
+        "Repetir nas Trevas, pois o suporte documenta limitação em partidas iniciadas em eras avançadas.",
+        "Alterar o manual com base em uma única partida."
+      ],
+      "why": [
+        "Ignora o problema conhecido.",
+        "Controle a configuração.",
+        "Observação isolada sob erro conhecido não comprova uma regra geral."
+      ]
+    }
+  ],
+  "Joana d'Arc": [
+    {
+      "question": "O inimigo protege ouro com muitos lanceiros; você joga de Joana e tem cavaleiros. Qual ação?",
+      "options": [
+        "Carregar todos com a heroína para acelerar experiência.",
+        "Acrescentar arqueiros, avaliar forma à distância e procurar outro alvo ou retirada.",
+        "Deixar Joana sozinha lutando para o resto coletar experiência."
+      ],
+      "why": [
+        "Lanças são counter e a experiência não paga perdas automaticamente.",
+        "Preserve a força e retire a proteção antes da carga.",
+        "A heroína isolada corre risco de morrer e perder tempo de apoio."
+      ]
+    },
+    {
+      "question": "Joana chegou ao nível 3 e você escolheu Campeões. O guia antigo diz que só podem ser treinados em fortaleza. O que fazer?",
+      "options": [
+        "Esperar construir fortaleza sem verificar a árvore.",
+        "Consultar o quartel e requisitos atuais, pois a nota 12.1.2454 confirma produção dos companheiros em quartel e estábulo.",
+        "Treinar Riders em massa sem considerar a escolha."
+      ],
+      "why": [
+        "Segue descrição antiga.",
+        "Notas posteriores prevalecem.",
+        "Companheiros dependem da escolha e do requisito real."
+      ]
+    },
+    {
+      "question": "Você enfrenta Joana e ela se aproxima de um grupo grande de lanceiros com forma de espada e escolta de arqueiros. Qual decisão?",
+      "options": [
+        "Agrupar todos os lanceiros no mesmo ponto e perseguir a heroína.",
+        "Evitar concentração excessiva, proteger coleta e usar apoio à distância; lutar quando a posição for favorável.",
+        "Abandonar o ouro mesmo quando poderia defendê-lo."
+      ],
+      "why": [
+        "Facilita dano em área e exposição à escolta.",
+        "Negue luta favorável sem entregar território gratuitamente.",
+        "Retirada pode ser necessária, mas abandonar coleta defensável concede vantagem econômica."
+      ]
+    }
+  ],
+  "Legado de Zhu Xi": [
+    {
+      "question": "O inimigo cerca o depósito ampliado pelos Jardins. O que a expansão do estoque garante?",
+      "options": [
+        "O ouro extra entra integralmente na conta mesmo sem coleta.",
+        "O depósito pode conter mais recursos, mas o acesso e os pagamentos condicionais importam.",
+        "O marco gera automaticamente o mesmo fluxo contínuo de sua versão inicial."
+      ],
+      "why": [
+        "Confunde estoque com liquidez.",
+        "O benefício exige considerar a reforma e o controle do recurso.",
+        "A nota 16.1.9737 retirou a antiga renda por minuto."
+      ]
+    },
+    {
+      "question": "Sua arquearia supervisionada está parada por falta de madeira. Qual decisão?",
+      "options": [
+        "Construir outras duas arquearias.",
+        "Manter supervisão e ignorar coleta.",
+        "Corrigir o fluxo de madeira e usar o oficial em tarefa útil até financiar a fila."
+      ],
+      "why": [
+        "Capacidade adicional não resolve falta de insumo.",
+        "Supervisão sem fila é improdutiva.",
+        "Resolva o gargalo de recursos."
+      ]
+    },
+    {
+      "question": "O rival começa a usar homens de armas contra Zhuge Nu. Qual resposta?",
+      "options": [
+        "Aumentar exclusivamente a mesma unidade.",
+        "Preservar o grupo para alvos leves, investigar armadura e preparar resposta adequada.",
+        "Ativar Song porque isso automaticamente ignora armadura."
+      ],
+      "why": [
+        "Rajadas sofrem com armadura.",
+        "Adapte a composição.",
+        "Dinastia não elimina essa interação."
+      ]
+    }
+  ],
+  "Casa de Lancaster": [
+    {
+      "question": "Duas propriedades cobrem os mesmos oito aldeões. A contribuição variável duplica?",
+      "options": [
+        "Sim, toda aura de edifício acumula.",
+        "Não, a nota da reforma especifica ausência de acumulação; procure outro grupo de trabalhadores.",
+        "Sim, se os aldeões estiverem em dois tipos de recurso."
+      ],
+      "why": [
+        "Contraria a regra documentada.",
+        "A renda-base de cada prédio é distinta da aura.",
+        "O tipo de recurso não justifica duplicar a aura."
+      ]
+    },
+    {
+      "question": "O adversário chega com cavalaria e você está juntando pedra para outra propriedade. Qual decisão?",
+      "options": [
+        "Terminar todas as propriedades antes de fazer tropas.",
+        "Recuar coletores ameaçados, produzir lanças e reavaliar a expansão após defender.",
+        "Produzir exclusivamente Yeomen, pois têm alcance."
+      ],
+      "why": [
+        "Retorno depende de sobreviver.",
+        "Defesa resolve o problema imediato.",
+        "Alcance não substitui proteção anticavalaria."
+      ]
+    },
+    {
+      "question": "Um guia diz que cada Manor acrescenta Demilancers grátis à primeira mobilização. Como interpretar?",
+      "options": [
+        "Adotar como regra atual sem conferir.",
+        "Ignorar o Castelo de Lancaster por completo.",
+        "Consultar o painel e a reforma de 15.2.7380: desconto por Manor ativo substituiu a quantidade adicional."
+      ],
+      "why": [
+        "Reproduz mecânica anterior.",
+        "Descarta uma ferramenta útil.",
+        "Confira também o aumento posterior do tamanho do grupo."
+      ]
+    }
+  ],
+  "Cavaleiros Templários": [
+    {
+      "question": "Você tem 350 ouro e 650 pedra, mas o adversário aproxima aríetes e sua defesa não está pronta. Qual decisão?",
+      "options": [
+        "Construir fortaleza avançada porque os recursos já estão reservados.",
+        "Priorizar defesa e escolher uma posição protegida ou adiar a fortaleza.",
+        "Gastar tudo em uma segunda expansão econômica."
+      ],
+      "why": [
+        "Ter o custo não garante sobrevivência da construção.",
+        "Posição e exército justificam o investimento.",
+        "Aumenta vulnerabilidade sem resolver o ataque."
+      ]
+    },
+    {
+      "question": "Você escolheu Antioquia e enfrenta arqueiros em Castelos. Qual alternativa é coerente?",
+      "options": [
+        "Contar com Hospitalários e Chevaliers desbloqueados na mesma Feudal.",
+        "Escolher Castela se a necessidade for Genitours e manter proteção contra lanças.",
+        "Produzir exclusivamente Serjeants porque a armadura corpo a corpo protege de flechas."
+      ],
+      "why": [
+        "Comendas são escolhas exclusivas por era.",
+        "A nova unidade complementa a escolha anterior.",
+        "Confunde armadura corpo a corpo com armadura à distância."
+      ]
+    },
+    {
+      "question": "Seu ouro de peregrinos cai, apesar de o número de grupos enviados continuar igual. O que investigar?",
+      "options": [
+        "Somente o número de peregrinos que partem.",
+        "Chegadas, rota, distância e interrupções; mantenha mineração se necessário.",
+        "Assumir que capturar local sagrado resolve toda peregrinação."
+      ],
+      "why": [
+        "Partidas não equivalem a entregas.",
+        "A renda depende de completar jornadas.",
+        "Captura e peregrinação são mecanismos distintos."
+      ]
+    }
+  ],
+  "Sengoku Daimyo": [
+    {
+      "question": "Um Yatai atingiu o requisito de 215 alimento e enviou um comerciante. O que ainda deve ser verificado?",
+      "options": [
+        "Nada, toda entrega já entrou no estoque.",
+        "A rota e chegada ao Matsuri, pois envio e entrega não são a mesma coisa.",
+        "Se uma fortaleza templária está ativa."
+      ],
+      "why": [
+        "Confunde etapas distintas da economia.",
+        "Proteção da cadeia importa.",
+        "Mistura sistemas de civilizações diferentes."
+      ]
+    },
+    {
+      "question": "Você escolheu Oda e o inimigo revela vários cavaleiros. Qual resposta?",
+      "options": [
+        "Produzir somente Yumi para aproveitar o bônus do clã.",
+        "Adicionar lanceiros em proteção local e usar Yumi contra alvos apropriados.",
+        "Construir mais feudos sem produzir tropas."
+      ],
+      "why": [
+        "Bônus não elimina o counter.",
+        "Composição complementa especialização.",
+        "Investimento não resolve ameaça imediata."
+      ]
+    },
+    {
+      "question": "Você joga com Castle of the Crow e pretende reforçar o alcance de aríetes. Qual interpretação?",
+      "options": [
+        "O bônus se aplica automaticamente a todo cerco.",
+        "O bônus é para cerco à distância, conforme esclarecimento 17.0; confira o equipamento elegível.",
+        "O marco aumenta alcance de todos os aldeões."
+      ],
+      "why": [
+        "Generaliza indevidamente.",
+        "Leia a classe antes de planejar.",
+        "Não tem relação com o efeito documentado."
+      ]
+    }
+  ],
+  "Dinastia Tughlaq": [
+    {
+      "question": "Você tem alimento para um Healer ou uma pesquisa cara, mas chega pressão Feudal. Qual decisão?",
+      "options": [
+        "Pesquisar sempre porque termina rapidamente.",
+        "Avaliar unidades necessárias para sobreviver e pesquisar quando o saldo permitir.",
+        "Ignorar a pressão e construir um forte avançado."
+      ],
+      "why": [
+        "Rapidez não significa gratuidade.",
+        "O orçamento precisa resolver ameaça atual.",
+        "Construção exposta pode agravar a perda."
+      ]
+    },
+    {
+      "question": "Qual função do Ballista Elephant?",
+      "options": [
+        "Substitui o cavaleiro leve e deve perseguir arqueiros sozinho.",
+        "Cerco montado de disparo que atravessa alvos, com escolta e espaço de população.",
+        "Depósito móvel de alimento e madeira."
+      ],
+      "why": [
+        "Esse papel pertence ao Raider.",
+        "Custo e população exigem proteção.",
+        "É função do Worker Elephant."
+      ]
+    },
+    {
+      "question": "Seu TC fica parado por falta de alimento. Vale aumentar produção com governador sem mudar coleta?",
+      "options": [
+        "Sim, porque velocidade cria alimento.",
+        "Não necessariamente; restaure fluxo alimentar para utilizar capacidade extra.",
+        "Sim, desde que o forte esteja mais longe."
+      ],
+      "why": [
+        "Confunde capacidade e insumo.",
+        "Resolva o gargalo.",
+        "Distância não fornece alimento automaticamente."
+      ]
+    }
+  ],
+  "Dinastia Jin": [
+    {
+      "question": "Você tem três pastagens cheias e pode consumir cavalos para produzir instantaneamente. Quando vale?",
+      "options": [
+        "Sempre, porque os cavalos não têm outro uso.",
+        "Quando reforço imediato resolve ameaça ou oportunidade suficiente para compensar a redução temporária de vida.",
+        "Nunca, mesmo se a base estiver prestes a cair."
+      ],
+      "why": [
+        "Ignora bônus de cavalos armazenados.",
+        "Compare tempo, estoque e objetivo.",
+        "Defesa urgente pode valer mais que bônus futuro."
+      ]
+    },
+    {
+      "question": "Dois tributários aumentam o limite de aldeões montados. O que acontece?",
+      "options": [
+        "Seis aldeões surgem gratuitamente.",
+        "O limite de referência aumenta em seis; ainda é preciso pagar e produzir os trabalhadores.",
+        "Todo aldeão comum vira montado."
+      ],
+      "why": [
+        "Confunde capacidade com concessão.",
+        "Preserve orçamento e tempo de TC.",
+        "Não é transformação automática."
+      ]
+    },
+    {
+      "question": "O rival concentra lanceiros para impedir Iron Pagodas. Qual resposta?",
+      "options": [
+        "Carregar através das lanças porque ataque em área ignora counters.",
+        "Pressionar com Mohe e Bed Crossbow quando apropriado, manter visão e buscar outra rota.",
+        "Produzir exclusivamente mais Iron Pagodas e ignorar defesa."
+      ],
+      "why": [
+        "Área não anula anticavalaria.",
+        "Apoio e posição abrem oportunidades.",
+        "Repete a composição combatida e expõe a economia."
+      ]
+    }
+  ],
+  "Escoceses": [
+    {
+      "question": "Você convocou Pikemen e ainda tem duas cargas no Hall. Pode convocar Pikemen novamente?",
+      "options": [
+        "Sim, cargas significam uso ilimitado de cada tipo.",
+        "Não: cada tipo é de uso único; use produção normal ou outra mobilização disponível.",
+        "Sim, desde que pesquise uma tecnologia das Highlands."
+      ],
+      "why": [
+        "Confunde carga com permissão de repetir tipo.",
+        "Planeje a reserva e reposição convencional.",
+        "Desconto regional não revoga limite de uso."
+      ]
+    },
+    {
+      "question": "A Pedra devolve 30% do custo elegível em ouro. Você tem 90 madeira e deseja construir um prédio de 150 madeira. Qual decisão?",
+      "options": [
+        "Construir imediatamente, pois o custo líquido seria 105 madeira.",
+        "Esperar madeira suficiente; o reembolso posterior é em ouro, não madeira.",
+        "Comprar um prédio sem função para ganhar madeira."
+      ],
+      "why": [
+        "O pagamento original não muda de recurso.",
+        "Financie o preço integral antes do retorno.",
+        "O reembolso não entrega madeira."
+      ]
+    },
+    {
+      "question": "Você enfrenta Escoceses com Franceses e encontra gado junto à casa-torre, Pikemen na frente e arqueiros atrás. O que fazer?",
+      "options": [
+        "Carregar todos os cavaleiros diretamente contra as lanças.",
+        "Buscar outro alvo, preservar cavalaria, e usar apoio para abrir passagem se for vantajoso.",
+        "Desistir de toda pressão e produzir apenas mais cavaleiros."
+      ],
+      "why": [
+        "A proteção anticavalaria torna a carga arriscada.",
+        "A pressão deve explorar a região menos defendida.",
+        "A composição não resolve a ameaça observada."
+      ]
+    }
+  ]
+};

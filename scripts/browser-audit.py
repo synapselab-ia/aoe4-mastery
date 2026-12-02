@@ -140,6 +140,19 @@ with sync_playwright() as p:
     require(page.locator("#deepCivPractice").is_checked(),"civ practice")
     q=page.evaluate("civDeepGuides['Mongóis'].quiz[0]")
     quiz(page,"#cq0",q,q[2],"#cf0")
+    civs=page.evaluate("civs.map(c=>c[0])")
+    civ_clicks=0
+    for i,name in enumerate(civs):
+        route(page,f"civ/{i}")
+        records=page.evaluate("(name)=>civQuizFeedback[name]",name)
+        questions=page.evaluate("(name)=>civDeepGuides[name].quiz",name)
+        for j,(rec,q) in enumerate(zip(records,questions)):
+            for k,option in enumerate(q[1]):
+                click_answer(page,f"#cq{j}",option)
+                require(text(page,f"#cf{j}")==("Correto. " if k==q[2] else "Reconsidere. ")+rec["why"][k],f"civ feedback {name} {j} {k}")
+                civ_clicks+=1
+    require(civ_clicks==177,"all civilization alternatives")
+    print("PASS 59 civilization questions and 177 specific feedbacks",flush=True)
     route(page,"matchups")
     own=page.locator("#ownCiv").locator("option").all_text_contents()
     enemies=page.locator("#enemyCiv").locator("option").all_text_contents()
@@ -149,8 +162,11 @@ with sync_playwright() as p:
             page.locator("#enemyCiv").select_option(label=b)
             require(f"{a} × {b}" in text(page,"#matchupPlan"),f"pair {a}/{b}")
             q=page.evaluate("([a,b])=>matchupDeepGuides[a][b].quiz",[a,b])
-            quiz(page,"#pairQuiz",q,q[2],"#pairFeedback")
-    print("PASS 60 matchups and 120 answer clicks",flush=True)
+            rec=page.evaluate("([a,b])=>matchupQuizFeedback[a][b]",[a,b])
+            for k,option in enumerate(q[1]):
+                click_answer(page,"#pairQuiz",option)
+                require(text(page,"#pairFeedback")==("Correto. " if k==q[2] else "Reconsidere. ")+rec["why"][k],f"pair feedback {a}/{b} {k}")
+    print("PASS 60 matchup questions and 180 specific feedbacks",flush=True)
     page.locator("[data-matchcheck='0']").check()
     page.locator("#matchNote").fill("Nota de teste")
     page.locator("#saveMatch").click()

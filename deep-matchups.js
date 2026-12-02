@@ -8109,3 +8109,807 @@ for(const [a,b,t] of matchupAuditRows){const d=matchupDeepGuides[a][b];d.scout[1
 /* Distribuição estável: alternativas não são identificadores persistentes. */
 const matchupQuizSlots=[0,2,1,2,1,0];
 Object.values(matchupDeepGuides).forEach((group,i)=>Object.values(group).forEach((d,j)=>{const [question,options,correct,why]=d.quiz,target=matchupQuizSlots[(i+j)%6],next=options.slice();const [answer]=next.splice(correct,1);next.splice(target,0,answer);d.quiz=[question,next,target,why];}));
+
+/* v0.9.4.1: feedback na ordem final das alternativas, após redistribuição da v0.9.1.1. */
+const matchupQuizFeedback={
+  "Ingleses": {
+    "Dinastia Abássida": {
+      "question": "Você tem cinco arcos, dois lanceiros e encontra o segundo TC já concluído com guarnição. O alimento externo está sem defesa visível. Qual ação? ",
+      "options": [
+        "Investigar o alimento externo, pressionar se seguro e preservar a retirada.",
+        "Atacar o TC até destruí-lo.",
+        "Cancelar toda produção e avançar sem defesa."
+      ],
+      "why": [
+        "O alvo econômico pode atrasar o retorno do investimento sem entregar sua força à defesa.",
+        "O TC guarnecido concentra defesa; cinco arcos e duas lanças podem perder a pressão sem destruir o prédio.",
+        "Cancelar filas e subir de era sem defesa oferece tempo para o segundo TC produzir aldeões livremente."
+      ]
+    },
+    "Dinastia Macedônica": {
+      "question": "Você vê Hipódromo, mas aos seis minutos aparecem Guardas Varangianas. Seu grupo tem muitos arcos e poucas lanças. Qual ajuste?",
+      "options": [
+        "Mais arcos contra toda a infantaria.",
+        "Atacar o marco sem escolta.",
+        "Preservar arcos, preparar frente e antipesados, manter proteção contra montados."
+      ],
+      "why": [
+        "Guardas blindadas não são o mesmo alvo que infantaria leve; adicionar arcos sem avaliar armadura mantém o dano baixo.",
+        "Atacar o marco sem proteção expõe a força à Guarda e aos montados, sem neutralizar a composição.",
+        "O novo sinal modifica a hipótese. Você precisa responder à armadura sem abandonar anticavalaria."
+      ]
+    },
+    "Mongóis": {
+      "question": "Um aldeão mongol protegido por lanceiros começa uma torre no seu ouro. Você não tem força para negar a construção. Qual resposta?",
+      "options": [
+        "Enviar todos os mineiros e lenhadores para atacar.",
+        "Retirar mineiros, usar alternativa segura e preparar resposta; manter TC.",
+        "Esperar até terminar e só então começar a explorar."
+      ],
+      "why": [
+        "A escolta é superior; enviar mineiros e lenhadores pode perder mais renda do que a própria torre nega.",
+        "Preservar renda e trabalhadores limita o efeito da torre e permite recuperar a posição depois.",
+        "Esperar a torre terminar sem explorar elimina a oportunidade de identificar uma mina alternativa antes da pressão."
+      ]
+    },
+    "Horda Dourada": {
+      "question": "O Khan com Torguuds chega ao ouro, enquanto cavalaria ameaça a madeira. Você possui uma única força de arcos e lanças. Qual ação?",
+      "options": [
+        "Enviar tudo ao Khan e deixar lenhadores expostos.",
+        "Fazer apenas mais arcos porque têm alcance.",
+        "Retirar coletores ameaçados, organizar proteção local e escolher luta conforme a composição."
+      ],
+      "why": [
+        "Concentrar tudo no Khan deixa a segunda rota livre; a guarda também pode absorver parte da pressão.",
+        "Mais arcos sem lanças próximas não impedem a cavalaria de alcançar coletores e retaguarda.",
+        "O dano em duas rotas exige preservar economia. O líder protegido não é necessariamente o alvo mais eficiente."
+      ]
+    },
+    "Ordem do Dragão": {
+      "question": "Você tem 18 arcos e o inimigo oito soldados dourados, incluindo homens de armas. Seu dano é baixo. Qual plano?",
+      "options": [
+        "Atacar porque 18 é maior que oito.",
+        "Recuar para proteção, conservar arcos para alvos leves e preparar antipesados.",
+        "Treinar somente mais arcos, ignorando armadura."
+      ],
+      "why": [
+        "Dezoito arcos contra oito dourados não mede dano após armadura; a relação numérica é insuficiente.",
+        "A contagem de unidades não mede dano efetivo. A resposta precisa atacar a causa da troca ruim.",
+        "Repetir arcos contra homens de armas mantém o mesmo problema de dano e consome a reserva da transição."
+      ]
+    },
+    "Vikings": {
+      "question": "Você neutralizou Bondi com arcos, mas agora aparecem Hirdmen e Berserkers. O rival tenta construir um bosque. Qual ação?",
+      "options": [
+        "Preparar antipesados e proteção, observar se a negação do bosque é segura.",
+        "Mais arcos sem mudar nada.",
+        "Enviar toda força ao bosque e ignorar a base."
+      ],
+      "why": [
+        "A composição e o potencial de reforço mudaram. Preserve o exército e adapte os alvos.",
+        "Os arcos que removeram Bondi não resolvem automaticamente Hirdmen; confira armadura e apoio.",
+        "Enviar tudo ao bosque abandona defesa e pode perder o exército para a escolta antes de negar reforços."
+      ]
+    }
+  },
+  "Franceses": {
+    "Dinastia Abássida": {
+      "question": "Seu primeiro cavaleiro vê pedra abássida protegida por três lanceiros. Você tem madeira para arquearia. Qual plano?",
+      "options": [
+        "Carregar para tentar eliminar um mineiro a qualquer custo.",
+        "Cancelar aldeões e fazer apenas cavaleiros.",
+        "Preservar o cavaleiro, explorar outro recurso e produzir apoio à distância."
+      ],
+      "why": [
+        "Carregar três lanças pode perder o cavaleiro que financia a pressão futura por apenas um mineiro.",
+        "Cancelar aldeões reduz alimento e ouro futuros, enquanto cavaleiros adicionais continuam encontrando a mesma escolta.",
+        "A janela de pressão não exige sacrificar a unidade mais cara. Apoio e mobilidade preservam opções."
+      ]
+    },
+    "Dinastia Macedônica": {
+      "question": "Você vê várias Fortalezas e Guardas, mas o primeiro cavaleiro chega a uma caça externa desprotegida. Qual ação?",
+      "options": [
+        "Carregar a Guarda para provar superioridade.",
+        "Ameaçar coleta se a retirada for segura, preparar defesa e transição contra armadura.",
+        "Investir em mais cavaleiros sem observar a escolta."
+      ],
+      "why": [
+        "Carregar a Guarda escolhe a luta que o rival preparou e desperdiça a oportunidade de atacar a caça.",
+        "Mobilidade pode negar renda sem aceitar a luta escolhida pelo adversário.",
+        "Mais cavaleiros sem scouting podem encontrar lanças; primeiro determine a escolta e o acesso a alvos frágeis."
+      ]
+    },
+    "Mongóis": {
+      "question": "Você detectou torre no ouro antes de Feudal e não consegue interromper a construção. Qual prioridade?",
+      "options": [
+        "Esperar a Escola e a primeira cavalaria sem mover os mineiros.",
+        "Atacar a base mongol com todos os aldeões.",
+        "Realocar ouro, proteger coleta e ajustar avanço."
+      ],
+      "why": [
+        "A Escola e o primeiro cavaleiro só ajudam depois do avanço e treino; os mineiros precisam sair antes do dano.",
+        "Enviar todos os aldeões à base mongol abandona coleta e não assegura a remoção da torre.",
+        "O avanço depende de renda segura; preservar trabalhadores abre a possibilidade de recuperar a iniciativa."
+      ]
+    },
+    "Horda Dourada": {
+      "question": "Seu cavaleiro vê um Ovoo desprotegido, mas o Khan e guarda-costas aparecem perto do seu ouro. Qual decisão?",
+      "options": [
+        "Enviar tudo ao Ovoo e ignorar a mineração.",
+        "Proteger sua renda com lanças e avaliar se a incursão ainda pode ser feita com retirada.",
+        "Focar o Khan com todos os cavaleiros sem verificar a escolta."
+      ],
+      "why": [
+        "Destruir o Ovoo não compensa necessariamente perder mineração e a capacidade de repor cavaleiros.",
+        "O ataque só é vantajoso se não destruir a capacidade de repor a força. O líder pode estar protegido.",
+        "O Khan pode estar protegido por guarda-costas e escolta; focá-lo sem reconhecimento compromete a retirada."
+      ]
+    },
+    "Ordem do Dragão": {
+      "question": "O inimigo chega com homens de armas dourados e algumas lanças, enquanto sua cavalaria está perto da madeira rival. Qual plano?",
+      "options": [
+        "Preservar cavaleiros, defender a própria renda e preparar antipesados; pressionar madeira só se seguro.",
+        "Carregar diretamente a infantaria porque ela é mais lenta.",
+        "Fazer apenas mais arqueiros comuns."
+      ],
+      "why": [
+        "A ameaça blindada pede resposta específica; a mobilidade serve para escolher alvos, não para ignorar a escolta.",
+        "Infantaria mais lenta ainda pode estar protegida por lanças, que punem a carga frontal.",
+        "Arqueiros comuns contra homens de armas não resolvem a armadura; preserve-os para apoio leve."
+      ]
+    },
+    "Vikings": {
+      "question": "Dois Bondi chegam à sua mineração antes da Feudal, e você está perto de pagar a Escola. O que fazer?",
+      "options": [
+        "Retirar mineiros ameaçados, preparar proteção e ajustar o avanço se necessário.",
+        "Ignorar a pressão, pois cavaleiros derrotam toda infantaria.",
+        "Enviar todos os aldeões para perseguir Bondi."
+      ],
+      "why": [
+        "A Escola só gera força depois do avanço e da produção. A defesa imediata deve preservar renda e trabalhadores.",
+        "Bondi são anticavalaria e chegam antes de sua primeira produção montada; esperar pode perder mineiros.",
+        "Todos os aldeões perseguindo Bondi deixam a coleta parada e podem ser atraídos para outra ameaça."
+      ]
+    }
+  },
+  "Sacro Império Romano": {
+    "Dinastia Abássida": {
+      "question": "A expansão abássida foi concluída e está defendida; duas relíquias estão acessíveis, mas sua força não consegue destruir o TC. Qual plano?",
+      "options": [
+        "Insistir no TC até perder a infantaria.",
+        "Preservar força, preparar Castelos e disputar relíquias com escolta se a defesa sustentar.",
+        "Enviar prelados sozinhos agora."
+      ],
+      "why": [
+        "Insistir no TC defendido perde a força que poderia escoltar prelados ou contestar objetivos externos.",
+        "A vantagem pode vir de renda e posição em vez de destruir um TC protegido. A captura exige era, visão e escolta.",
+        "Prelados isolados não garantem captura de relíquias e podem morrer antes de financiar a economia."
+      ]
+    },
+    "Dinastia Macedônica": {
+      "question": "Você tem recursos quase suficientes para Castelos e vê Guarda chegando ao ouro com apoio. Qual decisão?",
+      "options": [
+        "Avançar imediatamente porque precisa de besteiros.",
+        "Enviar todos os prelados ao centro.",
+        "Avaliar se a defesa suporta a construção; proteger renda e comprar defesa se necessário."
+      ],
+      "why": [
+        "Besteiros ainda precisam de era, recursos e produção; o ouro ameaçado não fica protegido ao pagar o marco.",
+        "Enviar prelados ao centro expõe suporte econômico sem resolver a Guarda que já ameaça os mineradores.",
+        "A era só resolve a lacuna se sobreviver até produzir a resposta."
+      ]
+    },
+    "Mongóis": {
+      "question": "A torre mongol nega sua mina dentro da cobertura de Aachen, e há escolta superior. Qual resposta?",
+      "options": [
+        "Manter todos minerando para aproveitar inspiração.",
+        "Retirar ameaçados, usar outra fonte e restabelecer defesa e inspiração quando seguro.",
+        "Enviar o prelado para atacar a torre."
+      ],
+      "why": [
+        "Aachen melhora coleta, não invulnerabilidade; mineradores expostos podem morrer antes de recuperar qualquer bônus.",
+        "O bônus de coleta não compensa perdas evitáveis. A sobrevivência mantém opções.",
+        "O prelado não é ferramenta de cerco e perder sua inspiração dificulta reorganizar a coleta."
+      ]
+    },
+    "Horda Dourada": {
+      "question": "Khan e Torguuds chegam à mina de Aachen enquanto outra força ameaça madeira. Você quase pode pagar Castelos. Qual resposta?",
+      "options": [
+        "Proteger coletores, ajustar lanças e decidir avanço depois de verificar a defesa.",
+        "Pagar marco e deixar toda economia coletando.",
+        "Enviar tudo ao Khan porque é o líder."
+      ],
+      "why": [
+        "Uma ameaça em dois lados exige proteção seletiva; o investimento de era não resolve imediatamente a pressão.",
+        "Construir o marco com coletores expostos pode transformar a reserva de Castelos em perda econômica.",
+        "Focar o Khan ignora a ameaça à madeira e a proteção de Torguuds; escolha alvos após garantir defesa local."
+      ]
+    },
+    "Ordem do Dragão": {
+      "question": "Seu inimigo tem oito dourados, você tem dezesseis homens de armas e arqueiros comuns. O dano contra a frente pesada é baixo. Qual ação?",
+      "options": [
+        "Preservar a força, preparar antipesados e escolher uma posição que permita defender.",
+        "Atacar porque tem o dobro de soldados.",
+        "Treinar somente mais homens de armas."
+      ],
+      "why": [
+        "Quantidade não resolve a falta de dano efetivo; a transição precisa ser financiada e protegida.",
+        "Dobro de soldados não implica dobro de dano após armadura; a frente dourada pode resistir à composição atual.",
+        "Mais homens de armas acrescentam resistência, mas não resolvem necessariamente o dano insuficiente contra pesados."
+      ]
+    },
+    "Vikings": {
+      "question": "Você pretende Regnitz, mas o scout encontra bosques ocupando relíquias centrais e infantaria protegendo as rotas. Qual decisão?",
+      "options": [
+        "Construir Regnitz e enviar prelados sozinhos.",
+        "Ignorar os bosques e cancelar toda defesa.",
+        "Reavaliar acesso, buscar objetivos seguros e considerar Burgrave se produção de infantaria for útil."
+      ],
+      "why": [
+        "Regnitz depende de relíquias realmente acessíveis; prelados isolados podem morrer nas rotas ocupadas.",
+        "Cancelar defesa não libera os objetivos ocupados; você perde capacidade de contestar bosques e escolta.",
+        "O marco depende de acesso e defesa. Negar ou capturar relíquia precisa ter custo aceitável."
+      ]
+    }
+  },
+  "Otomanos": {
+    "Dinastia Abássida": {
+      "question": "Você tem madeira para outra escola, mas o segundo TC rival está sendo protegido por lanças e arqueiros. Sua força é só Sipahis. Qual ação?",
+      "options": [
+        "Construir a escola e carregar frontalmente.",
+        "Cancelar toda produção para financiar cerco.",
+        "Preservar os Sipahis, preparar apoio pago e reavaliar a escola após confirmar a janela."
+      ],
+      "why": [
+        "Nova escola entrega força posteriormente, enquanto Sipahis já encontram lanças; carregar agora aceita o counter.",
+        "Cancelar toda produção para cerco deixa o equipamento futuro sem proteção e concede tempo à expansão.",
+        "A escola traz retorno gradual; a composição e o prazo de chegada precisam atender ao problema presente."
+      ]
+    },
+    "Dinastia Macedônica": {
+      "question": "Você vê Guardas Varangianas e alguns montados, mas está prestes a usar Janissary Company. Qual avaliação?",
+      "options": [
+        "Janízaros são antipesados universais, use-os para toda a Guarda.",
+        "Avaliar se o reforço anticavalaria é útil e manter produção de besteiros para a Guarda.",
+        "Cancelar todos os outros tipos de produção."
+      ],
+      "why": [
+        "Janízaros têm especialização anticavalaria; Guardas pesadas são outra classe e exigem resposta apropriada.",
+        "O reforço precisa atender à classe real; janízaros não substituem a resposta a infantaria pesada.",
+        "Cancelar as demais filas abandona a combinação que protege janízaros e responde à infantaria."
+      ]
+    },
+    "Mongóis": {
+      "question": "O scout revela construtor mongol e escolta chegando. Sua escola ainda não terminou o primeiro lanceiro. Qual ação?",
+      "options": [
+        "Retirar coletores ameaçados e financiar defesa paga se necessário.",
+        "Aguardar a unidade gratuita sem preparar nada.",
+        "Construir segunda escola no local ameaçado."
+      ],
+      "why": [
+        "O ciclo da escola não garante resposta a tempo. Preservar coleta e defender imediatamente é prioritário.",
+        "A escola pode entregar o primeiro lanceiro tarde demais; proteja os coletores antes de depender do ciclo.",
+        "Construir outra escola no local ameaçado expõe investimento que ainda não entregou unidades."
+      ]
+    },
+    "Horda Dourada": {
+      "question": "Você possui três escolas e pode investir num reforço de janízaros, mas a Horda agora usa infantaria blindada e arqueiros, com poucos montados. Qual ação?",
+      "options": [
+        "Avaliar a utilidade do reforço e financiar besteiros e proteção contra arqueiros.",
+        "Fazer somente janízaros porque o reforço é grande.",
+        "Enviar o Mehter sozinho para o posto rival."
+      ],
+      "why": [
+        "A quantidade gratuita não corrige uma composição inadequada. O bônus dos janízaros é específico.",
+        "Reforço numeroso de janízaros não substitui dano contra infantaria blindada e fica exposto a arqueiros.",
+        "Mehter isolado não destrói posto eficientemente; perder a unidade de apoio enfraquece a força principal."
+      ]
+    },
+    "Ordem do Dragão": {
+      "question": "Você tem uma força numerosa de Sipahis e arqueiros, mas enfrenta homens de armas dourados protegidos por lanças. Qual ação?",
+      "options": [
+        "Ativar Fortitude e carregar com todos.",
+        "Produzir mais lanceiros como único counter de infantaria.",
+        "Preservar a força, ameaçar outro recurso se seguro e preparar besteiros protegidos."
+      ],
+      "why": [
+        "Fortitude não remove a armadura nem a escolta de lanças; a carga de Sipahis permanece arriscada.",
+        "Lanceiros combatem montados, não são o counter universal de homens de armas dourados.",
+        "A quantidade não supera automaticamente armadura e proteção anticavalaria; a composição deve responder à classe."
+      ]
+    },
+    "Vikings": {
+      "question": "Você defendeu Bondi com arqueiros, mas aparecem Hirdmen e Berserkers. Qual alteração é mais adequada?",
+      "options": [
+        "Fazer apenas janízaros porque são uma unidade exclusiva.",
+        "Preparar besteiros contra armadura, conservar arqueiros para leves e proteger a retaguarda.",
+        "Ativar Fortitude e carregar contra toda a infantaria."
+      ],
+      "why": [
+        "Ser exclusivo não transforma janízaro em antipesado de infantaria; o reforço precisa de função concreta.",
+        "A ameaça mudou. O bônus anticavalaria não resolve a infantaria blindada, e a frente precisa proteger a retaguarda.",
+        "Fortitude não anula Bondi nem armadura de Hirdmen; carregar sem identificar classes pode perder a força."
+      ]
+    }
+  },
+  "Dinastia Abássida": {
+    "Dinastia Abássida": {
+      "question": "Você abriu Ala Econômica, mas o scout encontra dois quartéis adversários e tropas saindo. Já tem quase toda a pedra para o TC. O que fazer?",
+      "options": [
+        "Construir o TC de qualquer maneira.",
+        "Avaliar força e retirada, financiar defesa e adiar expansão se necessário.",
+        "Enviar todos os mineradores ao ataque."
+      ],
+      "why": [
+        "Ter pedra quase suficiente não torna a construção segura; tropas rivais podem negar o TC ou matar construtores.",
+        "A economia adicional só retorna se sobreviver. O investimento parcialmente acumulado não obriga a conclusão imediata.",
+        "Mineradores são a renda que permitirá recuperar a expansão; atacar com todos entrega essa capacidade."
+      ]
+    },
+    "Dinastia Macedônica": {
+      "question": "Você planeja dois TCs, mas três Fortalezas e Guardas aparecem cedo. Qual escolha?",
+      "options": [
+        "Estabilizar com um TC, preservar coleta e preparar antipesados quando seguro.",
+        "Fazer o TC e esperar o retorno econômico.",
+        "Fazer só cavaleiros de camelo contra a Guarda."
+      ],
+      "why": [
+        "A expansão depende de sobreviver ao pico de infantaria; counters devem responder à classe, não à identidade da civilização.",
+        "O retorno do TC demora e pode não chegar antes das Guardas; a expansão depende de defesa disponível.",
+        "Cavaleiros de camelo são especializados contra montados; a Guarda é infantaria blindada."
+      ]
+    },
+    "Mongóis": {
+      "question": "O scout confirma torre na pedra, mas você escolheu Ala Econômica. Qual decisão?",
+      "options": [
+        "Retirar os ameaçados, manter um TC e preparar proteção antes de voltar a expandir.",
+        "Continuar mineração sob fogo para completar a build.",
+        "Cancelar toda produção de aldeões."
+      ],
+      "why": [
+        "A ala não obriga a construção imediata do TC. Preservar trabalhadores permite retomar a expansão.",
+        "Continuar pedra sob fogo sacrifica os coletores que tornam o segundo TC economicamente útil.",
+        "Parar aldeões amplia o dano da torre; um TC ativo permite reconstruir a renda e retomar a expansão."
+      ]
+    },
+    "Horda Dourada": {
+      "question": "Você tem pedra e madeira para um segundo TC, mas Khan e Torguuds ameaçam a posição de construção. Qual plano?",
+      "options": [
+        "Começar construção e ignorar a escolta.",
+        "Enviar todos os camelos arqueiros para focar o Khan.",
+        "Defender trabalhadores, reunir anticavalaria e reavaliar expansão quando houver proteção."
+      ],
+      "why": [
+        "Khan e guarda-costas podem impedir a construção; recursos disponíveis não equivalem a uma posição protegida.",
+        "Focar o líder com todos os camelos abandona proteção de construtores e pode gastar dano em guarda-costas.",
+        "O investimento precisa de posição e tempo para retornar. A proteção do líder altera a seleção de alvos."
+      ]
+    },
+    "Ordem do Dragão": {
+      "question": "O rival tem homens de armas dourados protegidos por lanceiros. Você tem muitos camelos arqueiros. O que fazer?",
+      "options": [
+        "Aceitar combate frontal porque os camelos são exclusivos.",
+        "Preservar mobilidade, defender renda e preparar besteiros protegidos.",
+        "Treinar exclusivamente cavaleiros de camelo."
+      ],
+      "why": [
+        "Unidade exclusiva não ignora armadura nem escolta; camelos arqueiros precisam preservar a mobilidade.",
+        "O alvo é infantaria blindada; a especialização anticavalaria não resolve a ameaça. A mobilidade permite ganhar tempo.",
+        "Cavaleiros de camelo não resolvem por si só homens de armas protegidos por lanças."
+      ]
+    },
+    "Vikings": {
+      "question": "Você está prestes a expandir, mas Bondi ameaçam a pedra e Hirdmen começam a aparecer. Qual ação?",
+      "options": [
+        "Construir TC no local ameaçado e fazer só ginetes.",
+        "Atacar o bosque com todos os aldeões.",
+        "Proteger trabalhadores, manter produção defensiva e preparar antipesados quando seguro."
+      ],
+      "why": [
+        "Construção exposta e ginetes contra Bondi podem perder investimento e tropa antes do retorno do TC.",
+        "Trabalhadores isolados não são força adequada para negar bosque protegido; preserve a economia.",
+        "A expansão só retorna após defesa suficiente. Bondi e Hirdmen exigem respostas diferentes."
+      ]
+    }
+  },
+  "Rus": {
+    "Dinastia Abássida": {
+      "question": "O scout vê três lanças e camelos junto da construção do segundo TC, mas uma linha de frutas está exposta. Qual decisão?",
+      "options": [
+        "Preservar cavalaria, ameaçar frutas se seguro e preparar apoio à distância.",
+        "Carregar contra a escolta porque o TC ainda não terminou.",
+        "Treinar somente mais cavaleiros até superar a defesa."
+      ],
+      "why": [
+        "A mobilidade permite escolher outro alvo. A expansão não precisa ser destruída frontalmente para sofrer pressão.",
+        "A escolta de lanças e camelos torna a carga ruim mesmo durante a construção; frutas oferecem outro alvo.",
+        "Mais cavaleiros repetem a composição enfrentada pela escolta e podem esgotar o orçamento de apoio."
+      ]
+    },
+    "Dinastia Macedônica": {
+      "question": "Você vê Guardas e lanceiros chegando à caça. Está próximo de pagar Castelos, mas não possui defesa suficiente. O que fazer?",
+      "options": [
+        "Proteger coleta, reunir defesa e avançar apenas se conseguir sobreviver à transição.",
+        "Pagar a era sem retirar trabalhadores.",
+        "Enviar o Monge Guerreiro antes de chegar à era."
+      ],
+      "why": [
+        "A vantagem de Castelos depende de sobreviver até produzir os counters. A reserva pode precisar financiar defesa.",
+        "Pagar era deixa caçadores expostos e não entrega besteiros imediatamente; a defesa pode consumir parte da reserva.",
+        "O Monge Guerreiro depende dos requisitos de era; não conte com uma unidade ainda indisponível."
+      ]
+    },
+    "Mongóis": {
+      "question": "O mongol constrói torre perto da caça que você pretendia cobrir com Kremlin, mas há escolta superior. Qual ação?",
+      "options": [
+        "Enviar todos os caçadores para a fundação.",
+        "Ignorar a torre e iniciar segundo TC ao lado dela.",
+        "Realocar coleta, preparar defesa e escolher posição segura para o marco."
+      ],
+      "why": [
+        "Enviar caçadores contra escolta superior pode perder a renda que o Kremlin deveria proteger.",
+        "Segundo TC junto à torre acrescenta outro investimento vulnerável sem resolver acesso à caça.",
+        "Defender a renda vale mais que cumprir a posição originalmente planejada. Um marco pode ser realocado no planejamento antes da construção."
+      ]
+    },
+    "Horda Dourada": {
+      "question": "Khan com guarda-costas aparece perto da caça e a milícia do Kremlin ainda não está disponível. Você tem dois cavaleiros longe. Qual decisão?",
+      "options": [
+        "Mandar os cavaleiros focarem o Khan e ignorar caçadores.",
+        "Retirar caçadores ameaçados, usar lanças e trazer reforços conforme necessidade.",
+        "Esperar milícia sem preparar proteção."
+      ],
+      "why": [
+        "Focar Khan com cavaleiros distantes não protege caçadores agora; guarda-costas dificultam a eliminação do líder.",
+        "A defesa precisa atender a ameaça no prazo disponível. O líder pode estar protegido e a força temporária não substitui lanças permanentes.",
+        "Esperar milícia indisponível não resolve a ameaça presente; use retirada e proteção já acessíveis."
+      ]
+    },
+    "Ordem do Dragão": {
+      "question": "Você tem arqueiros a cavalo contra homens de armas dourados com lanceiros. O dano é baixo. Qual ação?",
+      "options": [
+        "Manter combate estacionário e adicionar só arqueiros montados.",
+        "Carregar cavaleiros contra a escolta de lanças.",
+        "Preservar mobilidade e preparar besteiros com frente, ameaçando coleta se seguro."
+      ],
+      "why": [
+        "Arqueiros montados estacionários perdem vantagem de mobilidade e continuam causando pouco dano à armadura.",
+        "Carregar cavaleiros contra lanceiros preparados pode perder a força que deveria escolher outro alvo.",
+        "Mobilidade ajuda a escolher a luta, mas armadura exige dano apropriado e proteção."
+      ]
+    },
+    "Vikings": {
+      "question": "Você pretende escolher Abadia, mas dois bosques já ocupam relíquias centrais e a infantaria Viking protege a região. Qual ação?",
+      "options": [
+        "Escolher Abadia e enviar todos os monges sozinhos.",
+        "Investigar relíquias alternativas e avaliar High Trade House se renda e posição forem mais úteis.",
+        "Investir toda renda em cavaleiros e carregar contra Bondi."
+      ],
+      "why": [
+        "Abadia não assegura relíquias ocupadas; monges sozinhos podem morrer antes de trazer renda.",
+        "O retorno religioso depende do acesso real. A alternativa econômica pode ser melhor se as rotas estão bloqueadas.",
+        "Cavaleiros contra Bondi preparados aceitam anticavalaria e comprometem a reserva de outra estratégia."
+      ]
+    }
+  },
+  "Mongóis": {
+    "Dinastia Abássida": {
+      "question": "O segundo TC abássida termina protegido por camelos e lanças. Você tem Keshiks e arqueiros. Qual plano?",
+      "options": [
+        "Preservar a força, pressionar renda externa acessível e preparar composição antipesados.",
+        "Dobrar mais Keshiks e atacar o TC.",
+        "Mudar toda coleta para pedra."
+      ],
+      "why": [
+        "A defesa especializada reduz o valor da cavalaria frontal. O Ovoo deve financiar a próxima composição útil.",
+        "Duplicar Keshiks não remove a escolta de camelos e lanças nem a guarnição do TC; use pedra em composição útil.",
+        "Mover toda coleta para pedra abandona alimento, madeira e ouro necessários às filas."
+      ]
+    },
+    "Dinastia Macedônica": {
+      "question": "O inimigo produz Guardas e você tem pedra suficiente para dobrar Keshiks ou guardar para a próxima defesa. A escolta inimiga tem lanças. O que fazer?",
+      "options": [
+        "Dobrar Keshiks e carregar.",
+        "Empacotar todos os edifícios e parar de produzir.",
+        "Preservar montados, preparar defesa e antipesados quando disponíveis; reservar pedra para unidades úteis."
+      ],
+      "why": [
+        "Dobrar Keshiks contra lanças multiplica uma composição inadequada; reserve pedra para o que resolve a ameaça.",
+        "Empacotar tudo interrompe produção mesmo quando bastaria preservar edifícios ameaçados e ajustar posição.",
+        "A produção dupla aumenta quantidade, não corrige classe inadequada."
+      ]
+    },
+    "Mongóis": {
+      "question": "Você está reunindo pedra para tecnologia aprimorada, mas vê Keshiks saindo em direção ao seu Ovoo, sem lanças suficientes. Qual decisão?",
+      "options": [
+        "Comprar tecnologia porque o espelho exige vantagem de melhorias.",
+        "Priorizar defesa imediata e reserva para produção útil, depois reavaliar a tecnologia.",
+        "Enviar Khan sozinho para interceptar."
+      ],
+      "why": [
+        "Comprar melhoria consome reserva antes de proteger o Ovoo; Keshiks inimigos podem chegar antes da resposta.",
+        "O espelho recompensa a utilização da pedra antes da ameaça, não o número de melhorias compradas.",
+        "Khan sozinho não substitui lanças ou outra proteção da coleta de pedra."
+      ]
+    },
+    "Horda Dourada": {
+      "question": "Você pode atacar um segundo Ovoo em construção, mas o Khan com Torguuds está indo para sua madeira. Qual resposta?",
+      "options": [
+        "Enviar todos os lanceiros ao Ovoo.",
+        "Focar o Khan com Keshiks sem verificar escolta.",
+        "Proteger coleta, verificar retirada e só pressionar se houver força suficiente nos dois locais."
+      ],
+      "why": [
+        "Todos os lanceiros no Ovoo deixam sua madeira livre para a cavalaria; negar pedra não deve custar a base.",
+        "Focar Khan sem verificar guarda-costas e retirada pode perder Keshiks sem negar a construção.",
+        "Negar pedra só é útil se o próprio fluxo de renda e produção permanecer ativo."
+      ]
+    },
+    "Ordem do Dragão": {
+      "question": "Você tem mais soldados que o rival, mas seus arqueiros causam pouco dano a homens de armas dourados. Qual ação?",
+      "options": [
+        "Dobrar a produção de arqueiros até vencer por quantidade.",
+        "Conservar alcance para leves, preparar besteiros e proteção, pressionando outra região se seguro.",
+        "Enviar Khan para atacar a frente sozinho."
+      ],
+      "why": [
+        "Dobrar arqueiros aumenta quantidade mas não corrige dano baixo contra a armadura dourada.",
+        "A vantagem de produção deve financiar a classe de counter que falta.",
+        "Khan sozinho não rompe frente blindada; preserve apoio e financie antipesados."
+      ]
+    },
+    "Vikings": {
+      "question": "Você planejou produção de Mangudai, mas aparecem Hirdmen e Bondi protegendo uma relíquia. Qual plano?",
+      "options": [
+        "Preservar mobilidade, preparar antipesados e escolher objetivo acessível, mantendo defesa local.",
+        "Enviar todos os Mangudai ao bosque e continuar disparando contra Hirdmen.",
+        "Fazer exclusivamente Keshiks para carregar contra Bondi."
+      ],
+      "why": [
+        "O alcance móvel não corrige a falta de dano especializado contra armadura e não elimina a proteção anticavalaria.",
+        "Mangudai disparando contra Hirdmen podem desperdiçar tempo e expor-se à escolta em torno do bosque.",
+        "Keshiks contra Bondi preparados enfrentam anticavalaria; escolha alvo e composição antes de carregar."
+      ]
+    }
+  },
+  "Chineses": {
+    "Dinastia Abássida": {
+      "question": "A expansão abássida está começando e você tem recursos para Barbacã, mas ainda não treinou tropas e o rival tem ginetes saindo. Qual decisão?",
+      "options": [
+        "Completar Song e enviar todos os oficiais para cobrar impostos longe da base.",
+        "Treinar ginetes exclusivamente para atacar o TC.",
+        "Proteger coleta com lanças e produção adequada; completar Song quando a defesa permitir."
+      ],
+      "why": [
+        "Song e oficiais longe da base não impedem ginetes de matar coletores; o retorno econômico exige trabalhadores vivos.",
+        "Ginetes contra TC não oferecem proteção anticavalaria à própria coleta; primeiro responda à ameaça.",
+        "O retorno de Song não é instantâneo. Ameaça confirmada exige proteção e renda antes de outro investimento."
+      ]
+    },
+    "Dinastia Macedônica": {
+      "question": "Você tem Academia e quase pode pagar Barbacã para Song. O scout vê Guardas com apoio leve e sua defesa atual mal segura a coleta. Qual decisão?",
+      "options": [
+        "Completar Song e produzir só Zhuge Nu.",
+        "Financiar defesa imediata, avaliar uma Barbacã defensiva se útil e preparar antipesados quando seguro.",
+        "Investir em dois oficiais adicionais e ignorar a frente."
+      ],
+      "why": [
+        "Song não remove armadura e Zhuge Nu sozinho pode causar pouco dano às Guardas; avalie defesa já disponível.",
+        "O segundo marco deve resolver uma necessidade real. A proteção pode justificar Barbacã, mas o retorno econômico sozinho não resolve armadura.",
+        "Mais oficiais não detêm a frente inimiga e podem perder-se junto aos trabalhadores."
+      ]
+    },
+    "Mongóis": {
+      "question": "A torre mongol ameaça sua mina supervisionada e a escolta é superior. O que fazer?",
+      "options": [
+        "Manter oficial e mineiros na posição para preservar o bônus.",
+        "Construir segundo TC junto da torre.",
+        "Retirar ameaçados, reorganizar depósito e usar supervisão/produção em posição segura."
+      ],
+      "why": [
+        "Supervisão não torna oficial ou mineiros invulneráveis à torre; o bônus não compensa perdas.",
+        "Outro TC ao lado da torre amplia o investimento exposto e não restaura acesso ao ouro.",
+        "A eficiência econômica não compensa a perda de coletores e oficial. A produção deve continuar em posição defensável."
+      ]
+    },
+    "Horda Dourada": {
+      "question": "Khan com Torguuds chega ao ouro enquanto outro grupo ameaça madeira. Você pode completar Song, mas falta anticavalaria. Qual ação?",
+      "options": [
+        "Completar Song e concentrar todo dano no Khan.",
+        "Proteger coleta e oficiais, produzir lanças e reavaliar o segundo marco.",
+        "Enviar todos os oficiais ao ouro para aumentar renda."
+      ],
+      "why": [
+        "Song consome recursos defensivos e focar Khan pode ignorar Torguuds e a segunda rota.",
+        "A dinastia não resolve imediatamente pressão montada, e os guarda-costas alteram a seleção de alvos.",
+        "Concentrar oficiais no ouro expõe unidades de apoio à cavalaria em vez de proteger a renda."
+      ]
+    },
+    "Ordem do Dragão": {
+      "question": "Seu grupo de Zhuge Nu é maior que a força dourada, mas os disparos pouco afetam homens de armas. Qual ajuste?",
+      "options": [
+        "Recuar para proteção, preparar besteiros e manter alcance contra apoio leve.",
+        "Continuar produzindo apenas Zhuge Nu em velocidade máxima.",
+        "Investir em Yuan antes de resolver a defesa."
+      ],
+      "why": [
+        "A supervisão só é vantagem se produz a unidade apropriada; a armadura limita a eficiência da rajada.",
+        "Supervisão acelera a fila, não aumenta automaticamente o dano de Zhuge Nu contra homens de armas.",
+        "Yuan exige investimento e tempo; avançar antes de resolver a frente pode custar toda a economia."
+      ]
+    },
+    "Vikings": {
+      "question": "Você ainda não tem Song, e Bondi ameaçam o ouro enquanto Hirdmen começam a aparecer. Qual plano?",
+      "options": [
+        "Proteger coleta, produzir resposta imediata a leves e preparar antipesados quando seguro.",
+        "Esperar completar Song e só então produzir toda a defesa.",
+        "Enviar ginetes frontalmente contra Bondi."
+      ],
+      "why": [
+        "A resposta imediata não depende da dinastia; a presença de Hirdmen exige planejar outra classe de dano.",
+        "Esperar Song permite que Bondi neguem ouro antes de a nova produção defender a coleta.",
+        "Ginetes carregando Bondi enfrentam anticavalaria; use alcance protegido e adapte à armadura de Hirdmen."
+      ]
+    }
+  },
+  "Sultanato de Déli": {
+    "Dinastia Abássida": {
+      "question": "O TC rival está protegido por lanças, mas um local sagrado próximo está livre e Sanctity terminou. Qual plano?",
+      "options": [
+        "Carregar os construtores porque a expansão precisa ser destruída.",
+        "Capturar com escolta, manter visão e pressionar outro recurso apenas se seguro.",
+        "Enviar todos os eruditos sem proteção para capturar o mapa."
+      ],
+      "why": [
+        "Carregar lanças para destruir a expansão pode perder força quando um objetivo territorial livre já oferece alternativa.",
+        "O objetivo territorial pode financiar a próxima força sem aceitar uma luta ruim. A escolta preserva a capacidade de pesquisa.",
+        "Eruditos sem escolta podem morrer e prejudicar pesquisa; Sanctity habilita captura, não proteção."
+      ]
+    },
+    "Dinastia Macedônica": {
+      "question": "Guardas e campeões ameaçam a rota de dois locais. Você tem eruditos suficientes, mas escolta para apenas um. Qual ação?",
+      "options": [
+        "Enviar um erudito a cada local para maximizar ouro.",
+        "Comprar elefantes antes de Castelos.",
+        "Concentrar escolta no objetivo defensável e manter os demais em tarefas seguras."
+      ],
+      "why": [
+        "Dois objetivos sem escolta suficiente podem resultar em duas perdas; concentre proteção no ponto sustentável.",
+        "Elefantes dependem da era; não financiam a captura imediata antes de estarem disponíveis.",
+        "Dividir religiosos sem proteção sacrifica renda futura e pesquisa; concentrar força preserva opções."
+      ]
+    },
+    "Mongóis": {
+      "question": "A mina é ameaçada por torre e escolta mongol. Sanctity ainda está pesquisando. Qual decisão?",
+      "options": [
+        "Esperar Sanctity e manter mineração exposta.",
+        "Realocar ameaçados e proteger mesquita/erudito; concluir pesquisa e retomar objetivos quando seguro.",
+        "Enviar o erudito sozinho ao local antes da pesquisa."
+      ],
+      "why": [
+        "Sanctity em pesquisa não remove torre nem escolta; manter mineiros expostos prolonga o dano.",
+        "A captura ainda não está disponível e a defesa precisa acontecer agora. Preservar renda e pesquisa mantém a recuperação possível.",
+        "Antes da conclusão da pesquisa, o erudito não pode cumprir a captura pretendida e pode ser interceptado."
+      ]
+    },
+    "Horda Dourada": {
+      "question": "Sanctity terminou, mas Khan e Torguuds aparecem na rota do local que você pretendia capturar. Sua escolta ainda não chegou. Qual ação?",
+      "options": [
+        "Manter o religioso seguro, reunir anticavalaria e reavaliar a captura.",
+        "Enviar o erudito imediatamente para começar a renda.",
+        "Usar todos os lanceiros para perseguir o Khan até a base."
+      ],
+      "why": [
+        "A tecnologia permite capturar, mas a escolta e a retirada determinam se a renda poderá ser mantida.",
+        "Religioso sem escolta pode morrer na rota montada antes de concluir captura ou gerar renda.",
+        "Perseguir Khan com todas as lanças deixa erudito e objetivo sem anticavalaria."
+      ]
+    },
+    "Ordem do Dragão": {
+      "question": "Sua força de Ghazi encontra homens de armas dourados protegidos por lanças. A melhoria de veterano ainda está pesquisando. Qual decisão?",
+      "options": [
+        "Preservar a força, preparar besteiros e proteção, e escolher contato quando melhorias e posição permitirem.",
+        "Carregar porque Ghazi tem bônus contra pesados.",
+        "Enviar os eruditos à frente para curar os Ghazi durante a carga."
+      ],
+      "why": [
+        "O bônus não elimina a proteção anticavalaria, e a tecnologia incompleta ainda não beneficia as tropas.",
+        "Bônus dos Ghazi não elimina lanças preparadas e melhoria incompleta não se aplica à carga.",
+        "Eruditos à frente ficam expostos à escolta e podem perder-se antes de curar os montados."
+      ]
+    },
+    "Vikings": {
+      "question": "Você controla um local sagrado e vê um bosque Viking sobre uma relíquia próxima. O rival ainda não chegou a Castelos. Qual interpretação?",
+      "options": [
+        "O bosque significa que o rival já capturou automaticamente seu local.",
+        "Ignore o bosque porque ele não gera reforços.",
+        "São objetivos distintos; mantenha visão, verifique escolta e observe se Gullinn Temple muda a ameaça ao local."
+      ],
+      "why": [
+        "Bosque sobre relíquia não captura automaticamente local sagrado; são objetivos distintos.",
+        "Ignorar o bosque elimina informação sobre reforços e futura ameaça ao território.",
+        "Relíquias e locais sagrados são entidades diferentes. Gullinn Temple permite ampliar a mecânica Viking aos locais; a decisão depende da posição e da proteção."
+      ]
+    }
+  },
+  "Malianos": {
+    "Dinastia Abássida": {
+      "question": "O rival tem camelos, Ghulams e arqueiros. Seus Sofá não conseguem chegar à retaguarda. Qual mudança?",
+      "options": [
+        "Mais Sofá e ataque frontal ao TC.",
+        "Somente dardos como se fossem besteiros.",
+        "Donso para montados, Musofadi para blindados e dardos para a retaguarda à distância."
+      ],
+      "why": [
+        "Sofá frontal contra camelos e Ghulams protegidos não alcança arqueiros necessariamente; atacar TC acrescenta risco estrutural.",
+        "Dardos não substituem antipesados contra Ghulams; use sua função contra a retaguarda à distância.",
+        "A especialização de cada unidade resolve uma classe distinta. Cavalaria pura ou dardos contra toda armadura não atendem à composição."
+      ]
+    },
+    "Dinastia Macedônica": {
+      "question": "Guardas pesadas chegam com arqueiros. Você já pode produzir Musofadi na Feudal. Qual plano?",
+      "options": [
+        "Esperar obrigatoriamente Castelos para fazer besteiros.",
+        "Produzir Musofadi com proteção contra arqueiros e manter Donso se houver montados.",
+        "Usar apenas dardos contra toda a frente."
+      ],
+      "why": [
+        "Musofadi já oferece resposta a pesados na Feudal; esperar Castelos pode conceder a primeira luta ao rival.",
+        "A resposta antipesados já está disponível, mas precisa de apoio para chegar ao contato.",
+        "Dardos contra Guardas não exploram a especialização maliana disponível contra armadura."
+      ]
+    },
+    "Mongóis": {
+      "question": "Uma torre ameaça a Pit Mine e as casas; a escolta mongol é superior. O que fazer?",
+      "options": [
+        "Preservar trabalhadores, preparar defesa e fonte de ouro alternativa; reconstruir quando seguro.",
+        "Investir todo o ouro em gado e aguardar.",
+        "Atacar a torre com todos os Donso mesmo sem retirada."
+      ],
+      "why": [
+        "A infraestrutura é importante, mas trabalhadores, população e produção precisam sobreviver para reconstruir o fluxo.",
+        "Comprar gado com todo ouro não impede a perda da mina e pode deixar pouca reserva de defesa.",
+        "Donso contra escolta superior sem saída podem perder-se antes de destruir torre; preserve trabalhadores e força."
+      ]
+    },
+    "Horda Dourada": {
+      "question": "Khan e Torguuds ameaçam sua mina e há arqueiros montados atrás deles. Você tem Donso e lançadores de dardos. Qual ação?",
+      "options": [
+        "Bloquear montados com Donso, proteger dardos para atacar apoio à distância e preservar os coletores.",
+        "Enviar dardos na frente para focar Khan.",
+        "Enviar todos os Donso para destruir o Ovoo rival."
+      ],
+      "why": [
+        "A composição funciona por camadas: anticavalaria impede contato, dardos ameaçam o apoio e a seleção de alvo depende da proteção do Khan.",
+        "Dardos à frente ficam expostos aos montados e focar Khan pode desperdiçar dano na proteção do líder.",
+        "Todos os Donso no Ovoo deixam os mineradores e dardos sem a linha anticavalaria."
+      ]
+    },
+    "Ordem do Dragão": {
+      "question": "A Ordem chega com homens de armas dourados e arqueiros. Você possui Musofadi e dardos. Qual plano?",
+      "options": [
+        "Enviar Musofadi isoladamente contra toda força e guardar dardos na base.",
+        "Esperar Castelos para treinar besteiros convencionais.",
+        "Usar dardos protegidos contra arqueiros e coordenar o contato dos Musofadi com a frente pesada."
+      ],
+      "why": [
+        "Musofadi isolados são vulneráveis aos arqueiros; guardar dardos na base impede a remoção dessa escolta.",
+        "Malianos não dependem de besteiros convencionais para antipesados; Musofadi estão disponíveis mais cedo.",
+        "O antipesado já está disponível na Feudal, mas a coordenação com a resposta à escolta é decisiva."
+      ]
+    },
+    "Vikings": {
+      "question": "Você defendeu Bondi com arqueiros, mas aparecem Hirdmen e Skåne Crossbowmen. Qual ajuste?",
+      "options": [
+        "Treinar somente mais arqueiros para todas as classes.",
+        "Adicionar Musofadi contra Hirdmen e dardos contra Skåne, protegendo a aproximação.",
+        "Produzir apenas Sofá e carregar contra os Bondi restantes."
+      ],
+      "why": [
+        "Mais arqueiros comuns não resolvem simultaneamente Hirdmen blindados e Skåne protegidos.",
+        "A composição precisa de dano antipesados e antiunidades à distância, sem abandonar a proteção contra a escolta.",
+        "Sofá contra Bondi preparados aceita anticavalaria; a composição deve abrir passagem antes de carregar."
+      ]
+    }
+  }
+};

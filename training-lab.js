@@ -1745,3 +1745,603 @@ Object.assign(crisisDeepGuides, {
     ]
   }
 });
+
+/* v0.9.0: formatos de partida, consulta 02/12/2026. */
+const formatDeepSources={
+  "patch": [
+    "Notas oficiais 17.1.12388, 02/12/2026",
+    "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/"
+  ],
+  "previous": [
+    "Notas oficiais 17.0.12260, 03/11/2026",
+    "https://www.ageofempires.com/news/age-of-empires-iv-update-17-0/"
+  ],
+  "teams": [
+    "Layla Coach: flanco e pocket, série 17.0, 21/11/2026",
+    "https://www.laylacoach.com/learn/start/playing-the-flank"
+  ],
+  "maps": [
+    "Layla Coach: tipos de mapas, consulta 02/12/2026",
+    "https://www.laylacoach.com/learn/maps/map-types-guide"
+  ],
+  "victory": [
+    "Notas oficiais históricas 17718: vitória coletiva por marcos",
+    "https://www.ageofempires.com/news/age-of-empires-iv-update-17718/"
+  ],
+  "dominion": [
+    "Notas oficiais históricas 10.0.576: Nomad e Dominion",
+    "https://www.ageofempires.com/news/age-of-empires-iv-season-seven-update-10-0-576/"
+  ],
+  "ranked": [
+    "Suporte oficial: temporadas e rotação de mapas, atualização 02/07/2026",
+    "https://support.ageofempires.com/hc/en-us/articles/48992885749780-Age-of-Empires-IV-Ranked-Season-Updates"
+  ],
+  "events": [
+    "Suporte oficial: disponibilidade de modos personalizados, atualização 20/05/2026",
+    "https://support.ageofempires.com/hc/en-us/articles/49445822359828-Age-of-Empires-IV-Event-Calander"
+  ],
+  "intro": [
+    "Guia oficial introdutório de Age of Empires IV",
+    "https://www.ageofempires.com/news/quickstart-guide-age-of-empires-iv/"
+  ]
+};
+const formatDeepGuides={
+  "1v1": {
+    "patch": "17.1.12388",
+    "reviewed": "02/12/2026",
+    "summary": "Você controla toda a cadeia de decisões, da primeira ovelha à condição de vitória. Aprenda uma abertura reproduzível e mude de plano quando o reconhecimento justificar.",
+    "essential": [
+      "Confirme configuração e escolha uma civilização base conhecida.",
+      "Priorize produção de aldeões, reconhecimento e uma abertura curta.",
+      "Responda à ameaça com composição e renda adequadas, não apenas com avanço de era.",
+      "Converta vantagem em objetivo e revise uma causa por partida."
+    ],
+    "sections": [
+      [
+        "1. Prepare uma partida que permita aprender",
+        "Para comparar duas aberturas, mantenha civilização, modo, dificuldade e tipo de mapa semelhantes; a geração aleatória ainda introduz variação. Comece em modo padrão, com os recursos e a velocidade combinados, sem alterações de mods. O guia oficial introdutório apresenta as eras e as condições de vitória por marcos, locais sagrados e maravilha. [intro] Confira quais condições estão habilitadas antes de iniciar. Uma partida de Nomad, que exige estabelecer a base, não mede a mesma habilidade de uma abertura padrão. As temporadas ranqueadas passaram a seguir calendário trimestral e rotação mensal de mapas em 2026. [ranked] Não tome um conjunto antigo de mapas como lista vigente."
+      ],
+      [
+        "2. Escolha um plano e uma pergunta de reconhecimento",
+        "Com Ingleses, uma abertura de arcos longos pode pressionar recursos expostos; se o rival tem cavalaria, proteja a força com lanças e preserve a retaguarda. Com Franceses, cavaleiros reais podem ameaçar trabalhadores, mas a presença de lanças pode exigir arqueiros ou mudança de alvo. Contra Abássidas, procure evidência de segundo centro urbano; contra Mongóis, observe posição do Ovoo, produção inicial e deslocamentos. Uma observação isolada não prova todo o plano. Se encontrar apenas um quartel, verifique a próxima evidência antes de gastar tudo em defesa. O 17.1 redistribuiu ovelhas mais perto das áreas iniciais em todo o catálogo. [patch] Faça reconhecimento local sem abandonar informação sobre ouro, madeira e alimento externo."
+      ],
+      [
+        "3. Equilibre execução e atenção",
+        "Um modelo comum de TC que entrega um aldeão a cada 20 segundos produz três por minuto; um minuto ocioso representa aproximadamente três trabalhadores não produzidos, antes de bônus ou exceções. Se esses três coletariam 35 recursos por minuto durante cinco minutos completos, a diferença potencial é 525 recursos brutos. A renda real depende de quando surgiriam, deslocamento e segurança. Use a conta para entender por que controlar duas incursões enquanto esquece a economia pode piorar seu jogo. Em treino inicial, limite-se a um objetivo militar, uma verificação de filas e uma volta de reconhecimento por ciclo. O objetivo não é atingir um número de ações por minuto, mas reduzir decisões esquecidas."
+      ],
+      [
+        "4. Transforme informação em objetivo",
+        "Se o adversário está investindo em expansão e você possui força pronta, compare ameaçar sua coleta com enfrentar estruturas protegidas. Se seu exército é menor, use defesa e composição favoráveis enquanto desenvolve renda. Em mapa aberto, reconheça acessos laterais; em fechado, não presuma que uma muralha evita todo cerco. [maps] Uma luta vencida pode permitir negar ouro, proteger relíquias, conquistar posição ou atacar produção; escolha o objetivo que sua força consegue sustentar. Se o adversário mantém cronômetro de vitória ativo, a prioridade deixa de ser uma expansão distante e passa a ser interromper a condição aplicável. Evite trocar uma posição segura por vantagem militar que não consegue repor."
+      ],
+      [
+        "5. Compare decisões, não apenas resultados",
+        "Após a partida, selecione o primeiro erro verificável que teve consequência: TC parado, reconhecimento atrasado, força isolada, avanço sem proteção ou recurso perdido. Registre minuto, evidência, alternativa e resultado esperado. Teste somente uma correção na próxima partida comparável; uma vitória contra rival mais fraco não comprova melhora. As notas 17.1 avisam que gravações de versões anteriores podem deixar de funcionar após atualização. [patch] Guarde anotações antes de atualizar e assinale quando não conseguir rever o evento. Uma derrota com execução melhor pode ser progresso de treino se você identifica a próxima restrição."
+      ]
+    ],
+    "decisions": [
+      [
+        "Abertura rival desconhecida",
+        "Reconhecer produção e recursos antes de compromisso caro",
+        "Não adivinhar pela civilização"
+      ],
+      [
+        "Pressão em economia exposta",
+        "Defesa local e fila ativa",
+        "Não parar toda a coleta"
+      ],
+      [
+        "Vitória militar com pouca reposição",
+        "Tomar objetivo próximo e seguro",
+        "Não perseguir sem visão"
+      ],
+      [
+        "Cronômetro terminal",
+        "Interromper condição de vitória conforme regras",
+        "Não priorizar avanço distante"
+      ]
+    ],
+    "practice": [
+      "Execute três aberturas até minuto 8 com a mesma civilização base; anote ociosidade do TC, primeira informação inimiga e primeiro gasto militar.",
+      "Em dois jogos, identifique uma mudança de plano provocada pelo reconhecimento e compare com a alternativa de seguir a build.",
+      "Revise a primeira perda relevante e formule uma correção testável para a próxima partida."
+    ],
+    "criterion": "Em três tentativas, manter uma abertura identificável, explicar uma adaptação com evidência e apontar uma causa de perda ou ganho verificável, sem exigir vitória.",
+    "quiz": [
+      {
+        "q": "Você vê uma expansão abássida em construção e tem tropas prontas.",
+        "a": [
+          "Avaliar exposição, defesa e objetivo atacável.",
+          "Atacar sempre o TC mesmo sob fogo.",
+          "Parar toda produção até ver o resultado."
+        ],
+        "correct": 0,
+        "why": [
+          "Usa a janela sem presumir vitória.",
+          "Pode entregar força a uma posição protegida.",
+          "Prejudica reposição."
+        ]
+      },
+      {
+        "q": "A incursão exige atenção e seu TC fica parado.",
+        "a": [
+          "Continuar microgerenciamento indefinidamente.",
+          "Reduzir complexidade do ataque e retomar produção.",
+          "Construir só mais quartéis."
+        ],
+        "correct": 1,
+        "why": [
+          "A perda de trabalhadores futuros importa.",
+          "Protege execução econômica.",
+          "Não resolve fila ociosa."
+        ]
+      },
+      {
+        "q": "Ganhou uma luta mas não tem visão da base inimiga.",
+        "a": [
+          "Perseguir todos os sobreviventes.",
+          "Avançar de era automaticamente.",
+          "Reconhecer e escolher objetivo sustentável."
+        ],
+        "correct": 2,
+        "why": [
+          "Risco de emboscada e reforço.",
+          "Não considera a oportunidade real.",
+          "Converte vantagem com risco controlado."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "ranked",
+      "intro",
+      "maps"
+    ]
+  },
+  "2v2": {
+    "patch": "17.1.12388",
+    "reviewed": "02/12/2026",
+    "summary": "Duas economias devem formar uma força complementar no mesmo lugar e momento, mantendo proteção suficiente em ambas as bases.",
+    "essential": [
+      "Combinem quem ameaça e quem protege, mas ajustem papéis conforme scouting.",
+      "Definam alvo, ponto de reunião e momento de chegada.",
+      "Mantenham resposta local contra incursão e comunicação breve.",
+      "Reavaliem a posição se um aliado for pressionado por dois inimigos."
+    ],
+    "sections": [
+      [
+        "1. Defina funções que funcionam juntas",
+        "Em 2v2, cada jogador costuma ter acesso direto a uma frente, mas a geometria pode colocar um aliado mais exposto. Não escolham duas estratégias econômicas lentas simplesmente porque se complementam na Imperial; verifiquem se a defesa existe antes de chegar lá. O guia de funções distingue pressão inicial e crescimento protegido, com papéis dependentes da posição. [teams] Para jogo base, uma combinação de Franceses com Ingleses permite praticar mobilidade e alcance: cavaleiros ameaçam coleta, arcos longos pressionam lanças, mas é necessário prever lanceiros contra cavalaria inimiga. Não há composição vencedora fixa. Se os dois adversários produzirem infantaria pesada, ajustem tecnologia, counters e objetivo em vez de manter o plano inicial por obrigação."
+      ],
+      [
+        "2. Ataque pelo horário de chegada, não de saída",
+        "Hipótese: cavalaria do jogador A está a 30 segundos do alvo, infantaria do B a 75. Se ambos saem agora, A luta sozinha durante 45 segundos. Se precisam lutar juntos, A pode manter visão e esperar 45 segundos em posição segura, ou deslocar-se por rota que preserve a entrada conjunta. Caso B encontre uma muralha, atualize a previsão e não force A a atacar por cumprir horário antigo. Combinem ponto de reunião, alvo prioritário e sinal de retirada. Um ataque em duas frentes também pode funcionar se cada força tiver saída segura e objetivo limitado; dividir só para parecer coordenado pode criar duas derrotas. Usem marcadores no mapa e mensagens curtas em vez de explicações longas durante o combate."
+      ],
+      [
+        "3. Distribuam produção sem criar dependência absoluta",
+        "Se A consegue sustentar cavalaria e B arqueiros e lanças, dividam despesas conforme renda real. Modelo: A tem excedente de 300 alimento/min e usa 240 em sua fila; B tem excedente de madeira de 180/min e precisa de mais 90 para manter unidades de suporte. Aumentar uma fila de A que exige madeira extra pode bloquear sua composição mesmo com alimento sobrando. Calculem o orçamento por recurso, não pela soma de estoques. Tributo, se permitido, pode resolver uma falta pontual: confiram custo e recebimento no painel. Uma divisão eficiente não significa que A nunca produz lanças ou B nunca produz cavalaria. Cada base precisa sobreviver ao intervalo até a ajuda chegar."
+      ],
+      [
+        "4. Defendam ou contra-ataquem com prazo explícito",
+        "Quando dois adversários chegam a um aliado, perguntem qual recurso ou edifício está ameaçado e quanto tempo resta. Se a força conjunta chega antes do colapso, concentrem defesa e cubram a saída. Se não, escoltem trabalhadores, preparem posição secundária e evitem reforços isolados. A vitória por marcos em equipes foi modificada na atualização 17718 para considerar o conjunto dos marcos aliados. [victory] Isso permite distinguir a perda de uma posição individual da derrota coletiva sob essa regra; não dispensem a proteção de produção nem assumam que todas as salas usam a mesma condição. Contra-atacar só ajuda se ameaçar algo que muda a decisão inimiga a tempo; matar alguns trabalhadores do outro lado pode ser insuficiente."
+      ],
+      [
+        "5. Treino com um parceiro e mapa real",
+        "Em Carmel, as mudanças de novembro deslocaram caça para zona mais disputada em equipes e reorganizaram posições iniciais. [previous] No 17.1, ajustes adicionais corrigiram problemas de madeira em mapas de vários jogadores. [patch] Reconheçam a geração antes de planejar alimento ou marcha. Após a partida, comparem tempo entre chamada e chegada, primeira força combinada, perdas econômicas em ambas as bases e se o objetivo foi cumprido. O sistema oculto de classificação de equipes também mudou em 17.0; não usem ganho individual de rating como medida direta da contribuição tática. [previous] Escolham uma mudança concreta de comunicação ou produção para testar juntos."
+      ]
+    ],
+    "decisions": [
+      [
+        "Cavalaria pronta antes da infantaria",
+        "Esperar em posição segura ou fazer raid limitado",
+        "Não comprometer luta conjunta cedo"
+      ],
+      [
+        "Ambos inimigos num aliado",
+        "Avaliar prazo e reunir defesa ou retirada",
+        "Não enviar força em fragmentos"
+      ],
+      [
+        "Aliado sem madeira",
+        "Confirmar necessidade, excedente e tributo líquido",
+        "Não bloquear própria defesa"
+      ],
+      [
+        "Dois ataques independentes",
+        "Limitar objetivos e combinar retirada",
+        "Evitar duas lutas inferiores"
+      ]
+    ],
+    "practice": [
+      "Em 2v2 personalizado, cronometrem saída e chegada de duas forças diferentes; ajustem reunião até chegarem juntas.",
+      "Alternem papéis de mobilidade e suporte em duas partidas mantendo civilizações conhecidas.",
+      "Após ataque duplo, registrem se a resposta salvou economia, produção ou posição e qual alternativa teria sido viável."
+    ],
+    "criterion": "Em duas partidas, comunicar um alvo e prazo, reunir forças antes de uma luta planejada e justificar uma resposta de socorro que não abandone a outra base.",
+    "quiz": [
+      {
+        "q": "A chega em 30 s e B em 75 s. Precisam combater juntos.",
+        "a": [
+          "A enfrenta sozinha.",
+          "A espera com segurança e sincroniza chegada.",
+          "B para de produzir."
+        ],
+        "correct": 1,
+        "why": [
+          "Entrega superioridade local.",
+          "Evita intervalo de 45 s em desvantagem.",
+          "Não resolve deslocamento."
+        ]
+      },
+      {
+        "q": "Dois inimigos pressionam seu aliado e você chega tarde.",
+        "a": [
+          "Prometer defesa que não chegará.",
+          "Atacar qualquer mina sem objetivo.",
+          "Combinar retirada e próxima linha defensiva."
+        ],
+        "correct": 2,
+        "why": [
+          "O prazo não permite.",
+          "Pode não aliviar a ameaça.",
+          "Preserva capacidade conjunta."
+        ]
+      },
+      {
+        "q": "Composição aliada tem cavaleiros e arqueiros, rival tem muita cavalaria pesada.",
+        "a": [
+          "Verificar necessidade de lanças, besteiros e posição.",
+          "Produzir só mais arqueiros.",
+          "Manter plano sem reconhecimento."
+        ],
+        "correct": 0,
+        "why": [
+          "Ajusta a cobertura de classes.",
+          "Pode repetir fraqueza.",
+          "Composição rival exige adaptação."
+        ]
+      }
+    ],
+    "refs": [
+      "teams",
+      "victory",
+      "previous",
+      "patch"
+    ]
+  },
+  "3v3": {
+    "patch": "17.1.12388",
+    "reviewed": "02/12/2026",
+    "summary": "Dois jogadores de frente e um de apoio são uma hipótese inicial, não regra de formação. Coordene reserva central, reconhecimento cruzado e pressão concentrada.",
+    "essential": [
+      "Identifiquem flancos e jogador de apoio pela posição real.",
+      "Combinem defesa mínima e prazo de primeira ajuda.",
+      "Distribuam visão de rotas e avisos de deslocamento.",
+      "Troquem funções quando um flanco cai ou o centro fica exposto."
+    ],
+    "sections": [
+      [
+        "1. Definam frente e apoio pela geometria",
+        "O jogador de flanco é aquele mais exposto a contato; o pocket, ou jogador de interior, tem normalmente menor pressão inicial e pode investir em economia ou tecnologia desde que entregue ajuda quando necessário. [teams] Em 3v3, uma formação com dois flancos e um interior facilita distribuir tarefas, mas não é uma lei do mapa. Se o jogador central tem ouro aberto para uma passagem curta, precisa de defesa própria. O 17.1 corrigiu um erro de posicionamento em que um aliado podia aparecer muito perto da equipe rival. [patch] Ainda assim, reconheçam as distâncias de verdade, porque a correção de um erro não garante segurança. Antes de construir segundo TC, o interior deve saber qual frente pode receber pressão primeiro."
+      ],
+      [
+        "2. Planejem a reserva pelo prazo de resposta",
+        "Hipótese: a reserva central leva 35 segundos ao flanco esquerdo e 55 ao direito. Se o aviso médio ocorre 20 segundos antes de contato, ela não consegue chegar a nenhuma frente a tempo para a primeira carga. Cada flanco precisa de visão antecipada e defesa local; a reserva pode então proteger coleta, reforçar o combate seguinte ou interromper cerco. Antecipar aviso para 60 segundos pode mudar a decisão, desde que o caminho esteja livre. Compare distância, tipo de tropa e tempo de reunião. Uma reserva lenta em posição central não substitui cavalaria móvel nem lanças locais. Se os três aliados produzem a mesma classe, um adversário pode usar um counter comum para travar a frente; dividam funções sem impedir adaptação individual."
+      ],
+      [
+        "3. Crescimento do interior precisa financiar ação",
+        "Em hipótese de dois centros urbanos comuns produzindo seis aldeões por minuto no total, gastar alimento nessas filas aumenta trabalhadores futuros, mas compete com tropa de resposta. Se o jogador de interior possui 300 alimento/min de excedente antes de investir, e novas filas consomem 150, restam 150 para despesas adicionais naquele recurso. Esses números são modelo, não regra de bônus ou ciclo de toda civilização. Se o flanco solicita ajuda em 45 segundos, uma expansão cujo retorno ocorrerá minutos depois não é a resposta. Com Abássidas, planejem expansão apenas se o alimento, posições e defesa sustentarem o investimento; com Otomanos, acompanhem tropas efetivamente produzidas, não apenas capacidade nominal. Adiem uma tecnologia opcional se liberar a resposta necessária sem destruir o próprio plano."
+      ],
+      [
+        "4. Concentrem uma frente sem entregar a outra",
+        "Três jogadores podem obter superioridade local sobre dois, mas o terceiro inimigo pode explorar o flanco abandonado. Designem uma força de contenção, uma de ruptura e uma de cobertura conforme composição, não necessariamente um jogador inteiro por função. Façam reconhecimento antes de deslocar a reserva. Em Danube River, a atualização 17.0 reorganizou posições e adicionou passagem fluvial extra em mapas maiores. [previous] Uma passagem adicional altera cobertura e caminho de reforço; verifiquem também condições aquáticas. [maps] Se o objetivo é ouro ou local sagrado, deixem visão da rota de contra-ataque. Se um aliado perde marcos, a regra coletiva documentada na 17718 não significa que a frente possa ser abandonada: preservem seus trabalhadores e possibilidade de reconstrução. [victory]"
+      ],
+      [
+        "5. Comunicação que não consome a partida",
+        "Definam três mensagens operacionais: aviso de ameaça com direção, pedido de ajuda com objetivo, confirmação de chegada ou retirada. Se duas frentes pedem apoio, o interior deve anunciar qual consegue atender e em quanto tempo; a outra frente prepara contenção ou recuo. Após o jogo, registrem quem recebeu pressão, quando a reserva chegou, qual objetivo foi conquistado e quais filas ficaram paradas. Não atribuam toda derrota ao flanco que perdeu base sem investigar decisão de apoio e distribuição de força. O guia comunitário da série anterior é útil para orientar papéis, mas resultados dependem de mapa, versão e habilidade. [teams]"
+      ]
+    ],
+    "decisions": [
+      [
+        "Interior exposto por passagem",
+        "Produzir defesa local e redefinir papéis",
+        "Não presumir posição segura"
+      ],
+      [
+        "Duas frentes ameaçadas",
+        "Escolher socorro por prazo e objetivo",
+        "Avisar outra frente para recuar"
+      ],
+      [
+        "Ataque concentrado de três forças",
+        "Manter visão e reserva de contenção",
+        "Não deixar flanco sem resposta"
+      ],
+      [
+        "Flanco perde produção",
+        "Preparar retirada e reconstrução",
+        "Não declarar derrota automática"
+      ]
+    ],
+    "practice": [
+      "Em 3v3, cada jogador identifica dois acessos e tempo estimado de socorro antes da primeira pressão.",
+      "Cronometrem a reserva para ambos os flancos e comparem com o tempo de aviso; ajustem posição e defesa local.",
+      "Alternem o jogador de apoio em duas partidas e anotem primeira ajuda efetiva, economia preservada e erro de comunicação."
+    ],
+    "criterion": "Em dois treinos, identificar funções pela geração, justificar a prioridade da reserva e manter uma resposta prevista para a frente que não recebeu ajuda.",
+    "quiz": [
+      {
+        "q": "O pocket tem ouro exposto e inimigo próximo.",
+        "a": [
+          "Continuar boom sem defesa.",
+          "Mandar todos os flancos embora.",
+          "Rever posição e criar defesa local."
+        ],
+        "correct": 2,
+        "why": [
+          "A posição nominal não protege.",
+          "Pode abrir as duas frentes.",
+          "Adapta papel à geometria."
+        ]
+      },
+      {
+        "q": "Reserva chega em 55 s e o aviso vem 20 s antes do ataque.",
+        "a": [
+          "Preparar defesa local e antecipar visão.",
+          "Contar reserva como defesa imediata.",
+          "Eliminar toda reserva."
+        ],
+        "correct": 0,
+        "why": [
+          "Resolve o intervalo de resposta.",
+          "Chega depois do contato.",
+          "Perde capacidade de reforço."
+        ]
+      },
+      {
+        "q": "Três forças vão atacar um lado.",
+        "a": [
+          "Abandonar toda visão do outro lado.",
+          "Manter contenção e aviso no flanco oposto.",
+          "Obrigar todos a jogar a mesma unidade."
+        ],
+        "correct": 1,
+        "why": [
+          "Cria oportunidade de contra-ataque.",
+          "Preserva proteção enquanto concentra força.",
+          "Aumenta vulnerabilidade a counters comuns."
+        ]
+      }
+    ],
+    "refs": [
+      "teams",
+      "patch",
+      "previous",
+      "maps",
+      "victory"
+    ]
+  },
+  "4v4": {
+    "patch": "17.1.12388",
+    "reviewed": "02/12/2026",
+    "summary": "Quatro economias precisam de logística, prioridades e comunicação distribuída. A força disponível depende de tropas que chegam juntas, recursos que sustentam filas e frentes que permanecem cobertas.",
+    "essential": [
+      "Dividam o mapa em setores e definam responsáveis por visão e alerta.",
+      "Planejem rotas de reunião, reforço e comércio com alternativas.",
+      "Escolham composição conjunta e objetivo; evitem quatro batalhas independentes.",
+      "Preservem uma reserva móvel e reavaliem condições de vitória."
+    ],
+    "sections": [
+      [
+        "1. Organize setores e funções desde o início",
+        "Em 4v4, a distância entre bases pode transformar ajuda em promessa vazia. Em vez de nomear um comandante que precisa controlar cada movimento, combinem responsáveis por cada lado, um ponto de reunião por frente e quem acompanha a retaguarda. O guia de papéis de equipe propõe flancos mais preparados para contato e interior capaz de crescer e socorrer. [teams] Dois jogadores internos podem cumprir funções distintas, como reforço móvel e produção de cerco, mas devem verificar a própria exposição. Na série 17.1, Boulder Bay recebeu correção de posicionamento em 4v4 e Carmel recebeu correção de escassez de madeira em partidas grandes. [patch] Reconheçam as linhas de madeira, minas, rotas aquáticas e distâncias efetivas; um mapa conhecido ainda pode gerar configuração diferente."
+      ],
+      [
+        "2. Calcule força que realmente chega",
+        "Hipótese: quatro jogadores enviam 12 unidades cada, mas os tempos de chegada são 25, 50, 70 e 90 segundos. Atacar aos 25 segundos significa que 12 iniciam a luta, não 48. Se a situação permite esperar, combinem reunião antes do contato e verifiquem se o último grupo tem caminho livre. Caso a ameaça não permita esperar, o primeiro grupo pode conter ou cobrir retirada, sem iniciar batalha decisiva. Definam também rota de reforço depois da primeira luta: edifícios que produzem perto da frente reduzem deslocamento, mas só valem se puderem ser defendidos e financiados. Se a linha avança além da visão, alterem o ponto de reunião; reforço automático não deve atravessar área controlada pelo inimigo."
+      ],
+      [
+        "3. Economia especializada e comércio defensável",
+        "Um jogador pode investir mais em alimento e outro em ouro para composições diferentes, mas cada um paga suas próprias filas salvo transferência permitida. Não some todo o estoque da equipe como se fosse um banco único. Hipótese: três aliados gastam 180 ouro/min cada e um gasta 420; a demanda conjunta é 960. Mesmo que a equipe produza 1100, um jogador individual com déficit pode ficar sem unidades enquanto outro acumula excedente. Identifiquem o gargalo local e, quando viável, redistribuam tarefas ou recursos com tributo conferido no painel. Uma rota comercial longa só ajuda se mercadores entregarem de forma segura. Definam quem observa acessos e quem responde à incursão; se o caminho é negado, procurem renda de transição em vez de insistir com mercadores desprotegidos."
+      ],
+      [
+        "4. Escolham objetivos e não quatro batalhas",
+        "Uma frente de ruptura pode usar infantaria protegendo cerco e unidades de alcance, enquanto a outra contém inimigos móveis ou ameaça sua renda. Evitem que todos persigam a mesma cavalaria deixando a produção exposta. Um terreno fechado pode concentrar força, mas também dificultar a entrada do cerco; uma rota aquática pode mudar a direção de pressão. [maps] Para locais sagrados, maravilhas ou marcos, confirmem condição habilitada e prazo. Sob vitória coletiva por marcos introduzida na 17718, a perda de edifícios individuais não equivale necessariamente ao fim da equipe. [victory] Preservar o aliado produtivo e os pontos restantes pode ser melhor que recuperar imediatamente o lugar onde ocorreu a derrota."
+      ],
+      [
+        "5. Liderança distribuída e revisão de logística",
+        "Use aviso curto com setor, ameaça, objetivo e urgência. Se o jogador responsável pelo flanco diz que perdeu a passagem, quem controla a reserva confirma sua resposta e os demais decidem se continuam o ataque. Não sobreponham quatro ordens incompatíveis; combinem sinal de retirada e quem protege o cerco. Na revisão, separem contribuição por função de dano total: o jogador que protegeu comércio pode ter evitado colapso sem liderar em mortes. Registrem chegada de cada força, tempo de espera, filas ociosas e primeiro corredor perdido. A atualização 17.0 mudou a distribuição de ajustes de MMR oculto em equipe, sem equivaler a pontuação sazonal. [previous] Portanto, avaliem treino por execução e objetivo, não só por rating."
+      ]
+    ],
+    "decisions": [
+      [
+        "Quatro forças com chegadas diferentes",
+        "Reunir ou conter até o momento adequado",
+        "Não contar tropas em trânsito"
+      ],
+      [
+        "Comércio de um lado atacado",
+        "Acionar cobertura e fonte alternativa",
+        "Não abandonar toda a outra frente"
+      ],
+      [
+        "Gargalo de ouro individual",
+        "Rever fila e tributo líquido quando permitido",
+        "Não somar estoques como banco único"
+      ],
+      [
+        "Cerco pronto e passagem estreita",
+        "Proteger entrada, visão e reforço",
+        "Não congestionar força inteira"
+      ]
+    ],
+    "practice": [
+      "Em 4v4 personalizado, estabeleçam dois setores, pontos de reunião e responsáveis por aviso; simulem uma mudança de frente.",
+      "Cronometrem chegada dos quatro grupos e comparem luta sincronizada com chegada fragmentada, sem inferir causalidade de uma única tentativa.",
+      "Revisem uma rota de comércio, registrem entregas e resposta a incursão; calculem também um gargalo individual de recurso."
+    ],
+    "criterion": "Em duas partidas, coordenar uma reunião de forças, identificar um gargalo de logística e demonstrar que outra frente conservou alerta ou defesa enquanto a principal atacava.",
+    "quiz": [
+      {
+        "q": "12 unidades de cada aliado chegam em 25, 50, 70 e 90 s.",
+        "a": [
+          "Coordenar reunião ou contenção até chegar força necessária.",
+          "Atacar com 48 unidades aos 25 s.",
+          "Ordenar a última força a ignorar terreno."
+        ],
+        "correct": 0,
+        "why": [
+          "Considera presença real.",
+          "Só 12 chegaram inicialmente.",
+          "Pode isolar reforços."
+        ]
+      },
+      {
+        "q": "Equipe tem ouro suficiente, mas um jogador está sem ouro.",
+        "a": [
+          "Presumir banco compartilhado.",
+          "Verificar fila, renda individual e tributo permitido.",
+          "Mandar construir só casas."
+        ],
+        "correct": 1,
+        "why": [
+          "Os estoques são individuais.",
+          "Resolve o gargalo real.",
+          "Não produz ouro."
+        ]
+      },
+      {
+        "q": "A força principal está vencendo, outra frente perde a rota comercial.",
+        "a": [
+          "Todos perseguem o inimigo derrotado.",
+          "Ignorar até perder toda renda.",
+          "Designar reserva e comparar custo de continuar ataque."
+        ],
+        "correct": 2,
+        "why": [
+          "Pode perder sustentação econômica.",
+          "A reação fica tarde.",
+          "Equilibra objetivos e proteção."
+        ]
+      }
+    ],
+    "refs": [
+      "teams",
+      "patch",
+      "maps",
+      "victory",
+      "previous"
+    ]
+  },
+  "FFA": {
+    "patch": "17.1.12388",
+    "reviewed": "02/12/2026",
+    "summary": "Em todos contra todos, sobreviver à próxima guerra e impedir que um rival cresça sem oposição importam tanto quanto vencer a primeira batalha. Distinga regras de sala, Nomad e Dominion.",
+    "essential": [
+      "Confirme se há monarca, condições de vitória e modo de início.",
+      "Reconheça pelo menos dois vizinhos e reserve uma rota de retirada.",
+      "Escolha guerras por ganho sustentável, risco de terceiros e prazo.",
+      "Em Dominion, proteja o monarca e confira a capacidade populacional efetiva."
+    ],
+    "sections": [
+      [
+        "1. FFA não define sozinho todas as regras",
+        "FFA significa todos contra todos; pode existir numa sala com início padrão ou Nomad, e com condições de vitória diferentes. Na atualização histórica 10.0.576, Dominion foi introduzido como condição opcional com monarca cuja perda elimina seu dono e recompensa de 50 pontos adicionais de capacidade ao eliminar um monarca inimigo. [dominion] Trate o valor como regra documentada nessa versão, não como garantia de toda sala atual; confira configuração, capacidade e eventuais exceções no cliente. A documentação de eventos de maio de 2026 confirma disponibilidade de modos sazonais em salas personalizadas, distinta da oferta de partidas rápidas. [events] Não suponha que FFA sempre tenha rei, que toda partida tenha Diplomacia configurável ou que um pacto informal altere a relação de hostilidade do jogo."
+      ],
+      [
+        "2. Estabeleça uma base com mais de uma saída",
+        "Em início padrão, proteja recursos imediatos e reconheça vizinhos em direções diferentes. Em Nomad, escolha posição do TC avaliando alimento, madeira, ouro, acesso e distância de outros jogadores; uma região com muitos recursos pode ser ruim se ficar cercada. A documentação histórica registra mudanças na distribuição inicial de trabalhadores, inclusive exceções por civilização. [dominion] Observe os trabalhadores e recursos realmente fornecidos em vez de copiar a abertura de 1v1. No 17.1 houve redistribuição de ovelhas e remoção de lobos dispersos, com presença de covis em mapas selecionados. [patch] Isso muda rotas de reconhecimento; não conte com o perigo de um lobo isolado para proteger um corredor. Preserve visão e rota de fuga do monarca quando existir."
+      ],
+      [
+        "3. Escolha a guerra pelo custo e pelo terceiro jogador",
+        "Hipótese: conquistar uma mina adversária exige gastar 700 recursos e retirar 20 tropas de defesa durante dois minutos. Se a mina fornecer 200 recursos/min líquidos adicionais, a recuperação nominal desse gasto leva 3,5 minutos após a coleta começar, sem contar perdas, deslocamento ou diferença de moedas. Se um vizinho pode atacar sua base durante os dois minutos, o ganho pode ser inviável. Em vez de tentar eliminar todo o adversário, considere negar um recurso, obter posição ou interromper ameaça terminal. Uma força inimiga enfraquecida pode ser atacada por terceiro, que recebe a recompensa sem pagar o mesmo custo. Observe vizinhos e preserve uma reserva, sobretudo durante cerco prolongado. A escolha de não lutar agora pode ser mais eficiente do que vencer uma batalha que exaure seu exército."
+      ],
+      [
+        "4. Comunicação, monarca e crescimento rival",
+        "Em sala de amigos, respeite regras combinadas sobre comunicação, pactos e colaboração. Um acordo informal de não agressão não é garantia mecânica nem licença para deixar o outro lado sem visão. Avise ameaça de condição de vitória ou concentração de poder com informações verificáveis, sem depender de promessa de socorro. Se Dominion estiver ativo, a proteção do monarca tem prioridade própria: planeje posição protegida, caminho alternativo e momento de retirada. Na regra histórica de recompensa de 50 vagas, um teto inicial de 200 passaria a 250 após uma eliminação válida; capacidade extra não entrega tropas automaticamente, exige produção e renda. [dominion] Se um rival acumula capacidade, observe se consegue preenchê-la antes de escolher enfrentamento; interromper economia ou reforços pode ser melhor que batalha direta."
+      ],
+      [
+        "5. Final de jogo e revisão",
+        "Quando restam poucos adversários, reavalie quem tem renda renovável, exército, espaço e condição de vitória mais próxima. Não confunda jogador silencioso com jogador fraco. Se todos os locais sagrados ou uma maravilha estão sob controle de rival e há cronômetro ativo, confira a regra da sala e avalie intervenção antes do prazo. [intro] Mapas de FFA receberam correções de pontes e geração de objetivos na série 17.0, como Snake River e Socotra. [previous] Verifique as posições reais em vez de presumir que o mapa garante passagem ou objetivo. Em revisão, registre primeira guerra, perdas de reposição, ameaça de terceiros, renda recuperada e momento em que mudou de alvo. O objetivo de treino é sobreviver com capacidade de decisão, sem pressupor que toda partida termina com eliminação do último inimigo."
+      ]
+    ],
+    "decisions": [
+      [
+        "Sala sem Dominion",
+        "Planejar pelas condições habilitadas",
+        "Não procurar monarca inexistente"
+      ],
+      [
+        "Monarca ameaçado em Dominion",
+        "Priorizar saída protegida e visão",
+        "Não arriscar eliminação por objetivo secundário"
+      ],
+      [
+        "Dois vizinhos lutando",
+        "Reconhecer e avaliar ganho sem abandonar defesa",
+        "Não atacar cegamente o vencedor"
+      ],
+      [
+        "Rival cresce sem oposição",
+        "Verificar renda, força e prazo de vitória",
+        "Não confundir população potencial com tropas prontas"
+      ]
+    ],
+    "practice": [
+      "Em sala personalizada, compare configuração de FFA padrão com Dominion, anotando condição terminal e indicador de capacidade, sem exigir DLC.",
+      "Em treino com vários oponentes, reconheça dois vizinhos e trace uma saída segura antes da primeira guerra.",
+      "Registre uma decisão de guerra ou adiamento, custo aproximado, ameaça de terceiros e condição de vitória; revise após a partida."
+    ],
+    "criterion": "Em duas partidas ou cenários de treino, identificar regras da sala, justificar uma guerra ou adiamento por evidência e preservar plano de retirada e reposição; se Dominion estiver habilitado, demonstrar proteção do monarca.",
+    "quiz": [
+      {
+        "q": "FFA começou sem monarca.",
+        "a": [
+          "Assumir bug e desistir.",
+          "Conferir condições de vitória e modo configurado.",
+          "Procurar rei inimigo no mapa indefinidamente."
+        ],
+        "correct": 1,
+        "why": [
+          "FFA não implica Dominion.",
+          "Identifica regra real.",
+          "Pode desperdiçar toda abertura."
+        ]
+      },
+      {
+        "q": "No Dominion histórico, o rival ganha 50 vagas.",
+        "a": [
+          "Ele recebeu automaticamente 50 tropas.",
+          "Seu custo de reposição desapareceu.",
+          "A capacidade aumentou; investigar renda e força efetiva."
+        ],
+        "correct": 2,
+        "why": [
+          "Capacidade não é exército.",
+          "Ainda há custos e filas.",
+          "Separa potencial de prontidão."
+        ]
+      },
+      {
+        "q": "Você vence guerra longa, mas um terceiro entra na sua base.",
+        "a": [
+          "Reavaliar objetivo e preservar economia e retirada.",
+          "Continuar cerco a qualquer custo.",
+          "Ignorar porque ganhou a primeira luta."
+        ],
+        "correct": 0,
+        "why": [
+          "Responde à nova ameaça.",
+          "Pode perder capacidade futura.",
+          "FFA inclui outros adversários."
+        ]
+      }
+    ],
+    "refs": [
+      "dominion",
+      "events",
+      "patch",
+      "intro",
+      "previous"
+    ]
+  }
+};

@@ -2,7 +2,7 @@
 'use strict';
 function validate(read) {
   const errors=[], warnings=[], check=(ok,msg)=>{if(!ok)errors.push(msg)};
-  const baseline={lessons:20,civs:25,pairs:60,doctrines:14,maps:6,crises:4};
+  const baseline={lessons:20,civs:25,pairs:60,doctrines:14,maps:6,crises:8};
   const priorities=["Dinastia Abássida","Dinastia Macedônica","Mongóis","Horda Dourada","Ordem do Dragão","Vikings"];
   const load=(path,names)=>new Function(read(path)+"\nreturn {"+names.join(",")+"};")();
   const html=read("index.html");
@@ -85,7 +85,7 @@ function validate(read) {
     check(Array.isArray(g.quiz)&&g.quiz.length>=2,ctx+": questões insuficientes");
     for(const q of g.quiz){quiz([q.q,q.a,q.correct,q.why?.[q.correct]],ctx);check(stringList(q.why)&&q.why.length===q.a.length,ctx+": explicações incompletas");counts.crisisQuestions++}
   }
-  check(counts.crises>=baseline.crises&&crisisNames.slice(0,4).every(n=>lab.crisisDeepGuides[n]),"Crises: regressão de cobertura");
+  check(counts.crises>=baseline.crises&&crisisNames.every(n=>lab.crisisDeepGuides[n]),"Crises: regressão de cobertura");
   check(js.includes("crisisCard")&&js.includes("data-crisis-answer")&&js.includes("crisisDeepGuides")&&js.includes("crisisCounter"),"Crises: integração ausente");
   deepLessons.forEach((g,i)=>{
     const ctx="Lição "+(i+1);

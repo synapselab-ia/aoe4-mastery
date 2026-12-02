@@ -1263,3 +1263,485 @@ const crisisDeepGuides={
     ]
   }
 };
+
+/* v0.8.10: recuperação estratégica, consulta 02/12/2026. */
+Object.assign(crisisDeepSources, {
+  "gold": [
+    "Layla Coach: ouro, série 17.0, consulta 02/12/2026",
+    "https://www.laylacoach.com/learn/mechanics/when-gold-runs-out"
+  ],
+  "trade": [
+    "Layla Coach: comércio, série 17.0",
+    "https://www.laylacoach.com/learn/mechanics/trade-guide"
+  ],
+  "relics": [
+    "Layla Coach: relíquias, série 17.0",
+    "https://www.laylacoach.com/learn/mechanics/relics-guide"
+  ],
+  "housing": [
+    "Layla Coach: população e casas, 21/11/2026, série 17.0",
+    "https://www.laylacoach.com/learn/mechanics/population-and-houses"
+  ],
+  "flank": [
+    "Layla Coach: funções em equipe, consulta 02/12/2026",
+    "https://www.laylacoach.com/learn/start/playing-the-flank"
+  ],
+  "teamVictory": [
+    "Notas oficiais históricas 17718: vitória por marcos em equipe",
+    "https://www.ageofempires.com/news/age-of-empires-iv-update-17718/"
+  ],
+  "quickstart": [
+    "Guia oficial: fundamentos e condições de vitória",
+    "https://www.ageofempires.com/news/quickstart-guide-age-of-empires-iv/"
+  ],
+  "beginner": [
+    "Layla Coach: guia inicial, custos comuns da série 17.0",
+    "https://www.laylacoach.com/learn/start/aoe4-beginner-guide"
+  ]
+});
+Object.assign(crisisDeepGuides, {
+  "Fiquei sem ouro": {
+    "patch": "17.1.12388",
+    "reviewed": "02/12/2026",
+    "summary": "Restaure o fluxo de ouro necessário para a próxima decisão, sem sacrificar a economia tentando recuperar uma mina dispensável.",
+    "essential": [
+      "Confira estoque, coletores, depósito restante e ameaça.",
+      "Use a fonte segura que entrega antes do gasto indispensável.",
+      "Adapte a composição e reserve ouro para counters ou tecnologia essencial.",
+      "Prepare renda alternativa antes de esgotar a última mina."
+    ],
+    "sections": [
+      [
+        "1. Diagnóstico da escassez",
+        "Abra as filas e identifique qual unidade ou melhoria deixou de ser financiada. Uma mina com trabalhadores ativos pode resolver a escassez em segundos; uma mina vazia ou sob cavalaria exige outra ação. Observe o depósito e reconheça outro com caminho seguro, em vez de devolver mineiros a uma posição perdida. Mova trabalhadores ociosos para atividade temporária enquanto organiza a instalação. Ter 600 ouro no banco e nenhuma renda pode ser mais perigoso que ter 100 com fluxo suficiente para as filas. O guia comunitário de escassez diferencia mineração externa, mercado, comércio e relíquias; cada alternativa tem prazo e investimento próprios. [gold]"
+      ],
+      [
+        "2. A ponte de curto prazo",
+        "Hipótese: você tem 40 ouro e precisa de 160 para uma despesa essencial. Se seis mineiros entregam 35 ouro por minuto cada, os 120 restantes levam cerca de 34 segundos de coleta. Com 25 segundos de caminhada e instalação, a previsão total é 59 segundos, sem considerar depósito discreto, perdas ou construção concorrente. Se o ataque chega em 20 segundos, essa renda não financia a defesa inicial. Use força existente, lanceiros ou arqueiros comuns quando a classe inimiga permitir, e preserve ouro para a resposta realmente necessária. Arqueiros baratos não são substituto automático de besteiros contra infantaria pesada. Consulte o custo da unidade da sua civilização. Converter excedente no mercado pode cobrir uma compra urgente; verifique cotação e preserve comida e madeira para as filas. [gold]"
+      ],
+      [
+        "3. Planeje a renda de longo prazo",
+        "Uma relíquia transportada ainda não equivale a renda: ela precisa ser depositada na estrutura apropriada e o benefício depende da civilização. [relics] Comércio precisa de mercados compatíveis, mercadores, trajeto protegido e tempo até entrega. [trade] Se a última mina termina em 40 segundos e o primeiro retorno demora dois minutos, prepare uma fonte intermediária. Não presuma fórmula exata de ouro por viagem; meça entregas, perdas de mercadores e custo de reposição. Locais sagrados podem ajudar, mas só ocupá-los não justifica abandonar a defesa da economia. Se o adversário domina toda a rota, comércio novo pode ser investimento improdutivo. Em equipe, combinar proteção e posição dos mercados é mais útil que cada jogador abrir caminho isolado."
+      ],
+      [
+        "4. Renda específica na versão atual",
+        "No patch 17.1, centros urbanos chineses passaram a gerar impostos também por treinamento, pesquisa e entrega de recursos; o bônus da Academia Imperial sobre entregas mudou, enquanto o de treinamento e pesquisa foi mantido. O viveiro escocês passou de 40 para 45 ouro por minuto, e o bônus de ouro pela morte do Jylland Knight associado ao Valdemar Castle caiu de 20 para 15. [patch] São mecanismos específicos, não renda disponível a qualquer civilização. Negar a mina adversária pode não eliminar sua capacidade militar se houver outra fonte. Sacrificar unidades para obter recompensa de morte pode custar mais que o retorno e perder controle territorial. Observe edifícios e composição para decidir o próximo objetivo."
+      ],
+      [
+        "5. Estabeleça um orçamento sustentável",
+        "Separe gasto único de melhoria do consumo recorrente das filas. Uma reserva de 300 com déficit líquido de 100 por minuto dura aproximadamente três minutos num modelo contínuo, mas uma pesquisa de 250 pode antecipar o problema. Se não consegue financiar dois edifícios, mantenha a fila com função indispensável e reveja a distribuição de coletores. Reabra uma mina apenas com proteção e visão, não porque o primeiro grupo inimigo saiu do minimapa. Em equipe, se pedir tributo, diga quanto precisa, para qual unidade ou instalação e por quanto tempo; não dependa de transferência indefinida. Após estabilizar, acompanhe pelo menos um minuto de entregas e produção. Registre a primeira entrega alternativa, o tempo de ociosidade e a despesa recuperada. O objetivo é voltar a ter uma escolha militar ou econômica viável, não necessariamente reconquistar a mina original."
+      ]
+    ],
+    "decisions": [
+      [
+        "Mina esgotada e outra protegida",
+        "Instalar coleta alternativa",
+        "Não esperar banco zerar"
+      ],
+      [
+        "Ouro negado e ameaça imediata",
+        "Usar estoque e resposta disponível; reconhecer outra mina",
+        "Não sacrificar trabalhadores"
+      ],
+      [
+        "Comércio ainda sem entrega",
+        "Manter fonte intermediária",
+        "Não contar renda futura"
+      ],
+      [
+        "Renda estabilizada",
+        "Recalcular orçamento e reserva",
+        "Não comprar melhorias por reflexo"
+      ]
+    ],
+    "practice": [
+      "Em escaramuça, prepare uma segunda mina antes do fim da primeira e cronometre o intervalo entre entregas.",
+      "Calcule consumo de ouro por minuto de uma composição e compare com renda estimada; indique uma opção econômica de emergência e sua limitação.",
+      "Cronometre a primeira entrega comercial em mapa seguro e compare com alternativa de mineração."
+    ],
+    "criterion": "Em duas tentativas, diagnosticar a causa, transferir coletores sem perdas evitáveis e restabelecer durante 60 segundos as filas essenciais ou demonstrar uma alternativa sustentável.",
+    "quiz": [
+      {
+        "q": "Mina acabou, existe outra segura e faltam 120 ouro. Qual prioridade?",
+        "a": [
+          "Instalar coleta alternativa.",
+          "Comprar comerciantes sem rota.",
+          "Esperar o banco subir."
+        ],
+        "correct": 0,
+        "why": [
+          "Resolve a restrição diretamente.",
+          "A entrega pode chegar tarde.",
+          "Sem fonte não há reposição."
+        ]
+      },
+      {
+        "q": "Falta ouro e o rival tem infantaria pesada.",
+        "a": [
+          "Só arqueiros baratos.",
+          "Avaliar counters e preservar ouro para resposta adequada.",
+          "Parar tudo até Imperial."
+        ],
+        "correct": 1,
+        "why": [
+          "Preço baixo não garante eficácia.",
+          "Considera classe e restrição.",
+          "Avanço também exige ouro."
+        ]
+      },
+      {
+        "q": "Comércio entrega em dois minutos, mas precisa de ouro em 30 s.",
+        "a": [
+          "Contar entrega futura.",
+          "Vender toda comida sem verificar.",
+          "Preparar fonte de ponte."
+        ],
+        "correct": 2,
+        "why": [
+          "O ouro ainda não existe no banco.",
+          "Pode parar TC e tropas.",
+          "Resolve o intervalo."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "gold",
+      "trade",
+      "relics"
+    ]
+  },
+  "Estou travado na população": {
+    "patch": "17.1.12388",
+    "reviewed": "02/12/2026",
+    "summary": "Diferencie falta de habitação, teto efetivo da partida e limite exclusivo de uma unidade. Corrija a restrição certa e antecipe as próximas filas.",
+    "essential": [
+      "Leia população, capacidade e aviso do botão de produção.",
+      "Construa capacidade compatível se estiver abaixo do teto.",
+      "No teto, reveja composição e filas em vez de construir casas inúteis.",
+      "Verifique margem após combate, avanço e perda de edifícios."
+    ],
+    "sections": [
+      [
+        "1. Três bloqueios diferentes",
+        "O indicador de população pode mostrar falta de capacidade construída, teto efetivo da partida ou uma restrição relacionada à unidade que você tenta produzir. Leia o aviso e compare com a fila. Se existem vagas, confira idade, tecnologia, custo e limite específico antes de concluir que falta casa. No modo padrão, o guia comunitário descreve teto comum de 200, casas de dez vagas e custo de 50 madeira para a habitação padrão. [housing] Confirme civilização, regras da sala e patch instalado. O tutorial oficial inclui habitação no ciclo de coleta, construção e produção. [quickstart] Não use uma regra comum como prova de que todo edifício habitacional ou modo personalizado funciona da mesma maneira."
+      ],
+      [
+        "2. Calcule a margem antes da fila parar",
+        "Se falta capacidade construída, escolha local seguro e envie trabalhador para instalar a habitação compatível. Considere a madeira necessária a edifícios militares e pontos de coleta; não gaste tudo em casas longe da economia ameaçada. Hipótese: dois centros urbanos produzem três aldeões por minuto cada, e dois edifícios militares entregam quatro unidades de um ponto por minuto cada. São 14 vagas por minuto. Quatro vagas livres durariam cerca de 17 segundos numa aproximação contínua sem perdas. Se a casa fica pronta em 20 segundos, há risco de bloqueio. Reservas de população e conclusão de tropas são discretas, por isso leia o indicador real e não trate a conta como cronômetro garantido. Filas compridas podem comprometer vagas que outra produção precisa. [housing]"
+      ],
+      [
+        "3. Exceções relevantes para seus adversários",
+        "Mongóis e Horda Dourada têm capacidade inicial especial e não seguem o plano de casas comuns. Malianos possuem habitação com custo e capacidade diferentes. [housing] Na série 17.1, o custo populacional da Ballista Elephant da Dinastia Tughlaq caiu de quatro para três; cinco passam a ocupar 15 em vez de 20 pontos. O patch também corrigiu redução de capacidade viking ao construir determinados marcos quando já acima de 200, e alterou a contribuição de Shield Maidens mobilizadas para seu limite de treinamento. [patch] Este último é um limite da unidade, não regra geral de população. A correção viking é razão adicional para não assumir que o teto comum descreve todos os casos. Consulte os valores que sua versão realmente exibe."
+      ],
+      [
+        "4. O que fazer quando chegou ao teto",
+        "Construir capacidade além do máximo efetivo não permite aumentar indefinidamente a força. Avalie pontos ocupados por aldeões, comerciantes, unidades militares e cerco, e não apenas modelos visíveis. Hipótese: em teto 200, 105 pontos econômicos e 95 militares ocupam tudo. Substituir cinco unidades de um ponto por duas de três exige uma vaga a mais apesar de diminuir o número de modelos. Se possui tropa útil, empregue-a em objetivo que gere valor; não envie soldados para morrer só para abrir espaço. Eliminar trabalhadores deve ser decisão excepcional, baseada em estoque, renda, reposição e risco de incursão. Perder dezenas de coletores para aumentar exército pode tornar impossível financiar a segunda batalha. Reorganize filas comprometidas e substitua unidades conforme a ameaça, não por uma contagem fixa copiada de um profissional."
+      ],
+      [
+        "5. Reponha capacidade e torne a checagem um hábito",
+        "Quando uma incursão destrói habitação, não reconstrua automaticamente no mesmo local atacado. Preserve trabalhadores, cubra o novo local e confirme que a capacidade permite retomar produção. Se falta madeira, identifique coleta segura, suspenda compras opcionais ou use conversão emergencial quando justificável. Ao iniciar um marco, terminar batalha ou enfileirar um grupo militar, confira a margem de população. Após terminar a construção, olhe se o TC e os edifícios prioritários realmente voltaram a trabalhar. Anote primeira interrupção, duração e causa em duas partidas comparáveis; tente reduzir o tempo sem produzir, mas não aumente madeira imobilizada sem necessidade. Para civilizações com capacidade especial, a rotina é verificar os requisitos e o teto efetivo, e não construir habitação por hábito. O domínio consiste em antecipar o bloqueio e saber por que cada fila parou."
+      ]
+    ],
+    "decisions": [
+      [
+        "80/80 abaixo do teto",
+        "Construir habitação adequada e conferir filas",
+        "Proteger construtor"
+      ],
+      [
+        "No teto efetivo",
+        "Rever composição e capacidade comprometida",
+        "Casas extras não resolvem"
+      ],
+      [
+        "Unidade exclusiva indisponível com vagas",
+        "Ler requisitos e limite específico",
+        "Não confundir com população"
+      ],
+      [
+        "Várias filas e margem pequena",
+        "Antecipar construção pela demanda total",
+        "Evitar parada do TC"
+      ]
+    ],
+    "practice": [
+      "Em treino de dez minutos com casas comuns, anote quando começou cada casa e quanto tempo as filas ficaram paradas; repita antecipando a construção.",
+      "Compare no cliente três unidades e calcule pontos necessários para diferentes grupos.",
+      "Em escaramuça de recursos altos, chegue ao teto e identifique uma resposta que preserve renda e tropa útil."
+    ],
+    "criterion": "Em duas aberturas, evitar bloqueio de TC por habitação que podia ser antecipada e distinguir teto, capacidade construída e limite exclusivo, com uma exceção da civilização.",
+    "quiz": [
+      {
+        "q": "80/80 abaixo do teto; fila bloqueada. O que fazer?",
+        "a": [
+          "Eliminar aldeões.",
+          "Construir capacidade compatível e checar filas.",
+          "Fazer mais quartéis."
+        ],
+        "correct": 1,
+        "why": [
+          "Destrói renda.",
+          "Corrige o bloqueio.",
+          "Não cria necessariamente vagas."
+        ]
+      },
+      {
+        "q": "No teto efetivo, há madeira sobrando.",
+        "a": [
+          "Construir casas indefinidamente.",
+          "Eliminar todo comércio.",
+          "Avaliar composição, filas e uso da força."
+        ],
+        "correct": 2,
+        "why": [
+          "Não resolve o teto.",
+          "Pode destruir renda.",
+          "A restrição é a alocação."
+        ]
+      },
+      {
+        "q": "Há vagas mas unidade exclusiva está indisponível.",
+        "a": [
+          "Verificar requisitos e limite específico.",
+          "Fazer casas automaticamente.",
+          "Esperar sem olhar aviso."
+        ],
+        "correct": 0,
+        "why": [
+          "Investiga o motivo real.",
+          "Pode ser desperdício.",
+          "Não identifica a restrição."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "housing",
+      "quickstart"
+    ]
+  },
+  "Meu aliado está caindo": {
+    "patch": "17.1.12388",
+    "reviewed": "02/12/2026",
+    "summary": "Determine se o socorro chega a tempo e qual ação preserva a capacidade de luta da equipe. Não transforme uma crise localizada em duas bases perdidas.",
+    "essential": [
+      "Identifique direção, composição inimiga, trabalhadores e objetivo ameaçado.",
+      "Compare tempo de chegada da ajuda com prazo da ameaça.",
+      "Escolha defesa conjunta, retirada, tributo ou contra-pressão conforme efeito esperado.",
+      "Preserve sua economia e combine próxima posição de recuperação."
+    ],
+    "sections": [
+      [
+        "1. Transforme o pedido de socorro em informação",
+        "Quando o parceiro avisa que está perdendo a base, localize a ameaça antes de deslocar todas as tropas. Confirme se há cavalaria, infantaria, cerco ou dois adversários juntos; identifique recurso bloqueado, direção e posição segura. Um marcador no mapa acompanhado de mensagem curta como cavalaria na mina do flanco, preciso de lanças na passagem sul é mais útil que pedido genérico. Verifique se sua própria economia ficará aberta ao segundo inimigo. O guia de equipe distingue jogadores de flanco, mais expostos, e jogadores centrais, com maior oportunidade de crescimento. [flank] Essa divisão depende da geração, e crescer sem reserva ou ajuda não cumpre a função de apoio. Um jogador de frente também pode contra-atacar quando outro aliado o protege."
+      ],
+      [
+        "2. Compare os dois relógios",
+        "Hipótese: seu exército está a 40 segundos da base aliada, precisa de 12 segundos para reunir e de 15 segundos para contornar um corredor ocupado. A previsão de chegada é 67 segundos, assumindo caminho livre depois do desvio. Se trabalhadores perdem sua saída em 25 segundos, a força principal não consegue salvá-los por combate frontal a tempo. Uma tropa próxima pode atrasar a escolta enquanto o parceiro retira trabalhadores; o grupo maior pode defender o próximo ponto produtivo. Se a força inimiga traz aríetes, diferencie proteger os trabalhadores de interromper dano aos edifícios. Não envie infantaria lenta isoladamente pelo caminho ocupado. Reúna força em posição defensável, confira visão e explique ao aliado qual objetivo ainda pode ser salvo."
+      ],
+      [
+        "3. Defesa, retirada, tributo ou pressão",
+        "Se a força conjunta tem composição e posição adequadas e chega antes do colapso, concentre defesa no objetivo indicado. Se não, abra rota de retirada e organize reconstrução. Tributo, quando permitido, pode financiar madeira ou alimento para restaurar produção; verifique quanto o aliado recebe e qual o custo total no painel em vez de supor taxa fixa ou inexistente. [flank] Hipótese: ele precisa de 100 madeira, você possui 200 e necessita preservar 80 para sua própria resposta. O custo total da transferência deve caber nas 120 disponíveis. Um contra-ataque é útil se obrigar o inimigo a desviar força em tempo hábil, não simplesmente porque uma mina distante parece vulnerável. Compare o efeito provável com o prazo para perda da base e considere cancelar a operação se a defesa se deteriorar."
+      ],
+      [
+        "4. Condições de vitória e regras da sala",
+        "As notas oficiais 17718 modificaram a eliminação por marcos em partidas de equipe para considerar os marcos aliados em conjunto. [teamVictory] Portanto, não assuma que perder marcos individuais encerra automaticamente a participação em todo modo. Confira configuração, possibilidade de reconstruir e rendição. O guia oficial introdutório descreve vitória por marcos, locais sagrados e maravilha, mas antecede mudanças posteriores. [quickstart] Se uma condição com cronômetro está perto de terminar, salvar trabalhadores não substitui impedir a derrota. O 17.1 corrigiu um problema de geração 3v3 no qual um jogador podia surgir perto da equipe adversária. [patch] Distâncias e acessos reais ainda variam; não planeje defesa apenas pelo nome do mapa ou posição inicial no minimapa."
+      ],
+      [
+        "5. Reorganize a frente depois da primeira ajuda",
+        "Defina quem protege a posição de reconstrução, quem mantém visão e quem pode retomar recursos externos. Cavalaria francesa e arqueiros aliados podem complementar funções, mas contra cavaleiros pesados talvez falte anticavalaria ou besteiros; contra lanças rivais, arqueiros podem criar espaço. Observe classes, tecnologia e posição em vez de assumir que duas civilizações sempre se complementam. [army] Mantenha filas e pontos de reunião seguros, evite enviar reforços separados e confirme se outro inimigo está se deslocando. Após a partida, registre tempo do aviso, reação, chegada, trabalhadores preservados e se o objetivo combinado foi alcançado. Utilize replay compatível quando disponível; caso contrário, identifique observações e incertezas. Uma ação pode ser boa mesmo que um edifício caia, se mantiver a equipe capaz de produzir e lutar. O sucesso não deve ser medido pela tentativa de defender todos os pontos simultaneamente."
+      ]
+    ],
+    "decisions": [
+      [
+        "Ajuda chega a tempo com força adequada",
+        "Defender objetivo específico em conjunto",
+        "Manter visão dos outros acessos"
+      ],
+      [
+        "Ajuda chega tarde",
+        "Organizar retirada e segunda linha",
+        "Não enviar reforços isolados"
+      ],
+      [
+        "Aliado precisa de recurso",
+        "Conferir recebimento líquido e reserva própria",
+        "Não provocar segunda crise"
+      ],
+      [
+        "Condição terminal próxima",
+        "Priorizar interrupção conforme regra",
+        "Não focar só no resgate local"
+      ]
+    ],
+    "practice": [
+      "Em 2v2 personalizado, pratique chamadas com ameaça, posição e objetivo, anotando tempo até resposta.",
+      "Simule perda de posição e organize escolta de trabalhadores e ponto de reunião na próxima linha.",
+      "Revise uma partida de equipe, indicando uma defesa direta viável e uma situação em que retirada seria superior."
+    ],
+    "criterion": "Em duas situações de treino, comunicar ameaça e objetivo, comparar prazo e chegada, escolher ajuda justificável e preservar uma posição de recuperação sem abandonar a própria economia.",
+    "quiz": [
+      {
+        "q": "Aliado perde a saída em 25 s e sua infantaria chega em 67 s.",
+        "a": [
+          "Prometer defesa imediata.",
+          "Enviar tropas isoladas.",
+          "Combinar retirada e segunda linha."
+        ],
+        "correct": 2,
+        "why": [
+          "O prazo não permite.",
+          "Pode perder também a ajuda.",
+          "Protege o que ainda pode ser salvo."
+        ]
+      },
+      {
+        "q": "Aliado perdeu marcos individuais. Qual conclusão?",
+        "a": [
+          "Conferir regras coletivas e recuperação.",
+          "Equipe perdeu automaticamente em qualquer modo.",
+          "Nunca mais ajudar."
+        ],
+        "correct": 0,
+        "why": [
+          "Considera condição de vitória e sala.",
+          "Generaliza incorretamente.",
+          "Ignora capacidade remanescente."
+        ]
+      },
+      {
+        "q": "Aliado pede tributo e você também está ameaçado.",
+        "a": [
+          "Enviar todo estoque.",
+          "Conferir valor líquido, objetivo e reserva própria.",
+          "Recusar mesmo tendo excedente."
+        ],
+        "correct": 1,
+        "why": [
+          "Cria nova crise.",
+          "Equilibra as duas economias.",
+          "Pode desperdiçar oportunidade útil."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "flank",
+      "teamVictory",
+      "quickstart",
+      "army"
+    ]
+  },
+  "Inimigo chegou à Imperial antes": {
+    "patch": "17.1.12388",
+    "reviewed": "02/12/2026",
+    "summary": "Distinga desbloqueio de tecnologias de força realmente pronta. Use reconhecimento, orçamento e prazo para decidir se deve defender, atacar uma janela ou avançar.",
+    "essential": [
+      "Confira exército, melhorias, marco e produção adversários.",
+      "Preserve renda, evite luta desfavorável e prepare counters.",
+      "Explore investimento rival somente com vantagem e objetivo verificáveis.",
+      "Calcule seu avanço com renda líquida e verifique condições de vitória."
+    ],
+    "sections": [
+      [
+        "1. O anúncio não revela a prontidão",
+        "O aviso de Imperial confirma o avanço do rival, não que todas as unidades foram melhoradas ou que o próximo exército já existe. O guia oficial explica que eras desbloqueiam unidades, edifícios e tecnologias mais avançados. [quickstart] Reconheça o marco escolhido, força disponível, cerco, produção e posição. Certos benefícios podem entrar imediatamente; outros dependem de pesquisa, recursos ou treinamento. Se o oponente completou um marco defensivo e dispõe de força suficiente, atacar sua posição mais protegida pode ser pior que negar outra fonte de ouro. Se o inimigo ainda não tem tropas prontas e você domina o campo, pode existir janela de pressão. Não tome decisão apenas pela cor ou número de era no painel."
+      ],
+      [
+        "2. Calcule o próprio prazo com orçamento líquido",
+        "O guia comunitário da série 17.0 apresenta custo comum de Imperial de 2400 alimento e 1200 ouro; confirme descontos e requisitos no cliente. [beginner] Hipótese: você tem 1600 alimento, 750 ouro e excedentes líquidos de 400 alimento e 150 ouro por minuto, depois de manter filas essenciais. Faltam 800 e 450; os tempos são dois e três minutos. Como coleta simultaneamente, o gargalo é três minutos, não cinco. Esse é apenas o prazo para reunir recursos, antes da construção e das melhorias. Se o adversário alcança a mina em um minuto, não há garantia de manter a renda estimada. Comprar tropas pode atrasar avanço, mas preservar coleta e produção torna o avanço posterior possível. Não comprometa todo o banco no marco se ficará sem resposta militar e sem condições de pagar tecnologias úteis."
+      ],
+      [
+        "3. Pressione apenas a janela que consegue explorar",
+        "Se o adversário investiu em era e tem mina desprotegida enquanto você possui exército de Castelos pronto, pressão limitada pode obrigá-lo a gastar na defesa. Defina alvo, cobertura, caminho de retirada e condição de abandonar a ação. Evite atacar automaticamente fortalezas ou forças já melhoradas. Contra cerco de área, não concentre toda infantaria no mesmo corredor; mantenha visão e procure acesso seguro com força móvel. [army] Besteiros de Castelos podem continuar úteis contra unidades pesadas, mas tecnologia, número, posição e apoio determinam o resultado. Não espere que uma classe de counter ignore toda diferença de era. Se o rival já avança com exército superior, reúna tropas perto de defesa, proteja fontes e atrase o contato decisivo até poder trocar de maneira favorável. Reavalie sempre que chegam reforços."
+      ],
+      [
+        "4. Mudanças concretas do patch 17.1",
+        "O dano dos Grenadiers chineses passou de 12 para 13, e destruir o Red Palace francês agora desativa o bônus de armamento que o marco concede a fortalezas e centros urbanos. [patch] Não interprete isso como obrigação de atacar diretamente o marco: identifique primeiro quais estruturas se beneficiam, quais estão expostas e se existe força para alcançar o objetivo. No Sacro Império Romano, a nova tecnologia Forlorn Hope amplia a área de efeito dos Landsknechte, motivo para observar formações e tecnologia inimiga antes de concentrar unidades. [patch] Esses são exemplos de mudança documentada, não simulação da luta ou promessa de que qualquer composição vence. Na dúvida, confirme atributos e requisitos da unidade na versão instalada."
+      ],
+      [
+        "5. Preserve um caminho de vitória",
+        "Se ainda não pode avançar, use posição defensiva, composição eficiente e controle de recursos para diminuir a vantagem. Verifique o cronômetro de maravilha ou locais sagrados quando as condições estiverem ativas: nenhum plano de crescimento resolve uma derrota que ocorrerá antes. [quickstart] Se já tem os recursos, planeje proteção do marco e prioridades de pesquisa depois de concluir a era. Se está em Feudal, avalie avanço intermediário e sobrevivência, sem presumir acesso direto a Imperial. Após estabilizar, compare renda, força, melhorias efetivamente concluídas e reposição, não apenas a era. Registre o minuto da transição inimiga, primeira tecnologia ou unidade diferente observada e resposta escolhida. Em partidas entre amigos, um objetivo de treino útil é manter opções de luta ou recuperação após o anúncio, sem buscar um horário fixo artificial. A decisão de avançar depende do que a era vai permitir realizar e do tempo necessário para colocar esse benefício em campo."
+      ]
+    ],
+    "decisions": [
+      [
+        "Rival recém-avançou e recurso exposto",
+        "Pressão curta com força pronta e retirada",
+        "Não supor que todas as melhorias atrasaram"
+      ],
+      [
+        "Exército superior com cerco avança",
+        "Defender fontes e reunir resposta",
+        "Não clicar era sem cobertura"
+      ],
+      [
+        "Recursos próximos e base segura",
+        "Planejar avanço e orçamento pós-era",
+        "Preservar filas essenciais"
+      ],
+      [
+        "Cronômetro terminal ativo",
+        "Intervir conforme condição de vitória",
+        "Não ignorar prazo"
+      ]
+    ],
+    "practice": [
+      "Em escaramuça, registre anúncio de Imperial e primeiro tipo de unidade nova efetivamente visto.",
+      "Use o laboratório para calcular prazo de avanço com renda líquida e compare com gasto defensivo.",
+      "Pratique defesa de Castelos contra composição Imperial identificada e registre o que preservou renda e força."
+    ],
+    "criterion": "Em dois cenários, apresentar duas evidências além do anúncio, calcular prazo de avanço condicionado ao fluxo e escolher resposta que preserve capacidade de lutar ou interrompa condição terminal.",
+    "quiz": [
+      {
+        "q": "Rival chegou à Imperial, exército não observado.",
+        "a": [
+          "Reconhecer força, marco e melhorias.",
+          "Atacar fortaleza imediatamente.",
+          "Render-se."
+        ],
+        "correct": 0,
+        "why": [
+          "O anúncio não revela prontidão.",
+          "Pode perder força desnecessariamente.",
+          "Era isolada não determina resultado."
+        ]
+      },
+      {
+        "q": "Faltam 800 alimento e 450 ouro; excedentes 400 e 150/min. Prazo?",
+        "a": [
+          "Cinco minutos.",
+          "Três minutos antes da construção.",
+          "Dois minutos."
+        ],
+        "correct": 1,
+        "why": [
+          "Coleta simultânea.",
+          "Ouro é gargalo.",
+          "Ouro ainda falta."
+        ]
+      },
+      {
+        "q": "Cronômetro de vitória rival está perto do fim.",
+        "a": [
+          "Comprar todas as melhorias.",
+          "Esperar sua Imperial.",
+          "Avaliar intervenção urgente."
+        ],
+        "correct": 2,
+        "why": [
+          "Não impede derrota.",
+          "Pode ser tarde.",
+          "Prioriza condição terminal."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "quickstart",
+      "beginner",
+      "army"
+    ]
+  }
+});

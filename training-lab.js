@@ -2551,3 +2551,268 @@ function buildDiagnosis(raw){
   const last=entries.at(-1),prev=entries.at(-2);
   return {entries,last:last||null,delta:prev?{feudal:seconds(last.f)-seconds(prev.f),idle:last.i-prev.i,loss:last.l-prev.l}:null};
 }
+
+/* v0.9.5: evidências autodeclaradas, sem homologação de jogo. */
+const practiceProtocols=[
+  {
+    "id": "opening",
+    "title": "Abertura inglesa",
+    "lesson": 3,
+    "enemy": null,
+    "setup": "Ingleses, 1v1 terrestre, era e recursos iniciais padrão. Repita três vezes até 7:00 contra IA da mesma dificuldade, mantendo mapa e semente quando possível.",
+    "steps": [
+      "Inicie o relógio com a partida e mantenha fila do TC, casas e coleta.",
+      "Anote Feudal e primeira força; se não avançar, não invente horário.",
+      "Revise a primeira interrupção e teste uma correção na repetição."
+    ],
+    "metrics": [
+      [
+        "Ociosidade acumulada do TC até 7:00",
+        "s"
+      ],
+      [
+        "Aldeões vivos em 7:00",
+        "unidades"
+      ]
+    ],
+    "criterion": "Três tentativas comparáveis; reduzir ociosidade sem sacrificar trabalhadores. Velocidade isolada não comprova domínio.",
+    "confound": "Registre causas de interrupção, ataques e bloqueios de população."
+  },
+  {
+    "id": "defense",
+    "title": "Defesa e recuperação",
+    "lesson": 7,
+    "enemy": null,
+    "setup": "Ingleses em 1v1 terrestre; observe uma incursão montada real, sem sabotar sua economia.",
+    "steps": [
+      "Identifique classe, minuto e recursos ameaçados.",
+      "Retire coletores em risco e posicione proteção.",
+      "Anote retorno à coleta após a ameaça sair; se não ocorrer, marque inconclusivo."
+    ],
+    "metrics": [
+      [
+        "Aldeões perdidos durante a incursão",
+        "unidades"
+      ],
+      [
+        "Tempo do alerta ao retorno à coleta",
+        "s"
+      ]
+    ],
+    "criterion": "Compare perdas e recuperação entre duas incursões semelhantes; justifique retirada e proteção.",
+    "confound": "Composição, tamanho, localização e duração da ameaça alteram o resultado."
+  },
+  {
+    "id": "combat",
+    "title": "Combate de duas linhas",
+    "lesson": 4,
+    "enemy": null,
+    "setup": "Ingleses em mapa terrestre, com lanças e arcos. Observe uma luta real ou trecho de replay.",
+    "steps": [
+      "Registre as duas composições antes do contato e separe grupos.",
+      "Proteja arcos e escolha engajar ou recuar conforme a posição.",
+      "Conte arcos iniciais e perdas do grupo original, sem incluir reforços."
+    ],
+    "metrics": [
+      [
+        "Arcos originais antes da luta",
+        "unidades"
+      ],
+      [
+        "Arcos originais perdidos",
+        "unidades"
+      ]
+    ],
+    "criterion": "Justifique a escolha com classe, posição e proteção; compare frações de perdas em duas lutas semelhantes.",
+    "confound": "Preservar tropas não garante ganhar o objetivo; anote o efeito territorial."
+  },
+  {
+    "id": "abbasid",
+    "title": "Confronto: Dinastia Abássida",
+    "lesson": 5,
+    "enemy": "Dinastia Abássida",
+    "setup": "Ingleses contra Abássidas; observe expansão de segundo TC, se ocorrer.",
+    "steps": [
+      "Confirme construção e escolta; mineração sozinha não comprova expansão.",
+      "Escolha recurso acessível ou retirada, sem insistir no TC guarnecido.",
+      "Durante 120 s após confirmar expansão, conte suas perdas e trabalhadores inimigos distintos claramente afastados da coleta."
+    ],
+    "metrics": [
+      [
+        "Tropas próprias perdidas em 120 s",
+        "unidades"
+      ],
+      [
+        "Trabalhadores inimigos distintos afastados da coleta",
+        "unidades"
+      ]
+    ],
+    "criterion": "Justifique seleção de alvo sustentável e compare duas observações semelhantes.",
+    "confound": "Sem visão dos trabalhadores, não invente quantidade; marque inconclusivo."
+  },
+  {
+    "id": "macedonian",
+    "title": "Confronto: Dinastia Macedônica",
+    "lesson": 4,
+    "enemy": "Dinastia Macedônica",
+    "setup": "Ingleses contra Macedônicos; observe Guardas ou outra frente pesada identificada.",
+    "steps": [
+      "Confirme armadura e escolta; anote instante de identificação.",
+      "Escolha defesa, retirada ou transição adequada.",
+      "Registre instante da resposta pronta e perdas no intervalo."
+    ],
+    "metrics": [
+      [
+        "Tempo da identificação à resposta pronta",
+        "s"
+      ],
+      [
+        "Tropas próprias perdidas no intervalo",
+        "unidades"
+      ]
+    ],
+    "criterion": "Justifique adaptação à armadura em duas observações comparáveis; não exija Castelos em todo jogo.",
+    "confound": "Resposta útil pode ser recuo, defesa ou antipesados; anote qual ocorreu."
+  },
+  {
+    "id": "mongol",
+    "title": "Confronto: Mongóis",
+    "lesson": 7,
+    "enemy": "Mongóis",
+    "setup": "Ingleses contra Mongóis; observe torre avançada ou primeira incursão.",
+    "steps": [
+      "Identifique construtor e escolta ou cavalaria.",
+      "Defenda se seguro; senão preserve coletores e procure fonte alternativa.",
+      "Conte perdas e ociosidade do TC nos 120 s após reconhecimento."
+    ],
+    "metrics": [
+      [
+        "Aldeões perdidos em 120 s",
+        "unidades"
+      ],
+      [
+        "TC ocioso na janela de 120 s",
+        "s"
+      ]
+    ],
+    "criterion": "Mantenha capacidade econômica e justifique defender ou realocar; repita sob ameaça comparável.",
+    "confound": "Não combine amostras de torre e incursão montada como se fossem a mesma situação."
+  },
+  {
+    "id": "golden",
+    "title": "Confronto: Horda Dourada",
+    "lesson": 7,
+    "enemy": "Horda Dourada",
+    "setup": "Ingleses contra Horda Dourada; observe pressão em duas rotas. Uma única rota é inconclusiva para este protocolo.",
+    "steps": [
+      "Identifique rotas e recursos ameaçados, não apenas Khan.",
+      "Aloque defesa local e proteja trabalhadores e retaguarda.",
+      "Nos 120 s após identificar a segunda rota, conte perdas e tipos de recurso cuja coleta parou por 30 s ou mais."
+    ],
+    "metrics": [
+      [
+        "Aldeões perdidos em 120 s",
+        "unidades"
+      ],
+      [
+        "Tipos de recurso com coleta interrompida por 30 s ou mais",
+        "tipos"
+      ]
+    ],
+    "criterion": "Justifique distribuição de defesa e retorno à coleta em duas observações semelhantes.",
+    "confound": "O segundo indicador vai de zero a quatro; não mede quantidade de recursos perdida."
+  },
+  {
+    "id": "dragon",
+    "title": "Confronto: Ordem do Dragão",
+    "lesson": 4,
+    "enemy": "Ordem do Dragão",
+    "setup": "Ingleses contra Ordem do Dragão; observe frente pesada dourada em uma troca real.",
+    "steps": [
+      "Registre classes, armadura e melhorias conhecidas.",
+      "Escolha contato ou recuo com objetivo explícito.",
+      "Conte tropas originais antes da troca e perdidas, sem reforços posteriores."
+    ],
+    "metrics": [
+      [
+        "Tropas próprias originais",
+        "unidades"
+      ],
+      [
+        "Tropas próprias originais perdidas",
+        "unidades"
+      ]
+    ],
+    "criterion": "Explique se composição e posicionamento atenderam ao objetivo; repita em condições comparáveis.",
+    "confound": "Fração perdida não representa equivalência de custo nem superioridade universal."
+  },
+  {
+    "id": "viking",
+    "title": "Confronto: Vikings",
+    "lesson": 4,
+    "enemy": "Vikings",
+    "setup": "Ingleses contra Vikings; observe mudança de infantaria leve para pesada ou proteção de bosque.",
+    "steps": [
+      "Identifique unidades visíveis e instante da mudança.",
+      "Adapte composição ou posição e preserve a força; investigue bosque se seguro.",
+      "Anote tempo até adaptação executada e perdas nesse intervalo."
+    ],
+    "metrics": [
+      [
+        "Tempo da mudança à adaptação executada",
+        "s"
+      ],
+      [
+        "Tropas próprias perdidas no intervalo",
+        "unidades"
+      ]
+    ],
+    "criterion": "Mostre adaptação à classe observada em duas situações semelhantes.",
+    "confound": "Mudança de posição e produção antipesada são respostas diferentes; descreva qual usou."
+  },
+  {
+    "id": "review",
+    "title": "Revisão de replay ou anotação",
+    "lesson": 19,
+    "enemy": null,
+    "setup": "Partida já jogada e tentativa posterior comparável; replay compatível ou anotação contemporânea.",
+    "steps": [
+      "Identifique primeira falha verificável e separe observação de hipótese.",
+      "Escolha uma correção e mantenha a janela de observação.",
+      "Compare a recorrência da mesma falha; se não ocorreu, não invente minuto."
+    ],
+    "metrics": [
+      [
+        "Instante da primeira falha desde início da partida",
+        "s"
+      ],
+      [
+        "Repetições da falha na janela definida",
+        "ocorrências"
+      ]
+    ],
+    "criterion": "Uma observação inicial e uma repetição; relacione correção à métrica sem inferir causalidade isolada.",
+    "confound": "Se não houver falha, deixe instante vazio e explique a ausência; janela e definição precisam ser iguais."
+  }
+];
+function practiceRun(raw){
+ if(!raw||typeof raw!=="object"||Array.isArray(raw))return null;
+ const p=practiceProtocols.find(x=>x.id===raw.protocol);if(!p)return null;
+ const clean=(s,max)=>typeof s==="string"?s.trim().slice(0,max):"";
+ const patch=clean(raw.patch,40),map=clean(raw.map,80),opponent=clean(raw.opponent,80),conditions=clean(raw.conditions,240),observation=clean(raw.observation,1000),correction=clean(raw.correction,500),reference=clean(raw.reference,150),date=clean(raw.date,10),source=raw.source,outcome=raw.outcome;
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!patch||!map||!opponent||!conditions||observation.length<10||correction.length<5||!["live","replay"].includes(source)||!["observado","inconclusivo"].includes(outcome))return null;
+ if(p.enemy&&opponent!==p.enemy||!Array.isArray(raw.values)||raw.values.length!==2)return null;
+ const values=raw.values.map(x=>x===null||x===""?null:typeof x==="number"&&Number.isSafeInteger(x)&&x>=0?x:NaN);
+ if(values.some(Number.isNaN)||outcome==="observado"&&values.some(x=>x===null)&&p.id!=="review")return null;
+ if(p.id==="review"&&outcome==="observado"&&(values[1]===null||values[1]>0&&values[0]===null))return null;
+ if(["combat","dragon"].includes(p.id)&&values[0]!==null&&values[1]!==null&&(values[0]===0||values[1]>values[0]))return null;
+ if(p.id==="mongol"&&values[1]!==null&&values[1]>120||p.id==="golden"&&values[1]!==null&&values[1]>4||p.id==="opening"&&values[0]!==null&&values[0]>420)return null;
+ return {protocol:p.id,date,patch,map,opponent,conditions,source,outcome,values,observation,correction,reference};
+}
+function practiceHistory(raw){return (Array.isArray(raw)?raw:[]).map(practiceRun).filter(Boolean)}
+function practiceComparison(raw,protocol){
+ const entries=practiceHistory(raw).filter(x=>x.protocol===protocol),last=entries.at(-1);
+ if(!last||last.outcome!=="observado")return null;
+ const previous=entries.slice(0,-1).filter(x=>x.outcome==="observado"&&["patch","map","opponent","conditions","source"].every(k=>x[k]===last[k])).at(-1);
+ return previous?{last,previous,delta:last.values.map((x,i)=>x===null||previous.values[i]===null?null:x-previous.values[i])}:null;
+}

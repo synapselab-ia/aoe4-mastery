@@ -14,7 +14,7 @@ Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensiv
 
 ## Estado atual
 
-v0.9.4.1: feedback individual por alternativa em 59 questões de civilizações e 60 confrontos (357 alternativas); 31 explicações anteriores separadas e 88 questões com novos comentários de distratores. 138/138 tópicos, 96.000 palavras teóricas, 243 questões originais e oito chaves preservados. v0.9.4 aprovada no Chromium ([execução](https://github.com/synapselab-ia/aoe4-mastery/actions/runs/46916824793)). CI desta versão deve ser confirmado antes de integrar. Próxima fase: v0.9.5, protocolo de validação prática com evidências reais. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
+v0.9.5: dez protocolos reproduzíveis, 20 métricas e diário local de evidências autodeclaradas. 138/138 tópicos, 96.000 palavras teóricas, 243 questões e oito chaves preservados. Consulte [VALIDATION-PRACTICE.md](VALIDATION-PRACTICE.md). Zero partidas/replays observados pelo projeto; homologação prática pendente. CI desta versão deve ser confirmado antes de integrar. Próxima fase: evidências reais e avaliação da estabilidade v1.0.0. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
 
 ## Tecnologia
 
@@ -323,3 +323,9 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - 59 questões de civilizações: 31 já tinham justificativas A/B/C em uma string; separadas para mostrar apenas a alternativa escolhida. 28 receberam dois comentários novos de distratores. 60 confrontos receberam 120 comentários específicos dos distratores, mantendo a justificativa correta original. Total 357 feedbacks, 176 novas justificativas de distratores. Base: questões, mecânicas e referências já presentes; sem novos atributos de patch ou alegações de jogo.
 - Catálogos civQuizFeedback e matchupQuizFeedback vinculam enunciado e opções exatos à lista why; a ordem final dos confrontos após v0.9.1.1 foi preservada. Os objetos de guias e quizzes originais são idênticos antes/depois, sem alterações nas chaves, respostas ou estatísticas. Validador exige alinhamento, cobertura e distinção de alternativas; três testes negativos aprovados. CI ampliado para 177 cliques de civilização e 180 de confronto com texto exato. Não declarar execução aprovada até consultar o resultado.
 - v0.9.3 aprovada na execução 46916310814 e v0.9.4 na 46916824793, integradas à main. 138/138 tópicos, 96.000 palavras teóricas e 243 questões mantidos; comentários não entram na contagem teórica. Próxima fase v0.9.5 após CI: protocolo de validação prática, registrar evidências de partidas efetivamente observadas, sem fabricar resultados. Auditoria factual integral continua pendente.
+
+## v0.9.5: protocolo de validação prática
+
+- Dez protocolos, 20 métricas, meta proposta de 21 observações reais comparáveis; nenhuma partida ou replay observado pelo projeto. VALIDATION-PRACTICE.md detalha execução e limites.
+- journal.practiceRuns aditivo na chave aoe4.journal.v1, sem chaves novas ou coleta externa. Valores ausentes nulos; comparação de contexto idêntico, sem pontuação de domínio. Histórico autodeclarado, não independente.
+- Validador antes/depois sem erros/avisos, três testes negativos e verificações determinísticas. CI ampliado para estado vazio, rejeição, gravação, comparação, isolamento e recarga com registros sintéticos. Consultar resultado antes de integrar. v0.9.4.1 aprovada em 46918931482 e integrada. Próxima fase: evidências reais; distinguir estabilidade de eficácia competitiva.

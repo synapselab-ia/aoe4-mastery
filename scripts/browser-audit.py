@@ -28,9 +28,9 @@ def quiz(page, selector, q, answer, feedback):
     options=q["a"] if isinstance(q,dict) else q[1]
     correct=q["correct"] if isinstance(q,dict) else q[2]
     click_answer(page, selector, options[(correct+1)%len(options)])
-    require("wrong" in (page.locator(feedback).get_attribute("class") or "") or text(page,feedback), "wrong feedback")
+    require("wrong" in (page.locator(feedback).get_attribute("class") or ""), "wrong feedback: "+text(page,feedback))
     click_answer(page, selector, options[correct])
-    require(text(page,feedback), "correct feedback")
+    require("correct" in (page.locator(feedback).get_attribute("class") or ""), "correct feedback: "+text(page,feedback))
 with sync_playwright() as p:
     browser=p.chromium.launch(headless=True)
     ctx=browser.new_context(viewport={"width":1280,"height":800})
@@ -82,7 +82,10 @@ with sync_playwright() as p:
     route(page,"decisions")
     q=page.evaluate("decisionCases[0]")
     click_answer(page,"#decisionOptions",q[2][q[3]])
-    require("1 resolvidos" in text(page,"main"),"decision saved")
+    require(page.evaluate("JSON.parse(localStorage.getItem('aoe4.decisions.v1')||'{}')[0]===true"),"decision not persisted")
+    require("1 resolvidos" in text(page,"main").lower(),"decision counter: "+text(page,"main")[:500])
+    page.reload()
+    require("1 resolvidos" in text(page,"main").lower(),"decision reload")
     route(page,"civs")
     page.locator("#filter").select_option("base")
     require(page.locator("[data-civ]").count()==10,"base filter")

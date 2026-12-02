@@ -793,3 +793,473 @@ Object.assign(mapDeepGuides, {
     ]
   }
 });
+
+/* v0.8.9: quatro protocolos de crise, consulta 02/12/2026. */
+const crisisDeepSources={
+  "patch": [
+    "Notas oficiais 17.1.12388, consulta 02/12/2026",
+    "https://www.ageofempires.com/news/age-of-empires-iv-17-1-12388/"
+  ],
+  "raids": [
+    "Layla Coach: defesa de incursões, 13/11/2026, série 17.0",
+    "https://www.laylacoach.com/learn/mechanics/defending-raids"
+  ],
+  "tower": [
+    "Layla Coach: defesa de tower rush, 13/11/2026, série 17.0",
+    "https://www.laylacoach.com/learn/matchups/beat-tower-rush"
+  ],
+  "army": [
+    "Layla Coach: controle de exército, 13/11/2026, série 17.0",
+    "https://www.laylacoach.com/learn/mechanics/army-control"
+  ],
+  "villagers": [
+    "Layla Coach: produção de aldeões, série 17.0",
+    "https://www.laylacoach.com/learn/start/villager-production"
+  ],
+  "food": [
+    "Layla Coach: transição alimentar, 21/11/2026, série 17.0",
+    "https://www.laylacoach.com/learn/mechanics/farms-and-food"
+  ]
+};
+const crisisDeepGuides={
+  "Cavalaria na economia": {
+    "patch": "17.1.12388",
+    "reviewed": "02/12/2026",
+    "summary": "Sobreviva à incursão (raid) mantendo o máximo de trabalhadores produtivos. A meta não é matar todos os cavaleiros: é negar alvos vulneráveis, sustentar as filas e recuperar coleta com segurança.",
+    "essential": [
+      "Identifique o tipo de tropa e o recurso ameaçado; retire somente o grupo em perigo.",
+      "Proteja a rota de fuga com lanceiros ou defesa apropriada; não persiga cavalaria com infantaria lenta.",
+      "Mantenha o Centro da Cidade (TC) produzindo quando possível e revise aldeões ociosos após a retirada.",
+      "Reabra o recurso somente com visão, escolta e rota segura."
+    ],
+    "sections": [
+      [
+        "1. Aviso e primeiros segundos",
+        "Olhe o minimapa e localize as tropas, em vez de reagir ao primeiro som de ataque deslocando todo seu exército. Selecione os trabalhadores na área ameaçada e dê ordem de movimento para uma posição protegida ou guarnição compatível. Não mande o grupo atravessar a cavalaria para chegar ao TC; uma torre próxima ou outra rota pode ser melhor. Se o inimigo está do outro lado da madeira e não consegue chegar ao alimento central, esses coletores continuam trabalhando. O guia de defesa da série 17.0 descreve esse isolamento da ameaça e uso seletivo de abrigos. [raids] Treine os atalhos na configuração instalada, pois não existe uma tecla universal."
+      ],
+      [
+        "2. Defesa por classe e terreno",
+        "Contra cavaleiro pesado ou ginete corpo a corpo, lanceiros próximos ao acesso desestimulam a carga. Contra arqueiros montados que recuam enquanto disparam, lanças sozinhas podem proteger um corredor mas não alcançar o adversário; acrescente alcance, visão e barreiras se disponíveis. Não posicione todas as lanças exatamente sobre um depósito: a cavalaria pode trocar de lado. Distribua a proteção conforme distância e valor dos coletores, deixando reserva em posição central. Se o atacante trouxer arqueiros, suas lanças podem morrer sem apoio; use composição complementar e cobertura defensiva, sem entrar no campo aberto automaticamente. Não há proporção universal de lanceiros por cavaleiro: era, melhorias, vida, alcance e geometria mudam o resultado."
+      ],
+      [
+        "3. Economia que continua funcionando",
+        "Faça uma verificação rápida de TC, quartel e trabalhadores fora de perigo. Em um modelo hipotético, oito aldeões com renda efetiva de 35 recursos/min afastados por 40 segundos deixam de produzir cerca de 187 recursos. Se apenas três estavam ameaçados, retirar somente esses três reduz a perda aproximada a 70. A diferença de 117 não inclui caminhada, tempo de reconstrução ou mortes; ilustra o custo de reagir demais. Um aldeão morto também deixa de contribuir nos minutos seguintes, por isso aceitar uma perda de coleta temporária pode ser racional. Enquanto a mina está negada, transfira os mineiros para comida ou madeira protegidas e planeje a volta."
+      ],
+      [
+        "4. Sinais de escalada e mudanças de versão",
+        "O guia comunitário registra aberturas francesas com cavaleiros reais e incursões mongóis precoces, mas esses horários são históricos, não garantia para sua partida. [raids] No 17.1, os Steppe Lancers mongóis passaram a estar disponíveis na Feudal e tiveram custo reduzido para 100 alimento e 250 ouro. [patch] Portanto, não descarte uma composição diferente porque uma ficha anterior só a apresentava na era seguinte. O erro de recompensa de incursão mongol ao incendiar edifício também foi corrigido: prédios desprotegidos podem fazer parte do objetivo econômico. Contra Horda Dourada, observe grupos efetivos e reforços, não apenas o primeiro cavaleiro. Contra Malianos, a segurança do gado também importa; seus edifícios e produção não são equivalentes a uma economia de fazendas."
+      ],
+      [
+        "5. Volta ao trabalho sem segunda armadilha",
+        "Quando a cavalaria sair da visão, não presuma que foi embora. Use o batedor por rota segura, deixe uma unidade de visão no corredor e teste a coleta com um grupo pequeno sob proteção. Reative os trabalhadores abrigados e atribua tarefas aos ociosos; verifique a fila do TC. [villagers] Se a defesa já impede a entrada, considere uma contra-incursão apenas com força que não seja indispensável em casa. Caso o adversário tenha aríetes ou esteja demolindo produção, trate como ataque principal, não como simples raid. Registre trabalhadores mortos, segundos de coleta perdidos e tempo até retomar produção. Compare tentativas no mesmo cenário; a vitória em uma escaramuça não basta para declarar a defesa dominada."
+      ]
+    ],
+    "decisions": [
+      [
+        "Cavaleiros na mina, alimento seguro",
+        "Retirar mineiros e manter comida/TC",
+        "Não soar retirada geral por reflexo"
+      ],
+      [
+        "Arqueiros montados contornam lanças",
+        "Proteger acessos e acrescentar alcance",
+        "Evitar perseguição longa"
+      ],
+      [
+        "Cavalaria com aríete e escolta",
+        "Reunir defesa, proteger produção e priorizar ameaça estrutural",
+        "Não tratar all-in como raid isolada"
+      ],
+      [
+        "Ataque saiu da visão",
+        "Reconhecer corredor e reabrir coleta gradualmente",
+        "Não enviar todos de volta às cegas"
+      ]
+    ],
+    "practice": [
+      "Em escaramuça ou sala de treino com parceiro, peça duas incursões em recursos diferentes; pratique seleção localizada e retirada sem parar a coleta segura.",
+      "Repita com lanceiros divididos e depois concentrados; anote segundos de deslocamento e perdas, sem afirmar causalidade a partir de uma partida.",
+      "Após cada ameaça, conte trabalhadores ociosos e verifique a fila do TC durante 60 segundos; registre o tempo para reabrir o recurso."
+    ],
+    "criterion": "Em duas tentativas comparáveis, retirar o grupo ameaçado antes do contato quando houver aviso, preservar os demais coletores e retomar a coleta segura em até 30 segundos após confirmar a retirada inimiga. Meta didática, não limite universal.",
+    "quiz": [
+      {
+        "q": "Dois cavaleiros aparecem junto a seis mineiros; os dez coletores de ovelhas estão sob o TC e sem ameaça. O que fazer?",
+        "a": [
+          "Abrigar os 16 trabalhadores.",
+          "Retirar os seis ameaçados, posicionar defesa e manter os demais produzindo.",
+          "Enviar mineiros para atacar os cavaleiros."
+        ],
+        "correct": 1,
+        "why": [
+          "Paralisa renda que não está ameaçada.",
+          "Reduz a perda econômica sem abandonar segurança.",
+          "Trabalhadores não são a resposta padrão contra cavaleiros."
+        ]
+      },
+      {
+        "q": "As lanças não alcançam arqueiros montados que recuam. Qual resposta?",
+        "a": [
+          "Perseguir até o outro lado do mapa.",
+          "Abandonar toda defesa e avançar de era.",
+          "Proteger os acessos, acrescentar alcance e evitar perseguição."
+        ],
+        "correct": 2,
+        "why": [
+          "A perseguição abre outros recursos.",
+          "O investimento pode não chegar a tempo.",
+          "A defesa deve negar alvos e adaptar a composição."
+        ]
+      },
+      {
+        "q": "O ataque desapareceu do minimapa. Qual o próximo passo?",
+        "a": [
+          "Confirmar a rota e liberar os trabalhadores com proteção.",
+          "Mandar todos à mina sem visão.",
+          "Deixar todos guarnecidos indefinidamente."
+        ],
+        "correct": 0,
+        "why": [
+          "Recupera renda com risco controlado.",
+          "Pode repetir a emboscada.",
+          "Transforma a retirada em dano prolongado."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "raids",
+      "villagers"
+    ]
+  },
+  "Tower rush": {
+    "patch": "17.1.12388",
+    "reviewed": "02/12/2026",
+    "summary": "Neutralize a tentativa de bloquear seus recursos com postos avançados. Distinguir construção, torre guarnecida e torre com armamento evita sacrificar aldeões para recuperar um depósito que pode ser substituído.",
+    "essential": [
+      "Reconheça construtor, escolta, posição e recursos que a torre pretende bloquear.",
+      "Interrompa a obra somente se puder fazê-lo sem perder mais trabalhadores.",
+      "Se a posição já está defendida, use outro depósito, preserve o TC e produza resposta.",
+      "Recupere a área com força e visão suficientes; prepare defesa contra a transição militar."
+    ],
+    "sections": [
+      [
+        "1. Identifique a intenção antes de combater",
+        "Um tower rush é a construção ofensiva de posto avançado para controlar coleta, acesso ou espaço. O problema não é só a torre: é a possibilidade de negar o ouro antes da Feudal, separar sua madeira e instalar reforços. Contra Mongóis, quartel perto do Ovoo e aldeão cruzando o mapa são sinais documentados de uma abertura de pressão da série 17.0. [tower] O horário descrito em guias é uma referência de execução, não relógio do inimigo. Observe o caminho do construtor e verifique recursos expostos com seu batedor. Não deixe a economia inteira parada procurando uma torre que talvez nem exista."
+      ],
+      [
+        "2. Decida pela segurança da interrupção",
+        "Se o construtor está sozinho e a fundação acessível, uma intervenção breve pode impedir o investimento; se está escoltado por várias lanças, mandar seis aldeões lutar pode produzir mais perdas do que a própria torre. Selecione primeiro uma rota de saída, conte as tropas próximas e avalie quem realmente consegue chegar. Separe ataque ao construtor de ataque ao edifício: um pode impedir a obra, o outro pode exigir tempo sob dano inimigo. Uma torre comum sem armamento não é automaticamente inofensiva, pois guarnição e unidades próximas podem criar ameaça; confira ocupação, melhorias, alcance e regras da civilização. O guia comunitário simplifica o disparo inicial e não deve ser usado como autorização universal para aproximar trabalhadores. [tower]"
+      ],
+      [
+        "3. Estabilize a renda antes de cercar",
+        "Se o ouro principal fica inacessível, procure mina lateral com caminho protegido e custo de instalação tolerável. Se ainda não precisa de ouro, realoque os mineiros para comida e madeira e ajuste sua abertura. Exemplo hipotético: faltam 120 ouro para seu próximo investimento, cinco mineiros coletam 35 por minuto cada. Com 30 segundos de mudança, o prazo aproximado para reunir ouro é 30 + 120/175 × 60 = 71 segundos, sem contar custos de construção ou ataques. Já esperar 90 segundos pela remoção da torre antes de minerar exigiria cerca de 131 segundos. A comparação muda se a nova mina também estiver ameaçada. Reserve madeira para o depósito e resposta militar; não gaste tudo em torres defensivas sem propósito."
+      ],
+      [
+        "4. Remoção e próxima onda",
+        "Prepare tropas adequadas para expulsar a escolta e, se necessário, meios de demolir edifícios. Ataque de tocha com infantaria só funciona se a aproximação e retirada forem aceitáveis; um aríete em Feudal depende de requisitos da civilização e exige escolta, recursos e tempo. Não empilhe trabalhadores sob fogo para apressar a remoção. Mantenha visão entre a torre e a base inimiga: a resposta pode chegar depois de sua primeira vitória. No patch 17.1 foi corrigido o registro imediato da recompensa mongol ao incendiar edifícios; também surgem Steppe Lancers mongóis já na Feudal. [patch] Uma torre perdida pelo inimigo não significa que a ameaça de cavalaria terminou. Prepare proteção para a segunda mina e não mova toda a defesa para demolir um posto isolado."
+      ],
+      [
+        "5. Recupere primeiro o que sustenta o plano",
+        "Se a torre não impede mais coleta ou passagem necessária, pode ser melhor contorná-la do que investir em remoção imediata. Se domina o único corredor de reforços ou a fonte que alimenta sua composição, o ganho de recuperá-la é maior. Reabra a mineração após confirmar a saída da escolta, não simplesmente quando o posto perde vida. Em 2v2, peça ao parceiro visão ou reforço em um ponto específico em vez de ajuda genérica; não comprometa duas economias com a mesma torre. Anote minutos sem ouro, trabalhadores perdidos, primeiro edifício de produção pronto e momento em que a segunda posição ficou segura. O TC deve voltar a trabalhar continuamente assim que a situação permitir. [villagers]"
+      ]
+    ],
+    "decisions": [
+      [
+        "Fundação sem escolta e fuga livre",
+        "Interromper brevemente com força próxima",
+        "Recuar se reforços chegarem"
+      ],
+      [
+        "Torre pronta com escolta superior",
+        "Abandonar depósito e produzir resposta",
+        "Não sacrificar mineiros"
+      ],
+      [
+        "Segundo depósito seguro",
+        "Transferir renda antes de remover torre",
+        "Verificar custo do novo ponto"
+      ],
+      [
+        "Torre isolada não bloqueia nada essencial",
+        "Adiar remoção e manter plano",
+        "Vigiar chegada de reforços"
+      ]
+    ],
+    "practice": [
+      "Em partida personalizada com parceiro, pratique identificar uma fundação desprotegida e outra escoltada; interrompa somente a primeira se houver rota de fuga.",
+      "Simule ouro negado transferindo cinco trabalhadores para uma mina alternativa; compare tempo até recuperar a renda e ociosidade do TC.",
+      "Treine remover um posto defendido com escolta e posição segura; registre custo da resposta e ameaça seguinte."
+    ],
+    "criterion": "Em duas situações de treino, explicar por que interrompeu ou abandonou a fundação, não perder trabalhadores por insistência em depósito dispensável e estabelecer uma fonte alternativa antes da nova pressão. Não exige vitória na partida.",
+    "quiz": [
+      {
+        "q": "Um aldeão inimigo constrói uma torre perto do ouro, protegido por cinco lanças. Sua força militar ainda não existe. O que priorizar?",
+        "a": [
+          "Enviar todos os mineiros para demolir a obra.",
+          "Transferir os ameaçados e preparar resposta protegida.",
+          "Ignorar a escolta porque a torre não terminou."
+        ],
+        "correct": 1,
+        "why": [
+          "Pode causar perdas maiores que a negação do ouro.",
+          "Preserva economia e capacidade de recuperar o recurso.",
+          "A escolta já constitui ameaça."
+        ]
+      },
+      {
+        "q": "A torre domina a antiga mina, mas você tem outra segura e precisa de ouro. Qual ação?",
+        "a": [
+          "Instalar coleta alternativa e decidir depois se vale remover a torre.",
+          "Esperar sem minerar até destruir a torre.",
+          "Investir todo recurso em outro centro urbano exposto."
+        ],
+        "correct": 0,
+        "why": [
+          "Resolve a restrição que importa sem luta obrigatória.",
+          "Adia o investimento necessário.",
+          "Cria um novo alvo e consome recursos de defesa."
+        ]
+      },
+      {
+        "q": "Você expulsou a escolta inicial mongol. O que muda?",
+        "a": [
+          "A partida está automaticamente ganha.",
+          "Pode abandonar os acessos da base.",
+          "Deve verificar nova escolta, cavalaria e rota de reforços."
+        ],
+        "correct": 2,
+        "why": [
+          "A abertura ainda pode transitar.",
+          "A pressão seguinte pode atingir outro recurso.",
+          "A segurança depende do próximo estado, não só do anterior."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "tower",
+      "villagers"
+    ]
+  },
+  "Perdi meu exército": {
+    "patch": "17.1.12388",
+    "reviewed": "02/12/2026",
+    "summary": "Transforme uma derrota militar em perda limitada. Preserve produção e trabalhadores, interrompa reforços isolados, identifique o motivo da derrota e reconstrua uma força com função clara.",
+    "essential": [
+      "Mude o ponto de reunião das tropas para uma posição defensável.",
+      "Preserve sobreviventes e trabalhadores; reconheça a força que venceu.",
+      "Produza contra a composição observada, considerando era, melhorias e recursos disponíveis.",
+      "Só retome o campo quando puder reunir força e manter uma rota de recuo."
+    ],
+    "sections": [
+      [
+        "1. Pare de alimentar a batalha",
+        "Ao perceber que a luta foi perdida, mova a reunião das unidades novas para trás da linha defensiva. Use ordem simples de movimento para os sobreviventes que ainda conseguem escapar, em vez de mandá-los continuar atacando durante o recuo. A orientação de retirada do guia de combate da série 17.0 enfatiza destino seguro e reforços reunidos. [army] Se unidades lentas estão cercadas, não exponha o segundo grupo apenas para tentar salvá-las. Proteja trabalhadores próximos à rota inimiga. Não pare de produzir por reflexo: a crise é militar, e só se torna colapso econômico se o inimigo conseguir destruir sua capacidade de reposição."
+      ],
+      [
+        "2. Diagnóstico por evidência",
+        "Identifique se perdeu por composição, número efetivo, tecnologia, posição ou chegada fragmentada. Lanceiros contra cavalaria corpo a corpo são uma resposta de classe, mas dez tropas não equivalem a dez unidades pesadas em custo ou vida. Se seus arqueiros morreram contra cavaleiros, não substitua tudo por arqueiros automaticamente. Se perdeu porque a infantaria entrou num gargalo sem poder atacar, a mesma composição em campo favorável pode funcionar; não troque de tecnologia sem razão. Observe se o rival traz cerco, se sua unidade principal é pesada ou leve e se existe ameaça simultânea à economia. Não trate simulador de combate aberto como previsão de uma partida com terreno, reforços e habilidade humana. [army]"
+      ],
+      [
+        "3. Calcule a primeira força útil",
+        "Modelo hipotético: dois quartéis fabricam uma unidade a cada 25 segundos; sem ociosidade, em 100 segundos cada um entrega quatro, totalizando oito. Se cada unidade custa 60 alimento e 30 madeira, serão 480 alimento e 240 madeira, além de custos de melhoria e deslocamento. Se sua renda é 220 alimento/min e o TC hipotético consome 150, sobram apenas 70 por minuto para essa composição. O estoque pode financiar a primeira onda, mas não uma reposição contínua. Realoque coletores ou reduza gastos opcionais em vez de erguer cinco quartéis que ficarão ociosos. Se o rival chega em 30 segundos, oito tropas em 100 segundos não defendem a primeira investida: use guarnição, obstáculos, tropas existentes e apoio do aliado."
+      ],
+      [
+        "4. Reagrupe perto do que precisa defender",
+        "Defina uma posição atrás da qual seus trabalhadores possam produzir e onde edifícios defensivos realmente contribuam. Se a força vencedora é móvel, cubra as entradas para impedir que ela ignore seu exército recém-criado. Se é lenta e tem aríetes, controle rotas de aproximação e destrua os meios de cerco quando houver oportunidade segura, sem abandonar a cobertura contra escolta. O patch 17.1 aumenta a produção-base da Escola Militar otomana de 65,5 para 72 recursos equivalentes/min; seus prazos de reforço não devem ser estimados só pela fila paga. O HRE recebe Forlorn Hope, que amplia a área de efeito dos Landsknechte; não agrupe infantaria indiscriminadamente contra esse tipo de ameaça. [patch] Leia a composição no cliente antes de aplicar exemplos."
+      ],
+      [
+        "5. Saia da defesa por etapas",
+        "Recupere primeiro a visão próxima, depois o acesso a uma fonte de recurso e por fim a posição externa. Um adversário que venceu pode estar investindo em era, cerco ou nova expansão; verifique em vez de supor que esteja fraco. Não reinicie a luta porque recuperou a mesma contagem de unidades anterior. Exija uma composição apropriada, melhoria necessária, caminho de reunião e objetivo que realmente ajude a partida. Se estiver em equipe, comunique tamanho aproximado e direção do ataque, o que pode defender e quanto tempo precisa para recompor. Registre a causa da derrota, tempo de reconstrução, produção ociosa e perdas de trabalhadores durante a crise. Uma retirada bem-sucedida pode salvar mais recursos do que a conquista de um depósito."
+      ]
+    ],
+    "decisions": [
+      [
+        "Reforços avançam sozinhos",
+        "Mudar rally para trás da defesa",
+        "Aguardar massa útil"
+      ],
+      [
+        "Rival tem cavaleiros e arqueiros",
+        "Produzir proteção anticapalaria com apoio contra arqueiros",
+        "Não repetir composição sem diagnóstico"
+      ],
+      [
+        "Inimigo chega antes da reposição",
+        "Defesa temporária e pedido de apoio",
+        "Não contar tropas ainda na fila"
+      ],
+      [
+        "Rival recua e você recupera visão",
+        "Retomar uma posição útil de cada vez",
+        "Não sair para revanche imediata"
+      ]
+    ],
+    "practice": [
+      "Em treino com parceiro, interrompa um combate em situação desfavorável e mova o ponto de reunião; conte quantos reforços atravessam a fronteira isoladamente.",
+      "Calcule a demanda por minuto de dois edifícios para uma unidade disponível na sua civilização; compare com renda e estoque.",
+      "Após uma derrota real, reveja o replay se a versão permitir: anote classe, melhorias, posição e reforços na primeira luta; não atribua causa sem observar."
+    ],
+    "criterion": "Em duas repetições, manter trabalhadores seguros, reunir reforços em vez de enviá-los isoladamente, apontar uma causa verificável da derrota e reconstruir força suficiente para um objetivo defensivo escolhido.",
+    "quiz": [
+      {
+        "q": "Seu exército morreu e três unidades novas estão saindo do quartel em direção ao inimigo. Qual primeira ação?",
+        "a": [
+          "Comprar um avanço de era.",
+          "Mudar o ponto de reunião e proteger a economia.",
+          "Enviar as três para recuperar o terreno."
+        ],
+        "correct": 1,
+        "why": [
+          "Não resolve a exposição imediata.",
+          "Preserva a força futura.",
+          "Reforços isolados podem morrer sem contribuição."
+        ]
+      },
+      {
+        "q": "Você tem renda para uma fila contínua, mas madeira suficiente para construir quatro quartéis. O que fazer?",
+        "a": [
+          "Construir quatro sempre.",
+          "Parar o TC para pagar todo o exército.",
+          "Usar capacidade compatível com renda e estoque; adicionar filas quando necessário."
+        ],
+        "correct": 2,
+        "why": [
+          "Edifícios ociosos não reconstroem força.",
+          "A produção econômica sustenta a recuperação, salvo emergência real.",
+          "Identifica a restrição efetiva de reposição."
+        ]
+      },
+      {
+        "q": "A força rival volta com cerco antes de sua nova tropa ficar pronta.",
+        "a": [
+          "Defender trabalhadores e produção, atrasar a ameaça e reunir resposta.",
+          "Atacar uma mina inimiga com todos os sobreviventes.",
+          "Contar as tropas enfileiradas como se estivessem prontas."
+        ],
+        "correct": 0,
+        "why": [
+          "Ganha tempo para a reposição real.",
+          "Pode deixar a base sem defesa.",
+          "A fila não luta até completar."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "army",
+      "villagers"
+    ]
+  },
+  "Fiquei sem alimento": {
+    "patch": "17.1.12388",
+    "reviewed": "02/12/2026",
+    "summary": "Restaure o fluxo alimentar necessário para aldeões e defesa. Diferencie estoque esgotado, fonte acabando, fonte inacessível e distribuição insuficiente; cada causa exige ação diferente.",
+    "essential": [
+      "Verifique o estoque, os coletores ativos e a fonte segura mais próxima.",
+      "Redirecione trabalhadores ociosos e reserve alimento para produção necessária.",
+      "Prepare comida renovável ou outra fonte antes do esgotamento; não presuma fazendas iguais em todas as civilizações.",
+      "Calcule a necessidade de madeira e confira filas até estabilizar a renda."
+    ],
+    "sections": [
+      [
+        "1. Diagnóstico de três relógios",
+        "Primeiro observe quanto alimento há no banco; depois, quanto resta na fonte natural; por fim, quanto tempo demora para trabalhadores começarem a depositar na próxima fonte. É possível ter centenas de alimento armazenados e uma crise iminente porque as ovelhas terminaram. Também é possível ter pouco alimento no banco mas renda suficiente e filas funcionando. Se os coletores pararam porque a caça ficou exposta, o problema é segurança, não quantidade de depósitos no mapa. Confira tarefas, distância ao ponto de entrega e inimigos próximos. O guia de fazendas da série 17.0 distingue fontes finitas de fazendas e destaca a preparação da madeira. [food]"
+      ],
+      [
+        "2. Priorize o gasto que mantém você vivo",
+        "Retire da fila ou adie investimentos opcionais ainda não necessários, considerando regras de cancelamento e recursos efetivamente devolvidos no cliente. Em condições normais, mantenha produção de trabalhadores; se uma tropa defensiva é a única forma de evitar mortes iminentes, uma interrupção breve pode ser justificável. Hipótese de TC comum: 50 alimento a cada 20 segundos, ou 150/min; uma força que consome mais 180/min exige 330/min. Com oito trabalhadores produzindo 35 alimento/min cada, entram 280/min e faltam 50/min. Um estoque de 100 duraria aproximadamente dois minutos nesse modelo contínuo, antes de considerar picos de fila. [villagers] Não aplique o custo de aldeão comum a trabalhadores especiais nem ignore bônus de produção."
+      ],
+      [
+        "3. Comida de transição e custo de instalação",
+        "Se há ovelhas protegidas, use-as como ponte; se a caça ou frutas estão próximas e defendíveis, estabeleça coleta com ponto de entrega adequado. Em mapas aquáticos, considere pesca somente com infraestrutura, tempo e segurança. Uma fazenda comum é referência de 75 madeira na fonte comunitária, com um trabalhador por parcela; confirme o custo e exceções da civilização no cliente. [food] Modelo: oito fazendas a 75 madeira custariam 600. Com cinco lenhadores a 35 madeira/min, sem estoque e sem outras despesas, isso exige cerca de 3,43 minutos. Se restam apenas dois minutos de comida, construir as oito de uma vez não resolve o intervalo: prepare fazendas em lotes, colete fonte intermediária ou ajuste a distribuição. Reserve madeira para casas e defesa; não gaste toda em fazendas se a população travará logo."
+      ],
+      [
+        "4. Exceções e patch recém-publicado",
+        "Ingleses favorecem fazendas com bônus próprios; Mongóis precisam de seu sistema de pastagens; Malianos podem usar gado, e outras civilizações têm restrições ou fontes especiais. Não copie custo ou tecnologia agrícola universalmente. O 17.1 reduziu as ovelhas iniciais dos Vikings de cinco para três e diminuiu o bônus de coleta do Longhouse Farmstead de 50% para 45%. Escoceses tiveram alterações no custo e na coleta de gado. [patch] Isso torna particularmente arriscado seguir um roteiro anterior de alimento sem inspeção da versão. A atualização também diminuiu a decomposição de cervos transportados de 1,5 para 1,2 alimento/s; essa regra não fornece a taxa de renda líquida de caça. Confirme o alimento realmente entregue, não apenas a velocidade nominal de coleta."
+      ],
+      [
+        "5. Volta a fluxo positivo",
+        "Desloque primeiro um grupo que possa começar a trabalhar cedo, com cobertura defensiva. Quando completar a primeira fazenda ou instalação, atribua o próximo coletor e confirme que não está ocioso. Observe durante um minuto se TC e fila militar desejada funcionam, se o banco cai e qual fonte está perto de acabar. Se ainda faltar comida, mude a divisão de trabalhadores ou reduza o consumo, sem negligenciar madeira e ouro necessários às unidades. Se uma incursão interrompeu a caça, não invista em fazendas expostas no mesmo local só porque há espaço. Registre o tempo de ociosidade de trabalhadores, a fila parada e o momento de retomada sustentável. Crise resolvida é fluxo estável em local defendível, não meramente um depósito cheio no mapa."
+      ]
+    ],
+    "decisions": [
+      [
+        "Ovelhas acabaram e caça segura existe",
+        "Transferir coletores e preparar ponto de entrega",
+        "Rever madeira para transição"
+      ],
+      [
+        "Caça está cercada por cavalaria",
+        "Usar fonte interna ou escolta antes de retornar",
+        "Não mandar trabalhadores sem visão"
+      ],
+      [
+        "Pouca madeira para todas as fazendas",
+        "Construir em lotes e usar fonte intermediária",
+        "Manter reserva para produção e população"
+      ],
+      [
+        "Banco alto, renda caindo",
+        "Planejar próxima fonte antes da crise",
+        "Não confundir estoque com fluxo"
+      ]
+    ],
+    "practice": [
+      "Em escaramuça, registre a reserva de alimento a cada 30 segundos quando as primeiras ovelhas estiverem acabando; prepare outra fonte antes do último coletor ficar ocioso.",
+      "Calcule demanda do TC e da composição escolhida usando os custos e tempos exibidos no seu cliente; compare com renda aproximada durante um minuto.",
+      "Repita transição com madeira limitada: construa parcelas em lotes ou use fonte alternativa adequada à civilização e registre filas interrompidas."
+    ],
+    "criterion": "Em duas partidas de treino, identificar o fim da fonte com antecedência, manter ou restabelecer produção econômica e militar essencial e demonstrar pelo menos um minuto de renda suficiente para as filas escolhidas, sem transferir coletores para área não reconhecida.",
+    "quiz": [
+      {
+        "q": "Você tem 500 alimento, mas suas últimas ovelhas estão quase vazias. O que fazer?",
+        "a": [
+          "Esperar o banco chegar a zero.",
+          "Preparar fonte seguinte e madeira enquanto ainda coleta.",
+          "Comprar todas as melhorias disponíveis."
+        ],
+        "correct": 1,
+        "why": [
+          "Ignora o tempo de instalação da próxima fonte.",
+          "Evita o intervalo sem renda.",
+          "Pode consumir a reserva necessária à transição."
+        ]
+      },
+      {
+        "q": "Oito coletores entregam 280 alimento/min e as filas consomem 330/min. Qual diagnóstico?",
+        "a": [
+          "Déficit de 50/min; ajustar renda ou consumo.",
+          "Superávit de 50/min.",
+          "Equilíbrio porque o estoque é positivo."
+        ],
+        "correct": 0,
+        "why": [
+          "Compara corretamente entrada e saída.",
+          "Inverte a conta.",
+          "Estoque pode esconder déficit temporariamente."
+        ]
+      },
+      {
+        "q": "Você joga de Mongóis e um guia inglês manda construir oito fazendas. Qual decisão?",
+        "a": [
+          "Copiar literalmente.",
+          "Não produzir alimento renovável.",
+          "Verificar a mecânica de pastagens e adaptar o plano."
+        ],
+        "correct": 2,
+        "why": [
+          "Ignora a economia específica.",
+          "Não resolve a escassez.",
+          "Traduz o objetivo para a civilização escolhida."
+        ]
+      }
+    ],
+    "refs": [
+      "patch",
+      "food",
+      "villagers"
+    ]
+  }
+};

@@ -14,7 +14,7 @@ Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensiv
 
 ## Estado atual
 
-v0.9.5: dez protocolos reproduzíveis, 20 métricas e diário local de evidências autodeclaradas. 138/138 tópicos, 96.000 palavras teóricas, 243 questões e oito chaves preservados. [CI Chromium aprovado](https://github.com/synapselab-ia/aoe4-mastery/actions/runs/46920220395), versão integrada à main. Zero partidas/replays observados pelo projeto; homologação prática pendente. A próxima linha de produto é a reformulação 2.0, planejada em [PRODUCT-2.0.md](PRODUCT-2.0.md), sem regressão de conteúdo, interface ou progresso. Consulte [VALIDATION-PRACTICE.md](VALIDATION-PRACTICE.md) e [HANDOFF.md](HANDOFF.md).
+v0.9.5: dez protocolos reproduzíveis, 20 métricas e diário local de evidências autodeclaradas. 138/138 tópicos, 96.000 palavras teóricas, 243 questões e oito chaves preservados. [CI Chromium aprovado](https://github.com/synapselab-ia/aoe4-mastery/actions/runs/46920220395), versão integrada à main. Zero partidas/replays observados pelo projeto; homologação prática pendente. A reformulação 2.0 segue [PRODUCT-2.0.md](PRODUCT-2.0.md). Nesta branch, P1: duas propostas visuais navegáveis, Campo e Atlas; consulte [DESIGN-P1.md](DESIGN-P1.md). CI e revisão visual pendentes; main permanece na v0.9.5. Consulte [VALIDATION-PRACTICE.md](VALIDATION-PRACTICE.md) e [HANDOFF.md](HANDOFF.md).
 
 ## Tecnologia
 
@@ -334,3 +334,8 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 
 - Base v0.9.5 aprovada integralmente na execução 46920220395 e integrada à main. Plano [PRODUCT-2.0.md](PRODUCT-2.0.md) registra posicionamento público, direção artística, navegação, perfil opcional, 625 pares com cobertura real explícita, consulta de partida, busca, visualizações, revisão editorial, autoria e critérios de não regressão.
 - Nesta entrega somente documentação de produto e continuidade. Nenhum dado, funcionalidade, versão de runtime ou chave de progresso alterado. Próxima etapa P1: piloto visual isolado, duas propostas, comparação e revisão antes de integração. Validação real de jogo continua pendente.
+
+## 2.0-P1: piloto visual
+
+- Campo e Atlas, duas marcas SVG originais, tokens CSS, seletor reversível por URL e menu mobile recolhível na home e primeira lição. Visual original disponível. Sem mudança de conteúdo, dados ou chaves; seis blobs e funções/dados inline anteriores ao roteador preservados integralmente. Validador zero erros/avisos e resultado idêntico à base.
+- CI anterior mantido e ampliado com comparação real de baseline, 27 capturas em três larguras, contraste, teclado, integridade do main e fixture legada. Não declarar aprovação antes de verificar execução. Próxima fase: inspecionar capturas, corrigir regressões e escolher direção; depois P2. Não publicar candidata sem gate.

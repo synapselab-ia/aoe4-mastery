@@ -1,7 +1,7 @@
 name: Browser audit
 on:
   push:
-    branches: [main, 'audit/v0.9.2-browser*', 'learning/v0.9.3*', 'training/v0.9.4*', 'training/v0.9.4.1*', 'practice/v0.9.5*']
+    branches: [main, 'audit/v0.9.2-browser*', 'learning/v0.9.3*', 'training/v0.9.4*', 'training/v0.9.4.1*', 'practice/v0.9.5*', 'design/2.0-p1*']
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -13,9 +13,18 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: pip install playwright==1.51.0
       - run: python -m playwright install --with-deps chromium
       - run: python scripts/browser-audit.py
+      - run: python scripts/visual-pilot.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p1-visual-comparison
+          path: artifacts/p1/
+          if-no-files-found: warn

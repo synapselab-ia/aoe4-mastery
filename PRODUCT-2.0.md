@@ -1,6 +1,6 @@
 # AoE4 Mastery 2.0 | Projeto de produto
 
-Status: especificação aprovada como direção pelo responsável pelo projeto em 03/12/2026; implementação visual ainda não iniciada. Base técnica v0.9.5, commit 134e579b868efbaed54df944458b64942809f99b, auditoria Chromium [46920220395](https://github.com/synapselab-ia/aoe4-mastery/actions/runs/46920220395) aprovada. Não confundir proposta com funcionalidade entregue.
+Status: especificação aprovada como direção pelo responsável pelo projeto em 03/12/2026; piloto P1 implementado em branch isolada; CI e revisão visual ainda pendentes. Veja DESIGN-P1.md. Base técnica v0.9.5, commit 134e579b868efbaed54df944458b64942809f99b, auditoria Chromium [46920220395](https://github.com/synapselab-ia/aoe4-mastery/actions/runs/46920220395) aprovada. Não confundir proposta com funcionalidade entregue.
 
 ## 1. Posicionamento, público e limites
 
@@ -131,4 +131,4 @@ Sequência depende de gates; nenhuma etapa futura está entregue. A 2.0 não exi
 
 ## 10. Primeira tarefa depois deste documento
 
-2.0-P1: criar especificação visual com duas variações de marca e tokens, protótipo navegável da home e da primeira lição em branch isolada. Capturar base e protótipo em desktop e mobile; comparar funcionalidade e contraste; manter todos os dados originais. Não integrar redesign amplo sem aprovação da suíte e revisão visual. Só depois agrupar navegação e preparar perfil. Não começar refatoração maciça, novas centenas de confrontos ou reescrita global antes do piloto.
+2.0-P1 candidata: DESIGN-P1.md, duas variações de marca e tokens, protótipo navegável da home e da primeira lição em branch isolada. Confirme a execução de scripts/visual-pilot.py e examine o artefato p1-visual-comparison. Capturar base e protótipo em desktop e mobile; comparar funcionalidade e contraste; manter todos os dados originais. Não integrar redesign amplo sem aprovação da suíte e revisão visual. Só depois agrupar navegação e preparar perfil. Não começar refatoração maciça, novas centenas de confrontos ou reescrita global antes do piloto.

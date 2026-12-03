@@ -28,3 +28,5 @@ V0.9.3: execução 46916310814 aprovada integralmente. V0.9.4: [46916824793](htt
 V0.9.4.1 aprovada integralmente em [46918931482](https://github.com/synapselab-ia/aoe4-mastery/actions/runs/46918931482), 177 feedbacks de civilização e 180 de confronto testados. Integrada à main. V0.9.5: suíte ampliada para registros sintéticos de prática, sem confundir com evidência de jogo.
 
 V0.9.5: [46920220395](https://github.com/synapselab-ia/aoe4-mastery/actions/runs/46920220395) aprovada integralmente, incluindo diário de evidências sintéticas, comparações, 59 rotas, 357 alternativas, 177 larguras e armazenamento. Integrada à main. Base para PRODUCT-2.0.md; P0 somente documentação, não altera site nem confirma partidas reais.
+
+2.0-P1: validador antes/depois idêntico (zero erros/avisos). Seis blobs de dados e trecho inline anterior ao renderizador preservados. Suíte adicional compara baseline real, capturas e persistência; execução remota ainda pendente. Não integra main até revisão visual e CI aprovado.

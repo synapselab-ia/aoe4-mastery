@@ -1,0 +1,66 @@
+/* P1: visual exclusivo de home e primeira lição; o original continua disponível. */
+.pilot-brand,#pilotMenu{display:none}
+#designPilot{border-top:1px solid var(--line);padding-top:12px;margin:16px 0 0}
+#designPilot label{font-size:12px;font-weight:650;color:var(--muted)}
+#designChoice{display:block;width:100%;margin:5px 0;min-height:44px;padding:.45rem .6rem}
+#designPilot small{display:block;font-size:11px;line-height:1.45}
+@media screen {
+html[data-design="campo"] body[data-pilot]{--bg:#15191f;--panel:#20262e;--line:#7e8c99;--ink:#f3f0e9;--muted:#b7c0ca;--gold:#9cc7f4;--green:#8bc6a0;--rail:#191e25;--action-ink:#15191f;--soft:#2a3440;--error:#f2a49a;--warn:#e8b56a;--radius:5px;color-scheme:dark}
+html[data-design="atlas"] body[data-pilot]{--bg:#f4f1e9;--panel:#fdfbf6;--line:#73796f;--ink:#242c28;--muted:#535e56;--gold:#285e48;--green:#28603d;--rail:#e8e5db;--action-ink:#ffffff;--soft:#e1e8df;--error:#9b352b;--warn:#805520;--radius:2px;color-scheme:light}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot]{font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;background:var(--bg);color:var(--ink)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] .shell{grid-template-columns:236px minmax(0,1fr)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] aside{background:var(--rail);padding:24px 16px;border-color:var(--line)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] .brand{display:flex;align-items:center;gap:10px;font:700 19px/1.1 system-ui,sans-serif;letter-spacing:-.045em;color:var(--ink)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] .brand+.eyebrow{margin-top:9px;font-size:11px;letter-spacing:0;text-transform:none;color:var(--muted)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] nav{gap:2px;margin:18px 0}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] nav button{font-size:13px;min-height:44px;padding:8px 10px;border-radius:var(--radius);border-left:3px solid transparent}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] nav button[aria-current=true]{background:var(--soft);border-left:3px solid var(--gold);font-weight:700}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] main{margin:0 auto;max-width:1040px;padding:40px 44px 56px}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] :is(h1,h2,h3){font-family:system-ui,sans-serif;letter-spacing:-.035em;line-height:1.22}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] h1{font-size:clamp(28px,4vw,46px);margin:10px 0 12px;max-width:25ch}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] h2{font-size:clamp(20px,2.4vw,25px);margin:0 0 10px}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] h3{font-size:18px}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] .eyebrow{font-size:12px;letter-spacing:.025em;text-transform:none;font-weight:650}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] .hero{padding:4px 0 24px;margin-bottom:24px}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] main :is(p,li){max-width:78ch}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] main .panel{border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;margin:0;padding:24px 0}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] main :is(#learningOverview,#lessonFocus){padding:24px;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:var(--radius);margin:0 0 12px}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] main :is(#learningOverview,#lessonFocus) h2{margin:8px 0 12px}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot][data-pilot="home"] main .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-bottom:1px solid var(--line);margin:0}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot][data-pilot="home"] main .grid .panel{border:0;border-right:1px solid var(--line);padding:20px 16px}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot][data-pilot="home"] main .grid .panel:first-child{padding-left:0}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot][data-pilot="home"] main .grid .panel:last-child{border-right:0}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot][data-pilot="home"] main .grid h2{font-size:clamp(16px,2.2vw,24px);color:var(--gold)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] #lessonTheory{background:var(--panel);padding:20px;margin:16px 0;border:1px solid var(--line);border-radius:var(--radius)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] #lessonTheory[open] summary{margin-bottom:22px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] #lessonTheory h3{margin-top:26px}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] #lessonTheory th{background:var(--soft);font-weight:650}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] .deep-question{border-top:1px solid var(--line);padding:20px 0}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] :is(button,select){min-height:44px;border-radius:var(--radius)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] .primary{background:var(--gold);color:var(--action-ink);border-color:var(--gold);font-weight:700}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] .primary:hover{box-shadow:inset 0 0 0 2px var(--action-ink)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] .answer{background:var(--panel);padding:12px 14px}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] .progress{background:var(--soft);border:1px solid var(--line);height:8px}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] .wrong{color:var(--error)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] .pill{border-color:var(--line)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] footer{font-size:12px;line-height:1.7;margin-top:28px;padding-top:16px;border-top:1px solid var(--line)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] #storageWarning{border-color:var(--warn);color:var(--warn)}
+html[data-design="campo"] body[data-pilot] .brand-campo,html[data-design="atlas"] body[data-pilot] .brand-atlas{display:block;width:36px;height:36px;flex:none}
+html[data-design="atlas"] body[data-pilot] h1{font-family:Georgia,serif;letter-spacing:-.045em;font-weight:normal}
+html[data-design="atlas"] body[data-pilot] .hero{border-bottom:3px double var(--line)}
+html[data-design="atlas"] body[data-pilot] main :is(#learningOverview,#lessonFocus){border-left:1px solid var(--line);border-top:4px solid var(--gold)}
+@media(max-width:720px){
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] aside{padding:14px 16px}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] main{padding:24px 16px 32px}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] #pilotMenu{display:block;width:100%;margin-top:12px;text-align:left}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] #pilotMenu[aria-expanded="false"]~nav{display:none}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] #designPilot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:6px;margin:10px 0;padding-top:8px}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] #designPilot small{grid-column:1/-1}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] main :is(#learningOverview,#lessonFocus){padding:16px}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] #lessonTheory{padding:14px}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot][data-pilot="home"] main .grid{grid-template-columns:1fr}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot][data-pilot="home"] main .grid .panel{border:0;border-bottom:1px solid var(--line);padding:14px 0}
+}
+}
+@media print{#designPilot,#pilotMenu,.pilot-brand{display:none!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}

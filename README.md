@@ -14,7 +14,7 @@ Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensiv
 
 ## Estado atual
 
-v0.9.5: dez protocolos reproduzíveis, 20 métricas e diário local de evidências autodeclaradas. 138/138 tópicos, 96.000 palavras teóricas, 243 questões e oito chaves preservados. [CI Chromium aprovado](https://github.com/synapselab-ia/aoe4-mastery/actions/runs/46920220395), versão integrada à main. Zero partidas/replays observados pelo projeto; homologação prática pendente. A reformulação 2.0 segue [PRODUCT-2.0.md](PRODUCT-2.0.md). Nesta branch, P1: duas propostas visuais navegáveis, Campo e Atlas; consulte [DESIGN-P1.md](DESIGN-P1.md). CI e revisão visual pendentes; main permanece na v0.9.5. Consulte [VALIDATION-PRACTICE.md](VALIDATION-PRACTICE.md) e [HANDOFF.md](HANDOFF.md).
+v0.9.5: dez protocolos reproduzíveis, 20 métricas e diário local de evidências autodeclaradas. 138/138 tópicos, 96.000 palavras teóricas, 243 questões e oito chaves preservados. [CI Chromium aprovado](https://github.com/synapselab-ia/aoe4-mastery/actions/runs/46920220395), versão integrada à main. Zero partidas/replays observados pelo projeto; homologação prática pendente. A reformulação 2.0 segue [PRODUCT-2.0.md](PRODUCT-2.0.md). P1 aprovada (47124095163). Nesta branch P2 consolida Campo/Atlas, home e navegação. Consulte [DESIGN-P2.md](DESIGN-P2.md). CI e revisão visual P2 pendentes; main permanece na v0.9.5. Consulte [VALIDATION-PRACTICE.md](VALIDATION-PRACTICE.md) e [HANDOFF.md](HANDOFF.md).
 
 ## Tecnologia
 
@@ -339,3 +339,7 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 
 - Campo e Atlas, duas marcas SVG originais, tokens CSS, seletor reversível por URL e menu mobile recolhível na home e primeira lição. Visual original disponível. Sem mudança de conteúdo, dados ou chaves; seis blobs e funções/dados inline anteriores ao roteador preservados integralmente. Validador zero erros/avisos e resultado idêntico à base.
 - CI anterior mantido e ampliado com comparação real de baseline, 27 capturas em três larguras, contraste, teclado, integridade do main e fixture legada. Não declarar aprovação antes de verificar execução. Próxima fase: inspecionar capturas, corrigir regressões e escolher direção; depois P2. Não publicar candidata sem gate.
+
+## 2.0-P2: interface consolidada
+
+- Campo e Atlas, marca única. Menu de seis grupos, 14 entradas e 59 rotas preservadas, atalho mobile, home com ações rápidas e biblioteca acionável. Impressão abre detalhes temporariamente. Dados e funções anteriores ao shell idênticos, código não-home idêntico, validador zero erros/avisos. CI P1 histórico preservado; P2 acrescenta 116 comparações não-home, 118 rotas desktop, 354 larguras e 38 capturas. Resultado pendente; revisar CI e capturas antes de integrar. Próximo P3.

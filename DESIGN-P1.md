@@ -25,3 +25,7 @@ scripts/visual-pilot.py lê o index.html original do Git via SHA e seis blobs de
 Cálculo inicial de contraste dos tokens executado: 23 pares por direção, todos dentro dos limites propostos (4,5:1 texto, 3:1 bordas). Mínimos calculados: Campo 7.15:1 texto, Atlas 5.15:1 texto. Conferência no navegador pendente.
 
 Limites: teste de contraste por tokens não comprova WCAG integral, impressão não foi auditada visualmente, Firefox/WebKit pendentes, uso real por aprendizes e validação em jogo pendentes. Não declarar direção final sem análise visual. A versão pública continua v0.9.5.
+
+## Encerramento
+
+CI 47124095163 aprovado. Capturas reais recuperadas do artefato 15730238514; inspeção parcial de Campo/Atlas desktop e Campo mobile. Campo principal, Atlas modo claro com marca única aprovada. P1 permanece como referência histórica; P2 em branch separada. Consulte DESIGN-P2.md.

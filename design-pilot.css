@@ -1,4 +1,4 @@
-/* P1: visual exclusivo de home e primeira lição; o original continua disponível. */
+/* P2: Campo e Atlas, identidade única em todas as rotas. */
 .pilot-brand,#pilotMenu{display:none}
 #designPilot{border-top:1px solid var(--line);padding-top:12px;margin:16px 0 0}
 #designPilot label{font-size:12px;font-weight:650;color:var(--muted)}
@@ -64,3 +64,86 @@ html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot][data-pilot
 }
 @media print{#designPilot,#pilotMenu,.pilot-brand{display:none!important}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* Shell P2: preservar todos os renderizadores. */
+.brand img{display:block;width:40px;height:40px;flex:none}
+.brand>div{min-width:0}
+.brand small{display:block;font:500 11px/1.4 system-ui,sans-serif;letter-spacing:0;margin-top:4px;color:var(--muted)}
+.version{margin:12px 0 0}
+.navicon{width:20px;height:20px;flex:none;vertical-align:middle}
+#nav{display:flex;flex-direction:column;gap:4px;margin:20px 0}
+#nav .navroot,#nav .navgroup>summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:9px 10px;text-align:left;width:100%;font-size:14px;font-weight:650}
+#nav .navgroup>summary{list-style:none;border-left:3px solid transparent;border-radius:5px;cursor:pointer}
+#nav .navgroup>summary::-webkit-details-marker{display:none}
+#nav .navgroup>summary::after{content:"›";font-size:19px;margin-left:auto;color:var(--muted)}
+#nav .navgroup[open]>summary::after{transform:rotate(90deg)}
+#nav .navgroup:has(button[aria-current=true])>summary{color:var(--gold)}
+#nav .navchildren{display:grid;gap:2px;padding:0 0 6px 19px}
+#nav .navchildren button{min-height:44px;padding:8px;font-size:13px}
+#nav summary:hover,#nav button:hover{background:var(--soft)}
+#nav button[aria-current=true]{color:var(--gold);background:var(--soft)}
+.mobiletools{display:none}
+#designPilot{display:flex;gap:8px;align-items:center;margin:18px 0 0}
+#designPilot label{flex:none}
+#designChoice{min-width:0;flex:1;margin:0}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] .shell{grid-template-columns:248px minmax(0,1fr)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] .brand{font-size:19px;letter-spacing:-.025em}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] main .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin:16px 0}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] main .grid .panel{margin:0}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] main :is(#learningOverview,#lessonFocus){border-left:4px solid var(--gold);padding:20px;margin:0 0 12px}
+html[data-design="atlas"] body[data-pilot] main :is(#learningOverview,#lessonFocus){border-left:1px solid var(--line);border-top:4px solid var(--gold)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] main details.panel>summary{padding:8px 0;min-height:44px}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] main :is(textarea,#practicePanel textarea){background:var(--bg)!important;color:var(--ink)!important;border:1px solid var(--line)!important;max-width:100%;padding:10px}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] svg[aria-label^="Lanceiros"] g[fill="#26372a"]{fill:var(--soft);stroke:var(--gold)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] svg[aria-label^="Lanceiros"] g[fill="#f0eee6"]{fill:var(--ink)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] svg[aria-label^="Lanceiros"] g[stroke="#d8b66f"],html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] svg polyline[stroke="#d8b66f"]{stroke:var(--gold)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] svg[aria-label^="Lanceiros"] marker path{fill:var(--gold)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] svg polyline[stroke="#95c9a1"]{stroke:var(--green)}
+.home-actions{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;align-items:start}
+.home-study,.home-match{min-width:0}
+.home-match{padding:20px;border:1px solid var(--line);background:var(--panel);border-radius:var(--radius)}
+.home-match h2{margin:8px 0 12px!important}
+.home-match .primary{width:100%;text-align:left}
+.home-shortcuts{display:grid;gap:6px;margin:10px 0}
+.home-shortcuts button{text-align:left}
+.home-match .muted{font-size:12px;margin-bottom:0}
+.home-library{margin:28px 0 20px}
+.home-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.home-link{display:flex;align-items:center;text-align:left;gap:12px;min-height:68px!important;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:0!important;background:transparent;padding:12px 4px}
+.home-link:hover{background:var(--soft)}
+.home-link .navicon{color:var(--gold);width:25px;height:25px}
+.home-link>span:not(.home-arrow){min-width:0;flex:1}
+.home-link b,.home-link small{display:block}
+.home-link small{font-size:13px;line-height:1.45;margin-top:3px}
+.home-arrow{font-size:25px;color:var(--muted)}
+html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] .home-how,html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] .home-about{background:transparent;border:0;border-top:1px solid var(--line);padding:20px 0}
+@media screen and (max-width:900px){.home-actions{grid-template-columns:1fr}}
+@media screen and (max-width:720px){
+ html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] aside{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:12px 14px}
+ aside .version{margin:0;font-size:11px}
+ .mobiletools{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:8px}
+ html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] #pilotMenu{display:block;width:auto;margin:0;text-align:center;min-height:44px}
+ .mobilequick{display:flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--gold);border-radius:var(--radius);min-height:44px;padding:6px;text-decoration:none;color:var(--gold);font-size:13px;font-weight:650}
+ #nav{display:flex;margin:0;border-top:1px solid var(--line);padding-top:6px}
+ html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] aside:has(#pilotMenu[aria-expanded=false]) #nav{display:none}
+ #progressText{font-size:12px}
+ html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] #designPilot{display:flex;margin:0;padding-top:0;border:0;gap:8px}
+ #designChoice{width:auto;font-size:13px}
+ .home-links{grid-template-columns:minmax(0,1fr);gap:0}
+ .home-match{padding:16px}
+ html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] main .panel{padding:14px}
+ html:is([data-design="campo"],[data-design="atlas"]) body[data-pilot] main :is(#learningOverview,#lessonFocus){padding:16px}
+}
+@media print{
+ aside,.mobiletools,#designPilot,button,.home-link,footer,textarea{display:none!important}
+ main{padding:0!important;max-width:none!important;margin:0!important}
+ main details,main>div.panel:first-of-type{display:block!important}
+ main .panel{border:1px solid #bbb!important;background:#fff!important;color:#111!important;break-inside:auto!important;margin:12px 0!important;padding:12px!important}
+ main details>summary{font-weight:700}
+ main h1,main h2,main h3{break-after:avoid}
+ main .tablewrap{overflow:visible!important}
+ main table{font-size:10pt}
+ main .home-actions{display:block}
+ main .home-match{background:#fff!important;color:#111!important;border-color:#aaa}
+ main .muted,main .eyebrow,main small,main .correct,main .wrong{color:#333!important}
+}

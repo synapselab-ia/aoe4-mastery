@@ -30,3 +30,5 @@ V0.9.4.1 aprovada integralmente em [46918931482](https://github.com/synapselab-i
 V0.9.5: [46920220395](https://github.com/synapselab-ia/aoe4-mastery/actions/runs/46920220395) aprovada integralmente, incluindo diário de evidências sintéticas, comparações, 59 rotas, 357 alternativas, 177 larguras e armazenamento. Integrada à main. Base para PRODUCT-2.0.md; P0 somente documentação, não altera site nem confirma partidas reais.
 
 2.0-P1: validador antes/depois idêntico (zero erros/avisos). Seis blobs de dados e trecho inline anterior ao renderizador preservados. Suíte adicional compara baseline real, capturas e persistência; execução remota ainda pendente. Não integra main até revisão visual e CI aprovado.
+
+P1 aprovada em 47124095163; artefato real recuperado, inspeção parcial desktop/mobile e direção Campo/Atlas aprovada. P2 candidata: dados/funções e código não-home intactos, validador idêntico, CI ampliado. Revisão visual e CI P2 pendentes.

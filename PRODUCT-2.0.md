@@ -1,6 +1,6 @@
 # AoE4 Mastery 2.0 | Projeto de produto
 
-Status: especificação aprovada como direção pelo responsável pelo projeto em 03/12/2026; piloto P1 implementado em branch isolada; CI e revisão visual ainda pendentes. Veja DESIGN-P1.md. Base técnica v0.9.5, commit 134e579b868efbaed54df944458b64942809f99b, auditoria Chromium [46920220395](https://github.com/synapselab-ia/aoe4-mastery/actions/runs/46920220395) aprovada. Não confundir proposta com funcionalidade entregue.
+Status: especificação aprovada como direção pelo responsável pelo projeto em 03/12/2026; P1 aprovada (47124095163); direção Campo/Atlas e marca única escolhida. P2 candidata em branch isolada; CI e revisão visual pendentes. Veja DESIGN-P2.md. Base técnica v0.9.5, commit 134e579b868efbaed54df944458b64942809f99b, auditoria Chromium [46920220395](https://github.com/synapselab-ia/aoe4-mastery/actions/runs/46920220395) aprovada. Não confundir proposta com funcionalidade entregue.
 
 ## 1. Posicionamento, público e limites
 
@@ -129,6 +129,6 @@ Manter HTML/CSS/JS estático, GitHub Pages e zero dependências de runtime. Refa
 
 Sequência depende de gates; nenhuma etapa futura está entregue. A 2.0 não exige preencher 565 guias antes de ser útil, mas deve deixar cobertura real transparente. Pesquisa documental nova só quando surgirem afirmações mecânicas, novos patches ou ativos; consultar fonte e registrar data/versão. A homologação prática continua separada conforme VALIDATION-PRACTICE.md; hoje zero partidas/replays observados pelo projeto. Os 21 registros propostos são meta pedagógica, não comprovação estatística. Critérios de produto e decisões visuais aqui são propostas, ajustáveis conforme revisão e uso real.
 
-## 10. Primeira tarefa depois deste documento
+## 10. Próxima tarefa
 
-2.0-P1 candidata: DESIGN-P1.md, duas variações de marca e tokens, protótipo navegável da home e da primeira lição em branch isolada. Confirme a execução de scripts/visual-pilot.py e examine o artefato p1-visual-comparison. Capturar base e protótipo em desktop e mobile; comparar funcionalidade e contraste; manter todos os dados originais. Não integrar redesign amplo sem aprovação da suíte e revisão visual. Só depois agrupar navegação e preparar perfil. Não começar refatoração maciça, novas centenas de confrontos ou reescrita global antes do piloto.
+Confirmar CI e revisar artefato P2 de design/2.0-p2-shell; corrigir regressões antes de integrar. Depois P3: perfil local opcional e recomendações explicáveis. Não antecipar lançamento sem gate.

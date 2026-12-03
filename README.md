@@ -14,7 +14,7 @@ Trilha principal curta, treinamento de sete dias, doutrinas ofensivas e defensiv
 
 ## Estado atual
 
-v0.9.5: dez protocolos reproduzíveis, 20 métricas e diário local de evidências autodeclaradas. 138/138 tópicos, 96.000 palavras teóricas, 243 questões e oito chaves preservados. Consulte [VALIDATION-PRACTICE.md](VALIDATION-PRACTICE.md). Zero partidas/replays observados pelo projeto; homologação prática pendente. CI desta versão deve ser confirmado antes de integrar. Próxima fase: evidências reais e avaliação da estabilidade v1.0.0. Consulte [HANDOFF.md](HANDOFF.md) para continuidade, escopo e contratos de dados. Validação estrutural: `node scripts/validate-content.cjs`. Estratégias ainda não validadas em partidas.
+v0.9.5: dez protocolos reproduzíveis, 20 métricas e diário local de evidências autodeclaradas. 138/138 tópicos, 96.000 palavras teóricas, 243 questões e oito chaves preservados. [CI Chromium aprovado](https://github.com/synapselab-ia/aoe4-mastery/actions/runs/46920220395), versão integrada à main. Zero partidas/replays observados pelo projeto; homologação prática pendente. A próxima linha de produto é a reformulação 2.0, planejada em [PRODUCT-2.0.md](PRODUCT-2.0.md), sem regressão de conteúdo, interface ou progresso. Consulte [VALIDATION-PRACTICE.md](VALIDATION-PRACTICE.md) e [HANDOFF.md](HANDOFF.md).
 
 ## Tecnologia
 
@@ -329,3 +329,8 @@ A sintaxe dos scripts e a correspondência das 25 fichas com o catálogo foram v
 - Dez protocolos, 20 métricas, meta proposta de 21 observações reais comparáveis; nenhuma partida ou replay observado pelo projeto. VALIDATION-PRACTICE.md detalha execução e limites.
 - journal.practiceRuns aditivo na chave aoe4.journal.v1, sem chaves novas ou coleta externa. Valores ausentes nulos; comparação de contexto idêntico, sem pontuação de domínio. Histórico autodeclarado, não independente.
 - Validador antes/depois sem erros/avisos, três testes negativos e verificações determinísticas. CI ampliado para estado vazio, rejeição, gravação, comparação, isolamento e recarga com registros sintéticos. Consultar resultado antes de integrar. v0.9.4.1 aprovada em 46918931482 e integrada. Próxima fase: evidências reais; distinguir estabilidade de eficácia competitiva.
+
+## Projeto 2.0 (fase P0)
+
+- Base v0.9.5 aprovada integralmente na execução 46920220395 e integrada à main. Plano [PRODUCT-2.0.md](PRODUCT-2.0.md) registra posicionamento público, direção artística, navegação, perfil opcional, 625 pares com cobertura real explícita, consulta de partida, busca, visualizações, revisão editorial, autoria e critérios de não regressão.
+- Nesta entrega somente documentação de produto e continuidade. Nenhum dado, funcionalidade, versão de runtime ou chave de progresso alterado. Próxima etapa P1: piloto visual isolado, duas propostas, comparação e revisão antes de integração. Validação real de jogo continua pendente.

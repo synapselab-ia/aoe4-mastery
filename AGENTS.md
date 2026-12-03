@@ -1,10 +1,10 @@
 # Instruções editoriais e técnicas
 
 ## Entrada obrigatória
-Leia HANDOFF.md e README.md antes de editar. A fila e os contratos técnicos estão no HANDOFF; use o validador para confirmar o estado atual. O histórico de chat não é necessário.
+Leia HANDOFF.md e README.md antes de editar. Na linha 2.0, leia também PRODUCT-2.0.md integralmente. A fila e os contratos técnicos estão no HANDOFF; use o validador para confirmar o estado atual. O histórico de chat não é necessário.
 
 ## Objetivo
-Ensinar um iniciante absoluto a jogar AoE IV de maneira competente contra amigos. A trilha essencial deve caber em poucas horas de leitura, com prática dentro do jogo. O material de referência não é leitura obrigatória.
+Ensinar AoE IV em português brasileiro, de iniciantes a jogadores experientes, com a trilha original para iniciantes preservada. A trilha essencial deve caber em poucas horas de leitura, com prática dentro do jogo. O material de referência não é leitura obrigatória.
 
 ## Regras
 - Português brasileiro, texto direto, sem travessão longo. Explique termos ingleses na primeira ocorrência.
@@ -14,7 +14,7 @@ Ensinar um iniciante absoluto a jogar AoE IV de maneira competente contra amigos
 - Sem promessa de vitória; adapte a estratégia a scouting, mapa, formato e experiência do adversário.
 - Site estático sem dependências, responsivo, acessível, com progresso local e sem coleta de dados. Não use imagens proprietárias sem licença.
 - Não exponha nomes ou dados pessoais no repositório público.
-- Preserve conteúdo existente e teste navegação, quizzes e persistência antes de publicar alterações.
+- Preserve conteúdo existente e teste navegação, quizzes e persistência antes de publicar alterações. A 2.0 exige comparação integral de dados nas fases visuais, perfil opcional e cobertura de confrontos honestamente rotulada. Não altere a experiência de usuários antigos por configurar perfil.
 
 ## Fontes
 - https://www.ageofempires.com/civilizations/
@@ -25,10 +25,10 @@ Ensinar um iniciante absoluto a jogar AoE IV de maneira competente contra amigos
 - https://www.laylacoach.com/pt/learn/start/build-order-basics
 
 ## Próximas entregas
-Siga a fila editorial do HANDOFF.md, confirmando o próximo lote no README e nos dados. Não volte a etapas concluídas sem motivo documentado.
+Siga a fila ativa do PRODUCT-2.0.md e HANDOFF.md, confirmando o próximo lote no README e nos dados. Não volte a etapas concluídas sem motivo documentado.
 
 ## Política de revisão profunda (v0.6)
-- Suspenda novas funcionalidades até aprofundar o conteúdo existente. Priorize as primeiras lições e depois os guias de civilizações e os confrontos prioritários.
+- A política histórica de suspensão foi cumprida no escopo inicial de 138 tópicos. Na 2.0, respeite os gates de produto e não reduza a profundidade. Priorize as primeiras lições e depois os guias de civilizações e os confrontos prioritários.
 - Marque explicitamente os resumos preliminares. Não declare uma área concluída apenas por cobrir todos os tópicos.
 - Organize conteúdo em essencial, domínio e referências opcionais. Explique cada comando e termo antes de pressupor que o leitor o conhece.
 - Cada revisão deve incluir fontes específicas efetivamente consultadas, exemplos originais com hipóteses identificadas, alternativas condicionais, missão reproduzível e questões com explicação de cada alternativa.
